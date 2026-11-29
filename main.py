@@ -77,7 +77,7 @@ LANGS = {
                           "ramayan": "रामायण", "mahabharat": "महाभारत", "gita": "गीता ज्ञान"},
         "part": "भाग {n}", "episode": "{name} भाग {n}",
         "outro_part1": "कहानी का अगला भाग कल शाम... मिस मत कीजिए, अभी {page} को फॉलो कीजिए!",
-        "vote_line": "अब आपकी बारी! कल शाम की कहानी कौन सी हो? {o1} चाहिए तो कमेंट में 1 लिखिए, {o2} चाहिए तो 2 लिखिए!",
+        "vote_line": "कल शाम कौन सी कहानी सुनना चाहेंगे - {o1}, या {o2}? कमेंट में अपनी राय बताइए, आपकी बात सुनकर ही चुनेंगे।",
         "vote_thanks": "आज की कहानी आपने ही वोट देकर चुनी थी। धन्यवाद!",
         "viewer_chars": "आज की कहानी के कुछ किरदारों के नाम हमारे दर्शक {names} के नाम से हैं। धन्यवाद!",
         "reel_comment": "🎬 पूरी कहानी यहाँ देखें 👉 {link}",
@@ -91,14 +91,14 @@ LANGS = {
         "quiz_answer": "सही जवाब है... {lab}: {ans}! क्या तुमने सही बताया? कमेंट में लिखो!",
         "ann1": "नई प्यारी कहानी", "ann_msg": "🧸 {when} आ रही है लूमी दीदी की नई कहानी! बच्चों को ज़रूर दिखाइए 🔔",
         "comp_title": "{m} मिनट की प्यारी कहानियाँ 🧸 | हफ्ते की {n} कहानियाँ एक साथ", "comp_thumb": "{m} मिनट की कहानियाँ",
-        "how_to_join": "बच्चों, क्विज़ का जवाब कमेंट में लिखो, जैसे क, ख या ग। जिनका जवाब सही होगा, उनका नाम अगली कहानी में लूमी दीदी बोलेगी! और रंग भरा हुआ चित्र कमेंट में भेजना मत भूलना।",
+        "how_to_join": "कहानी का कौन सा पल आपको सबसे अच्छा लगा, और क्विज़ का जवाब क्या सोचा था - कमेंट में बताएँगे तो हमें बहुत अच्छा लगेगा।",
         "shout_line": "पिछली कहानी के क्विज़ का सही जवाब दिया था {names} ने। शाबाश! तालियाँ!",
-        "join_comment": "👇 कैसे हिस्सा लें:\n✅ क्विज़ का जवाब कमेंट में लिखिए (क / ख / ग) - सही जवाब देने वालों का नाम अगली कहानी में!\n🖍️ रंग भरा चित्र फोटो खींचकर कमेंट में भेजिए\n🔔 फॉलो कीजिए ताकि रोज़ की कहानी मिस न हो",
+        "join_comment": "👇 आपकी बात सुनना चाहते हैं:\n✅ क्विज़ का जवाब क्या सोचा? (क / ख / ग)\n💬 कहानी का कौन सा किरदार सबसे अच्छा लगा, और क्यों?\n🔔 नई कहानी आते ही पता चले, इसलिए पेज फॉलो कर लीजिए",
         "shout_comment": "🏆 पिछली कहानी के क्विज़ के सही जवाब: {names} - शाबाश!",
         "congrats_reply": "🏆 शाबाश! आपका जवाब सही था, आज की कहानी में लूमी दीदी ने आपका नाम लिया है 👉 {link}",
         "words_title": "आज के 3 अंग्रेज़ी शब्द", "words_line": "अब सीखते हैं आज की कहानी के तीन अंग्रेज़ी शब्द! {items}",
         "word_item": "{en} मतलब {m}।", "color_title": "रंग भरो!",
-        "color_msg": "🖍️ आज का रंग भरने वाला पन्ना! प्रिंट कीजिए, बच्चों से रंग भरवाइए और फोटो कमेंट में भेजिए 🌈 सबसे सुंदर चित्र अगली कहानी में दिखाएँगे!",
+        "color_msg": "🖍️ आज का रंग भरने वाला पन्ना! प्रिंट कीजिए और बच्चों के साथ रंग भरिए 🌈",
     },
     "bn": {
         "name": "Bengali", "script": "Bengali",
@@ -127,7 +127,7 @@ LANGS = {
                           "rhyme": "ছড়ার দেশে"},
         "part": "পর্ব {n}", "episode": "{name} পর্ব {n}",
         "outro_part1": "গল্পের পরের পর্ব আসছে কাল সন্ধ্যায়... মিস করতে না চাইলে এখনই {page} ফলো করে রাখুন!",
-        "vote_line": "এবার আপনার পালা! কাল সন্ধ্যার গল্প কোনটা হবে? {o1} শুনতে চাইলে কমেন্টে লিখুন ১, আর {o2} শুনতে চাইলে লিখুন ২। বেশি ভোট যেটা পাবে, সেটাই আসবে!",
+        "vote_line": "কাল সন্ধ্যায় কোন গল্পটা শুনতে মন চাইছে - {o1}, নাকি {o2}? কমেন্টে আপনার মত জানাবেন, আপনাদের কথা শুনেই বেছে নেব।",
         "vote_thanks": "আজকের গল্পটা আপনারাই ভোট দিয়ে বেছে নিয়েছিলেন। ধন্যবাদ বন্ধুরা!",
         "viewer_chars": "আজকের গল্পের কয়েকটা চরিত্রের নাম এসেছে আমাদের দর্শক বন্ধু {names}-এর নাম থেকে। ধন্যবাদ!",
         "reel_comment": "🎬 পুরো গল্পটা এখানে দেখুন 👉 {link}",
@@ -141,14 +141,14 @@ LANGS = {
         "quiz_answer": "ঠিক উত্তর হলো... {lab}: {ans}! আপনি কি ঠিক বলেছিলেন? কমেন্টে লিখুন!",
         "ann1": "নতুন মিষ্টি গল্প", "ann_msg": "🎬 {when} আসছে লুমি দিদির নতুন গল্প! পরিবারের সবাইকে নিয়ে দেখুন 🔔",
         "comp_title": "{m} মিনিটের সেরা গল্প 🎬 | সপ্তাহের {n}টি গল্প একসাথে", "comp_thumb": "{m} মিনিটের গল্প",
-        "how_to_join": "বন্ধুরা, কুইজের উত্তর কমেন্টে লিখুন, যেমন ক, খ বা গ। ঠিক উত্তরদাতাদের নাম পরের গল্পে বলব! আর কমেন্টে নিজের নামটা লিখে রাখুন, পরের কোনো গল্পে আপনার নামেই একটা চরিত্র আসতে পারে!",
+        "how_to_join": "গল্পের কোন মুহূর্তটা আপনার সবচেয়ে ভালো লাগল, আর কুইজের উত্তরটা কী মনে হয়েছিল - কমেন্টে জানালে আমাদের খুব ভালো লাগবে।",
         "shout_line": "আগের গল্পের কুইজে ঠিক উত্তর দিয়েছিল {names}। দারুণ! হাততালি!",
-        "join_comment": "👇 কীভাবে অংশ নেবেন:\n✅ কুইজের উত্তর কমেন্টে লিখুন (ক / খ / গ) - ঠিক উত্তরদাতাদের নাম পরের গল্পে!\n🗳️ ভোট থাকলে ১ বা ২ লিখুন - পরের গল্প আপনারাই বাছবেন\n🙋 কমেন্টে নিজের নাম লিখুন - পরের গল্পে আপনার নামে চরিত্র আসতে পারে\n📅 রোজ দুপুর ১টা: সোম গোপাল ভাঁড় • মঙ্গল ঠাকুমার ঝুলি • বুধ আকবর-বীরবল • বৃহস্পতি রামায়ণ • শুক্র বিক্রম-বেতাল • শনি মহাভারত • রবি গীতার জ্ঞান\n🔔 ফলো করুন, রোজের গল্প যেন মিস না হয়",
+        "join_comment": "👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন",
         "shout_comment": "🏆 আগের গল্পের কুইজে ঠিক উত্তর: {names} - দারুণ!",
         "congrats_reply": "🏆 দারুণ! আপনার উত্তর ঠিক ছিল, আজকের গল্পে লুমি দিদি আপনার নাম বলেছে 👉 {link}",
         "words_title": "আজকের ৩টে ইংরেজি শব্দ", "words_line": "এবার শিখি আজকের গল্পের তিনটে ইংরেজি শব্দ! {items}",
         "word_item": "{en} মানে {m}।", "color_title": "রং করো!",
-        "color_msg": "🖍️ আজকের রং করার পাতা! প্রিন্ট করুন, ছোটদের দিয়ে রং করান আর ছবি তুলে কমেন্টে দিন 🌈",
+        "color_msg": "🖍️ আজকের রং করার পাতা! প্রিন্ট করে ছোটদের সঙ্গে রং করুন 🌈",
     },
 }
 
@@ -4336,7 +4336,8 @@ def made_for_kids():
     (change the list with the variable KIDS_CATEGORIES; YT_MADE_FOR_KIDS = 1 / 0 marks everything / nothing)"""
     if env("YT_MADE_FOR_KIDS") in ("1", "0"):
         return env("YT_MADE_FOR_KIDS") == "1"
-    kids = [x.strip() for x in (env("KIDS_CATEGORIES") or "learn,keno,bedtime,fairy").split(",") if x.strip()]
+    kids = [x.strip() for x in (env("KIDS_CATEGORIES") or "learn,keno,bedtime,fairy,jadu,aesop,bhootmoja,bigyan,rhyme,"
+                                 "animal").split(",") if x.strip()]
     return str(YT_KIDS[0] or "") in kids
 
 
@@ -4352,8 +4353,7 @@ def post_to_youtube(video, thumb, title, description, tags, lang, localizations=
                     "tags": [t.lstrip("#") for t in tags][:15], "categoryId": "1",   # Film & Animation
                     "defaultLanguage": lang, "defaultAudioLanguage": lang},
         "status": {"privacyStatus": env("YT_PRIVACY") or "public", "selfDeclaredMadeForKids": made_for_kids(),
-                   "containsSyntheticMedia": env("YT_SYNTHETIC") != "0",       # v112: honest AI label   # children's cartoons must be marked "made for kids"
-                   "containsSyntheticMedia": True},
+                   "containsSyntheticMedia": env("YT_SYNTHETIC") != "0"},      # v112: honest AI label
     }
     at = extras.publish_time()
     if at and not env("YT_PRIVACY"):                  # private until the planned time, then public by itself
@@ -4482,7 +4482,7 @@ def vote_winner(history):
         except Exception:
             return None, None
         try:
-            vc = extras.vote_count(extras.post_comments(h.get("facebook"), h.get("youtube")))
+            vc = extras.vote_count(extras.post_comments(h.get("facebook"), h.get("youtube")), v.get("labels"))
             v1, v2 = len(vc["1"]), len(vc["2"])
         except Exception:
             v1 = v2 = 0
@@ -5068,8 +5068,9 @@ def write_story(history, lang, L, FONT):
     if wx and any(k in wx for k in ("rain", "drizzle", "thunder", "fog", "cold")) and category not in ("divine", "panchatantra"):
         extra = f"\nTODAY'S WEATHER: {wx}. If it fits, let the story happen in this weather (cosy, not scary).\n"
         log("Weather:", wx)
+    YT_KIDS[0] = category                            # (who the video is for decides the viewer-name feature too)
     vnames = viewer_names(history) if (category not in MYTH and part < 2 and env("VIEWER_NAMES") != "0"
-                                       and not puppet_ready(category)) else []
+                                       and not puppet_ready(category) and not made_for_kids()) else []
     if vnames:
         extra += (f"\nOUR VIEWERS IN THE STORY: give 1-2 friendly side characters these first names of real viewers "
                   f"(kind, positive roles only): {', '.join(vnames)}.\n")
@@ -5594,6 +5595,9 @@ def main():
                           "lines": [{"speaker": "narrator", "emotion": "happy", "text": L["words_line"].format(items=items)}]})
         except Exception as e:
             log("  English words skipped:", str(e)[:150])
+    kids_ = made_for_kids()                          # a 'made for kids' video: YouTube turns its comments off, and
+    if kids_ and env("KIDS_SAFE_END") != "0":        # a child is never asked for a name or a comment (COPPA)
+        shout_names, vnames, vote_ideas = [], [], None
     if shout_names:
         end_lines.append({"speaker": "narrator", "emotion": "happy",
                           "text": L["shout_line"].format(names=extras.name_list(shout_names, lang))})
@@ -5607,7 +5611,8 @@ def main():
     if vote_ideas and len(vl) == 2:
         vote_saved = {"ideas": vote_ideas, "labels": vl}
         end_lines.append({"speaker": "narrator", "emotion": "excited", "text": L["vote_line"].format(o1=vl[0], o2=vl[1])})
-    end_lines.append({"speaker": "narrator", "emotion": "happy", "text": L["how_to_join"]})
+    if not (kids_ and env("KIDS_SAFE_END") != "0"):
+        end_lines.append({"speaker": "narrator", "emotion": "happy", "text": L["how_to_join"]})
     if str(story.get("mithu_outro", "")).strip():
         end_lines.append({"speaker": "Mithu", "emotion": "laughing", "text": str(story["mithu_outro"]).strip()})
     if continues:                                    # when the next part comes: this category's next day
@@ -6750,7 +6755,8 @@ def paint_set(tv_ep, i, s, story, painted, seed):
                 world["_bg_image"] = v_
             return v_
     PAINT_INFO[k] = (sc_tv.get("location"), room, tod, s.get("place", ""))
-    if len([v for v in painted.values() if v]) >= int(env("HYBRID_BG_MAX") or 8):
+    if len([v for v in painted.values() if v]) >= int(env("HYBRID_BG_MAX") or 20):   # (29 Nov: was 8 - a 21-scene story
+        # lost its own places after scene 8; a place seen before still reuses its painting and costs nothing)
         # (the free picture limit is shared by three videos a day) - no new painting: the painting of the same
         # kind of place in this story, whatever its hour (the light of the hour is laid over it), else our drawn place
         same = [v_ for k_, v_ in painted.items() if v_ and PAINT_INFO.get(k_, ("",))[0] == sc_tv.get("location")

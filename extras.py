@@ -1419,11 +1419,19 @@ def winners(comments, digit=None, words=(), label=None):
     return names, fb_ids
 
 
-def vote_count(comments):
-    """Votes 1 / 2 with the voters' names."""
+def vote_count(comments, labels=None):
+    """Votes 1 / 2 with the voters' names - a number, or (29 Nov 2026: the video now simply asks which story people
+    want, no 'write 1 or 2') a word of one of the two story names"""
     v = {"1": [], "2": []}
+    keys = []
+    for lab in (labels or [])[:2]:
+        keys.append({w for w in re.findall(r"[\wঀ-৿ऀ-ॿ]{3,}", str(lab).lower())})
     for c in comments:
         d = first_digit(c["text"])
+        if d not in v and len(keys) == 2:
+            t = str(c.get("text", "")).lower()
+            h1, h2 = any(w in t for w in keys[0] - keys[1]), any(w in t for w in keys[1] - keys[0])
+            d = "1" if h1 and not h2 else "2" if h2 and not h1 else None
         if d in v:
             v[d].append(c)
     return v

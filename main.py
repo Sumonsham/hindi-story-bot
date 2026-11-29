@@ -511,14 +511,56 @@ NEW_KIDS = {
                "ideas": ["a trip to the Moon - why the Moon changes its shape", "the dinosaurs - how we know they lived",
                          "where the rain comes from", "why the sky is blue", "how a seed becomes a tree",
                          "the journey of food in our tummy", "magnets - the invisible pull", "why we have day and night"]},
+    # ---- for the WHOLE family, grown-ups too (owner 29 Nov 2026: "not only for kids")
+    "poribar": {"bn": "পরিবারের গল্প", "hi": "परिवार की कहानी",
+                "rule": "This is a FAMILY DRAMA for all ages (the kind of emotional family cartoon story Indian families "
+                        "watch most): our own new story of one family - a son and his old parents, two brothers and "
+                        "their shares, a daughter-in-law and her mother-in-law, a poor and a rich relative. Real adult "
+                        "feelings and worries, misunderstanding, pride, sacrifice; a warm, honest ending without a "
+                        "sermon. Nobody is a cartoon villain; nothing vulgar or cruel.",
+                "ideas": ["the old father who was sent to the city's old-age home", "two brothers divide the house - and the mango tree",
+                          "the daughter-in-law who secretly saved for her mother-in-law's operation",
+                          "the son who forgot his mother's birthday for the first job", "a poor uncle at a rich nephew's wedding",
+                          "the grandmother's recipe book that brings the family back", "the sister who gave up her studies for her brother",
+                          "the proud father and the daughter who wants to be a bus driver"]},
+    "gram": {"bn": "গ্রামের গল্প", "hi": "गाँव की कहानी",
+             "rule": "This is a VILLAGE LIFE story for all ages: our own new story of a Bengal / North-India village - "
+                     "farmers, the haat, the pond, the panchayat, the monsoon, the harvest; real village problems "
+                     "(a dry well, a moneylender, a flood, a road) solved by the people themselves, with humour and heart.",
+             "ideas": ["the village that dug its own pond in the drought", "the honest milkman and the clever moneylender",
+                       "the girl who brought electricity to her village", "the haat-day quarrel over a goat",
+                       "the old boatman and the new bridge", "the village drama troupe's last show"]},
+    "itihas": {"bn": "ইতিহাসের সত্যি গল্প", "hi": "इतिहास की सच्ची कहानी",
+               "rule": "This is a TRUE HISTORY story for all ages: one real, well-documented event or episode from "
+                       "Indian history, told faithfully as a story with dialogue. Every name, date and fact must be "
+                       "historically correct and widely recorded; invented dialogue only for small everyday moments; "
+                       "nothing political today, nothing disrespectful to any community.",
+               "ideas": ["young Ishwar Chandra Vidyasagar reads by the streetlamp", "Netaji's great escape from his Kolkata house (1941)",
+                         "Kadambini Ganguly, one of India's first women doctors", "Jagadish Chandra Bose shows that plants feel",
+                         "the building of the Howrah Bridge", "Rani Rashmoni and the fishermen of the Ganga",
+                         "young Rabindranath's first school days", "Satyendra Nath Bose's letter to Einstein"]},
+    "prerona": {"bn": "অনুপ্রেরণার গল্প", "hi": "प्रेरणा की कहानी",
+                "rule": "This is an INSPIRING story for all ages: our own new story (not a real living person) of an "
+                        "ordinary person who does not give up - a tea-seller's son, a girl from a fishing village, an old "
+                        "man who learns to read. Real struggle, real setbacks, an earned, believable success.",
+                "ideas": ["the tea-seller's son who became a doctor", "the 60-year-old grandmother who learns to read",
+                          "a fisherman's daughter who becomes a swimmer", "the school peon who saved one rupee a day for a library",
+                          "the boy without a cricket bat", "the rickshaw puller who taught street children every evening"]},
+    "rohosyo": {"bn": "রহস্যের গল্প", "hi": "रहस्य की कहानी",
+                "rule": "This is a MYSTERY for all ages (not scary): our own new case - a theft at a wedding, a lost "
+                        "will, a strange letter, a missing painting - solved by a sharp, ordinary person (a retired "
+                        "schoolteacher, a young postman) with fair clues shown early; grown-ups can play along.",
+                "ideas": ["the missing necklace at the wedding house", "the will hidden in the old clock",
+                          "the stranger who came to the village every Thursday", "the painting that changed overnight",
+                          "the letter with no stamp", "who ate the zamindar's sweets?"]},
 }
 for _k, _v in NEW_KIDS.items():
     CATEGORIES[_k] = list(_v["ideas"])
     LANGS["bn"]["labels"][_k] = _v["bn"]
     LANGS["hi"]["labels"][_k] = _v["hi"]
-# the 7 AM programme of every second week (Wednesday 'keno', Thursday 'learn' and Sunday 'gita' stay every week)
-MORNING_GRID_B = {0: ("jadu",), 1: ("tenali", "sheikh", "mulla"), 2: ("keno",), 3: ("learn",),
-                  4: ("arabian", "aesop"), 5: ("bhootmoja", "bigyan"), 6: ("gita",)}
+# the 7 AM programme of every second week (each day takes its kinds in turn, week after week) (Wednesday 'keno', Thursday 'learn' and Sunday 'gita' stay every week)
+MORNING_GRID_B = {0: ("jadu", "poribar"), 1: ("tenali", "gram", "sheikh", "mulla"), 2: ("keno",), 3: ("learn",),
+                  4: ("arabian", "itihas", "aesop"), 5: ("rohosyo", "bhootmoja", "prerona", "bigyan"), 6: ("gita",)}
 
 
 def morning_cat(day=None):
@@ -1598,9 +1640,41 @@ STORY STRENGTH (the owner's rule, 23 Nov 2026 - read it before writing a single 
    and the ending answers the problem of the beginning.
 """
 
+# owner 29 Nov 2026: "no story may be of the same kind as another" - every story gets its own PLOT SHAPE, the one
+# used least lately (kept in the story as _shape and in history as "shape")
+CARTOON_SHAPES = {
+    "quest": "a journey to find or fetch one thing, three obstacles on the way, each solved differently",
+    "trickster": "a clever underdog outwits a proud or greedy person with one brilliant trick",
+    "mixup": "a comedy of a misunderstanding / mistaken identity that grows bigger and bigger until one truth clears it",
+    "mystery": "a small mystery: a thing lost or a strange happening, clues shown fairly, the viewer can guess",
+    "rescue": "someone is in trouble against the clock and an unlikely helper saves the day",
+    "contest": "a contest or challenge (a race, a cooking match, a riddle duel) won in an unexpected way",
+    "change": "a person with one flaw (pride, laziness, greed, fear) slowly changes through what happens",
+    "rivals": "two rivals forced to work together become friends",
+    "secret": "a secret (a letter, a hidden box, an old promise) comes out and changes the family",
+    "reversal": "a lucky person loses everything and a poor person gains - and what each learns",
+    "letter": "told through a letter, a diary or a grandparent's memory, then lived in the present",
+}
+
+
+def cartoon_shape(history, category=""):
+    if os.getenv("STORY_SHAPES") == "0" or category in MYTH:
+        return None
+    recent = [h.get("shape") for h in history[-25:] if h.get("shape")]
+    cnt = {k: recent.count(k) for k in CARTOON_SHAPES}
+    last = {k: max([i for i, x in enumerate(recent) if x == k] or [-1]) for k in CARTOON_SHAPES}
+    return sorted(CARTOON_SHAPES, key=lambda k: (cnt[k], last[k], random.random()))[0]
+
+
 def make_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2, prompt_only=False):
     if MOCK and not prompt_only:
         return mock_story(lang)
+    shape_ = cartoon_shape(history, theme[0] if isinstance(theme, (list, tuple)) else "") if not part or part < 2 else None
+    if shape_:
+        extra_rules = (extra_rules or "") + (
+            f"\nPLOT SHAPE OF THIS STORY (our last stories used other shapes - it must not feel like them): "
+            f"{CARTOON_SHAPES[shape_]}. Its kind, its people, its place and its ending must be different from our "
+            "earlier stories listed below.\n")
     key = env("GEMINI_API_KEY") if prompt_only else need_env("GEMINI_API_KEY")
     category, idea = theme
     L = LANGS[lang]
@@ -1763,7 +1837,10 @@ Story rules:
   the first scene moves fast, the background comes later in small pieces. Then a problem, rising curiosity, a twist, and a happy, funny or touching ending.
 - Make it emotional and memorable so families want to share it: smart humour grown-ups also laugh at, a warm
   heart, real feelings, a clear lesson.
-- Clean family entertainment for all ages: no vulgarity, no graphic violence, nothing that frightens small children.
+- Clean family entertainment for ALL AGES (owner, 29 Nov 2026: "not only for kids - for everyone"): a story an adult
+  also finds gripping and real - true-to-life people, adult worries (money, work, family, ageing parents, pride),
+  wit and feelings grown-ups recognise - told so a child can still follow it. No vulgarity, no graphic violence,
+  nothing that frightens small children.
 - 2 to 4 characters (people or animals) plus a narrator, with real, lively dialogue between characters.
 - Each scene has 4 to 7 lines. The narrator describes; characters speak only their own words.
   Narrator lines 20-45 words, dialogue lines 4-20 words.
@@ -1783,7 +1860,7 @@ Story rules:
   loving smile, a small lamp glowing. Never add people who are not in the line, never show the same character
   twice, a child never holds another child unless the story says so, sizes and ages stay true (a child is small,
   an adult is tall), animals look like the real animal. Day/night and the place must match the story.
-- SOUND DESIGN like a children's audio drama: when a line mentions an action or a thing that makes a sound
+- SOUND DESIGN like a family audio drama: when a line mentions an action or a thing that makes a sound
   (door, footsteps, birds, splash, laughing, a bell, wind, an elephant trumpeting, a cuckoo, clapping),
   put that real sound in the line's "sfx" with the right timing. 0-2 sfx per line, only real story events.
 - Give every line an emotion so the voice acts it.
@@ -1850,6 +1927,8 @@ Every scene object also has "chapter": "2-4 word {L['name']} chapter name for Yo
                 text = extras.freemodel_text(body["contents"][0]["parts"][0]["text"])
                 if text:
                     story = extras.load_json_loose(text)
+                    if isinstance(story, dict) and shape_:
+                        story["_shape"] = shape_
                     assert story.get("title") and len(story.get("scenes", [])) >= 6
                     assert all(s.get("lines") for s in story["scenes"])
                     words = sum(len(str(ln.get("text", "")).split()) for sc in story["scenes"] for ln in sc["lines"])
@@ -1879,6 +1958,8 @@ Every scene object also has "chapter": "2-4 word {L['name']} chapter name for Yo
                 text = cand["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
                 story = extras.load_json_loose(text)     # small JSON mistakes are repaired, not thrown away
+                if isinstance(story, dict) and shape_:
+                    story["_shape"] = shape_
                 assert story.get("title") and len(story.get("scenes", [])) >= 6
                 assert all(s.get("lines") for s in story["scenes"])
                 words = sum(len(str(ln.get("text", "")).split()) for sc in story["scenes"] for ln in sc["lines"])
@@ -2575,8 +2656,12 @@ class Voices:
 
 
 # ---------- expressive voices (Gemini, free keys) - real human acting instead of a robotic voice
-NARRATOR_GEMINI = ("Sulafat", "Lumi Didi, a warm, loving young Indian woman telling a story to small children - "
-                              "lively, smiling, full of feeling, changing her voice with the story like a real storyteller")
+NARRATOR_GEMINI = ("Sulafat", "Lumi Didi, a warm, mature Indian woman telling a story to the whole family - natural, "
+                              "conversational and real, gentle feeling, steady pace; NOT theatrical, NOT sing-song, no "
+                              "exaggerated voices or baby talk")
+if os.getenv("REAL_VOICE") == "0":                   # (the old lively children's-storyteller voice)
+    NARRATOR_GEMINI = ("Sulafat", "Lumi Didi, a warm, loving young Indian woman telling a story to small children - "
+                                  "lively, smiling, full of feeling, changing her voice with the story like a real storyteller")
 MITHU_GEMINI = ("Puck", "Mithu, a cheeky, funny little green parrot - a bright, squeaky, playful cartoon voice, "
                         "always excited and giggly")
 GEMINI_POOL = {
@@ -2596,6 +2681,9 @@ EMOTION_WORDS = {
     "crying": "while crying and sobbing", "happy": "happily, smiling", "excited": "very excitedly",
     "laughing": "laughing", "proud": "proudly",
 }
+if os.getenv("REAL_VOICE") != "0":                   # owner 29 Nov: real people, not stage acting
+    EMOTION_WORDS = {k: v.replace("very excitedly", "excitedly") + ", like a real person, not stage acting"
+                     for k, v in EMOTION_WORDS.items()}
 GEMINI_CACHE = {}
 GEMINI_READY = False
 TTS_USAGE = os.path.join(HERE, "assets", "tts_usage.json")        # v85: Gemini requests today + Chirp letters this month
@@ -4843,6 +4931,7 @@ def write_tomorrow(history):
             notes.append(f"{post}:00 - {t_[:60]} ({got['category']})")
             log(f"  {post}:00 - written: {t_[:80]} ({got['category']})")
             hist2.append({"category": got["category"], "lang": got["lang"], "title": t_, "theme": got["theme"][1],
+                          "shape": got["story"].get("_shape"),
                           "date": at.astimezone(dt.timezone.utc).isoformat(timespec="minutes")})
         except Exception as e:
             log(f"  {post}:00 - not written now ({str(e)[:200]}) - its own run writes it")
@@ -5702,6 +5791,7 @@ def main():
                     "category": category, "idea": theme[1], "episode": episode, "part": part, "continues": continues,
                     "series_id": series_id, "title": title, "festival": festival, "vote": vote_saved,
                     "viewer_names": vnames, "quiz": quiz_saved, "hook_style": STATE.get("hook_style"),
+                    "shape": story.get("_shape"),
                     "moral": str(story.get("moral", "")).strip()[:160] or None,
                     "title_b": str(story.get("title_b") or "").strip()[:95] or None,
                     "question_post": extras.fb_question_post(history, "cartoon", lang) if not (MOCK or DRY_RUN) else None,

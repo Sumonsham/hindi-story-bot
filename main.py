@@ -4337,6 +4337,28 @@ def youtube_ready():
 YT_KIDS = [None]               # the category of the video being made (for the 'made for kids' mark)
 
 
+# 30 Nov 2026 (owner: "the start and the end must not be the same every time"): Lumi Didi's greeting and goodbye
+# take turns (six of each; the story's own Mithu lines, the quiz and the lesson differ anyway)
+CARTOON_INTROS = ["নমস্কার বন্ধুরা! আজকের গল্প... {title}।", "এসে গেছেন? খুব ভালো! আজ শুনব... {title}।",
+                  "সবাই আরাম করে বসুন, আজকের গল্পের নাম... {title}।", "আজ একটা দারুণ গল্প এনেছি... {title}।",
+                  "পরিবারের সবাইকে ডেকে নিন! আজকের গল্প... {title}।", "চলুন, গল্পের দেশে যাই... আজ {title}।"]
+CARTOON_INTROS_HI = ["नमस्ते दोस्तों! आज की कहानी... {title}।", "आ गए आप? बहुत अच्छा! आज सुनेंगे... {title}।",
+                     "सब आराम से बैठ जाइए, आज की कहानी का नाम... {title}।", "आज एक बढ़िया कहानी लाई हूँ... {title}।",
+                     "परिवार के सबको बुला लीजिए! आज की कहानी... {title}।", "चलिए, कहानी की दुनिया में चलें... आज {title}।"]
+CARTOON_OUTROS = ["গল্পটা কেমন লাগল জানাবেন। আর এমন আরও গল্পের জন্য {page} ফলো করে রাখুন!",
+                  "আজ এ পর্যন্তই। কাল আবার নতুন গল্প নিয়ে আসব - {page} সঙ্গে থাকুন!",
+                  "গল্পটা ভালো লাগলে বাড়ির সবাইকে দেখাবেন। দেখা হবে পরের গল্পে!",
+                  "এই গল্পের কোন চরিত্রটা আপনার সবচেয়ে প্রিয়? পরের গল্পে আবার দেখা হবে!",
+                  "নতুন গল্প এলেই যেন জানতে পারেন, {page} ফলো করে রাখুন। টাটা!",
+                  "ভালো থাকবেন সবাই। আবার আসছি, আরেকটা মজার গল্প নিয়ে!"]
+CARTOON_OUTROS_HI = ["कहानी कैसी लगी बताइएगा। और ऐसी कहानियों के लिए {page} को फॉलो कीजिए!",
+                     "आज बस इतना ही। कल फिर नई कहानी लेकर आऊँगी - {page} के साथ रहिए!",
+                     "कहानी अच्छी लगी हो तो घर में सबको दिखाइए। मिलते हैं अगली कहानी में!",
+                     "इस कहानी का कौन सा किरदार आपको सबसे अच्छा लगा? फिर मिलेंगे!",
+                     "नई कहानी आते ही पता चले, इसलिए {page} को फॉलो कीजिए। टाटा!",
+                     "सब अच्छे रहिए। फिर आऊँगी, एक और मज़ेदार कहानी के साथ!"]
+
+
 def made_for_kids():
     """v112: YouTube's 'made for kids' mark is a LEGAL question (COPPA): the page is for everybody, so only the kinds
     of story that are really made for small children get it - learning, 'why?' questions, bedtime and fairy tales
@@ -5718,7 +5740,12 @@ def main():
     if story.get("true_label"):                      # the narrator says it: based on true events
         base = re.sub(r"[^\w\sऀ-ॿঀ-৿,।!?-]", "", re.sub(r"\s*\|.*$", "", title)).strip()
         said_title = f"{extras.TRUE_LABEL.get(lang, extras.TRUE_LABEL['bn'])}... {base}"
-    intro = [{"speaker": "narrator", "text": L["intro"].format(title=said_title)}]
+    n_ = len(history)                               # 30 Nov 2026: never the same greeting / goodbye every day
+    if env("VARIED_ENDS") != "0":
+        intro_t = (CARTOON_INTROS if lang == "bn" else CARTOON_INTROS_HI)[n_ % 6].format(title=said_title)
+    else:
+        intro_t = L["intro"].format(title=said_title)
+    intro = [{"speaker": "narrator", "text": intro_t}]
     if str(story.get("mithu_intro", "")).strip():
         intro.append({"speaker": "Mithu", "emotion": "excited", "text": str(story["mithu_intro"]).strip()})
     if not MOCK:
@@ -5837,7 +5864,10 @@ def main():
             f"গল্পের পরের পর্ব আসবে {when_}... মিস করতে না চাইলে এখনই {page} ফলো করে রাখুন!" if lang == "bn" else
             f"कहानी का अगला भाग आएगा {when_}... मिस मत कीजिए, अभी {page} को फॉलो कीजिए!")})
     else:
-        end_lines.append({"speaker": "narrator", "text": L["outro"].format(page=page)})
+        end_lines.append({"speaker": "narrator", "text": (
+            (CARTOON_OUTROS if lang == "bn" else CARTOON_OUTROS_HI)[
+                ((1, 3, 5)[len(history) % 3] if kids_ else len(history) % 6)].format(page=page)
+            if env("VARIED_ENDS") != "0" else L["outro"].format(page=page))})
     parts.append({"image": end_img, "lines": end_lines, "sounds": ["birds"], "mood": "happy", "voices": voices,
                       "host_part": end_img == host})
 

@@ -160,6 +160,7 @@ jobs:
           THUMB_PROMPT: ${{ vars.THUMB_PROMPT }}           # 0 = no thumbnail prompt in the night list
           MAKING_OF: ${{ vars.MAKING_OF }}                 # 0 = no weekly 'how we make it' Short
           CHAR_SHORT: ${{ vars.CHAR_SHORT }}               # 0 = no weekly 'a character speaks himself' Short
+          VARIED_ENDS: ${{ vars.VARIED_ENDS }}             # 0 = the old fixed opening and goodbye
           TVTOON_POLISH: ${{ vars.TVTOON_POLISH }}
           TVTOON_SHAPE_V2: ${{ vars.TVTOON_SHAPE_V2 }}
           TVTOON_REAL_PROP: ${{ vars.TVTOON_REAL_PROP }}

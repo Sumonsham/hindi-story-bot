@@ -5,11 +5,8 @@ on:
   # compilation - its timed runs are often hours late.
   schedule:
     - cron: "30 4 * * 0"    # Sunday 10:00 AM India time: weekly long compilation video
-    # 28 Nov 2026 backups (cron-job.org had stopped sending the 8:30 AM / 11 PM / 2 AM jobs - no 1 PM video since 24 Nov,
-    # no night writing). A run that finds its slot already done stops at once, so a cron-job.org start as well is harmless.
-    - cron: "15 2 * * *"    # 7:45 AM India time: the 1 PM video
-    - cron: "30 17 * * *"   # 11:00 PM India time: write tomorrow's 3 stories (nothing posted)
-    - cron: "30 20 * * *"   # 2:00 AM India time: the new characters' assets (nothing posted)
+    # (29 Nov 2026: the GitHub-clock backups of 28 Nov came 5-8 hours late - removed. Now the morning run starts the
+    # 1 PM run itself when it is done, and the 5 PM backup run writes tomorrow's stories - see "Start the 1 PM video")
     # v98: the YouTube Live 'গল্পের আসর' is started by cron-job.org on Saturday 21:50 India time (mode=live)
   workflow_dispatch:        # lets you press "Run workflow" to test any time
     inputs:
@@ -32,6 +29,7 @@ on:
 
 permissions:
   contents: write           # needed to save history.json (stops repeat stories)
+  actions: write            # (29 Nov 2026) the morning run starts the 1 PM run
 
 concurrency:
   group: ${{ github.event.inputs.mode == 'live' && 'hindi-live' || 'hindi-story' }}
@@ -142,7 +140,7 @@ jobs:
           LANGUAGE: ${{ github.event.inputs.language }}
           CHANNEL_LANG: ${{ secrets.CHANNEL_LANG }}
           EVENT: ${{ github.event_name }}
-          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '30 4 * * 0' && 'compilation') || (github.event.schedule == '30 17 * * *' && 'write') || (github.event.schedule == '30 20 * * *' && 'assets') || (github.event.schedule == '15 2 * * *' && 'auto') || '' }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '30 4 * * 0' && 'compilation') || '' }}
           ANIM_MODE: ${{ vars.TVTOON_OFF == '1' && vars.ANIM_MODE || 'tvtoon' }}   # the new TV cartoon (repo variable TVTOON_OFF = 1: the old way)
           TVTOON_LOOK: ${{ vars.TVTOON_LOOK }}             # empty = bright kids' film look; flat = the plain TV cartoon
           TVTOON_PORTRAIT: ${{ vars.TVTOON_PORTRAIT }}     # 0 = no separate 9:16 cartoon render (faster)
@@ -167,6 +165,25 @@ jobs:
           git commit -m "story posted $(date -u +%F_%H%M)" || exit 0
           git pull --rebase -q || true
           git push -q
+
+      - name: Start the 1 PM video (the morning run starts it itself)
+        # 29 Nov 2026: cron-job.org no longer starts the 1 PM run (no 1 PM video since 24 Nov). When the morning
+        # run is done, it waits until 7:05 AM India time (when the 1 PM slot begins) and starts one 'auto' run.
+        if: ${{ always() && github.event.inputs.mode == 'auto' && vars.CHAIN_NOON != '0' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MORNING_HOUR: ${{ vars.MORNING_HOUR }}
+        run: |
+          SLOT_=$(cat run_slot.txt 2>/dev/null || true)
+          case "$SLOT_" in *"@${MORNING_HOUR:-7}") ;; *) echo "this run was for '$SLOT_' - nothing to start"; exit 0;; esac
+          H=$(TZ=Asia/Kolkata date +%H); M=$(TZ=Asia/Kolkata date +%M)
+          NOW=$((10#$H * 60 + 10#$M))
+          if [ "$NOW" -ge 240 ] && [ "$NOW" -lt 425 ]; then sleep $(( (425 - NOW) * 60 )); NOW=425; fi
+          if [ "$NOW" -ge 425 ] && [ "$NOW" -lt 600 ]; then
+            gh workflow run "${{ github.workflow }}" -R "${{ github.repository }}" -f mode=auto && echo "1 PM run started"
+          else
+            echo "not the morning run - nothing to start"
+          fi
 
       - name: Tell me on Telegram if the run failed
         if: failure()

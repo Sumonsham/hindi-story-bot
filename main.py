@@ -442,6 +442,93 @@ for _k, _g in GOD_SERIES.items():
 GOD_NIGHT_GRID = {0: "mahadev", 1: "hanuman", 2: "krishna", 3: "ramayan", 4: "jagannath", 5: "mahabharat", 6: "devdevi"}
 if os.getenv("GOD_NIGHT", "1") != "0":
     EVENING_GRID = dict(GOD_NIGHT_GRID)
+
+# ---- owner 28-29 Nov 2026: MANY MORE KINDS of story - what Indian families watch most on YouTube now (magic stories,
+# Tenali Raman, Sheikh Chilli, Mulla Nasruddin, the Arabian Nights, Aesop, funny friendly ghosts, science
+# adventures). All are public-domain folk material or our own new stories. They take the 7 AM place every second
+# week (NEW_KIDS_KINDS=0 turns this off); the old programme runs in the other weeks, so nothing old is lost.
+NEW_KIDS = {
+    "jadu": {"bn": "জাদুর গল্প", "hi": "जादुई कहानी",
+             "rule": "This is a MAGIC STORY (জাদুর গল্প / जादुई कहानी) - our own new fairy-tale: one magic object or "
+                     "power (a pot that never empties, a brush whose pictures come alive, shoes that walk by "
+                     "themselves) given to a poor but kind child; greed misuses it and fails, kindness uses it well. "
+                     "Wonder, colour and a clear, gentle lesson. Never copy a known channel's story or characters.",
+             "ideas": ["a magic paint brush whose pictures come alive", "a cooking pot that never empties for a kind girl",
+                       "a talking mirror that only tells the truth", "magic slippers that walk to whoever needs help",
+                       "a seed that grows a tree of sweets overnight", "a magic flute that makes the rain come",
+                       "a lamp that grants one wish - but only an unselfish one", "a flying mat of an old weaver",
+                       "a magic school bag that answers homework questions with riddles", "a golden fish in the village pond"]},
+    "tenali": {"bn": "তেনালি রামের বুদ্ধি", "hi": "तेनाली रामा",
+               "rule": "This is a TENALI RAMA story (folk anecdotes of King Krishnadevaraya's court, Vijayanagara, "
+                       "public domain) - retell it in your OWN words with new dialogue; Tenali's wit solves the "
+                       "problem, the proud courtier is gently embarrassed, the king laughs. Looks: Tenali - thin, "
+                       "lively eyes, tuft of hair, white dhoti and angavastram, a sandal-paste mark; King "
+                       "Krishnadevaraya - tall, moustache, jewelled turban, royal silk.",
+               "ideas": ["Tenali Rama and the thieves who watered his garden", "Tenali and the cat that hated milk",
+                         "Tenali Rama and the wrestler from far away", "Tenali and the golden mangoes",
+                         "the king's dream palace and Tenali", "Tenali Rama and the clever horse trade",
+                         "Tenali and the brinjals of the royal garden", "Tenali Rama and the proud scholar"]},
+    "sheikh": {"bn": "শেখচিল্লির মজা", "hi": "शेखचिल्ली",
+               "rule": "This is a SHEIKH CHILLI story (old North-Indian folk humour, public domain): the lovable "
+                       "day-dreamer whose big dreams make him drop what he is carrying. Retell in your OWN words, warm "
+                       "and funny, never mocking - at the end he learns one small thing. Looks: young man, round "
+                       "cheerful face, small cap, long kurta, always a basket or a pot.",
+               "ideas": ["Sheikh Chilli's pot of oil and the dream of riches", "Sheikh Chilli rides the wrong horse",
+                         "Sheikh Chilli is sure he is dead", "Sheikh Chilli goes to buy a cow",
+                         "Sheikh Chilli cuts the branch he sits on", "Sheikh Chilli's first job at the market"]},
+    "mulla": {"bn": "মোল্লা নাসিরুদ্দিনের গল্প", "hi": "मुल्ला नसरुद्दीन",
+              "rule": "This is a MULLA NASRUDDIN tale (centuries-old folk wisdom of Asia, public domain), retold in "
+                      "your OWN words: a funny, upside-down answer that hides a wise lesson. Gentle, for all ages. "
+                      "Looks: old man, white beard, big turban, long coat, his donkey.",
+              "ideas": ["Mulla looks for his key under the lamp", "Mulla's donkey and the people who always complain",
+                        "Mulla's coat goes to the feast", "the pot that gave birth", "Mulla teaches the village",
+                        "Mulla and the smell of the soup"]},
+    "arabian": {"bn": "আরব্য রজনীর গল্প", "hi": "अलिफ लैला की कहानी",
+                "rule": "This is a tale from the ARABIAN NIGHTS (One Thousand and One Nights, public domain), retold "
+                        "gently for children in your OWN words: desert towns, bazaars, a brave ordinary hero. Draw "
+                        "the characters freshly from the old tale - never like any film's or studio's version.",
+                "ideas": ["Ali Baba and the forty thieves - Marjina's cleverness", "Sindbad's first voyage: the island that was a whale",
+                          "the fisherman and the genie in the bottle", "the magic horse of ebony wood",
+                          "Sindbad and the giant roc bird", "the merchant and the date stone"]},
+    "aesop": {"bn": "ঈশপের গল্প", "hi": "ईसप की कहानियाँ",
+              "rule": "This is one of AESOP'S FABLES (ancient Greece, public domain), retold in your OWN words with an "
+                      "Indian village setting, lively animal voices and the classic lesson said clearly at the end.",
+              "ideas": ["the hare and the tortoise", "the lion and the mouse", "the fox and the grapes",
+                        "the boy who cried wolf", "the ant and the dove", "the north wind and the sun",
+                        "the dog and his reflection", "the goose with the golden eggs", "the town mouse and the country mouse"]},
+    "bhootmoja": {"bn": "মজার ভূতের গল্প", "hi": "मज़ेदार भूत की कहानी",
+                  "rule": "This is a FUNNY FRIENDLY GHOST story for children (never frightening): a shy, kind little "
+                          "ghost who is more scared of people than they of him, a village mix-up, lots of laughter, "
+                          "and friendship at the end. No horror, no blood, nothing dark for small children.",
+                  "ideas": ["the little ghost who was afraid of the dark", "the ghost who wanted to go to school",
+                            "a ghost in the sweet shop who loves rasgullas", "the ghost who lost his 'boo'",
+                            "the banyan-tree ghost helps a lost child home", "a ghost's first birthday party"]},
+    "bigyan": {"bn": "বিজ্ঞানের মজার গল্প", "hi": "विज्ञान की मज़ेदार कहानी",
+               "rule": "This is a SCIENCE ADVENTURE for children: two curious kids and a friendly robot or grandpa "
+                       "scientist discover ONE true science fact on a small adventure (space, dinosaurs, the body, "
+                       "weather, plants). Every fact must be correct and simply explained; a little experiment the "
+                       "child can try safely at home with an adult.",
+               "ideas": ["a trip to the Moon - why the Moon changes its shape", "the dinosaurs - how we know they lived",
+                         "where the rain comes from", "why the sky is blue", "how a seed becomes a tree",
+                         "the journey of food in our tummy", "magnets - the invisible pull", "why we have day and night"]},
+}
+for _k, _v in NEW_KIDS.items():
+    CATEGORIES[_k] = list(_v["ideas"])
+    LANGS["bn"]["labels"][_k] = _v["bn"]
+    LANGS["hi"]["labels"][_k] = _v["hi"]
+# the 7 AM programme of every second week (Wednesday 'keno', Thursday 'learn' and Sunday 'gita' stay every week)
+MORNING_GRID_B = {0: ("jadu",), 1: ("tenali", "sheikh", "mulla"), 2: ("keno",), 3: ("learn",),
+                  4: ("arabian", "aesop"), 5: ("bhootmoja", "bigyan"), 6: ("gita",)}
+
+
+def morning_cat(day=None):
+    """the 7 AM kind of story of that date (the old grid in odd ISO weeks, the new kinds in even ones)"""
+    day = day or dt.datetime.now(extras.IST).date()
+    wk = day.isocalendar()[1]
+    if os.getenv("NEW_KIDS_KINDS", "1") == "0" or wk % 2:
+        return MORNING_GRID[day.weekday()]
+    opts = MORNING_GRID_B[day.weekday()]
+    return opts[(wk // 2) % len(opts)]
 MYTH_LOOKS.update({
     "shiva": "Lord Shiva (Mahadev): calm, serene, compassionate face, soft blue-grey skin, matted hair in a top-knot with "
              "the crescent moon and the river Ganga flowing from it, third eye closed as a soft mark, blue throat, a "
@@ -1619,6 +1706,7 @@ def make_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2,
                      if category == "learn" else
                      KENO_RULE.replace("{q}", str(theme[1] if isinstance(theme, (list, tuple)) else theme))
                      if category == "keno" else None) or (CARTOON_SERIES.get(category) or {}).get("rule") or
+          (NEW_KIDS.get(category) or {}).get("rule") or
           "Do NOT retell famous copyrighted stories or use known cartoon characters. Invent new names.")
     if category in GOD_SERIES:                       # v118: the nightly devotional series
         g_ = GOD_SERIES[category]
@@ -4366,6 +4454,20 @@ def growth_start(history):
     if env("MONITOR") != "0":
         try:                                         # v77: once a day - keys, numbers, what the bot changes
             coach, lines, did = extras.growth_monitor(history, os.path.join(ASSETS, "coach.json"), "cartoon", lang)
+            if lines is not None and not MOCK and env("DOCTOR") != "0":
+                try:                                 # owner 29 Nov: the bot learns from its own videos' numbers
+                    import doctor
+                    key_ = env("GEMINI_API_KEY")
+                    cn = (coach.get("counts") or {}).get(max(coach.get("counts") or {"": 0}), {})
+                    dl = doctor.run(history, os.path.join(ASSETS, "coach.json"),
+                                    "children's cartoon story (Indian kids and families)",
+                                    "Bengali" if lang == "bn" else "Hindi", list(CATEGORIES), key_,
+                                    extras.text_models(key_) if key_ else [],
+                                    counts=json.dumps(cn, ensure_ascii=False)[:300], log=log)
+                    if dl:
+                        lines += [""] + dl
+                except Exception as e:
+                    log("  video doctor skipped:", str(e)[:120])
             if lines is not None:
                 try:                                 # v100: which Reel opening keeps children watching
                     hl_ = extras.hook_learn(history, HOOK_FILE, "cartoon")
@@ -4814,7 +4916,7 @@ def write_story(history, lang, L, FONT):
         if slot_hour == 13:                          # every noon: the Gopal Bhar TV cartoon (our animated series)
             cat = "gopal" if (env("GOPAL_DAILY") != "0" and (puppet_ready("gopal") or STYLE_3D)) else DAY_SPECIAL[weekday]
         elif slot_hour == MORNING_HOUR:
-            cat = MORNING_GRID[weekday]
+            cat = morning_cat()
         else:
             cat = EVENING_GRID[weekday]
         if cat == "cnotun":                          # v80: one of our new cartoon series (they take turns)
@@ -4893,6 +4995,12 @@ def write_story(history, lang, L, FONT):
         try:                                         # title + thumbnail words in this week's winning style
             extra += extras.trend_style_rule("cartoon", lang, os.path.join(HERE, "assets"))
             extra += extras.coach_rule(extras.coach_load(os.path.join(HERE, "assets", "coach.json")), "cartoon")
+        except Exception:
+            pass
+        try:                                         # owner 29 Nov: what our own numbers taught us
+            if env("DOCTOR") != "0":
+                import doctor
+                extra += doctor.rule(os.path.join(HERE, "assets", "coach.json"))
         except Exception:
             pass
     if tr and category not in MYTH and category != "gopal" and part < 2:
@@ -4987,12 +5095,31 @@ def main():
         return
     global SLOT
     SLOT = None if env("MODE") in ("amavasya", "compilation") else extras.current_slot(TRIGGERS)
+    try:                                             # (29 Nov 2026: the workflow reads it - the morning run starts 1 PM's)
+        with open(os.path.join(HERE, "run_slot.txt"), "w") as f_:
+            f_.write(str(SLOT or ""))
+    except Exception:
+        pass
     extras.plan_publish(SLOT)
     if env("MODE") == "compilation":
         return make_compilation(history)
     # automatic runs (GitHub's clock or the cron-job.org clock) must not post twice for one time slot
     if (env("EVENT") == "schedule" or env("MODE") == "auto") and (extras.slot_done(history, SLOT) or (not SLOT and recently_posted(history, hours=2))):
         log("A video for this time slot was already posted - this backup run has nothing to do.")
+        # 29 Nov 2026: cron-job.org no longer sends the 11 PM 'write' and 2 AM 'assets' jobs, and GitHub's own clock
+        # started them 5-8 hours late. The evening's second (backup) run - 5 PM India time, after the 7 PM video is
+        # ready - writes tomorrow's three stories and makes their new characters instead of doing nothing.
+        now_ = dt.datetime.now(extras.IST)
+        if env("CHAIN_NIGHT") != "0" and SLOT and SLOT.endswith("@19") and 16 <= now_.hour <= 23:
+            log("  ... so tomorrow's three stories are written now, then their new characters")
+            try:
+                write_tomorrow(history)
+            except Exception as e:
+                log("  writing tomorrow's stories failed:", str(e)[:200])
+            try:
+                night_assets()
+            except Exception as e:
+                log("  night assets failed:", str(e)[:200])
         return
     if not MOCK:
         try:
@@ -5398,7 +5525,7 @@ def main():
         nd = 7
         for d in range(1, 8):
             day_ = (dt.datetime.now(extras.IST).weekday() + d) % 7
-            if (slot_hour == MORNING_HOUR and MORNING_GRID[day_] == category) or (slot_hour == 19 and EVENING_GRID[day_] == category) \
+            if (slot_hour == MORNING_HOUR and morning_cat(dt.datetime.now(extras.IST).date() + dt.timedelta(days=d)) == category) or (slot_hour == 19 and EVENING_GRID[day_] == category) \
                     or (slot_hour == 13 and category == "gopal"):
                 nd = d
                 break

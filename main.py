@@ -3437,6 +3437,13 @@ def make_scene_audio(lines, voices, lang, idx, sounds, mood, out_wav, ambience=N
             silences.append((max(0.0, t - 0.9), t))
             cues.append((t, synth("scare_hit", int(SR * 2.5), rnd), 1.0))
             t += 0.45
+        if ln.get("pre_audio") and os.path.exists(str(ln["pre_audio"])):
+            try:                                      # 29 Nov 2026: YOUR own voice (Telegram) before this line
+                ov = read_wav(ln["pre_audio"])
+                pieces.append((t, ov))
+                t += len(ov) / SR + 0.4
+            except Exception as e:
+                log("    your voice clip skipped:", str(e)[:80])
         spec = voices.for_speaker(ln.get("speaker", "narrator"))
         p = os.path.join(WORK, f"v_{idx:02d}_{j:02d}.wav")
         if (idx, j) in GEMINI_CACHE:
@@ -4903,6 +4910,103 @@ def _write_day():
     return (now + dt.timedelta(days=1)).date() if now.hour >= 12 else now.date()   # (11 PM: tomorrow)
 
 
+OWNER_VOICE_FILE = os.path.join(HERE, "assets", "owner_voice.json")
+
+
+def _tg_get(tok, fid, path):
+    try:
+        info = requests.get(f"https://api.telegram.org/bot{tok}/getFile", params={"file_id": fid}, timeout=30).json()
+        fp = (info.get("result") or {}).get("file_path")
+        if not fp:
+            return False
+        data = requests.get(f"https://api.telegram.org/file/bot{tok}/{fp}", timeout=120).content
+        with open(path, "wb") as f_:
+            f_.write(data)
+        return os.path.getsize(path) > 500
+    except Exception:
+        return False
+
+
+def owner_voice_inbox():
+    """29 Nov 2026 (owner): YOUR own short voice messages for the CARTOON (2-20 s) - send the voice message on
+    Telegram and right after it the word 'কার্টুন'. Each is a greeting that opens a video (they take turns): a real
+    person behind the channel. Only the Telegram id is kept in the (public) repo - the audio is fetched from
+    Telegram when a video needs it. 'কার্টুন গলা মুছে দাও' forgets them all. Returns how many new clips."""
+    tok, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHAT_ID")
+    if MOCK or DRY_RUN or not tok or not chat or env("OWNER_VOICE") == "0":
+        return 0
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{tok}/getUpdates",
+                         params={"allowed_updates": json.dumps(extras.TG_UPDATES)}, timeout=30).json()
+    except Exception as e:
+        log("  your voice clips: Telegram not read -", str(e)[:100])
+        return 0
+    st = extras.load_json_loose(open(OWNER_VOICE_FILE, encoding="utf-8").read()) if os.path.exists(OWNER_VOICE_FILE) else {}
+    st = st if isinstance(st, dict) else {}
+    seen = set(st.get("seen") or [])
+    msgs = [u for u in (r.get("result") or []) if str(((u.get("message") or {}).get("chat") or {}).get("id")) == str(chat)]
+    texts = [(int(u["message"].get("date") or 0), str(u["message"].get("text") or "").strip().lower()) for u in msgs
+             if u["message"].get("text")]
+    got = 0
+    for u in msgs:
+        m, uid = u["message"], u.get("update_id")
+        if uid in seen:
+            continue
+        txt = str(m.get("text") or "").strip()
+        if re.search(r"কার্টুন\s*গলা\s*মুছে|cartoon\s*voice\s*delete", txt, re.I):
+            seen.add(uid)
+            st["files"], st["used"] = {}, []
+            extras.telegram("🗑️ কার্টুনের জন্য আপনার সব গলার clip ভুলে গেলাম। নতুন পাঠালে আবার বাজবে।")
+            continue
+        v = m.get("voice") or m.get("audio") or {}
+        if not v.get("file_id") or not (2 <= int(v.get("duration") or 0) <= 20):
+            continue
+        d0 = int(m.get("date") or 0)
+        cap = str(m.get("caption") or "").strip().lower()
+        tagged = cap.startswith(("কার্টুন", "cartoon")) or any(
+            0 <= d - d0 <= 600 and t.startswith(("কার্টুন", "cartoon")) and len(t) < 30 for d, t in texts)
+        if not tagged:
+            continue                                   # (an untagged voice is the horror bot's greeting)
+        seen.add(uid)
+        st.setdefault("files", {})[f"v{uid}"] = v["file_id"]
+        got += 1
+    st["seen"] = sorted(seen)[-400:]
+    with open(OWNER_VOICE_FILE, "w", encoding="utf-8") as f_:
+        json.dump(st, f_, ensure_ascii=False, indent=1)
+    if got:
+        extras.telegram(f"✅ কার্টুনের জন্য আপনার গলার {got}টা clip পেয়েছি (মোট {len(st['files'])}টা)। প্রতিটা "
+                        "কার্টুনের শুরুতে এর একটা করে বাজবে, ঘুরিয়ে ঘুরিয়ে।")
+        log(f"  your cartoon voice clips: {got} new")
+    return got
+
+
+def owner_intro_wav():
+    """one of YOUR cartoon clips (the one used longest ago), cleaned, as a wav - or None"""
+    if env("OWNER_VOICE") == "0" or not os.path.exists(OWNER_VOICE_FILE):
+        return None
+    st = extras.load_json_loose(open(OWNER_VOICE_FILE, encoding="utf-8").read())
+    files = (st or {}).get("files") or {}
+    if not files:
+        return None
+    used = [u for u in (st.get("used") or []) if u in files]
+    pick = next((c for c in sorted(files) if c not in used), None) or (used[0] if used else sorted(files)[0])
+    st["used"] = [u for u in used if u != pick] + [pick]
+    raw = os.path.join(WORK, f"owner_{pick}.ogg")
+    if not _tg_get(env("TELEGRAM_BOT_TOKEN"), files[pick], raw):
+        log("  your voice clip could not be fetched from Telegram this time")
+        return None
+    out = os.path.join(WORK, "owner_intro.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                    "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
+                    "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
+                    "highpass=f=70,loudnorm=I=-18:TP=-2,afade=t=in:d=0.05", "-ar", str(SR), "-ac", "1", out], check=True)
+    if not MOCK:
+        with open(OWNER_VOICE_FILE, "w", encoding="utf-8") as f_:
+            json.dump(st, f_, ensure_ascii=False, indent=1)
+    log(f"  your own voice opens the cartoon ({pick})")
+    return out
+
+
 THUMB_WORDS_SLOT = {7: ("সকাল", "sokal", "morning", "৭", "7"), 13: ("দুপুর", "dupur", "noon", "১টা", "1টা", "১৩"),
                     19: ("সন্ধ্যা", "sondhya", "evening", "রাত", "সন্ধে")}
 
@@ -5233,6 +5337,10 @@ def main():
             extras.creator_inbox(MY_STORIES, "cartoon", bot_status)   # (Telegram keeps a message 24 h) + commands
         except Exception as e:
             log("  Telegram stories not read:", str(e)[:120])
+        try:
+            owner_voice_inbox()                      # 29 Nov 2026: your own short voice greetings for the cartoon
+        except Exception as e:
+            log("  your voice clips skipped:", str(e)[:120])
     if not MOCK and not DRY_RUN:
         for fn_, nm_ in ((cartoon_watchdog, "missed-video check"), (cartoon_followers, "follower count")):
             try:                                     # v109
@@ -5371,6 +5479,7 @@ def main():
         try:
             from tvtoon import kidsbot as tvk
             tv_ep = tvk.plan(story, category)
+            TVEP[0] = tv_ep
             pups = [None] * len(scenes)               # (the old puppets stay only as the fallback for Lumi Didi)
             log(f"Cartoon (tvtoon): {len(tv_ep['scenes'])} scenes, cast " +
                 ", ".join(f"{k}={v['actor']}" for k, v in tv_ep.get("cast", {}).items()))
@@ -5612,6 +5721,13 @@ def main():
     intro = [{"speaker": "narrator", "text": L["intro"].format(title=said_title)}]
     if str(story.get("mithu_intro", "")).strip():
         intro.append({"speaker": "Mithu", "emotion": "excited", "text": str(story["mithu_intro"]).strip()})
+    if not MOCK:
+        try:                                         # YOUR own greeting opens the video (a real person, every day)
+            ov_ = owner_intro_wav()
+            if ov_:
+                intro[0]["pre_audio"] = ov_
+        except Exception as e:
+            log("  your voice clip skipped:", str(e)[:120])
     parts = [{"image": host, "lines": intro, "host_part": True,
               "sounds": ["birds"], "mood": "happy", "voices": voices}]
     # v118 (Meta, 19 Nov 2026, the Ramayan video: 281 views, only 5 s watched on average, 3% left at 0:15 - that is
@@ -6263,6 +6379,119 @@ def _kid_post(video, thumb, title, desc, tags, lang, kind):
     return out
 
 
+TVEP = [None]                                        # (today's cartoon episode - for the 'how we make it' Short)
+MAKING_POSES = [("front_relaxed", "neutral", None, 0.0, "সামনে থেকে"), ("tq_l", "happy", None, -0.45, "একটু ঘুরে"),
+                ("side", None, None, None, "পাশ থেকে"), ("back", None, None, None, "পেছন থেকে"),
+                ("wave", "happy", "wave", 0.0, "হাত নাড়া"), ("laugh", "laughing", "belly_laugh", 0.0, "হাসি"),
+                ("scared", "scared", "scared", 0.0, "ভয়"), ("namaste", "happy", "namaste", 0.0, "নমস্কার")]
+
+
+def making_of_short(history, lang):
+    """30 Nov 2026 (owner: 'features no other channel has'): every Sunday one 'এভাবেই তৈরি হয় আমাদের কার্টুন' Short -
+    one of the week's characters turns round on the drawing board (front, three-quarter, side, back), shows his
+    faces and gestures, then steps into his scene. It shows the real work behind the channel (YouTube and Facebook
+    value original, made-by-us content) and makes people curious about the characters. MAKING_OF=0 turns it off."""
+    now = dt.datetime.now(extras.IST)
+    ep = TVEP[0]
+    if env("MAKING_OF") == "0" or lang != "bn" or ep is None or now.weekday() != int(env("MAKING_OF_DAY") or 6):
+        return False
+    st = extras._jl(KIDS_FILE, {})
+    st = st if isinstance(st, dict) else {}
+    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    if st.get("making_of_week") == wk:
+        return False
+    import cairo
+    from tvtoon import characters as CH_, sheets as SH_, puppet as PP_
+    cast = [(k, v.get("actor")) for k, v in (ep.get("cast") or {}).items() if v.get("actor") in CH_.SPECS
+            and not CH_.SPECS[v["actor"]].get("animal")]
+    done_ = set(st.get("making_of_cast") or [])
+    cast = [c for c in cast if c[1] not in done_] or cast
+    if not cast:
+        return False
+    name, cid = cast[0]
+    VW, VH = 1080, 1920
+    font_ = FONT or find_font("bn")
+    frames = []
+    pp = PP_.Puppet(CH_.SPECS[cid])
+    for i, (pose, emo, ges, turn, label) in enumerate(MAKING_POSES):
+        surf = cairo.ImageSurface(cairo.FORMAT_RGB24, VW, VH)
+        ctx = cairo.Context(surf)
+        ctx.set_source_rgb(0.97, 0.95, 0.90)
+        ctx.paint()
+        ctx.set_source_rgba(0.55, 0.62, 0.75, 0.25)          # the drawing board's grid
+        ctx.set_line_width(2)
+        for x in range(0, VW, 60):
+            ctx.move_to(x, 0)
+            ctx.line_to(x, VH)
+        for y in range(0, VH, 60):
+            ctx.move_to(0, y)
+            ctx.line_to(VW, y)
+        ctx.stroke()
+        stt = SH_.still_state(cid, pp, emo or "neutral", ges, turn or 0.0, None)
+        if pose == "side":
+            stt["side"] = {"d": 1, "mode": "stand", "t": 0.0}
+        elif pose == "back":
+            stt["back"] = True
+        SH_.draw_still(ctx, pp, stt, VW / 2, VH * 0.80, VH * 0.62 / pp.P["H"])
+        fp = os.path.join(WORK, f"making_{i}.png")
+        surf.write_to_png(fp)
+        img = Image.open(fp).convert("RGB")
+        d = ImageDraw.Draw(img)
+        nm_ = str(CH_.SPECS[cid].get("name_bn") or name)
+        rows_ = [("এভাবেই তৈরি হয় আমাদের কার্টুন", 70, 70, (190, 40, 80)), (label, VH - 230, 80, (30, 90, 160))]
+        if re.search(r"[ঀ-৿]", nm_):                  # (the Bengali font has no Latin letters)
+            rows_.append((nm_, 170, 90, (40, 40, 60)))
+        for txt_, y_, sz_, col_ in rows_:
+            rows, f_, _sz = extras._fit_text(d, txt_, font_, VW - 100, sz_, lines_max=1)
+            for r in rows:
+                d.text(((VW - d.textlength(r, font=f_)) / 2, y_), r, font=f_, fill=col_)
+        img.save(fp.replace(".png", ".jpg"), quality=92)
+        frames.append(fp.replace(".png", ".jpg"))
+    si = next((k for k, sc in enumerate(ep["scenes"]) if any(c.get("id") == cid for c in sc.get("cast") or [])), 0)
+    scene_ = tvk_still = None
+    try:
+        from tvtoon import kidsbot as tvk_
+        tvk_still = tvk_.still(ep, si, os.path.join(WORK, "making_scene.jpg"), 1280, 720)
+    except Exception:
+        tvk_still = None
+    if tvk_still:
+        img = Image.new("RGB", (VW, VH), (24, 22, 30))
+        sc_ = Image.open(tvk_still).convert("RGB").resize((VW, int(VW * 720 / 1280)))
+        img.paste(sc_, (0, (VH - sc_.height) // 2))
+        d = ImageDraw.Draw(img)
+        for txt_, y_ in (("তারপর সে নামে গল্পের ভেতরে", 300), ("পুরো গল্প আমাদের চ্যানেলে", VH - 380)):
+            rows, f_, _sz = extras._fit_text(d, txt_, font_, VW - 100, 72, lines_max=1)
+            for r in rows:
+                d.text(((VW - d.textlength(r, font=f_)) / 2, y_), r, font=f_, fill=(255, 230, 120))
+        scene_ = os.path.join(WORK, "making_scene_tall.jpg")
+        img.save(scene_, quality=92)
+    wav = os.path.join(WORK, "making.wav")
+    say = (f"আজ দেখাই, কীভাবে তৈরি হয় আমাদের কার্টুনের {name}। প্রথমে আঁকা হয় তার চেহারা... তারপর সামনে, পাশে, "
+           "পেছন থেকে - প্রতিটা দিক। হাসি, ভয়, নমস্কার - প্রতিটা ভঙ্গি আলাদা করে। তারপর তাকে নামানো হয় গল্পের "
+           "জায়গায়, আর সে কথা বলে, হাঁটে, অভিনয় করে। পুরো গল্প দেখুন আমাদের চ্যানেলে!")
+    if not _kid_voice(say, wav, "Lumi Didi, a warm, natural young woman showing the family how the cartoon is made - "
+                                "friendly, conversational, not theatrical"):
+        return False
+    from scipy.io import wavfile
+    rate, a_ = wavfile.read(wav)
+    total = len(a_) / rate
+    seq = [(frames[0], total * 0.16)] + [(f_, total * 0.075) for f_ in frames[1:]] + \
+          ([(scene_, total * 0.315)] if scene_ else [(frames[-1], total * 0.315)])
+    v = _kid_video(seq, wav, os.path.join(WORK, "making_of.mp4"))
+    keep = YT_KIDS[0]
+    YT_KIDS[0] = "making_of"                          # (a look behind the scenes for everybody - not 'made for kids')
+    try:
+        title = f"এভাবেই তৈরি হয় আমাদের কার্টুন: {name} | পর্দার আড়ালে"
+        res = _kid_post(v, frames[0], title, f"{title}\nআমাদের কার্টুনের চরিত্র কীভাবে তৈরি হয় - আঁকা থেকে অভিনয় পর্যন্ত।",
+                        ["#পর্দারআড়ালে", "#বাংলাকার্টুন", "#BehindTheScenes"], lang, "making-of Short")
+    finally:
+        YT_KIDS[0] = keep
+    if res:
+        st.update(making_of_week=wk, making_of_cast=sorted(done_ | {cid})[-60:])
+        extras._js(KIDS_FILE, st)
+    return bool(res)
+
+
 def learn_short(history, lang):
     """C3: every morning (8 AM run) one Bengali letter: the letter big, a picture, Lumi Didi says it twice
     ('অ - অ-তে অজগর!'). Small children learn by repeating; parents search for exactly this."""
@@ -6679,7 +6908,8 @@ def grow(video, story, title, lang, L, category, tags, results, history, page):
         for fn_, nm_ in ((lambda: worksheet_post(story, category, title, lang), "worksheet"),
                          (lambda: moral_card_post(history, lang), "moral card"),
                          (lambda: learn_short(history, lang), "learning Short"),
-                         (lambda: rhyme_video(history, lang), "rhyme video")):
+                         (lambda: rhyme_video(history, lang), "rhyme video"),
+                         (lambda: making_of_short(history, lang), "making-of Short")):
             try:                                     # v100
                 fn_()
             except Exception as e:

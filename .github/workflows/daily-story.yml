@@ -146,6 +146,23 @@ jobs:
           TVTOON_PORTRAIT: ${{ vars.TVTOON_PORTRAIT }}     # 0 = no separate 9:16 cartoon render (faster)
           MORNING_HOUR: ${{ vars.MORNING_HOUR }}           # the morning video's hour (empty = 7)
           PREP_HOURS: ${{ vars.PREP_HOURS }}               # the 2 AM character-asset run: at most this many hours (empty = 5)
+          # 29-30 Nov 2026: the owner's switches (repo Settings > Variables; empty = on, 0 = off)
+          CHAIN_NIGHT: ${{ vars.CHAIN_NIGHT }}             # 0 = the 7 PM run does not write tomorrow / make characters
+          DOCTOR: ${{ vars.DOCTOR }}                       # 0 = the video doctor stops learning
+          NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
+          STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
+          REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice
+          KIDS_SAFE_END: ${{ vars.KIDS_SAFE_END }}
+          HYBRID_BG_MAX: ${{ vars.HYBRID_BG_MAX }}         # most new painted places per video (empty = 20)
+          OWNER_VOICE: ${{ vars.OWNER_VOICE }}             # 0 = your own voice clips are not used
+          OWNER_THUMBS: ${{ vars.OWNER_THUMBS }}           # 0 = your Telegram pictures are not used as thumbnails
+          VECTOR_THUMB: ${{ vars.VECTOR_THUMB }}           # 0 = thumbnails by the picture service as before
+          THUMB_PROMPT: ${{ vars.THUMB_PROMPT }}           # 0 = no thumbnail prompt in the night list
+          MAKING_OF: ${{ vars.MAKING_OF }}                 # 0 = no weekly 'how we make it' Short
+          TVTOON_POLISH: ${{ vars.TVTOON_POLISH }}
+          TVTOON_SHAPE_V2: ${{ vars.TVTOON_SHAPE_V2 }}
+          TVTOON_REAL_PROP: ${{ vars.TVTOON_REAL_PROP }}
+          TVTOON_CLEAR_EDGES: ${{ vars.TVTOON_CLEAR_EDGES }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}

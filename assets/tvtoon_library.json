@@ -2031,6 +2031,263 @@
     ],
     "unlike_others": 4
    }
+  },
+  "lib_k_ma_kali_f3adf": {
+   "spec": {
+    "name_bn": "Ma Kali",
+    "name_en": "lib_k_ma_kali_f3adf",
+    "category": "adult_female",
+    "age": 22,
+    "cast": "story_lib",
+    "personality": "a sharp college student who does not believe in ghosts; wants proof, records everything",
+    "voice": "young female, quick",
+    "height": 0.939,
+    "heads": 5.3,
+    "head": {
+     "shape": "heart",
+     "w": 0.704,
+     "ear": 0.85
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.087,
+     "eye_spacing": 0.43,
+     "iris": "#1e5aa8",
+     "nose": "round",
+     "nose_size": 1.1,
+     "mouth_w": 0.9,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "glow": "#ffe680"
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.6,
+     "chest": 0.58,
+     "waist": 0.46,
+     "hip": 0.6,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.48,
+     "arm": 0.41,
+     "shoe": "shoe",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a1a10",
+     "kurta": "#a8862a",
+     "dhoti": "#8a4a2a",
+     "shoe": "#5a2a2a",
+     "lip": "#b0505a",
+     "ribbon": "#f3e5ab"
+    },
+    "accessories": [
+     "earrings",
+     "bangles"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Ma Kali"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Ma Kali: the loving mother form - dark blue skin, gentle eyes, protective blessing hand raised, red flowers, golden glow; no weapons, no heads, no blood (told gently for families)",
+    "doing": [],
+    "gender": "female",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "মা কালী ও রক্তবীজের রহস্য | দেবদেবীর জন্মকথা পর্ব ২ 🌺",
+   "key": "",
+   "made": "2026-11-29T09:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     52984,
+     35156
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_raktabija_715c0": {
+   "spec": {
+    "name_bn": "Raktabija",
+    "name_en": "lib_k_raktabija_715c0",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.951,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.912,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.068,
+     "eye_spacing": 0.42,
+     "iris": "#c62828",
+     "nose": "long",
+     "nose_size": 1.01,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "glow": "#ff6a5a",
+     "ghost_eyes": true
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#5a4a6a",
+     "hair": "#120e0c",
+     "kurta": "#2a1a3a",
+     "dhoti": "#2a1a3a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#120e0c"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Raktabija"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Muscular demon warrior with bronzed skin, fierce dark moustache, ornate black and bronze armor, dark helmet with golden horns, holding a heavy mace, proud expression softening to humility.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মা কালী ও রক্তবীজের রহস্য | দেবদেবীর জন্মকথা পর্ব ২ 🌺",
+   "key": "",
+   "made": "2026-11-29T09:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     89117,
+     58937
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_indra_bf294": {
+   "spec": {
+    "name_bn": "Indra",
+    "name_en": "lib_k_indra_bf294",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.917,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.921,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#e0b030",
+     "nose": "pointed",
+     "nose_size": 0.94,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "glow": "#ffe680"
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#1e1410",
+     "kurta": "#f9c02a",
+     "dhoti": "#1f5f7a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "shawl": "#7a1a2a"
+    },
+    "accessories": [
+     "crown",
+     "shawl",
+     "jewel"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Indra"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Regal king of the devas with fair skin, ornate golden armor, majestic mukut crown, yellow-silk angavastram, holding a glowing golden vajra, expressive eyes showing devotion and wonder.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মা কালী ও রক্তবীজের রহস্য | দেবদেবীর জন্মকথা পর্ব ২ 🌺",
+   "key": "",
+   "made": "2026-11-29T09:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     87327,
+     59158
+    ],
+    "unlike_others": 4
+   }
   }
  }
 }

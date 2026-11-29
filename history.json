@@ -2027,7 +2027,7 @@
    "yt_views": 2,
    "yt_avg_s": 9,
    "yt_avg_pct": 1.6,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2086,7 +2086,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2126,10 +2126,10 @@
    "comments": 1,
    "views": 2,
    "length_s": 433,
-   "yt_views": 1,
+   "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2179,7 +2179,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2433,7 +2433,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2474,10 +2474,10 @@
    "comments": 1,
    "views": 3,
    "length_s": 479,
-   "yt_views": 2,
+   "yt_views": 3,
    "yt_avg_s": 16,
    "yt_avg_pct": 3.5,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2527,7 +2527,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2878,7 +2878,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2902,7 +2902,7 @@
    "yt_views": 6,
    "yt_avg_s": 33,
    "yt_avg_pct": 0.6,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   }
  },
  {
@@ -2945,7 +2945,7 @@
    "yt_views": 3,
    "yt_avg_s": 467,
    "yt_avg_pct": 75.3,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3339,7 +3339,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3386,7 +3386,7 @@
    "yt_views": 3,
    "yt_avg_s": 1,
    "yt_avg_pct": 0.3,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3790,12 +3790,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 2,
    "length_s": 874,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 7,
+   "yt_avg_pct": 0.8,
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3837,10 +3837,10 @@
    "comments": 1,
    "views": 7,
    "length_s": 872,
-   "yt_views": 6,
+   "yt_views": 7,
    "yt_avg_s": 159,
    "yt_avg_pct": 18.1,
-   "checked": "2026-11-26T09:33+00:00"
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4220,12 +4220,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 11,
+   "views": 20,
    "length_s": 1204,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-26T09:33+00:00"
+   "yt_views": 14,
+   "yt_avg_s": 16,
+   "yt_avg_pct": 1.4,
+   "checked": "2026-11-29T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4456,6 +4456,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-11-28T22:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 3
   }
  },
  {
@@ -4485,7 +4489,17 @@
   "youtube": "8qxjuF7yK7c",
   "fb_reel": "2296422591239167",
   "fb_story": "1820410172587429",
-  "yt_short": "1wj2p36m_AQ"
+  "yt_short": "1wj2p36m_AQ",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 825,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-11-29T09:33+00:00"
+  }
  },
  {
   "date": "2026-11-29T01:31+00:00",
@@ -4517,5 +4531,39 @@
   "fb_reel2": "1459321129054266",
   "coloring": "122141003774735948",
   "yt_short": "-6ShCDjENhI"
+ },
+ {
+  "date": "2026-11-29T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-11-29@19",
+  "pending_comments": [
+   {
+    "id": "2269363743631626",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2365746890888361"
+   }
+  ],
+  "category": "devdevi",
+  "idea": "Ma Kali and Raktabija (told gently)",
+  "episode": 2,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "দেবদেবীর জন্মকথা পর্ব ২: মা কালী ও রক্তবীজের রহস্য | দেবদেবীর 🌺",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "মাটিতে পড়তে না দিয়ে"
+  },
+  "hook_style": "sound",
+  "moral": "অহংকার ও ক্রোধকে বিনাশ করে একমাত্র সত্য, স্নেহ ও নিঃস্বার্থ আত্মনিবেদন।",
+  "title_b": "মা কালীর অলৌকিক আবির্ভাব ও রক্তবীজ দমন! 🕉️✨",
+  "question_post": null,
+  "facebook": "2365746890888361",
+  "youtube": "lQ0iYrTgU_U",
+  "fb_reel": "2269363743631626",
+  "fb_story": "1793397069069134",
+  "yt_short": "5xmrWsNSus8"
  }
 ]

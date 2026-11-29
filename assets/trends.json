@@ -1,135 +1,148 @@
 {
  "cartoon_bn": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "topics": [
-   "A mysterious cake monster appears in a quiet village bakery at midnight, threatening to eat all the sweets unless the local baker solves its riddles.",
-   "A magical talking eggplant in a remote farm grows glowing golden eggs every night, attracting greedy neighbors who try to steal the harvest.",
-   "A gentle mother duck protects her ducklings from a glowing white phantom near a haunted pond during a foggy winter evening.",
-   "A dangerous phantom bird traps forest animals in the deep Sundarbans using illusions of magical golden deer during a severe storm.",
-   "A clever turtle challenges a proud fox to a midnight swimming race across a crocodile-infested river to win the forest crown."
+   "A poor orphan girl finds a magical warm shawl in a rain-soaked rural village, only to discover it belongs to a wandering ghost.",
+   "Twin sisters in a remote countryside face a terrifying test when a cunning fox teacher arrives at their mud-house school.",
+   "A struggling widow living near a haunted banyan tree discovers glowing vegetables in her backyard during a stormy night.",
+   "Two estranged sisters reunite in a wealthy in-law mansion where strange midnight shadows start whispering family secrets.",
+   "A mischievous village boy takes shelter inside an abandoned rural graveyard and wakes up locked inside with a supernatural entity.",
+   "A kind-hearted young bride cooking a winter feast in her village kitchen accidentally invites a friendly local ghost for dinner."
   ],
   "hashtags": [
-   "#BanglaCartoon",
-   "#RupkotharGolpo",
+   "#BengaliCartoon",
    "#BhuterGolpo",
-   "#FoxCartoon",
-   "#BanglaGolpo",
+   "#BanglaCartoon",
+   "#MoralStories",
+   "#BengaliFairyTales",
+   "#BhoutikGolpo",
    "#CartoonStory",
-   "#Pachantantra",
-   "#BanglaAnimation",
-   "#FairyTales",
-   "#KidsStories"
+   "#HindiKahani",
+   "#BanglaNatok",
+   "#HorrorStories"
   ],
   "keywords": [
    "bangla cartoon",
-   "rupkothar golpo",
    "bhuter golpo",
-   "fox cartoon",
-   "bangla cartoon story",
-   "fairy tales bangla",
-   "moral stories bangla",
-   "kids animation bangla"
+   "bengali fairy tales",
+   "bangla natok",
+   "bhoutik cartoon",
+   "moral stories hindi",
+   "bengali horror story",
+   "cartoon story"
   ],
   "style": {
    "tags": [],
    "hashtags": [],
-   "title_style": "These Bengali cartoon titles are packed with keyword-rich terms like 'Bangla Cartoon Story', 'Bhuter Golpo', and 'Rupkothar golpo' separated by vertical bars (|) or hyphens. They rely heavily on bizarre, click-inducing hooks featuring creepy entities, fantastical animals, emojis, and future dates like '2026' to drive curiosity.",
-   "thumb_style": "The thumbnails feature high-contrast, vibrant, and slightly saturated digital art set in mystical forests or rural backdrops under moonlight or bright daylight. They showcase menacing hybrid creatures, glowing eyes, and aggressive monster interactions with dramatic expressions. The text elements are moderately sized, often using bold Bengali typography with red or yellow fills and dark outlines for maximum readability.",
-   "thumb_text_style": "Typically features 2 to 4 bold words in prominent Bengali script at the top or center of the image."
+   "title_style": "The titles combine Bengali and English keywords, frequently utilizing vertical bars ('|') or hyphens to structure the topic, genre, and series name. They range from short, dramatic hooks to descriptive phrases that highlight emotional family conflicts, horror elements, or comparisons.",
+   "thumb_style": "Thumbnails feature vibrant, high-contrast digital illustrations or dramatic live-action collages with split-screen comparisons of rich versus poor settings. Characters display intense, exaggerated facial expressions of anger, sadness, or surprise against detailed backdrops like palaces or rural mud huts.",
+   "thumb_text_style": "The thumbnails feature 3 to 6 words of large, bold Bengali text positioned at the top in contrasting colors like white and yellow against dark red or blue banners."
   },
   "real": [
    {
-    "id": "MysuTJZ4mck",
-    "title": "Cake monster 😱 | Bangla horror cartoon 2026 | Bangla horror cartoon | Bhuter Golpo",
-    "views": 300756,
+    "id": "xORIlQY0_T4",
+    "title": "চাম্পিয়ন  | Champion| Bangla Natok 2026 |  Raju & Mahi | Moner Moto TV Video",
+    "views": 5571614,
+    "age": "7d ago"
+   },
+   {
+    "id": "ZcaTc4B-Q1c",
+    "title": "বস্তির ছেলে রাজা | Bostir Chele Raja | bangla new lovestory and suspence natok | gramergolpo",
+    "views": 1474134,
     "age": "6d ago"
    },
    {
-    "id": "NWWRKEHMc9U",
-    "title": "বেগুন গাছে ডিম | Begun Gache dim | Bangla Cartoon | Rupkothar golpo | Tuni Pakhir Golpo | Pakhi",
-    "views": 123735,
-    "age": "2d ago"
-   },
-   {
-    "id": "Px8ZgLaJmrk",
-    "title": "The White Ghost and Mother Duck | Bangla Cartoon Story | Fox Cartoon | Ghost Cartoon | Duck Cartoon",
-    "views": 104197,
-    "age": "4d ago"
-   },
-   {
-    "id": "pldYcHM-Irg",
-    "title": "সুন্দরবনে হায়রা পাখি ভূত ও মায়াবী হরিণ। Sundarban Cartoon। Sundarban Tiger Attack। Bagher cartoon",
-    "views": 75292,
-    "age": "4d ago"
-   },
-   {
-    "id": "Ntd2MbH5a9I",
-    "title": "চালাক কচ্ছপ | Chalak Kochchhop | Bangla Cartoon Stories | Kids Animation",
-    "views": 63575,
-    "age": "5d ago"
-   },
-   {
-    "id": "5yfmeO1TRLE",
-    "title": "হায়রা ভুতের শীতের কম্বল | Hayra Bhuter Cartoon | Fox Cartoon | Rupkothar golpo | Go Bhuter Golpo",
-    "views": 63043,
+    "id": "x8eRwCxtVF8",
+    "title": "ধনী যমজ বনাম দরিদ্র যমজ | Rich Twin Vs. Poor Twin in Bengali | @BengaliFairyTales",
+    "views": 1012496,
     "age": "7d ago"
    },
    {
-    "id": "I0e-7jw3uXA",
-    "title": "আলুর পরিবারের ঢাকা চিড়িয়াখানা ভ্রমণ 🐯 | বাংলা কার্টুন | Toon Bangla Family",
-    "views": 58084,
-    "age": "4d ago"
-   },
-   {
-    "id": "f1Zc0KeMw1c",
-    "title": "The Magic Golden Goose | Bangla Fox Cartoon | Fairy Tale | Fox STORY | Fairy tale #banglacartoon",
-    "views": 45523,
+    "id": "QN1KtEJu9PY",
+    "title": "Unexpected Guests at a Poor Woman's Home During the Rain | Hindi Story | Cartoon Story | Animated...",
+    "views": 908036,
     "age": "7d ago"
    },
    {
-    "id": "gG8W6V_LjqI",
-    "title": "🔥🐆Terrifying Fight Between Two Hyenas😱 | Bangla Cartoon Story | hyena vs hyena / Bengali Cartoon ...",
-    "views": 40572,
-    "age": "7d ago"
-   },
-   {
-    "id": "5nyfDgh6N-Y",
-    "title": "মশা ভূত ও হায়রা পাখি | মশা ভূত গল্প | Fox Cartoon | Bangla Cartoon Story | Ducking Vs Fox |BAZStudio",
-    "views": 36032,
-    "age": "5d ago"
-   },
-   {
-    "id": "WK3UFTuJ6pM",
-    "title": "কথা বলা জাদুর কাঁঠাল। শিয়ালের কাটুন।Fox Cartoon। Bangla Cartoon। Rupkother Golpo।",
-    "views": 34827,
+    "id": "w8KJEHHxwXQ",
+    "title": "নতুন বউ | Bangla Bhuter Cartoon | Vuter Golpo | Grambanglar Bhuter Cartoon | Bengali Horror Cartoon",
+    "views": 730737,
     "age": "3d ago"
    },
    {
-    "id": "B2FoMqXvnIs",
-    "title": "পুকুরে আখ চাষ | Pukure Akh Chash | Bangla Cartoon | Rupkothar Cartoon | Fairy Tales Cartoon",
-    "views": 30448,
+    "id": "3grUzvXoaZ0",
+    "title": "শেয়াল মাস্টারের ফেল-পরীক্ষা | মুরগির ছানা আর ধূর্ত শেয়ালের মজার গল্প | Bangla Cartoon 2027",
+    "views": 690872,
+    "age": "4d ago"
+   },
+   {
+    "id": "_8x3TCX8Vvw",
+    "title": "মিষ্টিখেকো শাঁকচুন্নি | বাংলা ভৌতিক ও হাসির গল্প | Bengali Horror Comedy Story | Shakchunni Cartoon",
+    "views": 639184,
     "age": "2d ago"
    },
    {
-    "id": "VuKZ2DRAF7o",
-    "title": "জাদুর নেইলপলিশ গাছ | Magic lipstick Tree | Bangla cartoon | Rupkothar golpo | Fox cartoon | cartoon",
-    "views": 27050,
+    "id": "PTXwyRjezcI",
+    "title": "অভিশপ্ত চুড়ি | Obhishapto Churi | ভৌতিক গল্প | Bhoutik Cartoon | Bengali Horror Story",
+    "views": 593671,
+    "age": "6d ago"
+   },
+   {
+    "id": "gdeDegJzobo",
+    "title": "দুই বোনের দুই সংসার | ধনী শ্বশুরবাড়ির নিষ্ঠুরতা | Bengali Animated Story | Bangla Cartoon Golpo",
+    "views": 589703,
+    "age": "4d ago"
+   },
+   {
+    "id": "5Kb-lLCQWWQ",
+    "title": "অসহায় দুই বোন | হৃদয়স্পর্শী সামাজিক গল্প | Bengali Animated Family Story | Bangla Cartoon Golpo",
+    "views": 559028,
+    "age": "1d ago"
+   },
+   {
+    "id": "D1llvTfXedA",
+    "title": "কবরখেকো - Koborkheko | Bhuter Cartoon | Bengali Horror Cartoon | Bhoutik Golpo | Horror Story",
+    "views": 550641,
+    "age": "4d ago"
+   },
+   {
+    "id": "xBIEYLM6bys",
+    "title": "ডাইনির ফুলকপি গাছের চাষ ও টুনি | Bhuter Cartoon | FULKOPI GACH | Tuni Pakhi | Bengali Moral Stories",
+    "views": 534757,
+    "age": "6d ago"
+   },
+   {
+    "id": "SVxaUc4b6mg",
+    "title": "শাঁখচুন্নির গল্প : ঘরে ফিরেছিল কে?😱 | Bengali Horror Animation #shorts #horror #bengali #MittiSeMyth",
+    "views": 518900,
     "age": "7d ago"
    },
    {
-    "id": "fOT76xYD9_M",
-    "title": "গোপন গুহার সোনার ডিম | Gopon Guhar Shonar Dim | Bangla Animal Story | Animated Story",
-    "views": 20938,
-    "age": "2d ago"
+    "id": "YHzmW2KEUN0",
+    "title": "প্রেত লোকাল! | Bhuter Cartoon | Vuter Golpo | Bhuter Golpo | gram banglar bhut",
+    "views": 513753,
+    "age": "3d ago"
    },
    {
-    "id": "kiXfvzqQCCU",
-    "title": "ডাইনির মেয়ে পুতুলের আগুন লাগিয়ে দেয় #tunicartoons #bangla #rupkothar golpo #bhuter cartoon",
-    "views": 19368,
-    "age": "1d ago"
+    "id": "s9sneXJ0Qcs",
+    "title": "শীতে গরম মাংস কষার নিমন্ত্রন | Bangla Animation | Animation Bangla Golpo | বাংলা কার্টুন",
+    "views": 509064,
+    "age": "5d ago"
    }
   ],
-  "from_cat": "animal"
+  "youtube_top": [
+   "চাম্পিয়ন  | Champion| Bangla Natok 2026 |  Raju & Mahi | Moner Moto TV Video (5,571,614)",
+   "বস্তির ছেলে রাজা | Bostir Chele Raja | bangla new lovestory and suspence natok | gramergolpo (1,474,134)",
+   "ধনী যমজ বনাম দরিদ্র যমজ | Rich Twin Vs. Poor Twin in Bengali | @BengaliFairyTales (1,012,496)",
+   "Unexpected Guests at a Poor Woman's Home During the Rain | Hindi Story | Cartoon Story | Animated... (908,036)",
+   "নতুন বউ | Bangla Bhuter Cartoon | Vuter Golpo | Grambanglar Bhuter Cartoon | Bengali Horror Cartoon (730,737)",
+   "শেয়াল মাস্টারের ফেল-পরীক্ষা | মুরগির ছানা আর ধূর্ত শেয়ালের মজার গল্প | Bangla Cartoon 2027 (690,872)",
+   "মিষ্টিখেকো শাঁকচুন্নি | বাংলা ভৌতিক ও হাসির গল্প | Bengali Horror Comedy Story | Shakchunni Cartoon (639,184)",
+   "অভিশপ্ত চুড়ি | Obhishapto Churi | ভৌতিক গল্প | Bhoutik Cartoon | Bengali Horror Story (593,671)",
+   "দুই বোনের দুই সংসার | ধনী শ্বশুরবাড়ির নিষ্ঠুরতা | Bengali Animated Story | Bangla Cartoon Golpo (589,703)",
+   "অসহায় দুই বোন | হৃদয়স্পর্শী সামাজিক গল্প | Bengali Animated Family Story | Bangla Cartoon Golpo (559,028)"
+  ],
+  "from": "youtube"
  },
  "cartoon_bn_jataka": {
   "date": "2026-11-27",

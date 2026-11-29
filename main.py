@@ -4903,6 +4903,62 @@ def _write_day():
     return (now + dt.timedelta(days=1)).date() if now.hour >= 12 else now.date()   # (11 PM: tomorrow)
 
 
+THUMB_WORDS_SLOT = {7: ("সকাল", "sokal", "morning", "৭", "7"), 13: ("দুপুর", "dupur", "noon", "১টা", "1টা", "১৩"),
+                    19: ("সন্ধ্যা", "sondhya", "evening", "রাত", "সন্ধে")}
+
+
+def owner_thumb(slot_hour):
+    """29 Nov 2026 (owner): YOUR picture from Telegram is this video's thumbnail. Send it to the bot with the caption
+    'কার্টুন সকাল' (7 AM), 'কার্টুন দুপুর' (1 PM) or 'কার্টুন সন্ধ্যা' (7 PM) - within 18 hours before the video.
+    The newest one wins; a tall picture is the Reel / Short thumbnail. Returns {"l": wide path, "p": tall path}."""
+    tok, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHAT_ID")
+    out = {}
+    if MOCK or not tok or not chat or env("OWNER_THUMBS") == "0" or slot_hour not in THUMB_WORDS_SLOT:
+        return out
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{tok}/getUpdates",
+                         params={"allowed_updates": json.dumps(extras.TG_UPDATES)}, timeout=30).json()
+    except Exception as e:
+        log("  your Telegram thumbnail: could not read -", str(e)[:100])
+        return out
+    now = time.time()
+    found = []
+    for u in r.get("result") or []:
+        m = u.get("message") or {}
+        if str((m.get("chat") or {}).get("id")) != str(chat) or now - int(m.get("date") or 0) > 18 * 3600:
+            continue
+        cap = str(m.get("caption") or "").strip().lower()
+        if not (cap.startswith("কার্টুন") or cap.startswith("cartoon")):
+            continue                                   # (pictures for the horror bot are not ours)
+        if not any(w in cap for w in THUMB_WORDS_SLOT[slot_hour]):
+            continue
+        doc = m.get("document") or {}
+        if m.get("photo"):
+            fid = max(m["photo"], key=lambda p: p.get("width", 0) * p.get("height", 0))["file_id"]
+        elif str(doc.get("mime_type", "")).startswith("image/"):
+            fid = doc["file_id"]
+        else:
+            continue
+        found.append((int(m.get("date") or 0), u.get("update_id"), fid))
+    for _d, uid, fid in sorted(found):
+        try:
+            info = requests.get(f"https://api.telegram.org/bot{tok}/getFile", params={"file_id": fid}, timeout=30).json()
+            fp = (info.get("result") or {}).get("file_path")
+            data = requests.get(f"https://api.telegram.org/file/bot{tok}/{fp}", timeout=120).content
+            path = os.path.join(WORK, f"owner_thumb_{uid}.jpg")
+            with open(path, "wb") as f_:
+                f_.write(data)
+            with Image.open(path) as im_:
+                o_ = "p" if im_.height > im_.width * 1.15 else "l"
+                im_.convert("RGB").save(path, quality=93)
+            out[o_] = path                             # (sorted by time: the newest wins)
+        except Exception as e:
+            log("  your Telegram thumbnail not downloaded:", str(e)[:100])
+    if out:
+        log(f"YOUR thumbnail from Telegram for the {slot_hour}:00 video: " + ", ".join(sorted(out)))
+    return out
+
+
 def write_tomorrow(history):
     """YOUR WISH (23 Nov 2026): at 11 PM (cron-job.org, Request body {"ref":"main","inputs":{"mode":"write"}}) the
     three stories of TOMORROW (7 AM, 1 PM, 7 PM) are written - each exactly as its own run would write it (that
@@ -4929,6 +4985,20 @@ def write_tomorrow(history):
             done.append(key)
             t_ = str(got["story"].get("title", ""))
             notes.append(f"{post}:00 - {t_[:60]} ({got['category']})")
+            try:                                     # 29 Nov 2026: the thumbnail prompt with OUR vector characters
+                if env("ANIM_MODE") == "tvtoon" and env("THUMB_PROMPT") != "0":
+                    from tvtoon import kidsbot as tvk_
+                    ep_ = tvk_.plan(got["story"], got["category"])
+                    ti_ = got["story"].get("thumbnail_image") or {}
+                    ti_ = ti_ if isinstance(ti_, dict) else {"moment": str(ti_)}
+                    hero_ = ti_.get("hero") or (ti_.get("characters") or [""])[0]
+                    pr_ = tvk_.poster_prompt(ep_, hero_, ti_.get("second"), ti_.get("place", ""),
+                                             ti_.get("moment") or ti_.get("action") or "")
+                    word_ = {7: "সকাল", 13: "দুপুর", 19: "সন্ধ্যা"}.get(post, str(post))
+                    notes.append(f"🖼️ নিজে thumbnail বানাতে চাইলে এই prompt দিন (আমাদের কার্টুনের চরিত্রের মতোই হবে), "
+                                 f"তারপর ছবিটা এখানে পাঠান, নিচে লিখুন: কার্টুন {word_}\n{pr_}\n")
+            except Exception as e:
+                log("  thumbnail prompt skipped:", str(e)[:100])
             log(f"  {post}:00 - written: {t_[:80]} ({got['category']})")
             hist2.append({"category": got["category"], "lang": got["lang"], "title": t_, "theme": got["theme"][1],
                           "shape": got["story"].get("_shape"),
@@ -5458,7 +5528,19 @@ def main():
                                             " ".join(x for x in (ti.get("hero_action"), ti.get("moment") or ti.get("action")) if x))
         log(f"Thumbnail formula: {tkind}")
     poster_done = False
-    if rig and rig(hero):                            # poster from our own characters: they look exactly like the video
+    own_thumb = owner_thumb(slot_hour) if not (MOCK or DRY_RUN) else {}
+    if own_thumb.get("l"):                           # YOUR picture from Telegram (used as it is, your own words)
+        shutil.copy(own_thumb["l"], thumb_base)
+        poster_done = True
+    elif tv_ep and env("VECTOR_THUMB") != "0":       # 29 Nov 2026: the thumbnail drawn with OUR vector characters
+        try:
+            tvk.poster(tv_ep, hero or (list((tv_ep.get("cast") or {}).keys()) or [""])[0], second, thumb_base, 1280, 720,
+                       " ".join(str(x) for x in (ti.get("moment"), ti.get("hero_action")) if x))
+            poster_done = True
+            log("Thumbnail: drawn with our own cartoon characters")
+        except Exception as e:
+            log("  cartoon-character thumbnail skipped:", str(e)[:150])
+    if not poster_done and rig and rig(hero):        # poster from our own characters: they look exactly like the video
         try:
             r1, r2 = rig(hero), (rig(second) if second else None)
             bgs = [p["bg"] for p in pups if p and p.get("bg") and r1 in p["cast"]] or \
@@ -5506,6 +5588,11 @@ def main():
         except Exception as e:
             log("  poster thumbnail failed, simple one:", str(e)[:120])
             make_thumbnail(thumb_base, story.get("thumbnail_text") or title, thumb, L["labels"][category])
+    if own_thumb.get("l"):                           # YOUR picture is used exactly as you made it (your words)
+        from PIL import ImageOps as _IO
+        _IO.fit(Image.open(own_thumb["l"]).convert("RGB"), (1280, 720)).save(thumb, quality=93)
+    if own_thumb.get("p"):                           # your tall picture: the Reel / Short / Facebook thumbnail
+        Image.open(own_thumb["p"]).convert("RGB").save(os.path.join(WORK, "thumbnail_portrait.jpg"), quality=93)
     try:                                             # a SECOND thumbnail (used only if the video gets few views):
         mir = os.path.join(WORK, "thumb_base_b.jpg")  # the picture mirrored, the title in the other colours
         Image.open(thumb_base).convert("RGB").transpose(Image.FLIP_LEFT_RIGHT).save(mir, quality=92)

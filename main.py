@@ -6492,6 +6492,88 @@ def making_of_short(history, lang):
     return bool(res)
 
 
+def character_short(history, lang, story=None):
+    """30 Nov 2026 (owner: 'features no other channel has'): every Wednesday one character of the week's cartoon
+    speaks to us HIMSELF - 'আমার মনের কথা': who he is, what really went on in his story, one secret thought - in his
+    own voice, lip-synced, in his own place, as a tall Short. The characters become people the audience knows and
+    follows. Written fresh by Gemini from his own story (nothing copied). CHAR_SHORT=0 turns it off."""
+    now = dt.datetime.now(extras.IST)
+    ep = TVEP[0]
+    if env("CHAR_SHORT") == "0" or lang != "bn" or ep is None or not story or \
+            now.weekday() != int(env("CHAR_SHORT_DAY") or 2):
+        return False
+    st = extras._jl(KIDS_FILE, {})
+    st = st if isinstance(st, dict) else {}
+    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    if st.get("char_short_week") == wk:
+        return False
+    from tvtoon import characters as CH_, kidsbot as tvk_
+    cast = [(k, v.get("actor")) for k, v in (ep.get("cast") or {}).items() if v.get("actor") in CH_.SPECS
+            and not CH_.SPECS[v["actor"]].get("animal")]
+    spoke = {}
+    for sc in story.get("scenes", []):
+        for ln in sc.get("lines", []):
+            spoke[str(ln.get("speaker", ""))] = spoke.get(str(ln.get("speaker", "")), 0) + 1
+    cast.sort(key=lambda c: -spoke.get(c[0], 0))
+    if not cast:
+        return False
+    name, cid = cast[0]
+    gist = " ".join(str(story.get(k, "")) for k in ("title", "summary", "moral"))[:600]
+    txt = _gcall(f"You are {name}, a character of our Bengali family cartoon. Your story this week: {gist}. Speak to "
+                 "the viewers YOURSELF for about 25 seconds (55-75 words) in natural spoken Bengali (Bengali script): "
+                 "who you are in one line, what you really felt or thought during your story (something the story did "
+                 "not show), one small funny or touching secret, and at the end ask people to watch your whole story "
+                 "on the channel. First person, warm and true to your character; no new facts that contradict the "
+                 "story, no real people, no asking for comments or likes. Answer ONLY the words to say.", temp=0.8,
+                 max_tokens=800, who="character")
+    say = re.sub(r"\s+", " ", str(txt or "")).strip().strip('"')
+    if len(say) < 60 or not re.search(r"[ঀ-৿]", say):
+        return False
+    sp = CH_.SPECS[cid]
+    female = sp.get("costume", {}).get("type") in ("saree", "frock") or sp.get("gender") == "female"
+    heads = float(sp.get("heads") or 5)
+    ag = "child" if heads < 4 else "old" if (sp.get("age") or 30) >= 60 else "adult"
+    voice = GEMINI_POOL[("female" if female else "male", ag)][0]
+    wav = os.path.join(WORK, "char_short.wav")
+    ok = False
+    if extras.tts_keys() and extras.gemini_quota_left() and extras.tts_budget_left(TTS_USAGE) > 0:
+        extras.TTS_STATE["off"] = False
+        extras.TTS_USED[0] += 1
+        try:
+            ok = extras.tts_gemini(say, voice, f"{name}, speaking warmly and naturally to the viewers, like a real "
+                                               "person, not stage acting", LANGS["bn"]["name"], wav, SR, max_tries=1)
+        finally:
+            extras.tts_budget_use(TTS_USAGE)
+    if not ok:
+        return False
+    si = next((k for k, sc in enumerate(ep["scenes"]) if any(c.get("id") == cid for c in sc.get("cast") or [])), 0)
+    from scipy.io import wavfile
+    rate, a_ = wavfile.read(wav)
+    du = len(a_) / rate
+    lead = 0.6
+    full = os.path.join(WORK, "char_short_full.wav")
+    import numpy as _np_
+    pad = _np_.zeros(int(rate * lead), dtype=a_.dtype)
+    wavfile.write(full, rate, _np_.concatenate([pad, a_, _np_.zeros(int(rate * 0.8), dtype=a_.dtype)]))
+    spec = tvk_.part_spec(ep, si, [{"speaker": name, "text": say, "emotion": "happy"}], [(lead, du, False, say)],
+                          [wav], du + lead + 0.8, 1080, 1920, 25)
+    spec["cast"] = [c for c in spec["cast"] if c.get("id") == cid] or spec["cast"][:1]
+    spec["life"] = False
+    clip = os.path.join(WORK, "char_short.mp4")
+    tvk_.render_part(spec, full, clip, 1080, 1920, 25, SR, WORK)
+    nm_ = str(sp.get("name_bn") or "")
+    nm_ = nm_ if re.search(r"[ঀ-৿]", nm_) else name
+    title = f"{nm_}-এর মনের কথা | আমাদের কার্টুনের চরিত্র নিজেই বলছে"
+    thumb_ = os.path.join(WORK, "char_short.jpg")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2", "-i", clip, "-frames:v", "1", thumb_])
+    res = _kid_post(clip, thumb_, title, f"{title}\n{say}", ["#মনেরকথা", "#বাংলাকার্টুন", "#Shorts"], lang,
+                    "character Short")
+    if res:
+        st.update(char_short_week=wk)
+        extras._js(KIDS_FILE, st)
+    return bool(res)
+
+
 def learn_short(history, lang):
     """C3: every morning (8 AM run) one Bengali letter: the letter big, a picture, Lumi Didi says it twice
     ('অ - অ-তে অজগর!'). Small children learn by repeating; parents search for exactly this."""
@@ -6909,7 +6991,8 @@ def grow(video, story, title, lang, L, category, tags, results, history, page):
                          (lambda: moral_card_post(history, lang), "moral card"),
                          (lambda: learn_short(history, lang), "learning Short"),
                          (lambda: rhyme_video(history, lang), "rhyme video"),
-                         (lambda: making_of_short(history, lang), "making-of Short")):
+                         (lambda: making_of_short(history, lang), "making-of Short"),
+                         (lambda: character_short(history, lang, story), "character Short")):
             try:                                     # v100
                 fn_()
             except Exception as e:

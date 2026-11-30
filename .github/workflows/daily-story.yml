@@ -18,6 +18,10 @@ on:
         description: "Leave empty for a test. write = 11 PM: tomorrow's 3 stories are written (nothing posted). assets = 2 AM: ONLY the new characters of those stories are made (nothing posted). compilation = weekly long video. live = Saturday 10 PM YouTube Live. (cron-job.org sends 'auto' for the videos.)"
         required: false
         default: ""
+      slot:
+        description: "(set by the bot) the video slot of this run, e.g. 2026-11-30@13 - leave empty"
+        required: false
+        default: ""
       story_type:
         description: "Force a story type, e.g. gopal (leave empty = normal choice)"
         required: false
@@ -145,6 +149,9 @@ jobs:
           TVTOON_LOOK: ${{ vars.TVTOON_LOOK }}             # empty = bright kids' film look; flat = the plain TV cartoon
           TVTOON_PORTRAIT: ${{ vars.TVTOON_PORTRAIT }}     # 0 = no separate 9:16 cartoon render (faster)
           MORNING_HOUR: ${{ vars.MORNING_HOUR }}           # the morning video's hour (empty = 7)
+          FORCE_SLOT: ${{ github.event.inputs.slot }}       # (the morning run starts the 1 PM run for this slot)
+          GH_DISPATCH_TOKEN: ${{ github.token }}           # (only to start that one run)
+          CHAIN_NOON: ${{ vars.CHAIN_NOON }}
           PREP_HOURS: ${{ vars.PREP_HOURS }}               # the 2 AM character-asset run: at most this many hours (empty = 5)
           # 29-30 Nov 2026: the owner's switches (repo Settings > Variables; empty = on, 0 = off)
           CHAIN_NIGHT: ${{ vars.CHAIN_NIGHT }}             # 0 = the 7 PM run does not write tomorrow / make characters
@@ -192,24 +199,7 @@ jobs:
           git pull --rebase -q || true
           git push -q
 
-      - name: Start the 1 PM video (the morning run starts it itself)
-        # 29 Nov 2026: cron-job.org no longer starts the 1 PM run (no 1 PM video since 24 Nov). When the morning
-        # run is done, it waits until 7:05 AM India time (when the 1 PM slot begins) and starts one 'auto' run.
-        if: ${{ always() && github.event.inputs.mode == 'auto' && vars.CHAIN_NOON != '0' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          MORNING_HOUR: ${{ vars.MORNING_HOUR }}
-        run: |
-          SLOT_=$(cat run_slot.txt 2>/dev/null || true)
-          case "$SLOT_" in *"@${MORNING_HOUR:-7}") ;; *) echo "this run was for '$SLOT_' - nothing to start"; exit 0;; esac
-          H=$(TZ=Asia/Kolkata date +%H); M=$(TZ=Asia/Kolkata date +%M)
-          NOW=$((10#$H * 60 + 10#$M))
-          if [ "$NOW" -ge 240 ] && [ "$NOW" -lt 425 ]; then sleep $(( (425 - NOW) * 60 )); NOW=425; fi
-          if [ "$NOW" -ge 425 ] && [ "$NOW" -lt 600 ]; then
-            gh workflow run "${{ github.workflow }}" -R "${{ github.repository }}" -f mode=auto && echo "1 PM run started"
-          else
-            echo "not the morning run - nothing to start"
-          fi
+      # (30 Nov 2026: the 1 PM run is started by main.py itself right after the morning video - chain_noon)
 
       - name: Tell me on Telegram if the run failed
         if: failure()

@@ -5046,6 +5046,29 @@ def owner_intro_wav():
     return out
 
 
+def chain_noon():
+    """the morning video is out -> start today's 1 PM run at once, for its own slot (cron-job.org no longer starts
+    it; GitHub's own clock was hours late). It waits in GitHub's queue until this run has finished, makes the 1 PM
+    video early and schedules it for 1 PM on YouTube and Facebook. CHAIN_NOON=0 turns it off."""
+    if DRY_RUN or env("CHAIN_NOON") == "0" or env("MODE") != "auto" or not SLOT or \
+            not str(SLOT).endswith(f"@{MORNING_HOUR}"):
+        return False
+    tok, repo = env("GH_DISPATCH_TOKEN"), env("GITHUB_REPOSITORY")
+    if not tok or not repo:
+        log("  1 PM run: no GitHub token in this run - not started")
+        return False
+    noon = f"{str(SLOT).split('@')[0]}@13"
+    r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/daily-story.yml/dispatches",
+                      headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"},
+                      json={"ref": "main", "inputs": {"mode": "auto", "slot": noon}}, timeout=30)
+    if r.status_code in (200, 204):
+        log(f"  the 1 PM run is started ({noon}) - it runs as soon as this one has finished")
+        return True
+    log(f"  1 PM run NOT started: {r.status_code} {r.text[:200]}")
+    extras.telegram(f"⚠️ কার্টুন: দুপুর ১টার ভিডিওর run নিজে থেকে চালু করা গেল না ({r.status_code})।")
+    return False
+
+
 THUMB_WORDS_SLOT = {7: ("সকাল", "sokal", "sakal", "shokal", "morning", "৭", "7"),
                     13: ("দুপুর", "dupur", "dupure", "noon", "১টা", "1টা", "1ta", "১৩"),
                     19: ("সন্ধ্যা", "sondhya", "sondha", "sandhya", "sondhe", "shondha", "evening", "রাত", "raat", "rat",
@@ -5437,6 +5460,9 @@ def main():
         return
     global SLOT
     SLOT = None if env("MODE") in ("amavasya", "compilation") else extras.current_slot(TRIGGERS)
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}@\d{1,2}", env("FORCE_SLOT") or ""):
+        SLOT = env("FORCE_SLOT")                     # (30 Nov 2026: the morning run starts the 1 PM run for its slot)
+        log(f"This run is for the slot {SLOT} (started by the morning run)")
     try:                                             # (29 Nov 2026: the workflow reads it - the morning run starts 1 PM's)
         with open(os.path.join(HERE, "run_slot.txt"), "w") as f_:
             f_.write(str(SLOT or ""))
@@ -6096,6 +6122,10 @@ def main():
     CREATOR["posted_now"] = True
     if not MOCK:
         save_history(history)
+        try:                                         # 30 Nov 2026: the 1 PM video is started by this morning run
+            chain_noon()
+        except Exception as e:
+            log("  starting the 1 PM run failed:", str(e)[:150])
         if continues:                                # the next part comes on this category's next day
             last_sc = story["scenes"][-1] if story.get("scenes") else {}
             extras.series_put(NEXT_PART, category, {

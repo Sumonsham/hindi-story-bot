@@ -2256,12 +2256,27 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
             try:                                      # owner 30 Nov: the test audience + the music director
                 import studio_house as SH
                 key_ = env("GEMINI_API_KEY")
-                import studio_crew as CRW          # the censor board + the dialogue coach (the whole story, checked again)
+                import copy as _cp
+                import studio_crew as CRW          # the script department: every pass guarded by the coordinator
                 st_ = {"scenes": scenes}
-                TEAM["censor"] = CRW.censor_board(st_, "a family cartoon channel", L["name"], ASSETS,
-                                                  bool(made_for_kids()), key_, extras.text_models(key_)[:2] if key_ else [], log=log)
-                CRW.dialogue_coach(st_, "family cartoon story", L["name"], ASSETS, key_,
-                                   extras.text_models(key_)[:2] if key_ else [], log=log)
+                strong_ = extras.text_models(key_)[:2] if key_ else []
+                co_ = CRW.Coordinator(ASSETS, str(SLOT or dt.datetime.now(extras.IST).date().isoformat()), st_, log=log)
+                for name_, fn_ in (
+                        ("subject consultant", lambda s_: CRW.consultant(s_, "family cartoon story", L["name"], ASSETS, key_, strong_, log=log)),
+                        ("clearance reader", lambda s_: CRW.clearance(s_, "family cartoon story", L["name"], ASSETS, key_, strong_, log=log)),
+                        ("censor board", lambda s_: CRW.censor_board(s_, "a family cartoon channel", L["name"], ASSETS,
+                                                                     bool(made_for_kids()), key_, strong_, log=log)),
+                        ("dialogue coach", lambda s_: CRW.dialogue_coach(s_, "family cartoon story", L["name"], ASSETS, key_, strong_, log=log))):
+                    before_ = _cp.deepcopy(st_)
+                    try:
+                        TEAM[name_] = fn_(st_)
+                    except Exception as e_:
+                        log(f"  {name_} skipped:", str(e_)[:100])
+                        continue
+                    if co_.guard(name_, before_, st_) is before_:
+                        scenes[:] = before_["scenes"]
+                        st_["scenes"] = scenes
+                CRW.prune_drafts(ASSETS)
                 pv_ = SH.audience_panel({"scenes": scenes}, "family cartoon story (all ages)", L["name"], ASSETS, key_,
                                         extras.helper_models(key_) if key_ else [], log=log)
                 if pv_:

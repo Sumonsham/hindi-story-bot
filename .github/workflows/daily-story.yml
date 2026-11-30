@@ -212,6 +212,10 @@ jobs:
           FLASHBACK: ${{ vars.FLASHBACK }}
           GHOST_VFX: ${{ vars.GHOST_VFX }}
           MIXER: ${{ vars.MIXER }}
+          CONSULTANT: ${{ vars.CONSULTANT }}
+          CLEARANCE: ${{ vars.CLEARANCE }}
+          PUNCH_UP: ${{ vars.PUNCH_UP }}
+          SCRIPT_COORDINATOR: ${{ vars.SCRIPT_COORDINATOR }}
           NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
           STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
           REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice

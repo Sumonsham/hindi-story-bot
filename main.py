@@ -4585,6 +4585,19 @@ def growth_start(history):
                         lines += [""] + dl
                 except Exception as e:
                     log("  video doctor skipped:", str(e)[:120])
+            if lines is not None and not MOCK:
+                try:                                 # owner 30 Nov: the bot's long memory (channel, YouTube, Google, Wikipedia)
+                    import brain
+                    key_ = env("GEMINI_API_KEY")
+                    bl = brain.daily(history, "cartoon", lang, ASSETS, key_, extras.helper_models(key_) if key_ else [],
+                                     "cartoon story for all ages (Indian families)", log=log)
+                    if bl:
+                        lines += ["", bl]
+                    wl = brain.weekly_links(history, ASSETS, extras.yt_stats if env("YT_REFRESH_TOKEN") else None, log=log)
+                    if wl:
+                        lines += [""] + wl
+                except Exception as e:
+                    log("  brain skipped:", str(e)[:120])
             if lines is not None:
                 try:                                 # v100: which Reel opening keeps children watching
                     hl_ = extras.hook_learn(history, HOOK_FILE, "cartoon")
@@ -5362,6 +5375,9 @@ def write_story(history, lang, L, FONT):
             if env("DOCTOR") != "0":
                 import doctor
                 extra += doctor.rule(os.path.join(HERE, "assets", "coach.json"))
+            if env("BRAIN") != "0":                  # owner 30 Nov: the long memory
+                import brain
+                extra += brain.rule(os.path.join(HERE, "assets"), tuple(tr or ()))
         except Exception:
             pass
     if tr and category not in MYTH and category != "gopal" and part < 2:

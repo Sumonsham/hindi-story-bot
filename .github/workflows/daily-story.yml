@@ -156,6 +156,9 @@ jobs:
           # 29-30 Nov 2026: the owner's switches (repo Settings > Variables; empty = on, 0 = off)
           CHAIN_NIGHT: ${{ vars.CHAIN_NIGHT }}             # 0 = the 7 PM run does not write tomorrow / make characters
           DOCTOR: ${{ vars.DOCTOR }}                       # 0 = the video doctor stops learning
+          BRAIN: ${{ vars.BRAIN }}                         # 0 = the long memory (brain.py) stops
+          BRAIN_WATCH: ${{ vars.BRAIN_WATCH }}             # 0 = no daily study of a much-watched video
+          WEEKLY_LINKS: ${{ vars.WEEKLY_LINKS }}           # 0 = no Sunday end-screen / Short-link list
           NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
           STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
           REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice

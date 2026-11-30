@@ -1842,8 +1842,11 @@ Story rules:
   wit and feelings grown-ups recognise - told so a child can still follow it. No vulgarity, no graphic violence,
   nothing that frightens small children.
 - 2 to 4 characters (people or animals) plus a narrator, with real, lively dialogue between characters.
-- Each scene has 4 to 7 lines. The narrator describes; characters speak only their own words.
-  Narrator lines 20-45 words, dialogue lines 4-20 words.
+- IT IS A CONVERSATION FILM (owner, 30 Nov 2026: "too little conversation"): each scene has 6 to 9 lines and at least
+  2 of every 3 lines are CHARACTERS SPEAKING TO EACH OTHER - real back-and-forth (a question, the answer, a
+  reaction, a joke, an argument). Whatever a character feels, plans or finds out, he SAYS it to someone; the
+  narrator does not tell it for him. The narrator speaks at most 2 lines in a scene (only to set the place / time or
+  to bridge a jump). Narrator lines 12-30 words, dialogue lines 4-22 words.
 - SMOOTH, COMPLETE STORYTELLING: every scene follows from the one before; when time or place changes the narrator
   says so; every character is introduced before acting; nothing is skipped or jumped over; every question is
   answered (unless it is deliberately left for the next part).
@@ -2078,6 +2081,47 @@ def _facts_text(f):
             + (f"\nFestival soon: {f['festival']}" if f.get("festival") else "") + "\n")
 
 
+def talk_share(scenes):
+    """(share of lines spoken by characters, share of the words, scenes with fewer than 2 character lines)"""
+    lines = [ln for s in scenes for ln in s["lines"]]
+    talk = [ln for ln in lines if not str(ln.get("speaker", "")).lower().startswith("narrat")]
+    w = lambda ls: sum(len(str(ln["text"]).split()) for ln in ls)
+    thin = sum(1 for s in scenes if sum(1 for ln in s["lines"]
+                                        if not str(ln.get("speaker", "")).lower().startswith("narrat")) < 2)
+    return (len(talk) / max(1, len(lines)), w(talk) / max(1, w(lines)), thin)
+
+
+def talk_doctor(story_rules, title, chars, scenes, sc, lang_name):
+    """owner, 30 Nov 2026 ('conversation is too little'): when under 60% of the lines (or under half of the words)
+    are characters speaking, the script is given back once to turn the narrator's telling into the characters' own
+    back-and-forth - the same events, order and ending. Kept only if it really talks more and is not shorter."""
+    share, wshare, thin = talk_share(scenes)
+    log(f"  conversation: {share:.0%} of the lines and {wshare:.0%} of the words are characters talking "
+        f"({thin} scene(s) with almost no talk)")
+    if env("TALK_DOCTOR") == "0" or MOCK or (share >= 0.6 and wshare >= 0.5 and thin <= 1):
+        return title, chars, scenes
+    words = sum(len(ln["text"].split()) for s in scenes for ln in s["lines"])
+    txt = _gcall(story_rules + "\nYOU ARE THE DIALOGUE DOCTOR. Here is the whole script:\n"
+                 + _script_text(title, chars, scenes)
+                 + f"\nOnly {share:.0%} of its lines are characters speaking - too much is TOLD by the narrator. Give "
+                 "it back as a real conversation film: turn the narrator's telling into the characters' own words to "
+                 "each other (questions, answers, reactions, jokes, arguments), at least 2 of every 3 lines spoken by "
+                 "characters, the narrator at most 2 short lines a scene. Keep exactly the same events, order, names, "
+                 "twist and ending, and about the same length or longer. Natural, warm, everyday " + lang_name
+                 + ". Answer with the WHOLE script in the SAME form." + sc, temp=0.6, max_tokens=30000, who="editor")
+    t2, c2, s2 = _parse_cartoon_script(txt)
+    if not s2:
+        return title, chars, scenes
+    n2, nw2, _t2 = talk_share(s2)
+    w2 = sum(len(ln["text"].split()) for s in s2 for ln in s["lines"])
+    if n2 > share + 0.08 and w2 >= words * 0.9 and len(s2) >= max(8, len(scenes) - 3):
+        log(f"  conversation doctor: characters now speak {n2:.0%} of the lines ({nw2:.0%} of the words)")
+        TEAM["dialogue"] = f"কথোপকথন {share:.0%} -> {n2:.0%}"
+        return t2 or title, c2 or chars, s2
+    log("  conversation doctor: the new version did not talk more - the script stays")
+    return title, chars, scenes
+
+
 CARTOON_SCRIPT = """
 WRITE THE WHOLE STORY NOW, in ONE go, as a plain script (NOT JSON), exactly in this form:
 TITLE: <the {lang} title>
@@ -2086,8 +2130,9 @@ CHARACTERS: <every person / animal / god in it, comma separated, names in Englis
 narrator: <{lang} words>
 <Name>: <{lang} words>
 ### SCENE 2 | ...
-Rules: {scenes} scenes, 4-7 lines each, at least {words} spoken words in all; narrator lines 20-45 words, dialogue
-4-20 words; ONE speaker per line; nothing else in the script (no notes, no stage directions in brackets, no English
+Rules: {scenes} scenes, 6-9 lines each, at least {words} spoken words in all; at least 2 of every 3 lines are
+characters talking to each other (back-and-forth), the narrator at most 2 lines a scene; narrator lines 12-30 words,
+dialogue 4-22 words; ONE speaker per line; nothing else in the script (no notes, no stage directions in brackets, no English
 in the lines). Every line is said ONCE - never repeat a sentence or an idea already said.
 """
 
@@ -2189,6 +2234,10 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
             TEAM["editor"] = (m.group(1).strip()[:200] if m else "পড়ে ঠিক করেছে")
         else:
             TEAM["editor"] = "সম্পাদকের লেখা নেওয়া হয়নি (ছোট হয়ে গিয়েছিল)"
+        try:                                          # owner 30 Nov: more conversation
+            title, chars, scenes = talk_doctor(story_rules, title, chars, scenes, sc, L["name"])
+        except Exception as e:
+            log("  conversation check skipped:", str(e)[:120])
         if category in MYTH:
             TEAM["faith"] = "প্রতিটা ঘটনা শাস্ত্রের সঙ্গে মিলিয়েছে" if facts else "শাস्त्र অনুযায়ী দেখেছে (Google-এ খোঁজ পাওয়া যায়নি)"
         # 5) DIRECTOR: pictures, sounds, voices, the page's words - the story's words stay the writer's

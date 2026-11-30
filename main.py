@@ -2238,6 +2238,25 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
             title, chars, scenes = talk_doctor(story_rules, title, chars, scenes, sc, L["name"])
         except Exception as e:
             log("  conversation check skipped:", str(e)[:120])
+        if category not in MYTH and not MOCK and scenes:
+            try:                                      # owner 30 Nov: 'today's word' - said by the hero at the end
+                import channel_plus
+                cnt_ = {}
+                for s_ in scenes:
+                    for ln_ in s_["lines"]:
+                        if not str(ln_.get("speaker", "")).lower().startswith("narrat"):
+                            cnt_[ln_["speaker"]] = cnt_.get(ln_["speaker"], 0) + 1
+                if cnt_:
+                    hero_ = max(cnt_, key=cnt_.get)
+                    key_ = env("GEMINI_API_KEY")
+                    wl_ = channel_plus.word_line(title, scenes, hero_, L["name"], key_,
+                                                 extras.helper_models(key_) if key_ else [], log=log)
+                    if wl_:
+                        scenes[-1]["lines"].append(wl_[1])
+                        TEAM["word"] = f"আজকের শব্দ: {wl_[0]}"
+                        log(f"  today's word: {wl_[0]} ({hero_} says it at the end)")
+            except Exception as e:
+                log("  today's word skipped:", str(e)[:100])
         if category in MYTH:
             TEAM["faith"] = "প্রতিটা ঘটনা শাস্ত্রের সঙ্গে মিলিয়েছে" if facts else "শাস्त्र অনুযায়ী দেখেছে (Google-এ খোঁজ পাওয়া যায়নি)"
         # 5) DIRECTOR: pictures, sounds, voices, the page's words - the story's words stay the writer's
@@ -4647,6 +4666,21 @@ def growth_start(history):
                         lines += [""] + wl
                 except Exception as e:
                     log("  brain skipped:", str(e)[:120])
+                try:                                 # owner 30 Nov: viewers' wishes (Sat) + the monthly report card
+                    import channel_plus
+                    key_ = env("GEMINI_API_KEY")
+                    vi = channel_plus.viewer_ideas_collect(
+                        history, ASSETS, "family cartoon story", key_, extras.helper_models(key_) if key_ else [],
+                        yt_header=extras.yt_token() if env("YT_REFRESH_TOKEN") else None,
+                        fb_token=env("FB_PAGE_TOKEN") or None, log=log)
+                    if vi:
+                        lines += [""] + vi
+                    cn_ = (coach.get("counts") or {}).get(max(coach.get("counts") or {"": 0}), {})
+                    mr = channel_plus.monthly_report(history, ASSETS, "কার্টুন চ্যানেল", cn_ if isinstance(cn_, dict) else {}, log=log)
+                    if mr:
+                        lines += [""] + mr
+                except Exception as e:
+                    log("  channel plus skipped:", str(e)[:120])
             if lines is not None:
                 try:                                 # v100: which Reel opening keeps children watching
                     hl_ = extras.hook_learn(history, HOOK_FILE, "cartoon")
@@ -5427,6 +5461,10 @@ def write_story(history, lang, L, FONT):
             if env("BRAIN") != "0":                  # owner 30 Nov: the long memory
                 import brain
                 extra += brain.rule(os.path.join(HERE, "assets"), tuple(tr or ()))
+            import channel_plus                      # owner 30 Nov: the season now, the viewers' wishes
+            extra += channel_plus.season_rule()
+            if part < 2 and category not in MYTH:
+                extra += channel_plus.viewer_idea_rule(os.path.join(HERE, "assets"), lang)
         except Exception:
             pass
     if tr and category not in MYTH and category != "gopal" and part < 2:
@@ -6939,6 +6977,9 @@ def greet_day():
     return FEST_BN.get(f[0], f[0]) if f else None
 
 
+CHAR_DAY_STARS = ["Gopal", "Birbal", "Bhutu", "Tukai", "Didima", "Sumon", "Sayan", "Lumi Didi", "Akbar"]
+
+
 def character_short(history, lang, story=None):
     """30 Nov 2026 (owner: 'features no other channel has'): every Wednesday one character of the week's cartoon
     speaks to us HIMSELF - 'আমার মনের কথা': who he is, what really went on in his story, one secret thought - in his
@@ -6954,11 +6995,19 @@ def character_short(history, lang, story=None):
     if fest and any(str(v).endswith(f":{fest}") and str(v)[:10] >= (now.date() - dt.timedelta(days=3)).isoformat()
                     for v in [st.get("fest_greet", "")]):
         fest = None                                   # (a two-day festival: one greeting)
+    star = None
+    try:                                              # owner 30 Nov: every main character has its own day
+        import channel_plus
+        star = None if fest else channel_plus.character_day(CHAR_DAY_STARS)
+        if star and st.get("char_day") == now.date().isoformat():
+            star = None
+    except Exception:
+        star = None
     if env("CHAR_SHORT") == "0" or lang != "bn" or ep is None or not story or \
-            (not fest and now.weekday() != int(env("CHAR_SHORT_DAY") or 2)):
+            (not fest and not star and now.weekday() != int(env("CHAR_SHORT_DAY") or 2)):
         return False
     wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
-    if not fest and st.get("char_short_week") == wk:
+    if not fest and not star and st.get("char_short_week") == wk:
         return False
     from tvtoon import characters as CH_, kidsbot as tvk_
     cast = [(k, v.get("actor")) for k, v in (ep.get("cast") or {}).items() if v.get("actor") in CH_.SPECS
@@ -6968,6 +7017,13 @@ def character_short(history, lang, story=None):
         for ln in sc.get("lines", []):
             spoke[str(ln.get("speaker", ""))] = spoke.get(str(ln.get("speaker", "")), 0) + 1
     cast.sort(key=lambda c: -spoke.get(c[0], 0))
+    if star:
+        from tvtoon import kids as kids_
+        sid_ = kids_._match(star)
+        if sid_ and sid_ in CH_.SPECS and not CH_.SPECS[sid_].get("animal"):
+            cast = [(star, sid_)] + [c for c in cast if c[1] != sid_]
+        else:
+            star = None
     if not cast:
         return False
     name, cid = cast[0]
@@ -6979,6 +7035,16 @@ def character_short(history, lang, story=None):
                      "day, then a heartfelt wish for everyone. Respectful, inclusive of everybody, no comparing "
                      "religions, no asking for comments or likes. Answer ONLY the words to say.", temp=0.8,
                      max_tokens=600, who="character")
+    elif star:
+        in_story = spoke.get(name, 0) > 0
+        txt = _gcall(f"You are {name}, a recurring character of our Bengali family cartoon"
+                     + (f" (your story this week: {gist})" if in_story else "") + ". Today is YOUR OWN DAY on our "
+                     "channel. Speak to the viewers YOURSELF for about 25 seconds (55-75 words) in natural spoken Bengali "
+                     "(Bengali script): start with the joy that today is your day ('আজ আমার দিন!'), say who you are in "
+                     "one line, what you love most, one small funny or touching memory in your own manner, and thank "
+                     "everyone for watching your stories on the channel. First person, warm, true to your character; no "
+                     "real people, no asking for comments or likes. Answer ONLY the words to say.", temp=0.8,
+                     max_tokens=800, who="character")
     else:
         txt = _gcall(f"You are {name}, a character of our Bengali family cartoon. Your story this week: {gist}. Speak to "
                      "the viewers YOURSELF for about 25 seconds (55-75 words) in natural spoken Bengali (Bengali script): "
@@ -7024,7 +7090,8 @@ def character_short(history, lang, story=None):
     tvk_.render_part(spec, full, clip, 1080, 1920, 25, SR, WORK)
     nm_ = str(sp.get("name_bn") or "")
     nm_ = nm_ if re.search(r"[ঀ-৿]", nm_) else name
-    title = (f"{nm_}-এর {fest}-র শুভেচ্ছা 🎉" if fest else f"{nm_}-এর মনের কথা | আমাদের কার্টুনের চরিত্র নিজেই বলছে")
+    title = (f"{nm_}-এর {fest}-র শুভেচ্ছা 🎉" if fest else f"🎂 আজ {nm_}-এর দিন! | {nm_}-এর মনের কথা" if star
+             else f"{nm_}-এর মনের কথা | আমাদের কার্টুনের চরিত্র নিজেই বলছে")
     thumb_ = os.path.join(WORK, "char_short.jpg")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2", "-i", clip, "-frames:v", "1", thumb_])
     res = _kid_post(clip, thumb_, title, f"{title}\n{say}", ["#মনেরকথা", "#বাংলাকার্টুন", "#Shorts"], lang,
@@ -7032,6 +7099,8 @@ def character_short(history, lang, story=None):
     if res:
         if fest:
             st.update(fest_greet=f"{now.date().isoformat()}:{fest}")
+        elif star:
+            st.update(char_day=now.date().isoformat())
         else:
             st.update(char_short_week=wk)
         extras._js(KIDS_FILE, st)

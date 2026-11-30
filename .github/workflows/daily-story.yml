@@ -159,6 +159,14 @@ jobs:
           BRAIN: ${{ vars.BRAIN }}                         # 0 = the long memory (brain.py) stops
           BRAIN_WATCH: ${{ vars.BRAIN_WATCH }}             # 0 = no daily study of a much-watched video
           WEEKLY_LINKS: ${{ vars.WEEKLY_LINKS }}           # 0 = no Sunday end-screen / Short-link list
+          WEATHER_STORY: ${{ vars.WEATHER_STORY }}    # 0 = no story in today's real weather
+          DIARY_SHORT: ${{ vars.DIARY_SHORT }}        # 0 = no storyteller's-diary Short (Mon/Fri)
+          VIEWER_IDEAS: ${{ vars.VIEWER_IDEAS }}      # 0 = no story ideas from viewers' comments
+          SEASON: ${{ vars.SEASON }}                  # 0 = cartoon without the season
+          WORD_OF_DAY: ${{ vars.WORD_OF_DAY }}        # 0 = no 'today's word' at the cartoon's end
+          CHAR_DAY: ${{ vars.CHAR_DAY }}              # 0 = no character's own day
+          MONTHLY: ${{ vars.MONTHLY }}                # 0 = no monthly report card
+          KUYASHAPUR_PIN: ${{ vars.KUYASHAPUR_PIN }}  # 0 = no Kuyashapur pin on the map
           NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
           STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
           REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice

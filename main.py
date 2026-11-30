@@ -2256,11 +2256,17 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
             try:                                      # owner 30 Nov: the test audience + the music director
                 import studio_house as SH
                 key_ = env("GEMINI_API_KEY")
+                import studio_crew as CRW          # the censor board + the dialogue coach (the whole story, checked again)
+                st_ = {"scenes": scenes}
+                TEAM["censor"] = CRW.censor_board(st_, "a family cartoon channel", L["name"], ASSETS,
+                                                  bool(made_for_kids()), key_, extras.text_models(key_)[:2] if key_ else [], log=log)
+                CRW.dialogue_coach(st_, "family cartoon story", L["name"], ASSETS, key_,
+                                   extras.text_models(key_)[:2] if key_ else [], log=log)
                 pv_ = SH.audience_panel({"scenes": scenes}, "family cartoon story (all ages)", L["name"], ASSETS, key_,
                                         extras.helper_models(key_) if key_ else [], log=log)
                 if pv_:
                     TEAM["panel"] = f"দর্শক-প্যানেল {pv_}/১০"
-                SH.leitmotifs({"scenes": scenes}, ASSETS)
+                SH.leitmotifs({"scenes": scenes}, ASSETS, mood="happy")
             except Exception as e:
                 log("  test audience skipped:", str(e)[:120])
         if category not in MYTH and not MOCK and scenes:
@@ -2276,6 +2282,12 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
                     key_ = env("GEMINI_API_KEY")
                     wl_ = channel_plus.word_line(title, scenes, hero_, L["name"], key_,
                                                  extras.helper_models(key_) if key_ else [], log=log)
+                    if dt.datetime.now(extras.IST).weekday() == 4 and env("COMPOSER") != "0":
+                        # (Friday) the lyricist's rhyme is said over the composer's own tune: the hero's last lines
+                        hl_ = [ln_ for ln_ in scenes[-1]["lines"] if ln_.get("speaker") == hero_][-4:]
+                        if hl_:
+                            hl_[0]["sfx"] = [x for x in (hl_[0].get("sfx") or []) if isinstance(x, dict)] + \
+                                [{"sound": f"tune:{hero_}|happy", "when": "during"}]
                     if wl_:
                         scenes[-1]["lines"].append(wl_[1])
                         TEAM["word"] = f"আজকের শব্দ: {wl_[0]}"
@@ -3414,6 +3426,13 @@ def freesound(query, loop):
 
 def get_oneshot(name, rnd, max_sec=4.0):
     """A single sound effect (door creak, scream...). Real recording if possible, else built-in."""
+    try:                                              # owner 30 Nov 2026: the composer's own tunes ('motif:', 'tune:')
+        import composer as _CP
+        own_ = _CP.from_name(name, SR, "cartoon")
+        if own_ is not None:
+            return own_
+    except Exception:
+        pass
     np = _np()
     p = freesound(name, loop=False)
     if p:
@@ -3627,6 +3646,21 @@ def make_scene_audio(lines, voices, lang, idx, sounds, mood, out_wav, ambience=N
     for s0, s1 in silences:
         quiet[int(s0 * SR):int(s1 * SR)] = 0.08
     quiet = _filt(quiet, "lowpass", 6, 1)
+    if env("MIXER") != "0":                           # owner 30 Nov 2026: the re-recording mixer - the background is set
+        try:                                          # by the VOICE's loudness, then measured again under the words
+            vm_ = talk > 0.5
+            v_rms = float(np.sqrt(np.mean(voice[vm_] ** 2))) if vm_.any() else 0.0
+            b_rms = float(np.sqrt(np.mean(bed ** 2))) or 1.0
+            if v_rms > 0:
+                bed = bed * (float(env("BG_LEVEL") or 0.32) * v_rms / b_rms)
+                for _k in range(3):                   # check: under the words the bed must stay ~-16 dB below
+                    under = bed * (1 - 0.6 * talk) * quiet
+                    u_rms = float(np.sqrt(np.mean(under[vm_] ** 2))) if vm_.any() else 0.0
+                    if u_rms <= v_rms * 0.16:
+                        break
+                    bed = bed * 0.7
+        except Exception as e:
+            log("    mixer skipped:", str(e)[:80])
     mix = voice * 0.95 + bed * (1 - 0.6 * talk) * quiet + fx * (1 - 0.3 * talk)
     peak = np.abs(mix).max()
     if peak > 0.98:
@@ -4220,6 +4254,29 @@ def build_video(scene_parts, lang, out):
         log("  English check skipped:", str(e_)[:100])
     GEMINI_CACHE.clear()
     prepare_voices([sp["lines"] for sp in scene_parts], voices, lang)
+    if not MOCK:
+        try:                                          # owner 30 Nov 2026: the voice director listens to the feeling
+            import studio_crew as CRW
+            vd_items = [{"key": (i, j), "wav": GEMINI_CACHE[(i, j)], "text": extras.strip_tags(str(ln.get("text", ""))),
+                         "emotion": str(ln.get("emotion", "")).lower()}
+                        for i, sp in enumerate(scene_parts) for j, ln in enumerate(sp.get("lines") or [])
+                        if (i, j) in GEMINI_CACHE and str(ln.get("text", "")).strip()]
+
+            def _vd_remake(k_):
+                i_, j_ = k_
+                ln_ = scene_parts[i_]["lines"][j_]
+                tmp_ = GEMINI_CACHE[k_] + ".vd.wav"
+                ok_ = gemini_line(extras.strip_tags(str(ln_.get("text", ""))), gemini_persona(voices, ln_.get("speaker", "narrator")),
+                                  ln_.get("emotion", "normal"), lang, tmp_,
+                                  "say it with exactly this feeling, clearly: " + str(ln_.get("emotion", "")))
+                if ok_ and os.path.exists(tmp_) and os.path.getsize(tmp_) > 2000:
+                    shutil.move(tmp_, GEMINI_CACHE[k_])
+                    return True
+                return False
+            key_ = env("GEMINI_API_KEY")
+            CRW.voice_director(vd_items, _vd_remake, ASSETS, key_, extras.helper_models(key_) if key_ else [], log=log)
+        except Exception as e:
+            log("  voice director skipped:", str(e)[:120])
     extras.parler_unload()                           # (frees ~4 GB before the video is put together)
     for i, sp in enumerate(scene_parts):
         log(f"Voices + sound + clip {i + 1}/{len(scene_parts)}" + extras.machine_room())
@@ -4316,6 +4373,16 @@ def build_video(scene_parts, lang, out):
         f.writelines(f"file '{os.path.basename(a)}'\n" for a in wavs)
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", alst, "-c", "pcm_s16le", os.path.join(WORK, "full.wav")])
     extras.normalize_loudness(os.path.join(WORK, "full.wav"))    # as loud as big channels, quiet parts kept
+    if not MOCK:
+        try:                                         # owner 30 Nov 2026: the subtitle editor
+            import studio_crew as CRW
+            key_ = env("GEMINI_API_KEY")
+            segs, ch_ = CRW.subtitle_editor(segs, ASSETS, key_, extras.helper_models(key_) if key_ else [], log=log)
+            for o_, n_ in ch_.items():                # (the speaker's name label follows the corrected text)
+                if "SUB_NAME" in globals() and o_ in SUB_NAME:
+                    SUB_NAME[n_] = SUB_NAME[o_]
+        except Exception as e:
+            log("  subtitle editor skipped:", str(e)[:100])
     write_ass(segs, os.path.join(WORK, "subs.ass"), LANGS[lang]["font_family"])
     try:                                             # owner 30 Nov 2026: the title designer
         import studio_house as SH
@@ -4770,6 +4837,11 @@ def growth_start(history):
                     key_ = env("GEMINI_API_KEY")
                     mods_ = extras.helper_models(key_) if key_ else []
                     yh_ = extras.yt_token() if env("YT_REFRESH_TOKEN") else None
+                    import studio_crew as CRW        # the thumbnail tester (click rate, 48 h)
+                    tt_ = CRW.thumb_tester(history, ASSETS, extras.yt_ctr if yh_ else None, extras.yt_set_thumbnail,
+                                           THUMB_B, log=log)
+                    if tt_:
+                        lines += [""] + tt_
                     cs_ = SH.call_sheet(ASSETS, "কার্টুন", ["সকাল ৭টা, দুপুর ১টা, সন্ধ্যা ৭টা"])
                     if cs_:
                         lines[:0] = cs_ + [""]
@@ -5448,6 +5520,23 @@ def night_assets():
             extras.telegram("🎭 রাতের চরিত্র-তৈরি (কার্টুন):\n" + "\n".join(notes))
         except Exception:
             pass
+    if not MOCK:
+        try:                                          # owner 30 Nov 2026: the first assistant director's check
+            import studio_crew as CRW
+            slots_ = [{"name": {7: "সকাল ৭টা", 13: "দুপুর ১টা", 19: "সন্ধ্যা ৭টা"}.get(post, str(post)),
+                       "story": (load_script(f"{day.isoformat()}@{post}") or {}).get("story")} for _h, _m, post in TRIGGERS]
+            ad_lines, miss_ = CRW.first_ad(slots_, ASSETS, "কার্টুন", extras.tts_budget_left(TTS_USAGE), log=log)
+            if miss_ and env("AD_WRITE_MISSING") != "0":           # a story is missing: the write run starts now
+                repo, tok = env("GITHUB_REPOSITORY"), env("GH_DISPATCH_TOKEN")
+                if repo and tok:
+                    r_ = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/daily-story.yml/dispatches",
+                                       headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"},
+                                       json={"ref": "main", "inputs": {"mode": "write"}}, timeout=30)
+                    ad_lines.append("• লেখার run শুরু করা হলো" if r_.status_code in (200, 204) else "• লেখার run শুরু করা গেল না")
+            if ad_lines:
+                extras.telegram("\n".join(ad_lines))
+        except Exception as e:
+            log("  1st AD skipped:", str(e)[:120])
     return notes
 
 

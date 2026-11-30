@@ -198,6 +198,20 @@ jobs:
           DIRECTORS: ${{ vars.DIRECTORS }}
           POLICY_WATCH: ${{ vars.POLICY_WATCH }}
           PRODUCTION_NAME: ${{ vars.PRODUCTION_NAME }}
+          CREW: ${{ vars.CREW }}
+          CENSOR: ${{ vars.CENSOR }}
+          DIALOGUE_COACH: ${{ vars.DIALOGUE_COACH }}
+          VOICE_DIRECTOR: ${{ vars.VOICE_DIRECTOR }}
+          VOICE_DIRECTOR_MAX: ${{ vars.VOICE_DIRECTOR_MAX }}
+          SUBTITLE_EDITOR: ${{ vars.SUBTITLE_EDITOR }}
+          THUMB_TESTER: ${{ vars.THUMB_TESTER }}
+          FIRST_AD: ${{ vars.FIRST_AD }}
+          AD_REWRITE: ${{ vars.AD_REWRITE }}
+          COMPOSER: ${{ vars.COMPOSER }}
+          COLORIST: ${{ vars.COLORIST }}
+          FLASHBACK: ${{ vars.FLASHBACK }}
+          GHOST_VFX: ${{ vars.GHOST_VFX }}
+          MIXER: ${{ vars.MIXER }}
           NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
           STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
           REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice

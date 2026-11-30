@@ -6117,6 +6117,11 @@ def main():
     extras.telegram(extras.report_text(env(f"PAGE_NAME_{lang.upper()}") or "Little Lumi Stories", title, results, history))
 
 
+CALM_SKIP = ("bhootmoja", "rohosyo", "detective", "funny", "adventure", "mahabharat", "ramayan", "poribar", "itihas")
+BED_TITLE = {"bn": "🌙 ঘুমপাড়ানি গল্প | {m} মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
+             "hi": "🌙 सोने से पहले की कहानियाँ | {m} मिनट की शांत कहानियाँ 💤"}
+
+
 def make_compilation(history):
     """Sunday special: this week's stories (one language) joined into one long video with chapters."""
     global FONT
@@ -6133,6 +6138,10 @@ def make_compilation(history):
     langs = [h.get("lang") for h in week]
     lang = env("LANGUAGE") if env("LANGUAGE") in LANGS else (max(set(langs), key=langs.count) if langs else "bn")
     items = [h for h in week if h.get("lang") == lang][-12:]
+    bed = env("BEDTIME_COMP") != "0"
+    if bed:                                          # 30 Nov 2026: 'ঘুমপাড়ানি গল্প' - the calm stories of the week
+        calm = [h for h in items if h.get("category") not in CALM_SKIP]
+        items = (calm if len(calm) >= 3 else items)[-8:]
     if len(items) < 3:
         log(f"Weekly compilation: only {len(items)} stories this week - skipped")
         return
@@ -6165,8 +6174,21 @@ def make_compilation(history):
         f.writelines(f"file '{os.path.basename(c)}'\n" for c in clips)
     video = os.path.join(WORK, "final.mp4")
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", video])
+    if bed:                                          # softer light and sound for the night, a slow fade at the end
+        try:
+            soft = os.path.join(WORK, "final_soft.mp4")
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vf",
+                 f"eq=brightness=-0.05:saturation=0.85,fade=t=out:st={max(0.0, t - 6):.1f}:d=6", "-af",
+                 f"volume=0.85,acompressor=threshold=-20dB:ratio=3,afade=t=out:st={max(0.0, t - 6):.1f}:d=6",
+                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "160k",
+                 "-movflags", "+faststart", soft])
+            os.replace(soft, video)
+        except Exception as e:
+            log("  softer night version skipped:", str(e)[:120])
     minutes = int(round(t / 60))
-    title = L["comp_title"].format(m=minutes, n=len(clips))[:95]
+    title = (BED_TITLE.get(lang, BED_TITLE["bn"]).format(m=minutes, n=len(clips)) if bed else
+             L["comp_title"].format(m=minutes, n=len(clips)))[:95]
+    YT_KIDS[0] = "bedtime" if bed else YT_KIDS[0]    # (bedtime stories are made for children)
     base = extras.collage(frames, os.path.join(WORK, "thumb_base.jpg"))
     thumb = os.path.join(WORK, "thumbnail.jpg")
     make_thumbnail(base, L["comp_thumb"].format(m=minutes), thumb, L["labels"]["bedtime"])
@@ -6475,6 +6497,222 @@ MAKING_POSES = [("front_relaxed", "neutral", None, 0.0, "সামনে থে�
                 ("scared", "scared", "scared", 0.0, "ভয়"), ("namaste", "happy", "namaste", 0.0, "নমস্কার")]
 
 
+def alt_ending_short(history, lang, story=None):
+    """30 Nov 2026 (owner: 'features no other channel has'): every Thursday '🔀 যদি অন্যভাবে শেষ হতো?' - Lumi Didi
+    tells ANOTHER possible ending of today's story (a 'what if', never the real one), over its own last scene, and
+    says the real ending is in the full video. New creative work, not a cut of the video. ALT_END=0 turns it off."""
+    now = dt.datetime.now(extras.IST)
+    ep = TVEP[0]
+    if env("ALT_END") == "0" or lang != "bn" or not story or now.weekday() != int(env("ALT_END_DAY") or 3):
+        return False
+    st = extras._jl(KIDS_FILE, {})
+    st = st if isinstance(st, dict) else {}
+    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    if st.get("alt_end_week") == wk or story.get("_part_continues"):
+        return False
+    gist = " ".join(str(story.get(k, "")) for k in ("title", "summary", "moral"))[:700]
+    j = extras.load_json_loose(_gcall(
+        f"Our Bengali family cartoon story: {gist}. Imagine ANOTHER possible ending (a playful 'what if', fiction) that "
+        "does NOT reveal or contradict the real ending. Answer ONLY JSON: {\"say\": \"45-60 words of warm spoken "
+        "Bengali for Lumi Didi: 'ভাবুন তো, যদি...' and the other ending, then 'আসল শেষটা কী হয়েছিল? দেখুন পুরো গল্পে!'\", "
+        "\"lines\": [\"3 short Bengali lines for the screen (max 7 words each)\"]}", json_mode=True, temp=0.9,
+        max_tokens=900, who="alt") or "")
+    say = str((j or {}).get("say") or "").strip() if isinstance(j, dict) else ""
+    lines = [str(x).strip() for x in ((j or {}).get("lines") or []) if str(x).strip()][:3] if isinstance(j, dict) else []
+    if len(say) < 60 or not lines:
+        return False
+    pic = None
+    if ep is not None:
+        try:
+            from tvtoon import kidsbot as tvk_
+            pic = tvk_.still(ep, len(ep["scenes"]) - 1, os.path.join(WORK, "alt_scene.jpg"), 1280, 720)
+        except Exception:
+            pic = None
+    pic = pic or os.path.join(WORK, "thumbnail.jpg")
+    if not os.path.exists(pic):
+        return False
+    wav = os.path.join(WORK, "alt.wav")
+    if not _kid_voice(say, wav, "Lumi Didi, warm and playful, telling a 'what if' ending to the whole family - natural, "
+                                "not theatrical"):
+        return False
+    fr = [(_kid_frame(pic, os.path.join(WORK, f"alt_{k}.jpg"), lines=lines, hi=k, title="🔀 যদি অন্যভাবে শেষ হতো?"), 0)
+          for k in range(len(lines))]
+    from scipy.io import wavfile
+    rate, a_ = wavfile.read(wav)
+    each = len(a_) / rate / len(fr)
+    v = _kid_video([(f_, each) for f_, _ in fr], wav, os.path.join(WORK, "alt_end.mp4"))
+    t_ = re.sub(r"\s*\|.*$", "", str(story.get("title", "")))[:50]
+    res = _kid_post(v, fr[0][0], f"যদি অন্যভাবে শেষ হতো? {t_}", f"যদি অন্যভাবে শেষ হতো? {t_}\nআসল শেষটা দেখুন পুরো গল্পে।",
+                    ["#অন্যশেষ", "#বাংলাকার্টুন", "#Shorts"], lang, "another-ending Short")
+    if res:
+        st.update(alt_end_week=wk)
+        extras._js(KIDS_FILE, st)
+    return bool(res)
+
+
+def week_recap_short(history, lang):
+    """30 Nov 2026: every Saturday '🗓️ এই সপ্তাহের গল্প' - the week's stories in one minute: each one's own
+    thumbnail and name, Lumi Didi says them. A missed story is found again. RECAP=0 turns it off."""
+    now = dt.datetime.now(extras.IST)
+    if env("RECAP") == "0" or lang != "bn" or now.weekday() != int(env("RECAP_DAY") or 5):
+        return False
+    st = extras._jl(KIDS_FILE, {})
+    st = st if isinstance(st, dict) else {}
+    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    if st.get("recap_week") == wk:
+        return False
+    week = []
+    for h in history[-30:]:
+        try:
+            t_ = dt.datetime.fromisoformat(str(h.get("date")))
+        except Exception:
+            continue
+        if h.get("youtube") and h.get("title") and not h.get("kind") and h.get("lang", "bn") == "bn" and \
+                (dt.datetime.now(dt.timezone.utc) - t_.replace(tzinfo=t_.tzinfo or dt.timezone.utc)).days < 7:
+            week.append(h)
+    week = week[-6:]
+    if len(week) < 3:
+        return False
+    frames, names = [], []
+    for k, h in enumerate(week):
+        p_ = os.path.join(WORK, f"recap_{k}.jpg")
+        try:
+            r_ = requests.get(f"https://i.ytimg.com/vi/{h['youtube']}/hqdefault.jpg", timeout=30)
+            if r_.status_code != 200 or len(r_.content) < 3000:
+                continue
+            with open(p_, "wb") as f_:
+                f_.write(r_.content)
+        except Exception:
+            continue
+        nm = re.sub(r"\s*\|.*$", "", str(h["title"])).strip()[:46]
+        names.append(nm)
+        frames.append(_kid_frame(p_, os.path.join(WORK, f"recap_f{k}.jpg"), lines=[nm], title="🗓️ এই সপ্তাহের গল্প"))
+    if len(frames) < 3:
+        return False
+    say = "এই সপ্তাহে আমরা শুনেছি... " + "... ".join(names) + "... কোনটা দেখা হয়নি? সব গল্প আছে আমাদের চ্যানেলে!"
+    wav = os.path.join(WORK, "recap.wav")
+    if not _kid_voice(say, wav, "Lumi Didi, warm and cheerful, naming the week's stories to the family - natural pace"):
+        return False
+    from scipy.io import wavfile
+    rate, a_ = wavfile.read(wav)
+    each = len(a_) / rate / len(frames)
+    v = _kid_video([(f_, each) for f_ in frames], wav, os.path.join(WORK, "recap.mp4"))
+    keep = YT_KIDS[0]
+    YT_KIDS[0] = "making_of"                          # (a list of the week's stories for the whole family)
+    try:
+        res = _kid_post(v, frames[0], "এই সপ্তাহের গল্প 🗓️ | এক মিনিটে সব গল্প", "এই সপ্তাহের সব গল্প:\n" +
+                        "\n".join(f"• {n} - https://youtu.be/{h['youtube']}" for n, h in zip(names, week)),
+                        ["#সপ্তাহেরগল্প", "#বাংলাকার্টুন", "#Shorts"], lang, "week recap Short")
+    finally:
+        YT_KIDS[0] = keep
+    if res:
+        st.update(recap_week=wk)
+        extras._js(KIDS_FILE, st)
+    return bool(res)
+
+
+def character_card_post(history, lang, story=None):
+    """30 Nov 2026: every Friday a character's 'পরিচয়-কার্ড' on Facebook - our own drawing of one of the week's
+    characters with three fun facts from his story (people get to know the characters). CHAR_CARD=0 turns it off."""
+    now = dt.datetime.now(extras.IST)
+    ep = TVEP[0]
+    if env("CHAR_CARD") == "0" or lang != "bn" or ep is None or not story or not env("FB_PAGE_TOKEN") or \
+            now.weekday() != int(env("CHAR_CARD_DAY") or 4):
+        return False
+    st = extras._jl(KIDS_FILE, {})
+    st = st if isinstance(st, dict) else {}
+    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    if st.get("char_card_week") == wk:
+        return False
+    import cairo
+    from tvtoon import characters as CH_, sheets as SH_, puppet as PP_
+    cast = [(k, v.get("actor")) for k, v in (ep.get("cast") or {}).items() if v.get("actor") in CH_.SPECS
+            and not CH_.SPECS[v["actor"]].get("animal")]
+    done_ = set(st.get("char_card_cast") or [])
+    cast = [c for c in cast if c[1] not in done_] or cast
+    if not cast:
+        return False
+    name, cid = cast[0]
+    gist = " ".join(str(story.get(k, "")) for k in ("title", "summary"))[:600]
+    j = extras.load_json_loose(_gcall(
+        f"Character '{name}' of our Bengali family cartoon; his story: {gist}. Answer ONLY JSON: {{\"name_bn\": \"his "
+        "name in Bengali script\", \"facts\": [\"3 short, funny or warm 'did you know' facts about him in simple "
+        "Bengali (max 9 words each), true to the story\"]}}", json_mode=True, temp=0.8, max_tokens=600, who="card") or "")
+    facts = [str(x).strip() for x in ((j or {}).get("facts") or []) if str(x).strip()][:3] if isinstance(j, dict) else []
+    nm = str((j or {}).get("name_bn") or name).strip() if isinstance(j, dict) else name
+    if len(facts) < 2:
+        return False
+    VW, VH = 1080, 1350
+    font_ = FONT or find_font("bn")
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, VW, VH)
+    ctx = cairo.Context(surf)
+    g_ = cairo.LinearGradient(0, 0, 0, VH)
+    g_.add_color_stop_rgb(0, 1.0, 0.93, 0.78)
+    g_.add_color_stop_rgb(1, 0.98, 0.80, 0.62)
+    ctx.set_source(g_)
+    ctx.paint()
+    pp = PP_.Puppet(CH_.SPECS[cid])
+    stt = SH_.still_state(cid, pp, "happy", "namaste", 0.25, None)
+    SH_.draw_still(ctx, pp, stt, VW * 0.27, VH * 0.93, VH * 0.70 / pp.P["H"])
+    fp = os.path.join(WORK, "char_card.png")
+    surf.write_to_png(fp)
+    img = Image.open(fp).convert("RGB")
+    d = ImageDraw.Draw(img)
+    rows, f_, _sz = extras._fit_text(d, "চেনেন তো?", font_, VW - 80, 64, lines_max=1)
+    d.text((60, 50), rows[0], font=f_, fill=(170, 30, 60))
+    rows, f_, _sz = extras._fit_text(d, nm, font_, VW - 80, 96, lines_max=1)
+    d.text((60, 130), rows[0], font=f_, fill=(40, 30, 60))
+    y = 330
+    for fact in facts:
+        rows, f_, _sz = extras._fit_text(d, "• " + fact, font_, int(VW * 0.44), 44, lines_max=3)
+        for r in rows:
+            d.text((int(VW * 0.55), y), r, font=f_, fill=(60, 40, 40))
+            y += int(_sz * 1.35)
+        y += 30
+    out = fp.replace(".png", ".jpg")
+    img.save(out, quality=92)
+    if DRY_RUN or MOCK:
+        return False
+    pid = extras.fb_photo(out, f"🎨 চেনেন তো? আমাদের কার্টুনের {nm}!\n\n" + "\n".join(f"• {x}" for x in facts)
+                          + f"\n\n🎬 {re.sub(chr(10), ' ', str(story.get('title', '')))[:80]}")
+    log("  character card on Facebook:", pid)
+    st.update(char_card_week=wk, char_card_cast=sorted(done_ | {cid})[-60:])
+    extras._js(KIDS_FILE, st)
+    return bool(pid)
+
+
+def character_playlist(results, lang, L, story=None):
+    """30 Nov 2026: a playlist for each of our recurring characters ('গোপালের সব গল্প') - one liked story leads to the
+    next. A character gets his playlist once he has been in 3 videos. CHAR_PLAYLIST=0 turns it off."""
+    ep = TVEP[0]
+    if env("CHAR_PLAYLIST") == "0" or not results.get("youtube") or ep is None or not story:
+        return False
+    from tvtoon import characters as CH_
+    spoke = {}
+    for sc in story.get("scenes", []):
+        for ln in sc.get("lines", []):
+            spoke[str(ln.get("speaker", ""))] = spoke.get(str(ln.get("speaker", "")), 0) + 1
+    cast = sorted(((k, v.get("actor")) for k, v in (ep.get("cast") or {}).items() if v.get("actor") in CH_.SPECS),
+                  key=lambda c: -spoke.get(c[0], 0))
+    if not cast:
+        return False
+    name, cid = cast[0]
+    st = extras._jl(KIDS_FILE, {})
+    st = st if isinstance(st, dict) else {}
+    seen = st.setdefault("char_seen", {})
+    base_ = re.sub(r"_v[0-9a-f]{6}$|_[0-9a-f]{5}$", "", str(cid))     # (the same character in every story)
+    seen[base_] = int(seen.get(base_, 0)) + 1
+    extras._js(KIDS_FILE, st)
+    if seen[base_] < 3:
+        return False
+    nm = str(CH_.SPECS[cid].get("name_bn") or "")
+    nm = nm if re.search(r"[ঀ-৿]", nm) else name
+    extras.yt_add_to_playlist(results["youtube"], (f"{nm}-এর সব গল্প" if lang == "bn" else f"{nm} की सारी कहानियाँ")
+                              + f" | {L['playlist_tail']}", lang)
+    log(f"  added to {nm}'s own playlist")
+    return True
+
+
 def making_of_short(history, lang):
     """30 Nov 2026 (owner: 'features no other channel has'): every Sunday one 'এভাবেই তৈরি হয় আমাদের কার্টুন' Short -
     one of the week's characters turns round on the drawing board (front, three-quarter, side, back), shows his
@@ -6581,6 +6819,31 @@ def making_of_short(history, lang):
     return bool(res)
 
 
+# 30 Nov 2026: the days our characters themselves greet everybody (all communities' festivals; Eid's day depends on
+# the moon - the window covers both likely days)
+GREET_DAYS = [("--12-25", "--12-25", "বড়দিন"), ("--01-01", "--01-01", "নতুন বছর"), ("2027-03-10", "2027-03-11", "ঈদ"),
+              ("2027-04-15", "2027-04-15", "পয়লা বৈশাখ"), ("--08-15", "--08-15", "স্বাধীনতা দিবস"),
+              ("--01-26", "--01-26", "প্রজাতন্ত্র দিবস")]
+FEST_BN = {"Durga Puja": "দুর্গাপুজো", "Kojagari Lakshmi Puja": "লক্ষ্মীপুজো", "Kali Puja / Diwali": "কালীপুজো আর দীপাবলি",
+           "Saraswati Puja": "সরস্বতী পুজো", "Maha Shivaratri": "শিবরাত্রি", "Bhoot Chaturdashi": "ভূত চতুর্দশী"}
+
+
+def greet_day():
+    now = dt.datetime.now(extras.IST).date()
+    for st_, en_, name in GREET_DAYS:
+        try:
+            if st_.startswith("--"):
+                a, b = dt.date(now.year, int(st_[2:4]), int(st_[5:7])), dt.date(now.year, int(en_[2:4]), int(en_[5:7]))
+            else:
+                a, b = dt.date.fromisoformat(st_), dt.date.fromisoformat(en_)
+            if a <= now <= b:
+                return name
+        except Exception:
+            continue
+    f = extras.festival_today("cartoon")
+    return FEST_BN.get(f[0], f[0]) if f else None
+
+
 def character_short(history, lang, story=None):
     """30 Nov 2026 (owner: 'features no other channel has'): every Wednesday one character of the week's cartoon
     speaks to us HIMSELF - 'আমার মনের কথা': who he is, what really went on in his story, one secret thought - in his
@@ -6588,13 +6851,19 @@ def character_short(history, lang, story=None):
     follows. Written fresh by Gemini from his own story (nothing copied). CHAR_SHORT=0 turns it off."""
     now = dt.datetime.now(extras.IST)
     ep = TVEP[0]
-    if env("CHAR_SHORT") == "0" or lang != "bn" or ep is None or not story or \
-            now.weekday() != int(env("CHAR_SHORT_DAY") or 2):
-        return False
     st = extras._jl(KIDS_FILE, {})
     st = st if isinstance(st, dict) else {}
+    fest = greet_day() if env("FEST_GREET") != "0" else None
+    if fest and st.get("fest_greet") == f"{now.date().isoformat()}:{fest}":
+        fest = None                                   # (one greeting a festival day)
+    if fest and any(str(v).endswith(f":{fest}") and str(v)[:10] >= (now.date() - dt.timedelta(days=3)).isoformat()
+                    for v in [st.get("fest_greet", "")]):
+        fest = None                                   # (a two-day festival: one greeting)
+    if env("CHAR_SHORT") == "0" or lang != "bn" or ep is None or not story or \
+            (not fest and now.weekday() != int(env("CHAR_SHORT_DAY") or 2)):
+        return False
     wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
-    if st.get("char_short_week") == wk:
+    if not fest and st.get("char_short_week") == wk:
         return False
     from tvtoon import characters as CH_, kidsbot as tvk_
     cast = [(k, v.get("actor")) for k, v in (ep.get("cast") or {}).items() if v.get("actor") in CH_.SPECS
@@ -6608,13 +6877,21 @@ def character_short(history, lang, story=None):
         return False
     name, cid = cast[0]
     gist = " ".join(str(story.get(k, "")) for k in ("title", "summary", "moral"))[:600]
-    txt = _gcall(f"You are {name}, a character of our Bengali family cartoon. Your story this week: {gist}. Speak to "
-                 "the viewers YOURSELF for about 25 seconds (55-75 words) in natural spoken Bengali (Bengali script): "
-                 "who you are in one line, what you really felt or thought during your story (something the story did "
-                 "not show), one small funny or touching secret, and at the end ask people to watch your whole story "
-                 "on the channel. First person, warm and true to your character; no new facts that contradict the "
-                 "story, no real people, no asking for comments or likes. Answer ONLY the words to say.", temp=0.8,
-                 max_tokens=800, who="character")
+    if fest:
+        txt = _gcall(f"You are {name}, a character of our Bengali family cartoon (your story: {gist}). Today is {fest}. "
+                     "Greet ALL the viewers and their families for it yourself, warmly, in 40-60 words of natural "
+                     "spoken Bengali (Bengali script): one line in your own character's manner about how you spend the "
+                     "day, then a heartfelt wish for everyone. Respectful, inclusive of everybody, no comparing "
+                     "religions, no asking for comments or likes. Answer ONLY the words to say.", temp=0.8,
+                     max_tokens=600, who="character")
+    else:
+        txt = _gcall(f"You are {name}, a character of our Bengali family cartoon. Your story this week: {gist}. Speak to "
+                     "the viewers YOURSELF for about 25 seconds (55-75 words) in natural spoken Bengali (Bengali script): "
+                     "who you are in one line, what you really felt or thought during your story (something the story did "
+                     "not show), one small funny or touching secret, and at the end ask people to watch your whole story "
+                     "on the channel. First person, warm and true to your character; no new facts that contradict the "
+                     "story, no real people, no asking for comments or likes. Answer ONLY the words to say.", temp=0.8,
+                     max_tokens=800, who="character")
     say = re.sub(r"\s+", " ", str(txt or "")).strip().strip('"')
     if len(say) < 60 or not re.search(r"[ঀ-৿]", say):
         return False
@@ -6652,13 +6929,16 @@ def character_short(history, lang, story=None):
     tvk_.render_part(spec, full, clip, 1080, 1920, 25, SR, WORK)
     nm_ = str(sp.get("name_bn") or "")
     nm_ = nm_ if re.search(r"[ঀ-৿]", nm_) else name
-    title = f"{nm_}-এর মনের কথা | আমাদের কার্টুনের চরিত্র নিজেই বলছে"
+    title = (f"{nm_}-এর {fest}-র শুভেচ্ছা 🎉" if fest else f"{nm_}-এর মনের কথা | আমাদের কার্টুনের চরিত্র নিজেই বলছে")
     thumb_ = os.path.join(WORK, "char_short.jpg")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "2", "-i", clip, "-frames:v", "1", thumb_])
     res = _kid_post(clip, thumb_, title, f"{title}\n{say}", ["#মনেরকথা", "#বাংলাকার্টুন", "#Shorts"], lang,
                     "character Short")
     if res:
-        st.update(char_short_week=wk)
+        if fest:
+            st.update(fest_greet=f"{now.date().isoformat()}:{fest}")
+        else:
+            st.update(char_short_week=wk)
         extras._js(KIDS_FILE, st)
     return bool(res)
 
@@ -7081,7 +7361,10 @@ def grow(video, story, title, lang, L, category, tags, results, history, page):
                          (lambda: learn_short(history, lang), "learning Short"),
                          (lambda: rhyme_video(history, lang), "rhyme video"),
                          (lambda: making_of_short(history, lang), "making-of Short"),
-                         (lambda: character_short(history, lang, story), "character Short")):
+                         (lambda: character_short(history, lang, story), "character Short"),
+                         (lambda: alt_ending_short(history, lang, story), "another-ending Short"),
+                         (lambda: week_recap_short(history, lang), "week recap Short"),
+                         (lambda: character_card_post(history, lang, story), "character card")):
             try:                                     # v100
                 fn_()
             except Exception as e:
@@ -7090,6 +7373,10 @@ def grow(video, story, title, lang, L, category, tags, results, history, page):
         try:
             extras.yt_add_to_playlist(results["youtube"], f"{L['labels'][category]} | {L['playlist_tail']}", lang)
             log("  added to YouTube playlist")
+            try:
+                character_playlist(results, lang, L, story)   # 30 Nov 2026: the character's own playlist
+            except Exception as e:
+                log("  character playlist skipped:", str(e)[:120])
         except Exception as e:
             log("  playlist skipped:", str(e)[:200])
         if (teaser and extras.yt_extra_ok() and env("YT_SHORTS") != "0"

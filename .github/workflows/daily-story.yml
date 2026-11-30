@@ -155,6 +155,7 @@ jobs:
           KIDS_SAFE_END: ${{ vars.KIDS_SAFE_END }}
           HYBRID_BG_MAX: ${{ vars.HYBRID_BG_MAX }}         # most new painted places per video (empty = 20)
           OWNER_VOICE: ${{ vars.OWNER_VOICE }}             # 0 = your own voice clips are not used
+          STORY_VOICE: ${{ vars.STORY_VOICE }}             # 0 = your words about one story are not used
           OWNER_THUMBS: ${{ vars.OWNER_THUMBS }}           # 0 = your Telegram pictures are not used as thumbnails
           VECTOR_THUMB: ${{ vars.VECTOR_THUMB }}           # 0 = thumbnails by the picture service as before
           THUMB_PROMPT: ${{ vars.THUMB_PROMPT }}           # 0 = no thumbnail prompt in the night list

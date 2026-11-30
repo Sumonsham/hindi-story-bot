@@ -4969,26 +4969,43 @@ def owner_voice_inbox():
     msgs = [u for u in (r.get("result") or []) if str(((u.get("message") or {}).get("chat") or {}).get("id")) == str(chat)]
     texts = [(int(u["message"].get("date") or 0), str(u["message"].get("text") or "").strip().lower()) for u in msgs
              if u["message"].get("text")]
-    got = 0
+    got = got_s = 0
     for u in msgs:
         m, uid = u["message"], u.get("update_id")
         if uid in seen:
             continue
         txt = str(m.get("text") or "").strip()
-        if re.search(r"কার্টুন\s*গলা\s*মুছে|cartoon\s*voice\s*delete", txt, re.I):
+        if re.search(r"কার্টুন\s*গলা\s*মুছে|cartoon\s*voice\s*delete|(?:kartun|cartoon|karton)\s*gola\s*mu", txt, re.I):
             seen.add(uid)
             st["files"], st["used"] = {}, []
             extras.telegram("🗑️ কার্টুনের জন্য আপনার সব গলার clip ভুলে গেলাম। নতুন পাঠালে আবার বাজবে।")
             continue
         v = m.get("voice") or m.get("audio") or {}
-        if not v.get("file_id") or not (2 <= int(v.get("duration") or 0) <= 20):
+        dur_ = int(v.get("duration") or 0)
+        if not v.get("file_id") or not (2 <= dur_ <= 60):
             continue
         d0 = int(m.get("date") or 0)
         cap = str(m.get("caption") or "").strip().lower()
-        tagged = cap.startswith(("কার্টুন", "cartoon")) or any(
-            0 <= d - d0 <= 600 and t.startswith(("কার্টুন", "cartoon")) and len(t) < 30 for d, t in texts)
-        if not tagged:
-            continue                                   # (an untagged voice is the horror bot's greeting)
+        tag = cap or next((t for d, t in texts if 0 <= d - d0 <= 600 and len(t) < 40), "")
+        if not re.search(CARTOON_WORDS_RX, tag):
+            continue                                   # (an untagged voice is the horror bot's)
+        sh_ = slot_of_words(tag)
+        if sh_ is not None:                            # 30 Nov 2026: YOUR words about ONE story ('kartun sokal shesh')
+            seen.add(uid)
+            sent_ = dt.datetime.fromtimestamp(d0, extras.IST)
+            day_ = sent_.date()
+            if dt.datetime(day_.year, day_.month, day_.day, sh_, 0, tzinfo=extras.IST) <= sent_ + dt.timedelta(minutes=20):
+                day_ = day_ + dt.timedelta(days=1)
+            target = f"{day_.isoformat()}@{sh_}"
+            pos = "start" if re.search(START_RX, tag) and not re.search(END_RX, tag) else "end"
+            st.setdefault("story", {})[target] = {"fid": v["file_id"], "pos": pos, "dur": dur_}
+            word_ = {7: "সকাল", 13: "দুপুর", 19: "সন্ধ্যা"}.get(sh_, "")
+            extras.telegram(f"✅ {'আজ' if day_ == sent_.date() else 'কাল'} {word_}ের কার্টুনের জন্য আপনার কথা পেয়েছি - "
+                            f"{'গল্পের শুরুতে' if pos == 'start' else 'গল্পের শেষে'} বাজবে।")
+            got_s += 1
+            continue
+        if dur_ > 20:
+            continue                                   # (a greeting is 2-20 s)
         seen.add(uid)
         st.setdefault("files", {})[f"v{uid}"] = v["file_id"]
         got += 1
@@ -5029,8 +5046,43 @@ def owner_intro_wav():
     return out
 
 
-THUMB_WORDS_SLOT = {7: ("সকাল", "sokal", "morning", "৭", "7"), 13: ("দুপুর", "dupur", "noon", "১টা", "1টা", "১৩"),
-                    19: ("সন্ধ্যা", "sondhya", "evening", "রাত", "সন্ধে")}
+THUMB_WORDS_SLOT = {7: ("সকাল", "sokal", "sakal", "shokal", "morning", "৭", "7"),
+                    13: ("দুপুর", "dupur", "dupure", "noon", "১টা", "1টা", "1ta", "১৩"),
+                    19: ("সন্ধ্যা", "sondhya", "sondha", "sandhya", "sondhe", "shondha", "evening", "রাত", "raat", "rat",
+                         "সন্ধে")}
+CARTOON_WORDS_RX = r"^\s*(?:কার্টুন|কার্টূন|cartoon|kartun|karton|cartun|kartoon)"
+START_RX = r"শুরু|shuru|suru|start|age\b|agey|agee"
+END_RX = r"শেষ|shesh|sesh|ses\b|end\b|pore|porey"
+
+
+def slot_of_words(tag):
+    """'kartun sokal shesh' -> 7 (Bengali or English letters); None when no time is named"""
+    t = str(tag or "").lower()
+    for h, words in THUMB_WORDS_SLOT.items():
+        if any(re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", t) if w.isascii() else w in t for w in words):
+            return h
+    return None
+
+
+def story_voice_wav(slot):
+    """(YOUR words about this video's story as a clean wav, 'start'/'end') or (None, None)"""
+    if not slot or env("STORY_VOICE") == "0" or not os.path.exists(OWNER_VOICE_FILE):
+        return None, None
+    st = extras.load_json_loose(open(OWNER_VOICE_FILE, encoding="utf-8").read()) or {}
+    it = (st.get("story") or {}).get(str(slot))
+    if not it:
+        return None, None
+    raw = os.path.join(WORK, "story_voice_raw.ogg")
+    if not _tg_get(env("TELEGRAM_BOT_TOKEN"), it["fid"], raw):
+        log("  your words about the story could not be fetched from Telegram")
+        return None, None
+    out = os.path.join(WORK, "story_voice.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                    "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
+                    "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
+                    "highpass=f=70,loudnorm=I=-18:TP=-2,afade=t=in:d=0.05", "-ar", str(SR), "-ac", "1", out], check=True)
+    log(f"  YOUR words about this story ({it.get('dur')} s) - {it.get('pos')}")
+    return out, it.get("pos") or "end"
 
 
 def owner_thumb(slot_hour):
@@ -5054,9 +5106,9 @@ def owner_thumb(slot_hour):
         if str((m.get("chat") or {}).get("id")) != str(chat) or now - int(m.get("date") or 0) > 18 * 3600:
             continue
         cap = str(m.get("caption") or "").strip().lower()
-        if not (cap.startswith("কার্টুন") or cap.startswith("cartoon")):
+        if not re.search(CARTOON_WORDS_RX, cap):
             continue                                   # (pictures for the horror bot are not ours)
-        if not any(w in cap for w in THUMB_WORDS_SLOT[slot_hour]):
+        if slot_of_words(cap) != slot_hour:
             continue
         doc = m.get("document") or {}
         if m.get("photo"):
@@ -5748,9 +5800,14 @@ def main():
     intro = [{"speaker": "narrator", "text": intro_t}]
     if str(story.get("mithu_intro", "")).strip():
         intro.append({"speaker": "Mithu", "emotion": "excited", "text": str(story["mithu_intro"]).strip()})
+    sv_, sv_pos = (None, None)
     if not MOCK:
+        try:                                         # 30 Nov 2026: YOUR words about THIS story
+            sv_, sv_pos = story_voice_wav(SLOT)
+        except Exception as e:
+            log("  your words about the story skipped:", str(e)[:120])
         try:                                         # YOUR own greeting opens the video (a real person, every day)
-            ov_ = owner_intro_wav()
+            ov_ = sv_ if (sv_ and sv_pos == "start") else (None if sv_ else owner_intro_wav())
             if ov_:
                 intro[0]["pre_audio"] = ov_
         except Exception as e:
@@ -5868,6 +5925,8 @@ def main():
             (CARTOON_OUTROS if lang == "bn" else CARTOON_OUTROS_HI)[
                 ((1, 3, 5)[len(history) % 3] if kids_ else len(history) % 6)].format(page=page)
             if env("VARIED_ENDS") != "0" else L["outro"].format(page=page))})
+    if sv_ and sv_pos == "end" and end_lines:          # YOUR words right after the story (before the lesson)
+        end_lines[0]["pre_audio"] = sv_
     parts.append({"image": end_img, "lines": end_lines, "sounds": ["birds"], "mood": "happy", "voices": voices,
                       "host_part": end_img == host})
 

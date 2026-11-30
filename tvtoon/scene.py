@@ -234,7 +234,7 @@ class Scene:
                     shot = {"type": "two", "to": to, "trans": "ease"}
                 elif emo in self.STRONG:
                     shot = {"type": "close", "move": "push"}
-                elif os.getenv("TVTOON_CONV_WIDE", "1") != "0" and to and many and n_line % 4 == 3:
+                elif os.getenv("TVTOON_CONV_WIDE", "1") != "0" and to and many and n_line % 4 == 2:
                     shot = {"type": "wide"}                    # (30 Nov 2026: now and then the whole group is seen)
                 elif to and n_line % 2 == 1:
                     shot = {"type": "ots", "to": to}

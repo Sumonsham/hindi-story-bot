@@ -4311,10 +4311,10 @@
    "comments": 1,
    "views": 5,
    "length_s": 455,
-   "yt_views": 0,
+   "yt_views": 5,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T09:33+00:00"
+   "checked": "2026-11-30T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4546,6 +4546,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-11-29T22:37+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 1,
+   "at": "2026-11-30T09:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -4575,7 +4581,17 @@
   "youtube": "lQ0iYrTgU_U",
   "fb_reel": "2269363743631626",
   "fb_story": "1793397069069134",
-  "yt_short": "5xmrWsNSus8"
+  "yt_short": "5xmrWsNSus8",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 790,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-11-30T09:34+00:00"
+  }
  },
  {
   "date": "2026-11-29T13:44+00:00",
@@ -4589,16 +4605,7 @@
   "date": "2026-11-30T01:31+00:00",
   "lang": "bn",
   "slot": "2026-11-30@7",
-  "pending_comments": [
-   {
-    "id": "2209566942931518",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1482198493890234"
-   },
-   {
-    "id": "1160096556604101",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1482198493890234"
-   }
-  ],
+  "pending_comments": [],
   "category": "learn",
   "idea": "consonants 11-15 (Bengali: ট ঠ ড ঢ ণ / Hindi: ट ठ ड ढ ण)",
   "episode": 5,
@@ -4622,5 +4629,40 @@
   "fb_reel2": "1160096556604101",
   "coloring": "122141131934735948",
   "yt_short": "_pCDnBrhbbw"
+ },
+ {
+  "date": "2026-11-30T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-11-30@19",
+  "pending_comments": [
+   {
+    "id": "1508538237794353",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1699012318407074"
+   }
+  ],
+  "category": "mahadev",
+  "idea": "Sati, daughter of Daksha, marries Shiva",
+  "episode": 2,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "মহাদেবের কথা পর্ব ২: সতীর ঘোর তপস্যা ও মহাদেবের শুভ বিবাহ! 🕉️✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "দেবাদিদেব মহাদেবকে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অহংকার দিয়ে নয়, শুদ্ধ ভক্তি ও নিষ্কাম প্রেম দিয়েই ঈশ্বরকে পাওয়া যায়।",
+  "title_b": "মহাদেব ও সতীর বিবাহ রহস্য | কীভাবে বর পেলেন সতী? 🌺",
+  "question_post": null,
+  "facebook": "1699012318407074",
+  "youtube": "aqA_tA980cg",
+  "fb_reel": "1508538237794353",
+  "fb_story": "1621268259682588",
+  "yt_short": "zm5x_XbRkFU"
  }
 ]

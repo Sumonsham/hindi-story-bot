@@ -2238,7 +2238,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2571,7 +2571,7 @@
    "yt_views": 1,
    "yt_avg_s": 4,
    "yt_avg_pct": 0.8,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3002,10 +3002,10 @@
    "comments": 1,
    "views": 8,
    "length_s": 546,
-   "yt_views": 7,
+   "yt_views": 8,
    "yt_avg_s": 10,
    "yt_avg_pct": 1.9,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3431,7 +3431,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3475,7 +3475,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3880,10 +3880,10 @@
    "comments": 1,
    "views": 2,
    "length_s": 1265,
-   "yt_views": 1,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 22,
+   "yt_avg_pct": 1.8,
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3904,10 +3904,10 @@
    "comments": 0,
    "views": 4,
    "length_s": 9101,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "yt_views": 4,
+   "yt_avg_s": 9,
+   "yt_avg_pct": 0.1,
+   "checked": "2026-11-29T22:37+00:00"
   }
  },
  {
@@ -3947,7 +3947,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4269,7 +4269,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-26T22:33+00:00"
+   "checked": "2026-11-29T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4499,6 +4499,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-11-29T09:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-11-29T22:37+00:00",
+   "thumb": true
   }
  },
  {
@@ -4530,7 +4536,17 @@
   "fb_story": "1480592384267275",
   "fb_reel2": "1459321129054266",
   "coloring": "122141003774735948",
-  "yt_short": "-6ShCDjENhI"
+  "yt_short": "-6ShCDjENhI",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 1,
+   "length_s": 851,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-11-29T22:37+00:00"
+  }
  },
  {
   "date": "2026-11-29T13:31+00:00",
@@ -4568,5 +4584,43 @@
   "title": "164 মিনিটের সেরা গল্প 🎬 | সপ্তাহের 12টি গল্প একসাথে",
   "facebook": "2228068881401701",
   "youtube": "_3zOmQC_aLg"
+ },
+ {
+  "date": "2026-11-30T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-11-30@7",
+  "pending_comments": [
+   {
+    "id": "2209566942931518",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1482198493890234"
+   },
+   {
+    "id": "1160096556604101",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1482198493890234"
+   }
+  ],
+  "category": "learn",
+  "idea": "consonants 11-15 (Bengali: ট ঠ ড ঢ ণ / Hindi: ट ठ ड ढ ण)",
+  "episode": 5,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শিখি মজায় পর্ব ৫: তোরণের রহস্য ও ৫টি জাদুকরী বর্ণ | Learn Letters 🎨✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "একসাথে চেষ্টা করলে এবং মন দিয়ে শিখলে সব কঠিন কাজ সহজ হয়ে যায়।",
+  "title_b": "সায়ন আর লুমি দিদি কীভাবে খুঁজলো হারিয়ে যাওয়া বর্ণ? 🦜✨",
+  "question_post": null,
+  "facebook": "1482198493890234",
+  "youtube": "OcFd-UJ0qyc",
+  "fb_reel": "2209566942931518",
+  "fb_story": "1687159256210645",
+  "fb_reel2": "1160096556604101",
+  "coloring": "122141131934735948",
+  "yt_short": "_pCDnBrhbbw"
  }
 ]

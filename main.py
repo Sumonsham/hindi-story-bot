@@ -2252,6 +2252,17 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
                     _AP.bible_add(ASSETS, st_, "family cartoon", key_, extras.helper_models(key_) if key_ else [], log=log)
             except Exception as e:
                 log("  continuity check skipped:", str(e)[:120])
+        if not MOCK and scenes:
+            try:                                      # owner 30 Nov: the test audience + the music director
+                import studio_house as SH
+                key_ = env("GEMINI_API_KEY")
+                pv_ = SH.audience_panel({"scenes": scenes}, "family cartoon story (all ages)", L["name"], ASSETS, key_,
+                                        extras.helper_models(key_) if key_ else [], log=log)
+                if pv_:
+                    TEAM["panel"] = f"দর্শক-প্যানেল {pv_}/১০"
+                SH.leitmotifs({"scenes": scenes}, ASSETS)
+            except Exception as e:
+                log("  test audience skipped:", str(e)[:120])
         if category not in MYTH and not MOCK and scenes:
             try:                                      # owner 30 Nov: 'today's word' - said by the hero at the end
                 import channel_plus
@@ -2709,14 +2720,26 @@ class Voices:
             self.map[c["name"].lower()] = (voice, f"{rate:+d}%", f"{pitch:+d}Hz", ghost)
         # expressive Gemini voices: never the same voice for two characters
         self.gemini_map, taken = {"mithu": MITHU_GEMINI[0]}, {NARRATOR_GEMINI[0], MITHU_GEMINI[0]}
+        try:                                          # owner 30 Nov: the casting director - the same voice every story
+            import studio_house as SH
+            SH.cast_preload(ASSETS, [c for c in cast.chars.values() if c["name"].lower() != "mithu"], self.gemini_map,
+                            taken, {v for k_, vs in GEMINI_POOL.items() if k_[0] == "female" for v in vs})
+        except Exception:
+            pass
         for c in cast.chars.values():
-            if c["name"].lower() == "mithu":
+            if c["name"].lower() == "mithu" or c["name"].lower() in self.gemini_map:
                 continue
             g = "female" if c["gender"].startswith("f") else "male"
             ag = age_group(c["age"])
             pool = GEMINI_POOL[(g, ag)] + [v for k, vs in GEMINI_POOL.items() if k[0] == g for v in vs]
             self.gemini_map[c["name"].lower()] = next((v for v in pool if v not in taken), pool[0])
             taken.add(self.gemini_map[c["name"].lower()])
+        try:
+            import studio_house as SH
+            if not MOCK:
+                SH.cast_save(ASSETS, {k: v for k, v in self.gemini_map.items() if k != "mithu"})
+        except Exception:
+            pass
         # free voice model (Indic Parler-TTS)
         self.parler_map = extras.parler_cast(
             [(c["name"], c["gender"], age_group(c["age"]), False) for c in cast.chars.values()
@@ -3377,6 +3400,11 @@ def freesound(query, loop):
                 with open(path, "wb") as f:
                     f.write(requests.get(url, timeout=60).content)
             log(f"    sound: '{query}' -> freesound #{pick['id']} {pick['name'][:40]}")
+            try:
+                import studio_house as SH
+                SH.note_sound(pick["id"], pick["name"])
+            except Exception:
+                pass
     except Exception as e:
         log(f"    freesound error for '{query}': {str(e)[:100]}")
         path = None
@@ -4270,6 +4298,15 @@ def build_video(scene_parts, lang, out):
         segs += [(t + s, du, nar, tx) for s, du, nar, tx in subs]
         clips.append(c)
         t += d
+    if not MOCK:
+        try:                                          # owner 30 Nov 2026: the production house's end credits (5 s)
+            import studio_house as SH
+            cc_, ca_ = os.path.join(WORK, "clip_credits.mp4"), os.path.join(WORK, "audio_credits.wav")
+            if SH.credits_clip(cc_, ca_, W, H, FPS, SR, FONT, SH.credits_lines("cartoon", len(SH.SOUNDS_USED))):
+                clips.append(cc_)
+                wavs.append(ca_)
+        except Exception as e:
+            log("  credits skipped:", str(e)[:100])
     lst = os.path.join(WORK, "clips.txt")
     with open(lst, "w") as f:
         f.writelines(f"file '{os.path.basename(c)}'\n" for c in clips)
@@ -4280,6 +4317,11 @@ def build_video(scene_parts, lang, out):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", alst, "-c", "pcm_s16le", os.path.join(WORK, "full.wav")])
     extras.normalize_loudness(os.path.join(WORK, "full.wav"))    # as loud as big channels, quiet parts kept
     write_ass(segs, os.path.join(WORK, "subs.ass"), LANGS[lang]["font_family"])
+    try:                                             # owner 30 Nov 2026: the title designer
+        import studio_house as SH
+        SH.title_event(os.path.join(WORK, "subs.ass"), STORY_TITLE[0], segs, LANGS[lang]["font_family"], "cartoon")
+    except Exception as e:
+        log("  title card skipped:", str(e)[:80])
     vf = f"ass=subs.ass:fontsdir={os.path.dirname(FONT)}:shaping=complex,tpad=stop_mode=clone:stop_duration=3"
     total = duration(os.path.join(WORK, "full.wav"))
     TIMELINE = (part_times, segs, clips, total)
@@ -4723,6 +4765,23 @@ def growth_start(history):
                         lines += [""] + wp_
                 except Exception as e:
                     log("  autopilot skipped:", str(e)[:120])
+                try:                                 # owner 30 Nov: the production house's daily / weekly desks
+                    import studio_house as SH
+                    key_ = env("GEMINI_API_KEY")
+                    mods_ = extras.helper_models(key_) if key_ else []
+                    yh_ = extras.yt_token() if env("YT_REFRESH_TOKEN") else None
+                    cs_ = SH.call_sheet(ASSETS, "কার্টুন", ["সকাল ৭টা, দুপুর ১টা, সন্ধ্যা ৭টা"])
+                    if cs_:
+                        lines[:0] = cs_ + [""]
+                    for got_ in (SH.accountant(ASSETS, history, TTS_USAGE, "কার্টুন"),
+                                 SH.legal_check(history, ASSETS, yh_, log=log),
+                                 SH.directors_meeting(ASSETS, history, "family cartoon", key_, mods_, log=log),
+                                 SH.policy_watch(ASSETS, "family cartoon channel (AI-made animation, some videos made for kids)",
+                                                 key_, extras.text_models(key_)[:2] if key_ else [], log=log)):
+                        if got_:
+                            lines += [""] + [x for x in got_ if x]
+                except Exception as e:
+                    log("  production house desks skipped:", str(e)[:120])
             if lines is not None:
                 try:                                 # v100: which Reel opening keeps children watching
                     hl_ = extras.hook_learn(history, HOOK_FILE, "cartoon")
@@ -5524,6 +5583,18 @@ def write_story(history, lang, L, FONT):
             if ORDERS_NOW:
                 import autopilot as _AP
                 extra += _AP.order_rule(ORDERS_NOW)
+            import studio_house as SH                # owner 30 Nov: the production house's writers' room
+            key_ = env("GEMINI_API_KEY")
+            if part < 2:
+                extra += SH.pitch_room(ASSETS, f"{category}: {theme}", "family cartoon story (all ages)",
+                                       LANGS[lang]["name"], key_, extras.helper_models(key_) if key_ else [], log=log)
+            if category not in MYTH:
+                extra += SH.season_rule(ASSETS, "family cartoon channel", LANGS[lang]["name"], key_,
+                                        extras.helper_models(key_) if key_ else [], log=log)
+                extra += SH.COSTUME_RULE
+                if dt.datetime.now(extras.IST).weekday() == 4:
+                    extra += SH.LYRIC_RULE
+            extra += SH.ACTION_RULE + SH.house_rules_text(ASSETS) + SH.policy_rules_text(ASSETS) + SH.fans_rule(ASSETS)
             if part < 2 and category not in MYTH:
                 extra += channel_plus.viewer_idea_rule(os.path.join(HERE, "assets"), lang)
         except Exception:
@@ -6164,7 +6235,22 @@ def main():
     except Exception as e:
         log("  repeat check of the whole video skipped:", str(e)[:100])
     HOOK_TEXT[0] = str(story.get("thumbnail_text") or "").strip()
+    STORY_TITLE[0] = str(story.get("title") or "")
     video = os.path.join(WORK, "final.mp4")
+    if not MOCK and not DRY_RUN:
+        try:                                          # owner 30 Nov 2026: the storyboard to you + the channel's teaser
+            import glob as _gl
+            import studio_house as SH
+            sb_ = SH.storyboard(sorted(_gl.glob(os.path.join(WORK, "tv_still_*.jpg"))), os.path.join(WORK, "storyboard.jpg"),
+                                re.sub(r"\s*\|.*$", "", STORY_TITLE[0]).strip(), FONT)
+            if sb_:
+                extras.tg_send(extras.tg_chat_id(env("TELEGRAM_BOT_TOKEN")), f"🎞️ কার্টুনের স্টোরিবোর্ড - «{STORY_TITLE[0][:60]}»", sb_)
+                tt_ = SH.teaser_text(STORY_TITLE[0], "আজকের কার্টুন", HOOK_TEXT[0])
+                if tt_:
+                    extras.tg_channel_post(ASSETS, tt_, sb_)
+                SH.house_log(ASSETS, "স্টোরিবোর্ড", f"«{STORY_TITLE[0][:50]}»")
+        except Exception as e:
+            log("  storyboard / teaser skipped:", str(e)[:100])
     build_video(parts, lang, video)
     if env("JINGLE") != "0":
         try:                                         # v109 (C5): the show's own little tune under Lumi Didi's hello
@@ -6267,6 +6353,8 @@ def main():
                     import autopilot as _AP2
                     if results.get("youtube") and TIMELINE and len(TIMELINE) > 1 and TIMELINE[1]:
                         _AP2.save_timeline(ASSETS, results["youtube"], TIMELINE[1])
+                    import studio_house as SH        # (the legal department's licence ledger)
+                    SH.legal_save(ASSETS, results.get("youtube"))
                 except Exception as e_:
                     log("  line timeline not saved:", str(e_)[:80])
             except Exception as e:
@@ -7062,6 +7150,7 @@ def greet_day():
 
 ORDERS_URL = os.environ.get("ORDERS_URL") or "https://raw.githubusercontent.com/Sumonsham/horror-story-bot/bot-state/control.json"
 ORDERS_NOW = []       # the owner's plain-word orders for the story being written now
+STORY_TITLE = [""]    # the title of the video being made (the title designer, the storyboard)
 
 
 CHAR_DAY_STARS = ["Gopal", "Birbal", "Bhutu", "Tukai", "Didima", "Sumon", "Sayan", "Lumi Didi", "Akbar"]

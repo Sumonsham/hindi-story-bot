@@ -179,6 +179,25 @@ jobs:
           CONTINUITY: ${{ vars.CONTINUITY }}
           PLAIN_ORDERS: ${{ vars.PLAIN_ORDERS }}
           TVTOON_INSPECT: ${{ vars.TVTOON_INSPECT }}
+          HOUSE: ${{ vars.HOUSE }}
+          PRODUCER: ${{ vars.PRODUCER }}
+          PITCH_ROOM: ${{ vars.PITCH_ROOM }}
+          SHOWRUNNER: ${{ vars.SHOWRUNNER }}
+          TEST_AUDIENCE: ${{ vars.TEST_AUDIENCE }}
+          COLOR_SCRIPT: ${{ vars.COLOR_SCRIPT }}
+          STORYBOARD: ${{ vars.STORYBOARD }}
+          LEITMOTIF: ${{ vars.LEITMOTIF }}
+          CASTING: ${{ vars.CASTING }}
+          CREDITS: ${{ vars.CREDITS }}
+          TITLE_CARD: ${{ vars.TITLE_CARD }}
+          ARCHIVE: ${{ vars.ARCHIVE }}
+          MARKETING: ${{ vars.MARKETING }}
+          ACCOUNTANT: ${{ vars.ACCOUNTANT }}
+          LEGAL: ${{ vars.LEGAL }}
+          FANS: ${{ vars.FANS }}
+          DIRECTORS: ${{ vars.DIRECTORS }}
+          POLICY_WATCH: ${{ vars.POLICY_WATCH }}
+          PRODUCTION_NAME: ${{ vars.PRODUCTION_NAME }}
           NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
           STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
           REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice

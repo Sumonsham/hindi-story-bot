@@ -1,24 +1,24 @@
 {
  "cartoon_bn": {
-  "made": "2026-11-28T22:34+00:00",
+  "made": "2026-12-01T03:00+00:00",
   "lessons": [
-   "Educational content combined with stories (like 'Shikhi Mojay' and 'Science Mystery') retains viewers better, achieving higher watch percentages (up to 75.3%) compared to generic cartoon adaptations.",
-   "Episodic or mythological stories with low retention (near 0% on YouTube) suffer from slow pacing, indicating the need to cut introductory exposition and start directly with the inciting incident.",
-   "Long compilation videos ('99 minutes' and '152 minutes') maintain baseline viewer interest without heavy drop-offs, suggesting audience appetite for bingeable formats.",
-   "Character-driven historical or detective narratives require tighter initial conflicts to prevent early viewer abandonment in the first chapter.",
-   "Moral and interactive elements drive higher comment and engagement rates, as seen in episodes featuring direct questions and quizzes."
+   "Open educational or science stories directly with relatable curiosity questions like 'Why is the sky blue?' to retain audience attention over 60%.",
+   "Keep standard episodic narratives under tighter pacing limits since view counts and watch percentages drop heavily for unsupported myth/history content.",
+   "Feature strong interactive elements and quizzes early in the video to capitalize on high comment engagement patterns.",
+   "Focus character-driven plots around familiar problem-solvers like Gopal Bhar or young explorers like Sayan to secure immediate baseline views.",
+   "End episodes with a distinct cliffhanger or quiz prompt to drive the comment and reaction loops seen in top performing posts."
   ],
   "titles": [
-   "Titles that use specific curiosity gaps and direct questions (e.g., 'আকাশের রঙ নীল হল কেন?') outperform generic episode number announcements.",
-   "Shorter, punchier titles with relevant emojis increase click-through intent on both YouTube and Facebook.",
-   "Swapping underperforming titles for ones highlighting immediate emotional stakes or visible mysteries ('ভণ্ড জ্যোতিষী ও গোপালের মোক্ষম চাল') correlates with retained watch time."
+   "Use direct question formats in titles to trigger instant curiosity and higher click-through rates.",
+   "Incorporate specific emotional trigger words like 'রহস্য' (mystery) and 'অলৌকিক' (miraculous) to improve title performance.",
+   "Keep character names and iconic subjects prominent at the very beginning of the title text."
   ],
   "requests": [
-   "Viewers want more interactive quizzes and trivia integrated into the video storyline.",
-   "Requests for specific mythological characters and their detailed birth or origin stories (e.g., Sri Krishna, Rama, Hanuman).",
-   "More educational science mysteries explaining everyday natural phenomena ('সায়নের কেন?').",
-   "Detective and puzzle-solving episodes featuring recurring characters like Gopal Bhar and Tukai.",
-   "Stories involving magical elements, hidden treasures, and clever problem-solving."
+   "Daily puzzle and quiz answers in comments",
+   "Character name inclusion based on fan comments",
+   "Interactive voting options for the next storyline",
+   "Stories involving magical trees and forest mysteries",
+   "Mythological deep-dives into ancient births and divine origins"
   ]
  }
 }

@@ -1,0 +1,138 @@
+{
+ "agent": "Story Scout",
+ "title": "সূর্যটাকে খেতে চাইল হনুমান! ☀️🔥 আকাশ কাঁপানো অলৌকিক কাণ্ড!",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Anjanadevi",
+   "actor": "lib_k_anjanadevi_e843d",
+   "in_library": true
+  },
+  {
+   "name": "Hanuman",
+   "actor": "hanuman_v96f998",
+   "in_library": true
+  },
+  {
+   "name": "Indr",
+   "actor": "lib_k_indr_cacd5",
+   "in_library": true
+  },
+  {
+   "name": "Vayu",
+   "actor": "lib_k_vayu_8cdd4",
+   "in_library": true
+  },
+  {
+   "name": "Brahma",
+   "actor": "lib_k_brahma_90c3b",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "An ancient Indian ashram courtyard with clay pots, winter mist, and warm morning sunlight.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "Ashram courtyard with blooming flowers and bright morning sunlight.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "Ashram courtyard near the doorstep with morning light.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 4,
+   "place": "Edge of the ashram courtyard overlooking green hills and open sky.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 5,
+   "place": "Open sky high above the earth with fluffy white clouds and golden sunlight.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 6,
+   "place": "High celestial realm in the clouds with divine golden palaces and glowing sunlight.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 7,
+   "place": "Celestial clouds in front of the sun with divine aura and glowing light.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 8,
+   "place": "Celestial sky amidst glowing clouds and golden divine light.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 9,
+   "place": "Open sky among clouds with bright celestial light.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 10,
+   "place": "Blazing sky near the sun with dazzling lightning and golden light.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 11,
+   "place": "Ashram courtyard near a large banyan tree with soft winter sunlight.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "Ashram courtyard with swirling wind and darkened skies.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 13,
+   "place": "Celestial realm of Brahma with golden lotuses and distressed gods.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 14,
+   "place": "Ashram courtyard surrounded by anxious gods and divine light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 15,
+   "place": "Ashram courtyard bathed in radiant divine golden light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 16,
+   "place": "Ashram courtyard with blooming flowers and soft winter sunlight.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 17,
+   "place": "Ashram courtyard with warm winter sunlight and blooming marigolds.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 18,
+   "place": "Ashram interior by night with a soft glowing oil lamp.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  }
+ ],
+ "missing_elements": [
+  "Ashram courtyard near the doorstep with morning light.",
+  "Ashram interior by night with a soft glowing oil lamp."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-11-30T13:57+00:00"
+}

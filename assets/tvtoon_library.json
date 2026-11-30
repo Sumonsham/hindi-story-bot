@@ -2726,6 +2726,264 @@
     ],
     "unlike_others": 4
    }
+  },
+  "lib_k_anjanadevi_e843d": {
+   "spec": {
+    "name_bn": "Anjanadevi",
+    "name_en": "lib_k_anjanadevi_e843d",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.94,
+    "heads": 5.0,
+    "head": {
+     "shape": "oval",
+     "w": 0.85,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.076,
+     "eye_spacing": 0.43,
+     "iris": "#8a5a32",
+     "nose": "button",
+     "nose_size": 0.93,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#2a1a10",
+     "saree": "#f9c02a",
+     "border": "#c62828",
+     "blouse": "#8a4a2a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Anjanadevi"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Graceful mother with kind brown eyes, hair tied in a neat bun with a small flower, wearing a simple turmeric-yellow sari with a red border, gold bangles on wrists.",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সূর্যটাকে খেতে চাইল হনুমান! ☀️🔥 আকাশ কাঁপানো অলৌকিক কাণ্ড!",
+   "key": "",
+   "made": "2026-11-30T13:57+00:00",
+   "check": {
+    "front_side_pixels": [
+     87866,
+     44218
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_indr_cacd5": {
+   "spec": {
+    "name_bn": "Indr",
+    "name_en": "lib_k_indr_cacd5",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.994,
+    "heads": 4.4,
+    "head": {
+     "shape": "long",
+     "w": 0.897,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.069,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 0.89,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#2a1a10",
+     "kurta": "#1e5aa8",
+     "dhoti": "#3a3a3a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "shawl": "#7a1a2a"
+    },
+    "accessories": [
+     "crown",
+     "shawl",
+     "jewel"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Indr"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Divine king of gods with a majestic golden crown, fair radiant skin, royal blue silk robes adorned with jewels, holding a golden vajra weapon in his hand.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সূর্যটাকে খেতে চাইল হনুমান! ☀️🔥 আকাশ কাঁপানো অলৌকিক কাণ্ড!",
+   "key": "",
+   "made": "2026-11-30T13:57+00:00",
+   "check": {
+    "front_side_pixels": [
+     99716,
+     65266
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_vayu_8cdd4": {
+   "spec": {
+    "name_bn": "Vayu",
+    "name_en": "lib_k_vayu_8cdd4",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.915,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.873,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.85,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#c8c8c0",
+     "kurta": "#64b5f6",
+     "dhoti": "#64b5f6",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "beard": "#1e1410"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Vayu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Divine wind god with flowing silver-white hair and beard, wearing sky-blue translucent robes, serene compassionate face, soft glowing aura around his body.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সূর্যটাকে খেতে চাইল হনুমান! ☀️🔥 আকাশ কাঁপানো অলৌকিক কাণ্ড!",
+   "key": "",
+   "made": "2026-11-30T13:57+00:00",
+   "check": {
+    "front_side_pixels": [
+     83724,
+     51908
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

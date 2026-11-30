@@ -1,0 +1,129 @@
+{
+ "agent": "Story Scout",
+ "title": "রোবট রবি: বাঁশের মেক-রোবট বনাম নদীর দানব 😱🔥",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Robi",
+   "actor": "robi",
+   "in_library": true
+  },
+  {
+   "name": "Jhilik",
+   "actor": "jhilik_v342dfa",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Ratan",
+   "actor": "NEW"
+  }
+ ],
+ "new": [
+  {
+   "name": "Ratan",
+   "name_local": "Ratan",
+   "gender": "male",
+   "age": "child",
+   "kind": "animal",
+   "species": "mouse",
+   "look": "a poor village boy of twelve in a cartoon style, messy dark hair, wearing a patched woollen sweater and dark trousers, bare feet, wheat-brown skin, worried expression",
+   "doing": [],
+   "story": "রোবট রবি: বাঁশের মেক-রোবট বনাম নদীর দানব 😱🔥"
+  }
+ ],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "ENGLISH: Rupsa riverbank, dense winter morning fog, pale grey light.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 2,
+   "place": "ENGLISH: Rupsa riverbank trail, morning fog lingering, cold winter atmosphere.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 3,
+   "place": "ENGLISH: Rupsa riverbank near the muddy steps of the ghat, morning mist.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 4,
+   "place": "ENGLISH: Rupsa riverbank near a pile of broken bamboo structures, foggy winter morning light.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 5,
+   "place": "ENGLISH: Rupsa riverbank workshop area near broken bamboo, bright foggy daylight.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 6,
+   "place": "ENGLISH: Rupsa riverbank workshop, sunny midday winter light breaking through fog.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 7,
+   "place": "ENGLISH: Rupsa riverbank construction site, warm winter noon sunlight.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 8,
+   "place": "ENGLISH: Rupsa riverbank workshop, sunny winter afternoon.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 9,
+   "place": "ENGLISH: Rupsa river edge, afternoon light turning dramatic as mist thickens again.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 10,
+   "place": "ENGLISH: Rupsa riverbank edge, dramatic afternoon lighting.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 11,
+   "place": "ENGLISH: Rupsa riverbank, intense dramatic lighting.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 12,
+   "place": "ENGLISH: Rupsa riverbank muddy edge, bright daylight.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 13,
+   "place": "ENGLISH: Rupsa riverbank, sunny winter afternoon.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 14,
+   "place": "ENGLISH: Rupsa riverbank, warm winter afternoon light.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 15,
+   "place": "ENGLISH: Rupsa riverbank under warm winter noon sunshine, cozy campfire atmosphere.",
+   "drawn_as": "pukur_ghat"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [
+  "Ratan"
+ ],
+ "minutes": 0.0,
+ "made": "2026-11-30T13:57+00:00"
+}

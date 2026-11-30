@@ -2238,6 +2238,20 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
             title, chars, scenes = talk_doctor(story_rules, title, chars, scenes, sc, L["name"])
         except Exception as e:
             log("  conversation check skipped:", str(e)[:120])
+        if not MOCK and scenes:
+            try:                                      # owner 30 Nov: the continuity checker (recurring characters, series)
+                import autopilot as _AP
+                spk_ = {str(ln_.get("speaker", "")) for s_ in scenes for ln_ in s_["lines"]}
+                if (part and part >= 2) or any(n_ in spk_ for n_ in CHAR_DAY_STARS):
+                    key_ = env("GEMINI_API_KEY")
+                    st_ = {"title": title, "scenes": scenes}
+                    n_c = _AP.continuity_check(st_, _AP.bible_text(ASSETS), "family cartoon", L["name"], key_,
+                                               extras.helper_models(key_) if key_ else [], log=log)
+                    if n_c:
+                        TEAM["continuity"] = f"{n_c}টা লাইন আগের গল্পের সঙ্গে মেলানো হলো"
+                    _AP.bible_add(ASSETS, st_, "family cartoon", key_, extras.helper_models(key_) if key_ else [], log=log)
+            except Exception as e:
+                log("  continuity check skipped:", str(e)[:120])
         if category not in MYTH and not MOCK and scenes:
             try:                                      # owner 30 Nov: 'today's word' - said by the hero at the end
                 import channel_plus
@@ -4681,6 +4695,34 @@ def growth_start(history):
                         lines += [""] + mr
                 except Exception as e:
                     log("  channel plus skipped:", str(e)[:120])
+                try:                                 # owner 30 Nov: the autopilot (retention by line, second chance,
+                    import autopilot as _AP          # content gaps, the week's plan)
+                    key_ = env("GEMINI_API_KEY")
+                    mods_ = extras.helper_models(key_) if key_ else []
+                    yh_ = extras.yt_token() if env("YT_REFRESH_TOKEN") else None
+                    for got_ in (
+                            _AP.retention_lessons(history, ASSETS, yh_, "family cartoon story", key_, mods_, log=log),
+                            _AP.second_chance(history, ASSETS, yh_, env("FB_PAGE_TOKEN") or None, "family cartoon story",
+                                              "Bengali" if lang == "bn" else "Hindi", key_, mods_, log=log),
+                            _AP.find_gaps(ASSETS, ["bangla cartoon golpo", "gopal bhar"], lang, yh_, key_, mods_, log=log)):
+                        if got_:
+                            lines += [""] + got_
+                    now_ = dt.datetime.now(extras.IST)
+                    lab_ = LANGS["bn"]["labels"]
+                    rows_ = []
+                    for d_ in range(1, 8):
+                        day_ = (now_ + dt.timedelta(days=d_)).date()
+                        wd_ = day_.weekday()
+                        for sl_, cat_ in ((7, morning_cat(day_)), (13, "gopal" if env("GOPAL_DAILY") != "0" else DAY_SPECIAL[wd_]),
+                                          (19, EVENING_GRID[wd_])):
+                            nm_ = "নতুন কার্টুন সিরিজ" if cat_ == "cnotun" else lab_.get(cat_, cat_)
+                            rows_.append((day_.isoformat(), f"{extras.BN_WEEKDAYS[wd_] if hasattr(extras, 'BN_WEEKDAYS') else ['সোম', 'মঙ্গল', 'বুধ', 'বৃহস্পতি', 'শুক্র', 'শনি', 'রবি'][wd_]} "
+                                          f"{ {7: 'সকাল ৭টা', 13: 'দুপুর ১টা', 19: 'সন্ধ্যা ৭টা'}[sl_]}", nm_, ""))
+                    wp_ = _AP.week_plan(rows_, "কার্টুন", ASSETS)
+                    if wp_:
+                        lines += [""] + wp_
+                except Exception as e:
+                    log("  autopilot skipped:", str(e)[:120])
             if lines is not None:
                 try:                                 # v100: which Reel opening keeps children watching
                     hl_ = extras.hook_learn(history, HOOK_FILE, "cartoon")
@@ -5375,6 +5417,22 @@ def write_story(history, lang, L, FONT):
             cat = morning_cat()
         else:
             cat = EVENING_GRID[weekday]
+        if not MOCK:
+            try:                                      # owner 30 Nov 2026: his plain-word Telegram orders
+                import autopilot as _AP
+                day_iso = str(SLOT).split("@")[0] if SLOT and "@" in str(SLOT) else dt.datetime.now(extras.IST).date().isoformat()
+                ods_ = _AP.orders_for(_AP.fetch_orders(ORDERS_URL), day_iso, slot_hour or 0, "cartoon", _AP.orders_used(ASSETS))
+                for o_ in ods_:
+                    w_ = str(o_.get("what", "")).lower()
+                    hit_ = next((k for k in CATEGORIES if k in w_), None)
+                    if hit_ and o_["kind"] == "topic":
+                        cat = hit_
+                if ods_:
+                    ORDERS_NOW[:] = ods_
+                    _AP.mark_used(ASSETS, ods_)
+                    log(f"  your order(s) for this cartoon: {'; '.join(o['what'] for o in ods_)}")
+            except Exception as e:
+                log("  your orders not read:", str(e)[:100])
         if cat == "cnotun":                          # v80: one of our new cartoon series (they take turns)
             cat = pick_cartoon_series(history)
             log(f"Today's cartoon series: {CARTOON_SERIES[cat]['bn']}")
@@ -5463,6 +5521,9 @@ def write_story(history, lang, L, FONT):
                 extra += brain.rule(os.path.join(HERE, "assets"), tuple(tr or ()))
             import channel_plus                      # owner 30 Nov: the season now, the viewers' wishes
             extra += channel_plus.season_rule()
+            if ORDERS_NOW:
+                import autopilot as _AP
+                extra += _AP.order_rule(ORDERS_NOW)
             if part < 2 and category not in MYTH:
                 extra += channel_plus.viewer_idea_rule(os.path.join(HERE, "assets"), lang)
         except Exception:
@@ -5558,6 +5619,22 @@ def main():
         return write_tomorrow(history)
     if env("MODE") == "assets":                      # 2 AM - ONLY the new characters of those stories
         return night_assets()
+    if not MOCK:
+        try:                                          # owner 30 Nov 2026: 'kartun bondho' / 'kartun chalu' in plain words
+            import autopilot as _AP
+            used_ = _AP.orders_used(ASSETS)
+            pr_ = [o for o in _AP.fetch_orders(ORDERS_URL) if o.get("bot") == "cartoon"
+                   and o.get("kind") in ("pause", "resume") and o.get("at") not in used_]
+            if pr_:
+                d_ = extras._jl(MY_STORIES, {})
+                d_ = d_ if isinstance(d_, dict) else {}
+                last_ = pr_[-1]
+                d_["paused"] = ({"until": "forever", "since": last_["at"]} if last_["kind"] == "pause" else None)
+                extras._js(MY_STORIES, d_)
+                _AP.mark_used(ASSETS, pr_)
+                log(f"  your plain-word order: cartoon {'paused' if last_['kind'] == 'pause' else 'running again'}")
+        except Exception as e:
+            log("  plain-word pause not read:", str(e)[:100])
     if extras.bot_paused(MY_STORIES) and not MOCK:
         log("PAUSED from Telegram ('বন্ধ') - no video this time. Send 'চালু' to start again.")
         return
@@ -6186,6 +6263,12 @@ def main():
                 loc = extras.yt_localizations(yt_title, yt_description, lang, env("GEMINI_API_KEY"))
                 results["youtube"] = post_to_youtube(video, thumb, yt_title, yt_description, yt_tags, lang, loc)
                 log("Posted to YouTube:", results["youtube"])
+                try:                                 # owner 30 Nov: the line timeline (where viewers leave)
+                    import autopilot as _AP2
+                    if results.get("youtube") and TIMELINE and len(TIMELINE) > 1 and TIMELINE[1]:
+                        _AP2.save_timeline(ASSETS, results["youtube"], TIMELINE[1])
+                except Exception as e_:
+                    log("  line timeline not saved:", str(e_)[:80])
             except Exception as e:
                 log("YOUTUBE FAILED:", e)
                 results["youtube_error"] = str(e)[:200]
@@ -6975,6 +7058,10 @@ def greet_day():
             continue
     f = extras.festival_today("cartoon")
     return FEST_BN.get(f[0], f[0]) if f else None
+
+
+ORDERS_URL = os.environ.get("ORDERS_URL") or "https://raw.githubusercontent.com/Sumonsham/horror-story-bot/bot-state/control.json"
+ORDERS_NOW = []       # the owner's plain-word orders for the story being written now
 
 
 CHAR_DAY_STARS = ["Gopal", "Birbal", "Bhutu", "Tukai", "Didima", "Sumon", "Sayan", "Lumi Didi", "Akbar"]
@@ -7780,14 +7867,32 @@ def day_report():
         log("  daily report skipped:", str(e)[:120])
 
 
+try:                                                 # owner 30 Nov 2026: the policy officer before every upload
+    import autopilot as _AP                          # (and the note for the self-healing that something was posted)
+    post_to_youtube = _AP.guard_upload(post_to_youtube, HERE, "family cartoon story (all ages)",
+                                       kids_of=lambda _t: bool(made_for_kids()), telegram=extras.telegram, log=log)
+    post_to_facebook = _AP.guard_upload(post_to_facebook, HERE, "family cartoon story (all ages)",
+                                        kids_of=lambda _t: bool(made_for_kids()), telegram=extras.telegram, log=log)
+except Exception as _e:
+    print("autopilot not loaded:", _e)
+
 if __name__ == "__main__":
+    import traceback as _tb
     try:
         main()
     except SystemExit as e:                          # a stop with a reason -> the reason in Bengali on Telegram
         if e.code not in (None, 0):
             extras.fail_note(HERE, str(e.code), "কার্টুন bot")
+            try:
+                _AP.note_trace(HERE, f"SystemExit: {e.code}")
+            except Exception:
+                pass
         raise
     except BaseException as e:
         extras.fail_note(HERE, f"{type(e).__name__}: {e}", "কার্টুন bot")
+        try:
+            _AP.note_trace(HERE, _tb.format_exc())
+        except Exception:
+            pass
         raise
     day_report()

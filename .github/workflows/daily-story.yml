@@ -10,6 +10,10 @@ on:
     # v98: the YouTube Live 'গল্পের আসর' is started by cron-job.org on Saturday 21:50 India time (mode=live)
   workflow_dispatch:        # lets you press "Run workflow" to test any time
     inputs:
+      heal:
+        description: "Leave empty (1 = the self-healing second try of a failed run)."
+        required: false
+        default: ""
       language:
         description: "Force language (hi or bn). Leave empty to alternate."
         required: false
@@ -167,6 +171,14 @@ jobs:
           CHAR_DAY: ${{ vars.CHAR_DAY }}              # 0 = no character's own day
           MONTHLY: ${{ vars.MONTHLY }}                # 0 = no monthly report card
           KUYASHAPUR_PIN: ${{ vars.KUYASHAPUR_PIN }}  # 0 = no Kuyashapur pin on the map
+          POLICY_OFFICER: ${{ vars.POLICY_OFFICER }}
+          LINE_RETENTION: ${{ vars.LINE_RETENTION }}
+          SECOND_CHANCE: ${{ vars.SECOND_CHANCE }}
+          GAP_FINDER: ${{ vars.GAP_FINDER }}
+          WEEK_PLAN: ${{ vars.WEEK_PLAN }}
+          CONTINUITY: ${{ vars.CONTINUITY }}
+          PLAIN_ORDERS: ${{ vars.PLAIN_ORDERS }}
+          TVTOON_INSPECT: ${{ vars.TVTOON_INSPECT }}
           NEW_KIDS_KINDS: ${{ vars.NEW_KIDS_KINDS }}       # 0 = only the old morning programme
           STORY_SHAPES: ${{ vars.STORY_SHAPES }}           # 0 = no plot shapes
           REAL_VOICE: ${{ vars.REAL_VOICE }}               # 0 = the old lively children's voice
@@ -211,6 +223,19 @@ jobs:
           git push -q
 
       # (30 Nov 2026: the 1 PM run is started by main.py itself right after the morning video - chain_noon)
+
+      - name: Self-healing (explain the error; start the run once more if nothing was posted)
+        if: failure()
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_DISPATCH_TOKEN: ${{ github.token }}
+          WORKFLOW_FILE: daily-story.yml
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+          INPUT_HEAL: ${{ github.event.inputs.heal }}
+          INPUTS_JSON: ${{ toJSON(github.event.inputs) }}
+          SELF_HEAL: ${{ vars.SELF_HEAL }}
+        run: python autopilot.py heal .
 
       - name: Tell me on Telegram if the run failed
         if: failure()

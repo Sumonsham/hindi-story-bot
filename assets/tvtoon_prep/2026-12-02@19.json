@@ -1,0 +1,132 @@
+{
+ "agent": "Story Scout",
+ "title": "শ্রীকৃষ্ণের লীলা ২: কৃষ্ণ ও পূতনা বধ রহস্য 🍼✨ #shorts #gkinbangali",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Lumi Didi",
+   "actor": "lumi_didi_vb5a052",
+   "in_library": true
+  },
+  {
+   "name": "Mother Yashoda",
+   "actor": "yashoda_v6c76f7",
+   "in_library": true
+  },
+  {
+   "name": "Rohini",
+   "actor": "lib_k_rohini_fae2b",
+   "in_library": true
+  },
+  {
+   "name": "Kamsa",
+   "actor": "lib_k_kamsa_bdc6e",
+   "in_library": true
+  },
+  {
+   "name": "Putana",
+   "actor": "lib_k_putana_4c749",
+   "in_library": true
+  },
+  {
+   "name": "Nanda Baba",
+   "actor": "lib_k_nanda_baba_22005",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "ENGLISH: Gokul courtyard, winter morning with soft mist and warm sunlight",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "ENGLISH: Gokul courtyard near the veranda, bright winter morning",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "Mathura Palace",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 4,
+   "place": "Gokul Village Road",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 5,
+   "place": "Village Path",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 6,
+   "place": "Village Lane",
+   "drawn_as": "city_street"
+  },
+  {
+   "scene": 7,
+   "place": "Yashoda House Front",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 8,
+   "place": "House Entrance",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 9,
+   "place": "Inside Verandah",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 10,
+   "place": "Wooden Bedside",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 11,
+   "place": "The Crib",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "The Courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 13,
+   "place": "Sky of Gokul",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 14,
+   "place": "Village Edge",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 15,
+   "place": "Safe Courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 16,
+   "place": "Lumi Didi's Space",
+   "drawn_as": "village_courtyard"
+  }
+ ],
+ "missing_elements": [
+  "Inside Verandah"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-01T14:39+00:00"
+}

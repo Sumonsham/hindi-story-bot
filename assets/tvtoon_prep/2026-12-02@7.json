@@ -1,0 +1,75 @@
+{
+ "agent": "Story Scout",
+ "title": "সায়নের কেন?: আকাশে বৃষ্টি কীভাবে তৈরি হয়? 🌧️",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v71293b",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Chhanda",
+   "actor": "chhanda_va08c9e",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Warm kitchen during a chilly winter evening",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 2,
+   "place": "Cozy kitchen counter area",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 3,
+   "place": "Kitchen stove counter",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 4,
+   "place": "Warm living table with cups of tea",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 5,
+   "place": "Kitchen stove counter",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 6,
+   "place": "Warm family dining table",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 7,
+   "place": "Warm candle-lit winter room",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  }
+ ],
+ "missing_elements": [
+  "Warm living table with cups of tea"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-01T14:39+00:00"
+}

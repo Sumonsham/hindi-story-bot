@@ -2278,10 +2278,10 @@
    "comments": 1,
    "views": 10,
    "length_s": 431,
-   "yt_views": 11,
+   "yt_views": 10,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.5,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2329,7 +2329,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2614,7 +2614,7 @@
    "yt_views": 7,
    "yt_avg_s": 58,
    "yt_avg_pct": 9.8,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2662,7 +2662,7 @@
    "yt_views": 5,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.5,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2701,7 +2701,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2744,7 +2744,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3051,7 +3051,7 @@
    "yt_views": 4,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3097,7 +3097,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3159,7 +3159,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3203,10 +3203,10 @@
    "comments": 1,
    "views": 6,
    "length_s": 540,
-   "yt_views": 5,
+   "yt_views": 6,
    "yt_avg_s": 14,
-   "yt_avg_pct": 2.7,
-   "checked": "2026-11-27T22:33+00:00"
+   "yt_avg_pct": 2.6,
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3526,7 +3526,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3571,7 +3571,7 @@
    "yt_views": 3,
    "yt_avg_s": 7,
    "yt_avg_pct": 1.0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3611,10 +3611,10 @@
    "comments": 1,
    "views": 1,
    "length_s": 612,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 2,
+   "yt_avg_pct": 0.4,
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3954,6 +3954,13 @@
    "views_before": 0,
    "at": "2026-11-24T09:34+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-01",
+   "old": "শিখি মজায় পর্ব ৩: আকাশে ভাসলো জাদুকরী বর্ণমালার রহস্য! 🎨✨",
+   "new": "শিখি মজায় পর্ব ৩: বর্ণমালা দিয়ে আকাশে ওড়ার মজার গল্প! 🎨",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -3992,7 +3999,7 @@
    "yt_views": 2,
    "yt_avg_s": 12,
    "yt_avg_pct": 1.6,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4036,7 +4043,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4087,7 +4094,7 @@
    "yt_views": 4,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4359,12 +4366,12 @@
   "stats": {
    "likes": 5,
    "comments": 1,
-   "views": 3,
+   "views": 4,
    "length_s": 865,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-27T22:33+00:00"
+   "yt_views": 4,
+   "yt_avg_s": 13,
+   "yt_avg_pct": 1.6,
+   "checked": "2026-11-30T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4591,6 +4598,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-11-30T09:34+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-11-30T22:38+00:00",
+   "thumb": true
   }
  },
  {
@@ -4599,7 +4612,17 @@
   "kind": "compilation",
   "title": "164 মিনিটের সেরা গল্প 🎬 | সপ্তাহের 12টি গল্প একসাথে",
   "facebook": "2228068881401701",
-  "youtube": "_3zOmQC_aLg"
+  "youtube": "_3zOmQC_aLg",
+  "stats": {
+   "likes": 6,
+   "comments": 0,
+   "views": 0,
+   "length_s": 9848,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-11-30T22:36+00:00"
+  }
  },
  {
   "date": "2026-11-30T01:31+00:00",
@@ -4628,7 +4651,17 @@
   "fb_story": "1687159256210645",
   "fb_reel2": "1160096556604101",
   "coloring": "122141131934735948",
-  "yt_short": "_pCDnBrhbbw"
+  "yt_short": "_pCDnBrhbbw",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 615,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-11-30T22:36+00:00"
+  }
  },
  {
   "date": "2026-11-30T13:31+00:00",
@@ -4659,5 +4692,50 @@
   "fb_reel": "1508538237794353",
   "fb_story": "1621268259682588",
   "yt_short": "zm5x_XbRkFU"
+ },
+ {
+  "date": "2026-12-01T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-01@7",
+  "pending_comments": [
+   {
+    "id": "1773437200405682",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1479892290921110"
+   },
+   {
+    "id": "1177060131434803",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1479892290921110"
+   }
+  ],
+  "category": "robi",
+  "idea": "A remote village riverbank where five poor siblings build a giant bamboo mech robot to defeat a invading metal crocodile monster (told as a robi story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "রোবট রবি: বাঁশের মেক-রোবট বনাম নদীর দানব 😱🔥",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "সুমনবাবু"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "অর্ধেক আলোয় না জেনে ভয় না পেয়ে, বুদ্ধি ও সাহসিকতার সাথে সত্য যাচাই করাই আসল সমাধান।",
+  "title_b": "বাঁশের রোবট ও নদীর দানব! 🔥 | রোবট রবি",
+  "question_post": null,
+  "facebook": "1479892290921110",
+  "youtube": "Mmd0HWqNP_Y",
+  "fb_reel": "1773437200405682",
+  "fb_story": "2044506852901903",
+  "fb_reel2": "1177060131434803",
+  "coloring": "122141251262735948",
+  "riddle_post": "122141257790735948",
+  "riddle": {
+   "q": "কোন জিনিস একবার ভেঙে গেলে আর জোড়া লাগানো যায় না?",
+   "a": "ডিম"
+  }
  }
 ]

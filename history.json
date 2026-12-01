@@ -2378,7 +2378,7 @@
    "yt_views": 11,
    "yt_avg_s": 17,
    "yt_avg_pct": 3.7,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2785,12 +2785,12 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 10,
+   "views": 11,
    "length_s": 504,
-   "yt_views": 4,
-   "yt_avg_s": 164,
-   "yt_avg_pct": 32.5,
-   "checked": "2026-11-28T09:34+00:00"
+   "yt_views": 10,
+   "yt_avg_s": 125,
+   "yt_avg_pct": 24.9,
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2835,7 +2835,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3254,7 +3254,7 @@
    "yt_views": 6,
    "yt_avg_s": 322,
    "yt_avg_pct": 62.0,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3294,7 +3294,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3665,7 +3665,7 @@
    "yt_views": 3,
    "yt_avg_s": 18,
    "yt_avg_pct": 2,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3710,7 +3710,7 @@
    "yt_views": 6,
    "yt_avg_s": 173,
    "yt_avg_pct": 24.4,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4132,12 +4132,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 5,
+   "views": 6,
    "length_s": 935,
-   "yt_views": 4,
-   "yt_avg_s": 86,
-   "yt_avg_pct": 9.2,
-   "checked": "2026-11-28T09:34+00:00"
+   "yt_views": 6,
+   "yt_avg_s": 24,
+   "yt_avg_pct": 2.6,
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4414,7 +4414,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-28T09:34+00:00"
+   "checked": "2026-12-01T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4697,7 +4697,17 @@
   "youtube": "aqA_tA980cg",
   "fb_reel": "1508538237794353",
   "fb_story": "1621268259682588",
-  "yt_short": "zm5x_XbRkFU"
+  "yt_short": "zm5x_XbRkFU",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 29,
+   "length_s": 832,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-01T09:34+00:00"
+  }
  },
  {
   "date": "2026-12-01T01:31+00:00",
@@ -4739,20 +4749,7 @@
   "date": "2026-12-01T02:14+00:00",
   "lang": "bn",
   "slot": "2026-12-01@13",
-  "pending_comments": [
-   {
-    "id": "1175092275271444",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1169683122128931"
-   },
-   {
-    "id": "1169683122128931",
-    "text": "👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1175092275271444",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1169683122128931"
-   }
-  ],
+  "pending_comments": [],
   "category": "gopal",
   "idea": "King visits a royal bakery where a cursed flour bag turns every baked loaf into solid gold, trapping the royal guards inside. (told as a gopal story for children)",
   "episode": null,
@@ -4774,5 +4771,37 @@
   "fb_reel": "1175092275271444",
   "fb_story": "1151385160773101",
   "yt_short": "ZAWh6ftFp3I"
+ },
+ {
+  "date": "2026-12-01T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-01@19",
+  "pending_comments": [
+   {
+    "id": "1843175083392614",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=29200446062917067"
+   }
+  ],
+  "category": "hanuman",
+  "idea": "baby Hanuman leaps to eat the sun",
+  "episode": 2,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "হনুমানের কথা পর্ব ২: সূর্যটাকে খেতে চাইল হনুমান! ☀️🔥 আকাশ কাঁপানো অলৌকিক কাণ্ড!",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "সাহস আর নিষ্ঠা থাকলে যেকোনো অসম্ভব বাধা জয় করা যায়।",
+  "title_b": "হনুমান কি সত্যিই সূর্য গিলেছিল? 🐒 | হনুমানের কথা পর্ব ২",
+  "question_post": null,
+  "facebook": "29200446062917067",
+  "youtube": "Y-ANdQG9nXY",
+  "fb_reel": "1843175083392614",
+  "fb_story": "29304888469175762",
+  "yt_short": "ioJ7rEYJjNY"
  }
 ]

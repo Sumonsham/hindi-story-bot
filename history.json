@@ -4661,6 +4661,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-11-30T22:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-01T01:35+00:00",
+   "thumb": true
   }
  },
  {
@@ -4697,16 +4703,7 @@
   "date": "2026-12-01T01:31+00:00",
   "lang": "bn",
   "slot": "2026-12-01@7",
-  "pending_comments": [
-   {
-    "id": "1773437200405682",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1479892290921110"
-   },
-   {
-    "id": "1177060131434803",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1479892290921110"
-   }
-  ],
+  "pending_comments": [],
   "category": "robi",
   "idea": "A remote village riverbank where five poor siblings build a giant bamboo mech robot to defeat a invading metal crocodile monster (told as a robi story for children)",
   "episode": null,
@@ -4737,5 +4734,45 @@
    "q": "কোন জিনিস একবার ভেঙে গেলে আর জোড়া লাগানো যায় না?",
    "a": "ডিম"
   }
+ },
+ {
+  "date": "2026-12-01T02:14+00:00",
+  "lang": "bn",
+  "slot": "2026-12-01@13",
+  "pending_comments": [
+   {
+    "id": "1175092275271444",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1169683122128931"
+   },
+   {
+    "id": "1169683122128931",
+    "text": "👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1175092275271444",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1169683122128931"
+   }
+  ],
+  "category": "gopal",
+  "idea": "King visits a royal bakery where a cursed flour bag turns every baked loaf into solid gold, trapping the royal guards inside. (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "রাজবাড়ির সোনালী রুটি! 🍞✨ গোপালের মজার বুদ্ধি 😱🔥",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": null,
+  "title_b": "গোপাল ভাঁড় ও সোনার রুটির রহস্য! 😱🍞",
+  "question_post": null,
+  "facebook": "1169683122128931",
+  "youtube": "zuj6Np8lx7A",
+  "fb_reel": "1175092275271444",
+  "fb_story": "1151385160773101",
+  "yt_short": "ZAWh6ftFp3I"
  }
 ]

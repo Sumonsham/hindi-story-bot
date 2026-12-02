@@ -4764,6 +4764,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-01T22:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-02T01:36+00:00",
+   "thumb": true
   }
  },
  {
@@ -4834,16 +4840,7 @@
   "date": "2026-12-02T01:31+00:00",
   "lang": "bn",
   "slot": "2026-12-02@7",
-  "pending_comments": [
-   {
-    "id": "1703347607985926",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1178063994659768"
-   },
-   {
-    "id": "2222773081921217",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1178063994659768"
-   }
-  ],
+  "pending_comments": [],
   "category": "keno",
   "idea": "why it rains",
   "episode": 3,
@@ -4866,5 +4863,48 @@
   "fb_story": "1727391538732366",
   "fb_reel2": "2222773081921217",
   "coloring": "122141366108735948"
+ },
+ {
+  "date": "2026-12-02T02:56+00:00",
+  "lang": "bn",
+  "slot": "2026-12-02@13",
+  "pending_comments": [
+   {
+    "id": "1715313250116856",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1032727189102035"
+   },
+   {
+    "id": "1032727189102035",
+    "text": "গোপালের এই লেবুর রসের টেকনিক আপনার কেমন লাগল? কমেন্টে জানান! 🍋👇\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1715313250116856",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1032727189102035"
+   }
+  ],
+  "category": "gopal",
+  "idea": "Royal court and village market: Gopal exposes a fake holy man selling magical water that turns milk sour, hooking villagers with a public test of wit. (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "গোপাল ভাঁড় ও অলৌকিক জলের রহস্য! 🧪👑 #shorts #gkinbangali",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "লেবুর রসের আংটি ধরে"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "কুসংস্কারের ভয় না পেয়ে যুক্তি ও বুদ্ধির সাহায্যে সত্যকে প্রকাশ করাই হলো আসল বীরত্ব।",
+  "title_b": "গোপাল ভাঁড়ের বুদ্ধিতে ধরা পড়ল ভণ্ড সাধু! 🧪😲 #shorts",
+  "question_post": null,
+  "facebook": "1032727189102035",
+  "youtube": "5HnWTtpOS84",
+  "fb_reel": "1715313250116856",
+  "fb_story": "1683991853263518",
+  "yt_short": "nOc-tAIlpNw"
  }
 ]

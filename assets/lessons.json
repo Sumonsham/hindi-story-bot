@@ -1,24 +1,24 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-01T03:00+00:00",
+  "made": "2026-12-03T03:00+00:00",
   "lessons": [
-   "Open educational or science stories directly with relatable curiosity questions like 'Why is the sky blue?' to retain audience attention over 60%.",
-   "Keep standard episodic narratives under tighter pacing limits since view counts and watch percentages drop heavily for unsupported myth/history content.",
-   "Feature strong interactive elements and quizzes early in the video to capitalize on high comment engagement patterns.",
-   "Focus character-driven plots around familiar problem-solvers like Gopal Bhar or young explorers like Sayan to secure immediate baseline views.",
-   "End episodes with a distinct cliffhanger or quiz prompt to drive the comment and reaction loops seen in top performing posts."
+   "Focus on high-performing mythical and legendary characters like Mahadev and Sri Krishna, as they drove significantly higher view counts than other categories.",
+   "Keep narrative pacing tight during the middle chapters, as lower YouTube watch percentages indicate drop-offs when plots slow down.",
+   "Avoid overly complex compilation videos or slow educational openers, which yielded near-zero engagement compared to narrative-driven episodic content.",
+   "Maintain high stakes right from the opening scene, using supernatural or dramatic questions to capture viewers within the first few seconds.",
+   "Conclude episodes with clear moral takeaways or dramatic cliffhangers to naturally prompt audience comments and return visits."
   ],
   "titles": [
-   "Use direct question formats in titles to trigger instant curiosity and higher click-through rates.",
-   "Incorporate specific emotional trigger words like 'রহস্য' (mystery) and 'অলৌকিক' (miraculous) to improve title performance.",
-   "Keep character names and iconic subjects prominent at the very beginning of the title text."
+   "Titles featuring direct, dramatic questions (e.g., 'হনুমান কি সত্যিই সূর্য গিলেছিল?') generate stronger initial curiosity and clicks.",
+   "Using emotional and high-stakes words like 'রহস্য' (mystery), 'অলৌকিক' (miraculous), or 'ভীতি' (fear) effectively captures attention in the feed.",
+   "Keeping titles concise with strong character-action combinations outperforms long descriptive sentences or multi-part formatting."
   ],
   "requests": [
-   "Daily puzzle and quiz answers in comments",
-   "Character name inclusion based on fan comments",
-   "Interactive voting options for the next storyline",
-   "Stories involving magical trees and forest mysteries",
-   "Mythological deep-dives into ancient births and divine origins"
+   "Stories focused on Lord Mahadev and devotional themes ('হর হর মহাদেব')",
+   "Interactive quiz questions embedded within the video content",
+   "Adventures involving mystery-solving characters like Rabi and Sayan",
+   "Tales featuring young Hanuman and his divine powers",
+   "Rainy day or weather-themed atmospheric episodes"
   ]
  }
 }

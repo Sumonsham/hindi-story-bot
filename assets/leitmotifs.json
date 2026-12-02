@@ -13,11 +13,11 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 1
+  "stories": 3
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
@@ -25,15 +25,15 @@
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 1
+  "stories": 2
  },
  "mantri": {
   "motif": "single piano note reverb",
-  "stories": 1
+  "stories": 2
  },
  "palace guard": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "mother yashoda": {
   "motif": "low cello drone",
@@ -56,6 +56,46 @@
   "stories": 1
  },
  "lumi didi": {
+  "motif": "low cello drone",
+  "stories": 2
+ },
+ "sayan": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "mithu": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "senapati": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "rajvaidya": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "rani": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "lakshmana": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "rama": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "vishwamitra": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "ahalya": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "gautama": {
   "motif": "low cello drone",
   "stories": 1
  }

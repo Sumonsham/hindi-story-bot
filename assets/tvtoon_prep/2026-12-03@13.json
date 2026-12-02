@@ -1,0 +1,160 @@
+{
+ "agent": "Story Scout",
+ "title": "রাজসভার মহারাজ আকাশে ভাসলেন! 👑✨ গোপাল ভাঁড়",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v8210f9",
+   "in_library": true
+  },
+  {
+   "name": "Rani",
+   "actor": "rani_va92d35",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Palace guard",
+   "actor": "paharadar_v7ad3a0",
+   "in_library": true
+  },
+  {
+   "name": "Senapati",
+   "actor": "senapati_v96222f",
+   "in_library": true
+  },
+  {
+   "name": "Rajvaidya",
+   "actor": "rajvaidya_vca470f",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "The royal court, bright winter morning light filtering through high arches.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 2,
+   "place": "The royal court, morning sunlight casting long shadows.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 3,
+   "place": "The royal court, bright interior light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 4,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 5,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 6,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 7,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 8,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 9,
+   "place": "Village path, misty winter morning with straw huts and mustard fields.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 10,
+   "place": "Village path, misty morning light.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 11,
+   "place": "Village path, misty morning light.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 12,
+   "place": "Village path, misty morning light.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 13,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 14,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 15,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 16,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 17,
+   "place": "The royal court, bright morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 18,
+   "place": "The royal court, warm winter sunlight filling the hall.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-02T14:11+00:00"
+}

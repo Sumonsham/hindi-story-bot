@@ -1,0 +1,111 @@
+{
+ "agent": "Story Scout",
+ "title": "শিখি মজায়: মেঘের দেশে জাদুকরী পাঁচ বর্ণ! | Bengali Consonants ত থ দ ধ ন | Bangla Cartoon",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Lumi Didi",
+   "actor": "lumi_didi_v0fa4c5",
+   "in_library": true
+  },
+  {
+   "name": "Mithu",
+   "actor": "mithu",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Foggy winter river bank with soft sunlight breaking through mist",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 2,
+   "place": "Cloud Canopy clearing with mist parting around giant sunny banyan trees",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 3,
+   "place": "Treehouse entrance platform with soft glowing sunlight",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 4,
+   "place": "Treehouse porch surrounded by lush green cloud leaves",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 5,
+   "place": "Cloud platform overlooking golden sky mist",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 6,
+   "place": "Slippery wooden cloud branch of the treehouse",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 7,
+   "place": "Mid-branch balcony under warm bright sunshine",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 8,
+   "place": "Under flowering cloud canopy with soft floating petals",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 9,
+   "place": "Golden roof edge of treehouse under warm sunlight",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 10,
+   "place": "Wooden verandah of cloud treehouse with cozy winter feel",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 11,
+   "place": "Near cloud stream with soft water reflections",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 12,
+   "place": "Treehouse ladder base under sunlit branches",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 13,
+   "place": "Treehouse suspension bridge under dramatic glowing clouds",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 14,
+   "place": "Completed treehouse deck glowing with sparkling magical warm lights",
+   "drawn_as": "boat"
+  },
+  {
+   "scene": 15,
+   "place": "Sunny park bench on cloud platform during warm sunset glow",
+   "drawn_as": "sky"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-02T14:11+00:00"
+}

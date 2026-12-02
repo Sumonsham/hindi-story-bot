@@ -1,0 +1,125 @@
+{
+ "agent": "Story Scout",
+ "title": "পাথরের কান্না ও অহল্যার অলৌকিক মুক্তি! 🏹✨ | Ramayan",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Rama",
+   "actor": "rama_vf16417",
+   "in_library": true
+  },
+  {
+   "name": "Lakshmana",
+   "actor": "lib_k_lakshmana_3a2dd",
+   "in_library": true
+  },
+  {
+   "name": "Vishwamitra",
+   "actor": "lib_k_vishwamitra_72084",
+   "in_library": true
+  },
+  {
+   "name": "Ahalya",
+   "actor": "lib_k_ahalya_c28b7",
+   "in_library": true
+  },
+  {
+   "name": "Gautama",
+   "actor": "lib_k_gautama_c9a30",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "ENGLISH: Mithila forest path, winter morning with dense white fog, mossy trees, soft sunlight breaking through.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 2,
+   "place": "ENGLISH: Abandoned ashram courtyard with overgrown creepers, winter mist, and ancient stone pillars.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "ENGLISH: Near the glowing monolith in the ashram, winter morning light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 4,
+   "place": "ENGLISH: Under a misty winter tree in the ashram courtyard.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 5,
+   "place": "ENGLISH: Near the glowing monolith, winter morning light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 6,
+   "place": "ENGLISH: Before the glowing monolith, winter morning light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 7,
+   "place": "ENGLISH: Ashram boundary entrance, winter morning golden light.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "ENGLISH: Inside the cursed ashram, winter turning into vibrant spring glow.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 9,
+   "place": "ENGLISH: Around the glowing monolith, dark magical storm clouds swirling against golden light.",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 10,
+   "place": "ENGLISH: Near the glowing monolith, peaceful golden light replacing the dark smoke.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 11,
+   "place": "ENGLISH: Right in front of the mossy monolith, brilliant golden divine light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "ENGLISH: Ashrams centre, brilliant golden and silver divine light exploding outward.",
+   "drawn_as": "ghar",
+   "room": "hospital"
+  },
+  {
+   "scene": 13,
+   "place": "ENGLISH: Restored ashram courtyard, radiant golden sunlight and blooming flowers.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 14,
+   "place": "ENGLISH: Restored ashram courtyard, flowers blooming, bright golden sunlight, flower petals falling from the sky.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 15,
+   "place": "ENGLISH: Sunny forest path leading towards Mithila, vibrant green trees, winter noon warm light.",
+   "drawn_as": "ghar",
+   "room": "hospital"
+  }
+ ],
+ "missing_elements": [
+  "ENGLISH: Ashram boundary entrance, winter morning golden light.",
+  "ENGLISH: Inside the cursed ashram, winter turning into vibrant spring glow."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-02T14:11+00:00"
+}

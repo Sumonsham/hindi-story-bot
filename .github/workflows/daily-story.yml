@@ -123,6 +123,21 @@ jobs:
             echo "HF_TOKEN not set - free voice model skipped"
           fi
 
+      - name: Install the owner's own-voice converter (only when switched on)
+        if: vars.OWNER_CLONE == '1'
+        run: |
+          pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q librosa soundfile
+          pip install -q --no-deps git+https://github.com/myshell-ai/OpenVoice.git
+
+      - name: Cache the owner's voice model (OpenVoice V2 converter)
+        if: vars.OWNER_CLONE == '1'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sks_openvoice
+          key: openvoice-v2-${{ github.run_id }}
+          restore-keys: openvoice-v2-
+
       - name: Make the video and post it
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -179,6 +194,7 @@ jobs:
           CONTINUITY: ${{ vars.CONTINUITY }}
           PLAIN_ORDERS: ${{ vars.PLAIN_ORDERS }}
           TVTOON_INSPECT: ${{ vars.TVTOON_INSPECT }}
+          OWNER_CLONE: ${{ vars.OWNER_CLONE }}             # 1 = the opening + the goodbye in the owner's own voice
           HOUSE: ${{ vars.HOUSE }}
           PRODUCER: ${{ vars.PRODUCER }}
           PITCH_ROOM: ${{ vars.PITCH_ROOM }}

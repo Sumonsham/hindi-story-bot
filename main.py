@@ -3596,6 +3596,11 @@ def make_scene_audio(lines, voices, lang, idx, sounds, mood, out_wav, ambience=N
             tts_line(extras.strip_tags(text), spec, LANGS[lang]["gtts"], p, ln.get("emotion", "normal"))
         elif not one_gemini_line(ln, voices, lang, p):
             no_voice_stop()                           # (never another voice)
+        if ln.get("owner_voice_line"):                # (2 Dec 2026) the opening / the goodbye in YOUR voice
+            try:
+                owner_voice_line(p)
+            except Exception as e_:
+                log("    your voice skipped:", str(e_)[:80])
         a = read_wav(p)
         try:                                          # 23 Nov 2026: a voice that says its line twice / thrice is cut back
             from tvtoon import voicecheck as _VC
@@ -5233,6 +5238,37 @@ def _tg_get(tok, fid, path):
         return False
 
 
+OWNER_CLIPS = []
+OWNER_CLONE_USED = []           # (2 Dec 2026) the lines of this video that were given your voice
+
+
+def owner_clip_paths(most=6):
+    """the audio of YOUR own cartoon clips (fetched from Telegram) - for your voice print (owner_clone.py)"""
+    try:
+        st = extras.load_json_loose(open(OWNER_VOICE_FILE, encoding="utf-8").read()) or {}
+    except Exception:
+        st = {}
+    out = []
+    for name, fid in sorted((st.get("files") or {}).items())[-most:]:
+        p = os.path.join(WORK, f"ovp_{name}.ogg")
+        if os.path.exists(p) or _tg_get(env("TELEGRAM_BOT_TOKEN"), fid, p):
+            out.append(p)
+    return out
+
+
+def owner_voice_line(path):
+    """(2 Dec 2026, owner: the opening and the goodbye in MY voice) the line at `path` gets your voice"""
+    import owner_clone as OC
+    if not OC.on():
+        return False
+    if not OWNER_CLIPS:
+        OWNER_CLIPS.extend(owner_clip_paths())
+    ok = OC.convert_file(path, OWNER_CLIPS, SR, log=log)
+    if ok:
+        OWNER_CLONE_USED.append(os.path.basename(path))
+    return ok
+
+
 def owner_voice_inbox():
     """29 Nov 2026 (owner): YOUR own short voice messages for the CARTOON (2-20 s) - send the voice message on
     Telegram and right after it the word 'কার্টুন'. Each is a greeting that opens a video (they take turns): a real
@@ -6178,7 +6214,7 @@ def main():
         intro_t = (CARTOON_INTROS if lang == "bn" else CARTOON_INTROS_HI)[n_ % 6].format(title=said_title)
     else:
         intro_t = L["intro"].format(title=said_title)
-    intro = [{"speaker": "narrator", "text": intro_t}]
+    intro = [{"speaker": "narrator", "text": intro_t, "owner_voice_line": True}]
     if str(story.get("mithu_intro", "")).strip():
         intro.append({"speaker": "Mithu", "emotion": "excited", "text": str(story["mithu_intro"]).strip()})
     sv_, sv_pos = (None, None)
@@ -6308,6 +6344,8 @@ def main():
             if env("VARIED_ENDS") != "0" else L["outro"].format(page=page))})
     if sv_ and sv_pos == "end" and end_lines:          # YOUR words right after the story (before the lesson)
         end_lines[0]["pre_audio"] = sv_
+    if end_lines:
+        end_lines[-1]["owner_voice_line"] = True       # (2 Dec 2026) the goodbye in YOUR voice (OWNER_CLONE=1)
     parts.append({"image": end_img, "lines": end_lines, "sounds": ["birds"], "mood": "happy", "voices": voices,
                       "host_part": end_img == host})
 
@@ -6322,6 +6360,9 @@ def main():
         if tv_ep:
             parts[0]["tvtoon"] = hi
         log(f"Hook at the start (from scene {hi + 1}): {str(hlines[0].get('text', ''))[:80]}")
+        h_nar = next((x for x in hlines if str(x.get("speaker", "narrator")).lower().startswith("narrat")), None)
+        if h_nar is not None and hlines.index(h_nar) == 0:
+            h_nar["owner_voice_line"] = True           # (the first words of the video, when the narrator says them)
         cold = False
     else:
         cold = env("COLD_OPEN") != "0" and len(parts) > 2 and not parts[1].get("host_part") and parts[0].get("host_part")
@@ -6416,6 +6457,10 @@ def main():
     description = (f"{title}\n\n{story.get('description', '').strip()}\n\n" + (f"✨ {moral}\n\n" if moral else "")
                    + (f"📖 {source}\n\n" if source else "") + f"{L['share_cta']}\n\n"
                    + f"{L['ai_note']}\n\n{' '.join(tags)}")
+    if OWNER_CLONE_USED:                             # (2 Dec 2026) honest: Meta asks a label for a realistic AI voice
+        description = description.replace(L["ai_note"], L["ai_note"] + " " + (
+            "🎙️ শুরু ও শেষের কথা নির্মাতার নিজের গলা থেকে, তাঁর অনুমতিতে, AI-এর সাহায্যে তৈরি।" if lang == "bn" else
+            "🎙️ शुरुआत और अंत की बातें निर्माता की अपनी आवाज़ से, उनकी अनुमति से, AI की मदद से बनी हैं।"), 1)
     part_times, segs = TIMELINE[0], TIMELINE[1]
     _lab = [sc.get("chapter") or f"{k + 1}" for k, sc in enumerate(scenes)]
     lead_ = next((k for k, p_ in enumerate(parts) if not (p_.get("host_part") or p_.get("hook_part"))), 0)

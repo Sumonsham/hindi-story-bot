@@ -3750,7 +3750,7 @@
    "yt_views": 6,
    "yt_avg_s": 5,
    "yt_avg_pct": 1.4,
-   "checked": "2026-11-28T22:33+00:00"
+   "checked": "2026-12-01T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4182,18 +4182,25 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 2,
    "length_s": 735,
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-28T22:33+00:00"
+   "checked": "2026-12-01T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
    "views_before": 0,
    "at": "2026-11-26T09:34+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-02",
+   "old": "সায়নের কেন? পর্ব ২: আকাশে চাঁদ কেন রূপ বদলায়? 🌙✨",
+   "new": "সায়ন ও আকাশের চাঁদ: চাঁদের রূপ বদলানোর রহস্য",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -4457,12 +4464,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 3,
+   "views": 4,
    "length_s": 742,
-   "yt_views": 0,
+   "yt_views": 3,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-28T22:33+00:00"
+   "checked": "2026-12-01T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4707,6 +4714,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-01T09:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 125
   }
  },
  {
@@ -4743,6 +4754,16 @@
   "riddle": {
    "q": "কোন জিনিস একবার ভেঙে গেলে আর জোড়া লাগানো যায় না?",
    "a": "ডিম"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 556,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-01T22:36+00:00"
   }
  },
  {
@@ -4770,7 +4791,17 @@
   "youtube": "zuj6Np8lx7A",
   "fb_reel": "1175092275271444",
   "fb_story": "1151385160773101",
-  "yt_short": "ZAWh6ftFp3I"
+  "yt_short": "ZAWh6ftFp3I",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 436,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-01T22:36+00:00"
+  }
  },
  {
   "date": "2026-12-01T13:31+00:00",
@@ -4798,5 +4829,42 @@
   "fb_reel": "1843175083392614",
   "fb_story": "29304888469175762",
   "yt_short": "ioJ7rEYJjNY"
+ },
+ {
+  "date": "2026-12-02T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-02@7",
+  "pending_comments": [
+   {
+    "id": "1703347607985926",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1178063994659768"
+   },
+   {
+    "id": "2222773081921217",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1178063994659768"
+   }
+  ],
+  "category": "keno",
+  "idea": "why it rains",
+  "episode": 3,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সায়নের কেন? পর্ব ৩: আকাশে বৃষ্টি কীভাবে তৈরি হয়? 🌧️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": "secret",
+  "moral": "জিজ্ঞাসু মন আর কৌতূহলই জ্ঞান অর্জনের প্রথম ধাপ।",
+  "title_b": "সায়নের কেন?: মেঘের পেটে এত জল এলো কোথা থেকে? 🌧️",
+  "question_post": null,
+  "facebook": "1178063994659768",
+  "youtube": "RLpiCRoA9wk",
+  "fb_reel": "1703347607985926",
+  "fb_story": "1727391538732366",
+  "fb_reel2": "2222773081921217",
+  "coloring": "122141366108735948"
  }
 ]

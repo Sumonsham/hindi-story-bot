@@ -6438,6 +6438,13 @@ def main():
         log("  safety check skipped:", str(e)[:120])
 
     results = {}
+    if env("QC_GATE") != "0":                        # (2 Dec 2026) the quality gate: a broken video is never posted
+        import episode_ledger as _EL
+        _ok, _rep = _EL.quality_gate(video, size=None, log=log)
+        _hard = [p_ for p_ in _rep.get("problems", []) if env("QC_STRICT") == "1" or
+                 not p_.startswith(("the picture freezes", "the sound drops"))]   # (those two: a warning only here)
+        if _hard:                                    # (the self-healing step makes the video once more)
+            raise RuntimeError("quality gate failed: " + "; ".join(_hard)[:300])
     if DRY_RUN:
         log("DRY RUN - not posting. Files are in the 'work' folder.")
     else:

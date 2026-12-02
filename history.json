@@ -2433,7 +2433,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2477,7 +2477,7 @@
    "yt_views": 3,
    "yt_avg_s": 16,
    "yt_avg_pct": 3.5,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2527,7 +2527,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2878,7 +2878,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2897,12 +2897,12 @@
   "stats": {
    "likes": 3,
    "comments": 0,
-   "views": 6,
+   "views": 7,
    "length_s": 5964,
    "yt_views": 6,
    "yt_avg_s": 33,
    "yt_avg_pct": 0.6,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   }
  },
  {
@@ -2945,7 +2945,7 @@
    "yt_views": 3,
    "yt_avg_s": 467,
    "yt_avg_pct": 75.3,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3339,7 +3339,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3386,7 +3386,7 @@
    "yt_views": 3,
    "yt_avg_s": 1,
    "yt_avg_pct": 0.3,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3795,7 +3795,7 @@
    "yt_views": 2,
    "yt_avg_s": 7,
    "yt_avg_pct": 0.8,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3840,7 +3840,7 @@
    "yt_views": 7,
    "yt_avg_s": 159,
    "yt_avg_pct": 18.1,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4236,10 +4236,10 @@
    "comments": 1,
    "views": 20,
    "length_s": 1204,
-   "yt_views": 14,
-   "yt_avg_s": 16,
-   "yt_avg_pct": 1.4,
-   "checked": "2026-11-29T09:33+00:00"
+   "yt_views": 20,
+   "yt_avg_s": 21,
+   "yt_avg_pct": 1.8,
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4512,7 +4512,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T09:33+00:00"
+   "checked": "2026-12-02T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4807,6 +4807,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-01T22:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 1,
+   "at": "2026-12-02T09:35+00:00",
+   "thumb": true
   }
  },
  {
@@ -4834,7 +4840,17 @@
   "youtube": "Y-ANdQG9nXY",
   "fb_reel": "1843175083392614",
   "fb_story": "29304888469175762",
-  "yt_short": "ioJ7rEYJjNY"
+  "yt_short": "ioJ7rEYJjNY",
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 1,
+   "length_s": 770,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-02T09:34+00:00"
+  }
  },
  {
   "date": "2026-12-02T01:31+00:00",
@@ -4868,20 +4884,7 @@
   "date": "2026-12-02T02:56+00:00",
   "lang": "bn",
   "slot": "2026-12-02@13",
-  "pending_comments": [
-   {
-    "id": "1715313250116856",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1032727189102035"
-   },
-   {
-    "id": "1032727189102035",
-    "text": "গোপালের এই লেবুর রসের টেকনিক আপনার কেমন লাগল? কমেন্টে জানান! 🍋👇\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1715313250116856",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1032727189102035"
-   }
-  ],
+  "pending_comments": [],
   "category": "gopal",
   "idea": "Royal court and village market: Gopal exposes a fake holy man selling magical water that turns milk sour, hooking villagers with a public test of wit. (told as a gopal story for children)",
   "episode": null,
@@ -4906,5 +4909,37 @@
   "fb_reel": "1715313250116856",
   "fb_story": "1683991853263518",
   "yt_short": "nOc-tAIlpNw"
+ },
+ {
+  "date": "2026-12-02T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-02@19",
+  "pending_comments": [
+   {
+    "id": "1462203738759767",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1869124817420135"
+   }
+  ],
+  "category": "krishna",
+  "idea": "baby Krishna and the demoness Putana",
+  "episode": 2,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শ্রীকৃষ্ণের লীলা পর্ব ২: ২: কৃষ্ণ ও পূতনা বধ রহস্য 🍼✨ #shorts #gkinbangali",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": null,
+  "title_b": "গোকুলের শান্ত সকালে বিষমাখা দুধ! কৃষ্ণ ও পূতনা বধ 🍼 #shorts",
+  "question_post": null,
+  "facebook": "1869124817420135",
+  "youtube": "x4JC71qysMU",
+  "fb_reel": "1462203738759767",
+  "fb_story": "1576506724289953",
+  "yt_short": "CeDV_AaNVQ8"
  }
 ]

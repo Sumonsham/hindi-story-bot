@@ -4947,6 +4947,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-03T01:35+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-03T09:32+00:00",
+   "thumb": true
   }
  },
  {
@@ -4974,7 +4980,17 @@
   "youtube": "x4JC71qysMU",
   "fb_reel": "1462203738759767",
   "fb_story": "1576506724289953",
-  "yt_short": "CeDV_AaNVQ8"
+  "yt_short": "CeDV_AaNVQ8",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 473,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-03T09:32+00:00"
+  }
  },
  {
   "date": "2026-12-03T01:31+00:00",
@@ -5004,5 +5020,37 @@
   "fb_reel2": "29230571533238783",
   "coloring": "122141484530735948",
   "yt_short": "g-bfhXG1SBU"
+ },
+ {
+  "date": "2026-12-03T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-03@19",
+  "pending_comments": [
+   {
+    "id": "1828931225001139",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1773523503718128"
+   }
+  ],
+  "category": "ramayan",
+  "idea": "Rama frees Ahalya from the curse",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "রামায়ণ পর্ব ৪: পাথরের কান্না ও অহল্যার অলৌকিক মুক্তি! 🏹✨ | Ramayan",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": null,
+  "title_b": "অহল্যার পাষাণ ভাঙল শ্রীরামের চরণে! 🌸 | Ramayan",
+  "question_post": null,
+  "facebook": "1773523503718128",
+  "youtube": "iqQRTNZlIGg",
+  "fb_reel": "1828931225001139",
+  "fb_story": "4593926664227995",
+  "yt_short": "P-LegYYhcAA"
  }
 ]

@@ -1,0 +1,121 @@
+{
+ "agent": "Story Scout",
+ "title": "Jataka Story | মেঘশৃঙ্গের রহস্য | EP: 01 | GM ORIGINAL'S",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v559eaf",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v0ce65a",
+   "in_library": true
+  },
+  {
+   "name": "Briddha Kachhap",
+   "actor": "lib_k_briddha_kachhap_c7e3c",
+   "in_library": true
+  },
+  {
+   "name": "Bhola Shiyal",
+   "actor": "bhola",
+   "in_library": true
+  },
+  {
+   "name": "Tuni Pakhi",
+   "actor": "lib_k_tuni_pakhi_33ece",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "ENGLISH: Dried riverbed, winter morning, pale grey sunlight, cracked earth.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 2,
+   "place": "ENGLISH: Under a massive ancient banyan tree shade, winter afternoon golden light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "ENGLISH: Dusty forest path beside the dried river, bright winter noon sun.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 4,
+   "place": "ENGLISH: Old wooden bench by the forest path, winter afternoon light.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 5,
+   "place": "ENGLISH: Rocky mountain slope, harsh daylight, grey stones.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 6,
+   "place": "ENGLISH: Rocky mountain path, bright daylight.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 7,
+   "place": "ENGLISH: Dense thorny thickets along the mountain trail, dim winter light.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 8,
+   "place": "ENGLISH: Thorny mountain trail, filtered winter light.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 9,
+   "place": "ENGLISH: High mountain ridge, dense white winter fog, cold misty atmosphere.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 10,
+   "place": "ENGLISH: Old rickety wooden rope bridge over a deep misty ravine, cold daylight.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 11,
+   "place": "ENGLISH: Rickety wooden bridge over misty chasm, cold daylight.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 12,
+   "place": "ENGLISH: Cold rocky plateau at the mountain peak, white mist, clear sky overhead.",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 13,
+   "place": "ENGLISH: High mountain plateau, brilliant golden sunrise, sparkling mist and leaves.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 14,
+   "place": "ENGLISH: Mountain summit tree under morning sun, sparkling water droplets falling.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 15,
+   "place": "ENGLISH: Mountain summit plateau, warm morning sun.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 16,
+   "place": "ENGLISH: Forest path leading back home, warm morning sunlight.",
+   "drawn_as": "bansh_bon"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-03T14:03+00:00"
+}

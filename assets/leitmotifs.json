@@ -5,7 +5,7 @@
  },
  "pandit": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "chashi": {
   "motif": "single piano note reverb",
@@ -13,27 +13,27 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 3
+  "stories": 5
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 2
+  "stories": 3
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 2
+  "stories": 3
  },
  "mantri": {
   "motif": "single piano note reverb",
-  "stories": 2
+  "stories": 3
  },
  "palace guard": {
   "motif": "gentle santoor melody",
-  "stories": 2
+  "stories": 3
  },
  "mother yashoda": {
   "motif": "low cello drone",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "mithu": {
   "motif": "low cello drone",
@@ -69,11 +69,11 @@
  },
  "senapati": {
   "motif": "glass wind chimes",
-  "stories": 1
+  "stories": 2
  },
  "rajvaidya": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "rani": {
   "motif": "slow harmonium chord",
@@ -97,6 +97,46 @@
  },
  "gautama": {
   "motif": "low cello drone",
+  "stories": 1
+ },
+ "bhola shiyal": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "tuni pakhi": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "briddha kachhap": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "guno": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "turtle": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "king indradyumna": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "soldier": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "narada": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "vishwavasu": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "vidyapati": {
+  "motif": "soft eerie music box melody",
   "stories": 1
  }
 }

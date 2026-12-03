@@ -1,0 +1,126 @@
+{
+ "agent": "Story Scout",
+ "title": "জগন্নাথের কথা পর্ব ৩ | উত্তাল সমুদ্রে ভেসে এলো অলৌকিক দারু! 🕉️✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Guno",
+   "actor": "lib_k_guno_51273",
+   "in_library": true
+  },
+  {
+   "name": "Turtle",
+   "actor": "lib_k_turtle_3f51a",
+   "in_library": true
+  },
+  {
+   "name": "King Indradyumna",
+   "actor": "lib_k_king_indradyumna_1a1b1",
+   "in_library": true
+  },
+  {
+   "name": "Soldier",
+   "actor": "lib_k_soldier_3b247",
+   "in_library": true
+  },
+  {
+   "name": "Narada",
+   "actor": "lib_k_narada_ebcf0",
+   "in_library": true
+  },
+  {
+   "name": "Wishwavasu",
+   "actor": "lib_k_wishwavasu_f335b",
+   "in_library": true
+  },
+  {
+   "name": "Vidyapati",
+   "actor": "lib_k_vidyapati_bbc75",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "English: Bankimuhan sea beach at dawn, thick white fog rolling over roaring blue waves, wet golden sand, soft golden morning light.",
+   "drawn_as": "boat"
+  },
+  {
+   "scene": 2,
+   "place": "English: Bankimuhan shoreline, wet sand reflecting the golden sunrise, gentle white foam washing over bare feet.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "English: Bankimuhan shoreline, sunlight breaking through clouds, glowing wooden log resting gently in shallow water.",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 4,
+   "place": "English: Bankimuhan beach, turbulent dark water swirling with black foam, ominous grey storm clouds suddenly covering the sun.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 5,
+   "place": "English: Bankimuhan shoreline, churning white seafoam, crashing waves, wet sand under stormy grey skies.",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 6,
+   "place": "English: Bankimuhan beach sand, stormy grey light, swirling dark water in the background.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 7,
+   "place": "English: Bankimuhan beach sand, dark stormy clouds beginning to part with a shaft of divine golden light striking the log.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 8,
+   "place": "English: Bankimuhan beach, brilliant golden divine light scattering dark clouds, calm sparkling blue sea.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 9,
+   "place": "English: Bankimuhan beach, bright sunlight, royal procession with decorated elephants and soldiers in armor approaching the shore.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 10,
+   "place": "English: Bankimuhan beach sand, bright daylight, massive royal elephants straining against thick iron chains tied to the glowing log.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 11,
+   "place": "English: Bankimuhan beach, warm afternoon sunlight, golden sand, royal soldiers standing respectfully in the background.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 12,
+   "place": "English: Bankimuhan beach under a glowing golden sky, celestial clouds parting with a soft radiant halo.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 13,
+   "place": "English: Bankimuhan beach sand, warm golden sunlight, glowing wooden log resting peacefully.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 14,
+   "place": "English: Bankimuhan beach, festive atmosphere, grand decorated wooden chariot adorned with flowers and colourful silk banners.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 15,
+   "place": "English: Grand royal pavilion in Puri, decorated with silk hangings, pillars, and glowing lamps under an evening sky.",
+   "drawn_as": "sky"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-03T14:03+00:00"
+}

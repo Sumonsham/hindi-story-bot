@@ -2571,7 +2571,7 @@
    "yt_views": 1,
    "yt_avg_s": 4,
    "yt_avg_pct": 0.8,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3005,7 +3005,7 @@
    "yt_views": 8,
    "yt_avg_s": 10,
    "yt_avg_pct": 1.9,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3431,7 +3431,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3475,7 +3475,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3883,7 +3883,7 @@
    "yt_views": 2,
    "yt_avg_s": 22,
    "yt_avg_pct": 1.8,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3907,7 +3907,7 @@
    "yt_views": 4,
    "yt_avg_s": 9,
    "yt_avg_pct": 0.1,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   }
  },
  {
@@ -3947,7 +3947,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4283,7 +4283,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4561,12 +4561,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 1,
+   "views": 2,
    "length_s": 851,
-   "yt_views": 0,
+   "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-29T22:37+00:00"
+   "checked": "2026-12-03T01:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4901,6 +4901,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-02T22:34+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-03T01:35+00:00",
+   "thumb": true
   }
  },
  {
@@ -4931,7 +4937,17 @@
   "youtube": "5HnWTtpOS84",
   "fb_reel": "1715313250116856",
   "fb_story": "1683991853263518",
-  "yt_short": "nOc-tAIlpNw"
+  "yt_short": "nOc-tAIlpNw",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 0,
+   "length_s": 763,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-03T01:35+00:00"
+  }
  },
  {
   "date": "2026-12-02T13:31+00:00",
@@ -4964,16 +4980,7 @@
   "date": "2026-12-03T01:31+00:00",
   "lang": "bn",
   "slot": "2026-12-03@7",
-  "pending_comments": [
-   {
-    "id": "4589140351299280",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1130617706246280"
-   },
-   {
-    "id": "29230571533238783",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1130617706246280"
-   }
-  ],
+  "pending_comments": [],
   "category": "learn",
   "idea": "consonants 16-20 (Bengali: ত থ দ ধ ন / Hindi: त थ द ध न)",
   "episode": 6,

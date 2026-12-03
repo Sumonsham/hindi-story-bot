@@ -4290,6 +4290,13 @@
    "views_before": 0,
    "at": "2026-11-27T09:33+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-03",
+   "old": "শিখি মজায় পর্ব ৪: চাঁদের আলোয় জাদুকরী বর্ণমালা! 🌙✨",
+   "new": "শিখি মজায়: চাঁদের আলোয় জাদুকরী বর্ণমালা শেখার মজার গল্প - পর্ব ৪",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -4850,6 +4857,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-02T09:34+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-02T22:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -4878,7 +4891,17 @@
   "fb_reel": "1703347607985926",
   "fb_story": "1727391538732366",
   "fb_reel2": "2222773081921217",
-  "coloring": "122141366108735948"
+  "coloring": "122141366108735948",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 0,
+   "length_s": 309,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-02T22:34+00:00"
+  }
  },
  {
   "date": "2026-12-02T02:56+00:00",
@@ -4936,5 +4959,43 @@
   "fb_reel": "1462203738759767",
   "fb_story": "1576506724289953",
   "yt_short": "CeDV_AaNVQ8"
+ },
+ {
+  "date": "2026-12-03T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-03@7",
+  "pending_comments": [
+   {
+    "id": "4589140351299280",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1130617706246280"
+   },
+   {
+    "id": "29230571533238783",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1130617706246280"
+   }
+  ],
+  "category": "learn",
+  "idea": "consonants 16-20 (Bengali: ত থ দ ধ ন / Hindi: त थ द ध न)",
+  "episode": 6,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শিখি মজায় পর্ব ৬: মেঘের দেশে জাদুকরী পাঁচ বর্ণ! | Bengali Consonants ত থ দ ধ ন | Bangla Car",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "একসাথে মন দিয়ে শিখলে এবং বুদ্ধি প্রয়োগ করলে যেকোনো সমস্যা সমাধান করা যায়।",
+  "title_b": "সায়নের নতুন গাছঘর ও জাদুকরী বর্ণমালা! 🎨✨",
+  "question_post": null,
+  "facebook": "1130617706246280",
+  "youtube": "1TB81fvWlQM",
+  "fb_reel": "4589140351299280",
+  "fb_story": "1480829153384847",
+  "fb_reel2": "29230571533238783",
+  "coloring": "122141484530735948",
+  "yt_short": "g-bfhXG1SBU"
  }
 ]

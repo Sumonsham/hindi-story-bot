@@ -5516,8 +5516,14 @@ def write_tomorrow(history):
                     pr_ = tvk_.poster_prompt(ep_, hero_, ti_.get("second"), ti_.get("place", ""),
                                              ti_.get("moment") or ti_.get("action") or "")
                     word_ = {7: "সকাল", 13: "দুপুর", 19: "সন্ধ্যা"}.get(post, str(post))
-                    notes.append(f"🖼️ নিজে thumbnail বানাতে চাইলে এই prompt দিন (আমাদের কার্টুনের চরিত্রের মতোই হবে), "
-                                 f"তারপর ছবিটা এখানে পাঠান, নিচে লিখুন: কার্টুন {word_}\n{pr_}\n")
+                    if env("THUMB_DIRECTOR") != "0":     # (4 Dec 2026) this video's design + the TITLE on the picture
+                        import thumb_director as TD
+                        d_ = TD.design("cartoon", key, hours=(7, 13, 19))
+                        pr_ = (re.sub(r"\s*No text, no letters, no logos, no watermark\.?", "", pr_).replace(
+                            "clean composition with empty space at the top for a title", "clean composition")
+                            + " " + TD.title_clause(d_, t_, False))
+                    notes.append(f"🖼️ নিজে thumbnail বানাতে চাইলে এই prompt দিন (আমাদের কার্টুনের চরিত্রের মতোই হবে, "
+                                 f"গল্পের নামও ছবিতে লেখা হবে), তারপর ছবিটা এখানে পাঠান, নিচে লিখুন: কার্টুন {word_}\n{pr_}\n")
             except Exception as e:
                 log("  thumbnail prompt skipped:", str(e)[:100])
             log(f"  {post}:00 - written: {t_[:80]} ({got['category']})")
@@ -6127,6 +6133,20 @@ def main():
         t_prompt = extras.user_thumb_prompt(tkind, subj, ti.get("place") or cast.setting,
                                             " ".join(x for x in (ti.get("hero_action"), ti.get("moment") or ti.get("action")) if x))
         log(f"Thumbnail formula: {tkind}")
+    dsg = None
+    if env("THUMB_DIRECTOR") != "0":                 # (4 Dec 2026) the thumbnail art director: a new look every video
+        try:
+            import thumb_director as TD
+            d_key = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{slot_hour}"
+            dsg = TD.design("cartoon", d_key, hours=(7, 13, 19))
+            bits_ = TD.read_story(story, title, "cartoon", log)
+            if not bits_.get("subject"):
+                bits_["subject"] = subj if env("POSTER_STYLE") != "old" else (hero or "the main characters")
+            t_prompt = TD.image_prompt(dsg, bits_)
+            log("Thumbnail design: " + TD.tokens(dsg))
+        except Exception as e:
+            log("  thumbnail director skipped:", str(e)[:120])
+            dsg = None
     poster_done = False
     own_thumb = owner_thumb(slot_hour) if not (MOCK or DRY_RUN) else {}
     if own_thumb.get("l"):                           # YOUR picture from Telegram (used as it is, your own words)
@@ -6135,7 +6155,8 @@ def main():
     elif tv_ep and env("VECTOR_THUMB") != "0":       # 29 Nov 2026: the thumbnail drawn with OUR vector characters
         try:
             tvk.poster(tv_ep, hero or (list((tv_ep.get("cast") or {}).keys()) or [""])[0], second, thumb_base, 1280, 720,
-                       " ".join(str(x) for x in (ti.get("moment"), ti.get("hero_action")) if x))
+                       " ".join(str(x) for x in (ti.get("moment"), ti.get("hero_action")) if x),
+                       subject=(dsg or {}).get("subject", "center"))
             poster_done = True
             log("Thumbnail: drawn with our own cartoon characters")
         except Exception as e:
@@ -6169,13 +6190,13 @@ def main():
     if story.get("true_label"):
         small = " · ".join(x for x in (extras.TRUE_LABEL.get(lang, extras.TRUE_LABEL["bn"]), small) if x)
     done_ = False
-    tw = own if env("THUMB_WORDS") == "title" else extras.thumb_words(story, title)
+    tw = own if (env("THUMB_WORDS") == "title" or dsg) else extras.thumb_words(story, title)
     if env("POSTER_STYLE") != "old":
         try:
-            extras.title_poster(thumb_base, tw, thumb, tkind, small=small, fallback_font=FONT)
+            extras.title_poster(thumb_base, tw, thumb, tkind, small=small, fallback_font=FONT, design=dsg)
             try:                                     # v118: Facebook's thumbnail is ALWAYS 9:16 - its own tall poster
                 extras.title_poster(thumb_base, tw, os.path.join(WORK, "thumbnail_portrait.jpg"), tkind, small=small,
-                                    portrait=True, fallback_font=FONT)
+                                    portrait=True, fallback_font=FONT, design=dsg)
             except Exception as e:
                 log("  tall thumbnail poster skipped:", str(e)[:100])
             done_ = True
@@ -6197,8 +6218,13 @@ def main():
         mir = os.path.join(WORK, "thumb_base_b.jpg")  # the picture mirrored, the title in the other colours
         Image.open(thumb_base).convert("RGB").transpose(Image.FLIP_LEFT_RIGHT).save(mir, quality=92)
         other = {"c_3d": "c_funny", "c_funny": "c_adventure", "c_adventure": "c_3d"}.get(tkind, "c_3d")
+        dsg_b = None
+        if dsg:                                      # the second one in the NEXT design's look
+            import thumb_director as TD
+            dsg_b = TD.mirrored(dsg, "cartoon", SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{slot_hour}",
+                                hours=(7, 13, 19))
         extras.title_poster(mir, own if own != tw else tw, os.path.join(WORK, "thumbnail_b.jpg"), other, small=small,
-                            fallback_font=FONT)
+                            fallback_font=FONT, design=dsg_b)
     except Exception as e:
         log("  second thumbnail skipped:", str(e)[:100])
 

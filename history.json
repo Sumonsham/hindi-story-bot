@@ -5076,22 +5076,23 @@
   "youtube": "iqQRTNZlIGg",
   "fb_reel": "1828931225001139",
   "fb_story": "4593926664227995",
-  "yt_short": "P-LegYYhcAA"
+  "yt_short": "P-LegYYhcAA",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 0,
+   "length_s": 795,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-04T09:33+00:00"
+  }
  },
  {
   "date": "2026-12-04T07:31+00:00",
   "lang": "bn",
   "slot": "2026-12-04@13",
-  "pending_comments": [
-   {
-    "id": "1941398870602990",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1545285407660548"
-   },
-   {
-    "id": "1513979627288612",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1545285407660548"
-   }
-  ],
+  "pending_comments": [],
   "category": "gopal",
   "idea": "A royal banquet hall where the King's golden spoon goes missing, and Gopal must trick the royal guards before dawn. (told as a gopal story for children)",
   "episode": null,
@@ -5123,5 +5124,40 @@
    "q": "তিনটি চোখ আছে তার কিন্তু দেখতে পায় না, জল ফেলে ঝরঝর তবুও কাঁদে না। বল তো আমি কে?",
    "a": "ডাব বা নারকেল"
   }
+ },
+ {
+  "date": "2026-12-04T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-04@19",
+  "pending_comments": [
+   {
+    "id": "30314341114822450",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1588819739673754"
+   }
+  ],
+  "category": "jagannath",
+  "idea": "the holy log (daru) comes from the sea",
+  "episode": 3,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "জগন্নাথের কথা পর্ব ৩: জগন্নাথের উত্তাল সমুদ্রে ভেসে এলো অলৌকিক দারু! 🕉️✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "রাজার অহংকার ছিল"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অহংকার নয়, কেবল অমল ভক্তিতেই ভগবান ধরা দেন।",
+  "title_b": "অলৌকিক দারু রহস্য | জগন্নাথের কথা EP 03 🌊",
+  "question_post": null,
+  "facebook": "1588819739673754",
+  "youtube": "m9MNLroTSas",
+  "fb_reel": "30314341114822450",
+  "fb_story": "1745745816914886",
+  "yt_short": "7lILvv_DxG4"
  }
 ]

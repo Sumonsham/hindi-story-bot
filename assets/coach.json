@@ -1,5 +1,5 @@
 {
- "day": "2026-12-03",
+ "day": "2026-12-04",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -84,6 +84,10 @@
   "2026-12-03": {
    "yt": 7,
    "fb": 176
+  },
+  "2026-12-04": {
+   "yt": 7,
+   "fb": 176
   }
  },
  "openings": {},
@@ -94,7 +98,7 @@
   "lines": [
    "▶️ YouTube: 7 subscriber (+0 আজ, +0 এই সপ্তাহে)",
    "📘 Facebook: 176 follower (+0 আজ, +11 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 3% দেখা হচ্ছে",
+   "📺 গড়ে ভিডিওর 2% দেখা হচ্ছে",
    "🏆 সেরা: আকাশ থেকে খসে পড়া তারা! ☄️ (👁 6)"
   ],
   "did": [
@@ -103,32 +107,32 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "rows": 20,
   "rules": [
-   "Keep story length under 7 minutes for children's content to maintain high retention.",
-   "Avoid repetitive emoji-heavy title patterns and ensure distinct, unique hooks for every video.",
-   "Remove excessively long compilation videos (over 100 minutes) as they fail to attract viewers.",
-   "Fix low audience retention by making the opening 10 seconds more engaging and fast-paced."
+   "Keep the video length under 5 minutes for the next story to reduce early drop-offs.",
+   "Hook viewers within the first 3 seconds using an engaging voiceover instead of background sound effects.",
+   "Use distinct and varied titles instead of repeating similar formats and emojis across all videos.",
+   "Stop uploading long compilation videos exceeding 150 minutes since they currently get zero views."
   ],
   "more": [
    "krishna",
-   "mahadev",
-   "gopal"
+   "gopal",
+   "animal"
   ],
   "fewer": [
-   "keno",
-   "learn"
+   "learn",
+   "devdevi"
   ],
   "diagnosis_bn": [
-   "শ্রীকৃষ্ণের লীলা ভিডিওটি সর্বোচ্চ ২০টি ভিউ পেয়েছে, যা নির্দেশ করে ধর্মীয় ও পৌরাণিক গল্পে দর্শকের কিছুটা আগ্রহ আছে।",
-   "মহাদেবের কথা ভিডিওটির ফেসবুক বা অন্যান্য মাধ্যমে ২৯টি ভিউ হলেও ইউটিউবে ০ ভিউ, যা সঠিক প্ল্যাটফর্ম অপ্টিমাইজেশনের অভাব দেখায়।",
-   "অধিকাংশ ভিডিওর ভিউ এবং ইউটিউব রিটেনশন (yt_avg_pct ২% এর নিচে) অত্যন্ত কম, যা দর্শক ধরে রাখার ব্যর্থতা প্রমাণ করে।",
-   "১৬৪ মিনিটের একটি লম্বা কম্বিনেশন ভিডিও আপলোড করা হলেও তাতে ০ ভিউ এসেছে, যা শিশুদের বা সাধারণ দর্শকের জন্য সম্পূর্ণ অনুপযুক্ত।"
+   "মোট ১৭টি ভিডিও আপলোড করা হলেও ইউটিউব সাবস্ক্রাইবার মাত্র ৭ এবং ফেসবুক পেজ লাইক ১৭৬, যা অত্যন্ত কম।",
+   "শ্রীকৃষ্ণের লীলা ভিডিওটি ২০ views পেলেও এর গড় দেখার হার মাত্র ১.৮%, অর্থাৎ দর্শক শুরুতেই ভিডিও ছেড়ে চলে যাচ্ছে।",
+   "মহাদেবের কথা ভিডিওটি ২৯ views পেলেও ইউটিউব থেকে কোনো ভিউ আসেনি, যা প্ল্যাটফর্মগুলোর মধ্যে ট্রাফিক পৌঁছানোর সমস্যা নির্দেশ করে।",
+   "১৬৪ মিনিটের একটি লম্বা সংকলন ভিডিও আপলোড করা হলেও তাতে ০ views এসেছে, যা এই চ্যানেলের বর্তমান দর্শকের কাছে অপ্রাসঙ্গিক।"
   ],
   "policy_bn": [
-   "একই ধরনের শিরোনাম ও ইমোজির পুনরাবৃত্তির কারণে ইউটিউব বা ফেসবুক এগুলিকে পুনরাবৃত্ত বা লো-এফোর্ট কন্টেন্ট হিসেবে চিহ্নিত করতে পারে।",
-   "বাচ্চাদের কন্টেন্ট হওয়া সত্ত্বেও ভুল ট্যাগিং বা দীর্ঘ কম্পাইলেশন পলিসি লঙ্ঘনের ঝুঁকি বাড়াতে পারে।"
+   "একই ধরনের শিরোনাম ও থাম্বনেইল বারবার ব্যবহার করায় ইউটিউবের 'Repetitive Content' পলিসি লঙ্ঘনের ঝুঁকি রয়েছে।",
+   "ভিডিওর শিরোনামে অতিরিক্ত ইমোজি এবং হ্যাশট্যাগ ব্যবহার করা হলে তা ইউটিউবের 'Misleading Metadata' পলিসির আওতায় পড়তে পারে।"
   ],
   "data_enough": true
  }

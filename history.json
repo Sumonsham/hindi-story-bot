@@ -2609,12 +2609,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 7,
+   "views": 9,
    "length_s": 599,
    "yt_views": 7,
    "yt_avg_s": 58,
    "yt_avg_pct": 9.8,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2662,7 +2662,7 @@
    "yt_views": 5,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.5,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -2701,7 +2701,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2744,7 +2744,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3051,7 +3051,7 @@
    "yt_views": 4,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3097,7 +3097,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3152,14 +3152,14 @@
   "yt_short": "Qo0X6c3_oRU",
   "vote_used": true,
   "stats": {
-   "likes": 0,
+   "likes": 1,
    "comments": 1,
-   "views": 0,
+   "views": 3,
    "length_s": 556,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 55,
+   "yt_avg_pct": 10,
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3206,7 +3206,7 @@
    "yt_views": 6,
    "yt_avg_s": 14,
    "yt_avg_pct": 2.6,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3526,7 +3526,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3571,7 +3571,7 @@
    "yt_views": 3,
    "yt_avg_s": 7,
    "yt_avg_pct": 1.0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3614,7 +3614,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.4,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3999,7 +3999,7 @@
    "yt_views": 2,
    "yt_avg_s": 12,
    "yt_avg_pct": 1.6,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4043,7 +4043,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4094,7 +4094,7 @@
    "yt_views": 4,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4330,12 +4330,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 5,
+   "views": 7,
    "length_s": 455,
-   "yt_views": 5,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-30T09:34+00:00"
+   "yt_views": 7,
+   "yt_avg_s": 27,
+   "yt_avg_pct": 6.1,
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4385,7 +4385,7 @@
    "yt_views": 4,
    "yt_avg_s": 13,
    "yt_avg_pct": 1.6,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4435,6 +4435,13 @@
    "views_before": 0,
    "at": "2026-11-28T22:33+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-04",
+   "old": "জগন্নাথের কথা পর্ব ২: চোখ বাঁধা ব্রাহ্মণ ও সর্ষে দানার গোপন রহস্য! 🕉️ | নীলমাধব",
+   "new": "জগন্নাথের কথা পর্ব ২: চোখ বাঁধা ব্রাহ্মণ ও নীলমাধবের রহস্য",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -4611,7 +4618,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T09:34+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4635,7 +4642,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   }
  },
  {
@@ -4674,7 +4681,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-11-30T22:36+00:00"
+   "checked": "2026-12-04T03:52+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4820,7 +4827,8 @@
    "views_before": 1,
    "at": "2026-12-02T09:35+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-01T13:31+00:00",
@@ -4990,6 +4998,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-03T09:32+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-04T03:53+00:00",
+   "thumb": true
   }
  },
  {
@@ -5019,7 +5033,23 @@
   "fb_story": "1480829153384847",
   "fb_reel2": "29230571533238783",
   "coloring": "122141484530735948",
-  "yt_short": "g-bfhXG1SBU"
+  "yt_short": "g-bfhXG1SBU",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 822,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-04T03:52+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-04T03:53+00:00",
+   "thumb": true
+  }
  },
  {
   "date": "2026-12-03T13:31+00:00",
@@ -5047,5 +5077,51 @@
   "fb_reel": "1828931225001139",
   "fb_story": "4593926664227995",
   "yt_short": "P-LegYYhcAA"
+ },
+ {
+  "date": "2026-12-04T07:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-04@13",
+  "pending_comments": [
+   {
+    "id": "1941398870602990",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1545285407660548"
+   },
+   {
+    "id": "1513979627288612",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1545285407660548"
+   }
+  ],
+  "category": "gopal",
+  "idea": "A royal banquet hall where the King's golden spoon goes missing, and Gopal must trick the royal guards before dawn. (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "EP: ১৪৩ | রাজার সোনার চামচ ও অলৌকিক চোর 🥄✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "গোপালের পাগড়ির ভেতর"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "সত্যের শক্তি এবং গোপালের চতুর বুদ্ধির সামনে কোনো অন্যায় বেশিক্ষণ টিকে থাকে না।",
+  "title_b": "গোপাল ভাঁড় ও ভুতুড়ে কড়াইয়ের পরীক্ষা! 🥣👑",
+  "question_post": null,
+  "facebook": "1545285407660548",
+  "youtube": "pqo-QnxIOkk",
+  "fb_reel": "1941398870602990",
+  "fb_story": "1095260873534028",
+  "fb_reel2": "1513979627288612",
+  "coloring": "122141621504735948",
+  "yt_short": "xHrkpnQKx5o",
+  "riddle_post": "122141631926735948",
+  "riddle": {
+   "q": "তিনটি চোখ আছে তার কিন্তু দেখতে পায় না, জল ফেলে ঝরঝর তবুও কাঁদে না। বল তো আমি কে?",
+   "a": "ডাব বা নারকেল"
+  }
  }
 ]

@@ -1,24 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-03T03:00+00:00",
+  "made": "2026-12-05T03:00+00:00",
   "lessons": [
-   "Focus on high-performing mythical and legendary characters like Mahadev and Sri Krishna, as they drove significantly higher view counts than other categories.",
-   "Keep narrative pacing tight during the middle chapters, as lower YouTube watch percentages indicate drop-offs when plots slow down.",
-   "Avoid overly complex compilation videos or slow educational openers, which yielded near-zero engagement compared to narrative-driven episodic content.",
-   "Maintain high stakes right from the opening scene, using supernatural or dramatic questions to capture viewers within the first few seconds.",
-   "Conclude episodes with clear moral takeaways or dramatic cliffhangers to naturally prompt audience comments and return visits."
+   "Mythological and divine stories with strong emotional hooks (e.g., Mahadev, Krishna) drive the highest initial views compared to educational or niche topics.",
+   "Keep narratives fast-paced from the very first minute, as overall watch percentages remain low across most categories.",
+   "Blend mystery with classic folklore (like Gopal Bhar or Jataka tales) to keep audience engagement stable past the introductory chapters.",
+   "Shorter, highly dramatic core conflicts perform better than slow-burn educational segments, which tend to see immediate viewer drop-off.",
+   "End episodes with a clear moral dilemma or open-ended question to seamlessly transition viewers into comment engagement."
   ],
   "titles": [
-   "Titles featuring direct, dramatic questions (e.g., 'হনুমান কি সত্যিই সূর্য গিলেছিল?') generate stronger initial curiosity and clicks.",
-   "Using emotional and high-stakes words like 'রহস্য' (mystery), 'অলৌকিক' (miraculous), or 'ভীতি' (fear) effectively captures attention in the feed.",
-   "Keeping titles concise with strong character-action combinations outperforms long descriptive sentences or multi-part formatting."
+   "Titles framed around direct questions or extreme emotional events (e.g., discoveries, births, mysteries) significantly outperform generic episode listings.",
+   "Using impactful visual trigger words in Bengali (such as 'অলৌকিক', 'রহস্য', 'অলৌকিক জন্ম') captures higher curiosity and clicks.",
+   "Title testing shows that swapping generic labels for punchy, conflict-driven alternatives increases immediate audience interest."
   ],
   "requests": [
-   "Stories focused on Lord Mahadev and devotional themes ('হর হর মহাদেব')",
-   "Interactive quiz questions embedded within the video content",
-   "Adventures involving mystery-solving characters like Rabi and Sayan",
-   "Tales featuring young Hanuman and his divine powers",
-   "Rainy day or weather-themed atmospheric episodes"
+   "ghost stories and supernatural puzzles",
+   "interactive quiz questions within the narrative",
+   "favorite character highlights and deep dives",
+   "rainy day and weather-themed adventures",
+   "magical cooking and kitchen mystery challenges",
+   "mythological origin stories of ancient deities"
   ]
  }
 }

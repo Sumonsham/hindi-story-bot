@@ -1,0 +1,120 @@
+{
+ "agent": "Story Scout",
+ "title": "অভিশপ্ত বাঁশবনে অলৌকিক সোনার হরিণ! 🦌✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Benu",
+   "actor": "lib_k_benu_652fd",
+   "in_library": true
+  },
+  {
+   "name": "Golden Deer",
+   "actor": "lib_k_golden_deer_cbf14",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Deep cursed bamboo forest at midnight with thick blue winter mist.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 2,
+   "place": "Foggy winter bamboo path with moonlight streaming.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 3,
+   "place": "Deep clearing inside bamboo forest with glowing magic sparks.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 4,
+   "place": "Forest clearing filled with bright blue magical illumination.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 5,
+   "place": "Forest clearing under cold starry midnight sky.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 6,
+   "place": "Edge of bamboo clearing under winter fog.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 7,
+   "place": "Cursed Bamboo path with golden bamboo stalks glowing.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 8,
+   "place": "Path leading to frozen river under misty moonlight.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 9,
+   "place": "Frozen rushing riverbank with broken wooden bridge logs floating.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 10,
+   "place": "Riverbank wood side with blue light glowing around fallen log.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 11,
+   "place": "Glowing riverbank with warm golden light shower.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 12,
+   "place": "Riverbank with soft starlight shining.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 13,
+   "place": "Riverbank bridge construction site.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 14,
+   "place": "Completed wooden bridge site illuminated by radiant golden deer aura.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 15,
+   "place": "Forest trail illuminated by golden morning winter sun fog.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 16,
+   "place": "Sunlit misty village path flanked by green winter paddy fields.",
+   "drawn_as": "village_road"
+  }
+ ],
+ "missing_elements": [
+  "Deep clearing inside bamboo forest with glowing magic sparks."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-04T13:57+00:00"
+}

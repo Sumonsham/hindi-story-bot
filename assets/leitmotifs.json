@@ -13,23 +13,23 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 5
+  "stories": 7
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 3
+  "stories": 4
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
-  "stories": 2
+  "stories": 3
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 3
+  "stories": 4
  },
  "mantri": {
   "motif": "single piano note reverb",
-  "stories": 3
+  "stories": 4
  },
  "palace guard": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 2
+  "stories": 3
  },
  "mithu": {
   "motif": "low cello drone",
@@ -69,7 +69,7 @@
  },
  "senapati": {
   "motif": "glass wind chimes",
-  "stories": 2
+  "stories": 3
  },
  "rajvaidya": {
   "motif": "soft ghostly choir",
@@ -77,7 +77,7 @@
  },
  "rani": {
   "motif": "slow harmonium chord",
-  "stories": 1
+  "stories": 2
  },
  "lakshmana": {
   "motif": "low tanpura drone",
@@ -137,6 +137,34 @@
  },
  "vidyapati": {
   "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "benu": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "golden deer": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "arjuna": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "yudhishthira": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "bhima": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "dronacharya": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "ekalavya": {
+  "motif": "distant temple bell",
   "stories": 1
  }
 }

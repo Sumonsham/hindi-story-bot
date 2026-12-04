@@ -1,0 +1,150 @@
+{
+ "agent": "Story Scout",
+ "title": "শীতের রাতে ভাসমান ইলিশের রহস্য! | Gopal Bhar Cartoon 🐟✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v8210f9",
+   "in_library": true
+  },
+  {
+   "name": "Rani",
+   "actor": "rani_va92d35",
+   "in_library": true
+  },
+  {
+   "name": "Gopal's wife",
+   "actor": "gopal_bou_vd27100",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Senapati",
+   "actor": "senapati_v96222f",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Royal court of Krishnanagar",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 2,
+   "place": "Pillar corridor in royal court hall",
+   "drawn_as": "ghar",
+   "room": "corridor"
+  },
+  {
+   "scene": 3,
+   "place": "Village path with winter morning sun and mustard fields",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 4,
+   "place": "Village path by a pond",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 5,
+   "place": "Courtyard of Gopal's mud house with earthen stove",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 6,
+   "place": "Foggy evening path with oil lamp post near palace entrance",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 7,
+   "place": "Feast hall in court with low dining tables and silver platters",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "Royal court banquet center stage",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 9,
+   "place": "Center of court hall on a decorative brass pedestal",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 10,
+   "place": "Dish vessel stand with glowing floating fish illusion",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 11,
+   "place": "Court hall center floor",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 12,
+   "place": "Court center hall explosion frame",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 13,
+   "place": "Court main floor near throne",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 14,
+   "place": "Royal throne area bathed in warm golden light",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 15,
+   "place": "Village road illuminated by moon and stars",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 16,
+   "place": "Warm cozy porch of Gopal's mud house illuminated by oil lamp",
+   "drawn_as": "zamindar_bari"
+  }
+ ],
+ "missing_elements": [
+  "Feast hall in court with low dining tables and silver platters",
+  "Center of court hall on a decorative brass pedestal",
+  "Court hall center floor",
+  "Court center hall explosion frame"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-04T13:57+00:00"
+}

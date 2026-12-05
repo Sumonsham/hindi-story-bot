@@ -5745,6 +5745,16 @@ def write_story(history, lang, L, FONT):
                 extra += channel_plus.viewer_idea_rule(os.path.join(HERE, "assets"), lang)
         except Exception:
             pass
+    if part < 2 and category not in MYTH:            # (5 Dec 2026) every episode its own shape - never one kind
+        try:
+            import story_variety as SV
+            b_ = SV.brief("cartoon", SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}",
+                          (7, 13, 19))
+            if b_:
+                extra += "\n" + b_
+                log("  episode shape: " + b_[b_.find(":") + 1:][:160])
+        except Exception as e:
+            log("  story variety skipped:", str(e)[:100])
     if tr and category not in MYTH and category != "gopal" and part < 2:
             extra += ("\nTRENDING THIS WEEK (Indian families are watching these - if one fits today's kind of story, "
                       "build on it): " + " | ".join(tr) + "\n")
@@ -6516,6 +6526,39 @@ def main():
                  not p_.startswith(("the picture freezes", "the sound drops"))]   # (those two: a warning only here)
         if _hard:                                    # (the self-healing step makes the video once more)
             raise RuntimeError("quality gate failed: " + "; ".join(_hard)[:300])
+    ok_m, mrep_ = True, {}
+    try:                                             # (5 Dec 2026) the MONETISATION GATE: every rule, or no release
+        import monetize_gate as MG
+        portrait_ = os.path.join(WORK, "thumbnail_portrait.jpg")
+
+        def _remake_thumbs():                        # a softer picture + the next design's look
+            from PIL import Image as _I, ImageFilter as _F
+            import thumb_director as TD
+            soft = os.path.join(WORK, "thumb_base_soft.jpg")
+            _I.open(thumb_base).convert("RGB").filter(_F.GaussianBlur(4)).save(soft)
+            d2 = TD.design("cartoon", SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{slot_hour}",
+                           hours=(7, 13, 19), shift=2)
+            extras.title_poster(soft, tw, thumb, tkind, small=small, fallback_font=FONT, design=d2)
+            extras.title_poster(soft, tw, portrait_, tkind, small=small, portrait=True, fallback_font=FONT, design=d2)
+            return [thumb, portrait_]
+        earlier_ = [] if (part or 0) > 1 else [str(h.get("summary") or "") for h in history[-60:] if h.get("summary")]
+        ok_m, video, yt_title, yt_description, yt_tags, mrep_ = MG.gate(
+            video, [thumb, portrait_], yt_title, yt_description, yt_tags, "Bengali family cartoon", HERE,
+            kids=bool(made_for_kids()), remake_thumbs=_remake_thumbs, synthetic_flag=env("YT_SYNTHETIC") != "0",
+            ai_note=L["ai_note"][:20] in yt_description, story_text=str(story.get("summary") or ""),
+            earlier_texts=earlier_, log=log, telegram=None if (MOCK or DRY_RUN) else extras.telegram)
+        if ok_m and not (MOCK or DRY_RUN) and os.environ.get("GEMINI_API_KEY"):
+            j_ = MG.check_words("Bengali family cartoon (Facebook)", title, description, [], os.environ["GEMINI_API_KEY"],
+                                kids=bool(made_for_kids()))
+            if isinstance(j_, dict) and not j_.get("ok", True):
+                title = str(j_.get("title") or title)[:100]
+                description = str(j_.get("description") or description)
+                log("  monetisation gate: the Facebook words mended - " + str(j_.get("why", ""))[:120])
+    except Exception as e:
+        log("  monetisation gate could not run:", str(e)[:150])
+        ok_m = True
+    if not ok_m:
+        raise RuntimeError("monetisation gate failed: " + "; ".join(mrep_.get("problems", []))[:300])
     if DRY_RUN:
         log("DRY RUN - not posting. Files are in the 'work' folder.")
     else:

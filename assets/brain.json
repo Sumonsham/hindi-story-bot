@@ -61,9 +61,9 @@
    "last": "2026-12-01"
   },
   "নিজের": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "মঙ্গল": {
    "days": 1,
@@ -71,19 +71,19 @@
    "last": "2026-12-01"
   },
   "gopal": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "প্রশ্নের": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "শীতের": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "চিকেন": {
    "days": 3,
@@ -96,9 +96,9 @@
    "last": "2026-12-04"
   },
   "জানতে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "cheetah": {
    "days": 1,
@@ -146,19 +146,19 @@
    "last": "2026-12-03"
   },
   "বাজি": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "চালের": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "জমকালো": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "imli": {
    "days": 1,
@@ -171,9 +171,9 @@
    "last": "2026-12-01"
   },
   "সাজানোর": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bhai": {
    "days": 1,
@@ -186,14 +186,14 @@
    "last": "2026-12-01"
   },
   "bhar": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "মাছের": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "কাণ্ড": {
    "days": 1,
@@ -236,14 +236,14 @@
    "last": "2026-12-01"
   },
   "মন্ত্রীর": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "পারলেন": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "253–254": {
    "days": 1,
@@ -261,14 +261,14 @@
    "last": "2026-12-01"
   },
   "গেল": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "প্রাণ": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "বেহাল": {
    "days": 3,
@@ -301,9 +301,9 @@
    "last": "2026-12-01"
   },
   "রাতে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "മികച്ച": {
    "days": 1,
@@ -331,9 +331,9 @@
    "last": "2026-12-01"
   },
   "জমে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "most": {
    "days": 2,
@@ -341,9 +341,9 @@
    "last": "2026-12-02"
   },
   "গোপাল": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "সিটিতে": {
    "days": 1,
@@ -351,9 +351,9 @@
    "last": "2026-12-01"
   },
   "মৃতদেহ": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রোমাঞ্চকর": {
    "days": 1,
@@ -411,9 +411,9 @@
    "last": "2026-12-01"
   },
   "funny": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-01",
-   "last": "2026-12-01"
+   "last": "2026-12-05"
   },
   "দোকানে": {
    "days": 1,
@@ -431,14 +431,14 @@
    "last": "2026-12-04"
   },
   "tiger": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-01",
-   "last": "2026-12-01"
+   "last": "2026-12-05"
   },
   "উঠল": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "robot": {
    "days": 1,
@@ -451,9 +451,9 @@
    "last": "2026-12-03"
   },
   "খুঁজতে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "shiva": {
    "days": 1,
@@ -491,14 +491,14 @@
    "last": "2026-12-01"
   },
   "animation": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-01",
-   "last": "2026-12-02"
+   "last": "2026-12-05"
   },
   "ভাঁড়ের": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "পাওয়ারস": {
    "days": 1,
@@ -506,9 +506,9 @@
    "last": "2026-12-01"
   },
   "রহস্য": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "দশা": {
    "days": 3,
@@ -521,9 +521,9 @@
    "last": "2026-12-01"
   },
   "জ্বলে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "away": {
    "days": 1,
@@ -561,14 +561,14 @@
    "last": "2026-12-01"
   },
   "latest": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "জাদু": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-01",
-   "last": "2026-12-03"
+   "last": "2026-12-05"
   },
   "সমাধানে": {
    "days": 1,
@@ -596,9 +596,9 @@
    "last": "2026-12-01"
   },
   "double": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "আলু": {
    "days": 1,
@@ -606,9 +606,9 @@
    "last": "2026-12-01"
   },
   "মজার": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-01",
-   "last": "2026-12-02"
+   "last": "2026-12-05"
   },
   "killing": {
    "days": 1,
@@ -616,14 +616,14 @@
    "last": "2026-12-01"
   },
   "ভোজ": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রানিও": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "viral": {
    "days": 1,
@@ -676,9 +676,9 @@
    "last": "2026-12-01"
   },
   "খেয়ে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "বিশাল": {
    "days": 1,
@@ -696,14 +696,14 @@
    "last": "2026-12-01"
   },
   "সুস্বাদু": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "মুগ্ধ": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "helicopter": {
    "days": 1,
@@ -731,9 +731,9 @@
    "last": "2026-12-01"
   },
   "রাখলেন": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "suspense": {
    "days": 1,
@@ -756,9 +756,9 @@
    "last": "2026-12-01"
   },
   "প্রদীপ": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "নদীর": {
    "days": 3,
@@ -766,9 +766,9 @@
    "last": "2026-12-03"
   },
   "তৈরি": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "action": {
    "days": 1,
@@ -776,9 +776,9 @@
    "last": "2026-12-01"
   },
   "দাদা": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "boltu": {
    "days": 1,
@@ -821,14 +821,14 @@
    "last": "2026-12-03"
   },
   "অমলেট": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "কথা": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "boss": {
    "days": 1,
@@ -861,9 +861,9 @@
    "last": "2026-12-01"
   },
   "ঝরেও": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "বাড়িতে": {
    "days": 1,
@@ -896,19 +896,19 @@
    "last": "2026-12-01"
   },
   "হাতে": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রাজা": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রানির": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "গায়েব": {
    "days": 1,
@@ -941,9 +941,9 @@
    "last": "2026-12-02"
   },
   "গোপালভাঁড়": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "আসে": {
    "days": 1,
@@ -956,9 +956,9 @@
    "last": "2026-12-02"
   },
   "রাজপ্রাসাদের": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "aitechnology": {
    "days": 1,
@@ -1076,9 +1076,9 @@
    "last": "2026-12-02"
   },
   "হানা": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "কোথা": {
    "days": 1,
@@ -1091,9 +1091,9 @@
    "last": "2026-12-02"
   },
   "little": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-02",
-   "last": "2026-12-02"
+   "last": "2026-12-05"
   },
   "ভেঙে": {
    "days": 3,
@@ -1101,14 +1101,14 @@
    "last": "2026-12-04"
   },
   "সবার": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রান্নাঘরে": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "quiz🌿": {
    "days": 1,
@@ -1166,9 +1166,9 @@
    "last": "2026-12-02"
   },
   "মন্ত্রী": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "two": {
    "days": 1,
@@ -1216,14 +1216,14 @@
    "last": "2026-12-02"
   },
   "উড়ল": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "হুঁশ": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bijoy": {
    "days": 1,
@@ -1241,14 +1241,14 @@
    "last": "2026-12-02"
   },
   "বিরক্ত": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "আকস্মিক": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "ভারতের": {
    "days": 1,
@@ -1416,9 +1416,9 @@
    "last": "2026-12-02"
   },
   "হয়": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "talented": {
    "days": 1,
@@ -1486,9 +1486,9 @@
    "last": "2026-12-02"
   },
   "kids": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-02",
-   "last": "2026-12-02"
+   "last": "2026-12-05"
   },
   "dibosh": {
    "days": 1,
@@ -1546,9 +1546,9 @@
    "last": "2026-12-02"
   },
   "বোয়ার": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-03",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "আতঙ্ক": {
    "days": 1,
@@ -1566,14 +1566,14 @@
    "last": "2026-12-03"
   },
   "ভুটুরে": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-03",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "কান্দো": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-03",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রাজ্যজুড়ে": {
    "days": 1,
@@ -1581,9 +1581,9 @@
    "last": "2026-12-03"
   },
   "বাঘের": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-03",
-   "last": "2026-12-03"
+   "last": "2026-12-05"
   },
   "মহাবিপদে": {
    "days": 1,
@@ -1596,14 +1596,14 @@
    "last": "2026-12-04"
   },
   "ফাঁদ": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "প্রাণভয়ে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "crane": {
    "days": 1,
@@ -1611,14 +1611,14 @@
    "last": "2026-12-04"
   },
   "নাকোল": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "ধরা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "sujata": {
    "days": 1,
@@ -1626,9 +1626,9 @@
    "last": "2026-12-04"
   },
   "হলো": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "tale": {
    "days": 1,
@@ -1646,19 +1646,19 @@
    "last": "2026-12-04"
   },
   "চুরি": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "পাতলেন": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "মহিষের": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "crab": {
    "days": 1,
@@ -1666,24 +1666,24 @@
    "last": "2026-12-04"
   },
   "করতে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "সঙ্গীরা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "পড়ে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "এমন": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "jataka": {
    "days": 1,
@@ -1691,39 +1691,419 @@
    "last": "2026-12-04"
   },
   "তার": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "আসোল": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "সন্ধি": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "তাড়া": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "চালে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "পালাচ্ছে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "নবাবকে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
+  },
+  "mishti": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "donkey": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "bichar": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "হাস": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "jadu": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "cola": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "rupkothar": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "বিড়ালছানা": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "কোল্ড": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "moral": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "সুন্দরবনের": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "সুন্দরবনে": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "পালালো": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "গাছ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "shiyaler": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "gas": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "হায়না": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "করতেই": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "animal": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "বিপদের": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "করতেন": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "পুকুরে": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "kind": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "has": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "মিটিং": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "fox": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "sundarban": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "biralchhana": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "সেই": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "বাঘ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "cinema": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "jadur": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "lies": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "মেয়েটি": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "coca": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "সাপ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "ধরর": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "bagher": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "loo": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "sobar": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "naughty": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "বিচার": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "হাঁস": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "ভূত": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "jhuli": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "চাষ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "attack": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "শিয়ালের": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "সাথে": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "নিয়ে": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "ডিংস": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "বন্ধু": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "বাঁশ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "scary": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "তরমুজ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "চুড়ি": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "ছাগলের": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "জাদুর": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "সোনার": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "tunoo": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "হরিণ": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "ropkothar": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "রাত": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "লড়াই": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "রাজকন্যার": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "jongoler": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "thakurmar": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "মিষ্টি": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "rajkonyar": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "lazy": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "reign": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "জঙ্গলের": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "bor": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "কাল": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "hearted": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
+  },
+  "মালিক": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
   }
  },
  "yt_seen": {
@@ -1748,8 +2128,8 @@
   "SIowlIAx6a8": {
    "title": "গোপাল ভাঁড়ের হাতে তৈরি সুস্বাদু অমলেট খেয়ে রাজা-রানিও মুগ্ধ | Gopal Bhar | New Episode 2026",
    "first": "2026-12-01",
-   "views": 532349,
-   "last": "2026-12-04"
+   "views": 559327,
+   "last": "2026-12-05"
   },
   "MquhEqWX-KM": {
    "title": "রাজা ভোজের আয়োজন করলেন। || Gopal Bhar || Latest Ep 2026 ||",
@@ -1796,26 +2176,26 @@
   "ClNPeUy2SOA": {
    "title": "শীতের রাতে জমে উঠল গোপাল ভাঁড়ের জমকালো মাছের ভোজ! | Gopal Bhar | New Episode 2027",
    "first": "2026-12-01",
-   "views": 679716,
-   "last": "2026-12-04"
+   "views": 880203,
+   "last": "2026-12-05"
   },
   "n5ZotoNv7TI": {
    "title": "মন্ত্রীর মৃতদেহ সাজানোর চালের কথা জানতে পারলেন গোপাল দাদা! | Gopal Bhar | New Episode 2026",
    "first": "2026-12-01",
-   "views": 268883,
-   "last": "2026-12-04"
+   "views": 277712,
+   "last": "2026-12-05"
   },
   "gnb_BVhoUOQ": {
    "title": "রানির প্রশ্নের রহস্য খুঁজতে গোপাল দাদা বাজি রাখলেন নিজের প্রাণ! | Gopal Bhar | New Episode 2026",
    "first": "2026-12-01",
-   "views": 284161,
-   "last": "2026-12-04"
+   "views": 311058,
+   "last": "2026-12-05"
   },
   "WF-JI3OzlME": {
    "title": "ঝরেও জ্বলে প্রদীপ | Gopal Bhar (Bengali) | Double Gopal",
    "first": "2026-12-01",
-   "views": 199849,
-   "last": "2026-12-04"
+   "views": 203175,
+   "last": "2026-12-05"
   },
   "Ji4wS75IXDc": {
    "title": "Sheru Bhai vs Cheetah Boss 🦁⚡ | World's Most Expensive Helicopter Deal",
@@ -1910,8 +2290,8 @@
   "6Mo6y83hBq8": {
    "title": "রাজপ্রাসাদের রান্নাঘরে গোপাল ভাঁড়ের আকস্মিক হানা! সবার উড়ল হুঁশ!গোপালভাঁড় | New Episode 2026",
    "first": "2026-12-02",
-   "views": 271602,
-   "last": "2026-12-04"
+   "views": 276837,
+   "last": "2026-12-05"
   },
   "A93h39areUY": {
    "title": "শ্মশানঘাটে মন্ত্রীর চিতা, গোপাল ভাঁড়ের চোখে জল | Gopal Bhar | New Episode 2026",
@@ -1922,8 +2302,8 @@
   "0UWR6-VKQbg": {
    "title": "গোপাল বিরক্ত হয় | Gopal Bhar | Best Of Gopal Bhar",
    "first": "2026-12-02",
-   "views": 182845,
-   "last": "2026-12-04"
+   "views": 190217,
+   "last": "2026-12-05"
   },
   "WuSpbH6DCio": {
    "title": "মন্ত্রী গরীব লোকটির বাড়িটা ভেঙে দিলেন। || Gopal Bhar || Latest Ep 2026 ||",
@@ -2042,32 +2422,32 @@
   "4ScyG5CXInI": {
    "title": "ভুটুরে বোয়ার ভুটুরে কান্দো | Gopal Bhar (Bengali) | Double Gopal",
    "first": "2026-12-03",
-   "views": 224987,
-   "last": "2026-12-04"
+   "views": 236570,
+   "last": "2026-12-05"
   },
   "qs2nlFyR8Wk": {
    "title": "আসোল কে নাকোল কে | Gopal Bhar (Bengali) | Double Gopal",
    "first": "2026-12-04",
-   "views": 353489,
-   "last": "2026-12-04"
+   "views": 410944,
+   "last": "2026-12-05"
   },
   "M7sGqSNMcPk": {
    "title": "গোপাল এমন ফাঁদ পাতলেন, মন্ত্রীর চুরি ধরা পড়ে গেল! | Gopal Bhar | New Episode 2026",
    "first": "2026-12-04",
-   "views": 204550,
-   "last": "2026-12-04"
+   "views": 239836,
+   "last": "2026-12-05"
   },
   "O9tEp8ofbIA": {
    "title": "মহিষের তাড়া খেয়ে প্রাণভয়ে পালাচ্ছে মন্ত্রী ও তার সঙ্গীরা! | Gopal Bhar | New Episode 2026",
    "first": "2026-12-04",
-   "views": 139626,
-   "last": "2026-12-04"
+   "views": 141432,
+   "last": "2026-12-05"
   },
   "ZvVYnrVgr8s": {
    "title": "গোপাল ভাঁড়ের চালে নবাবকে করতে হলো সন্ধি | Gopal Bhar | New Episode 2026",
    "first": "2026-12-04",
-   "views": 133259,
-   "last": "2026-12-04"
+   "views": 201764,
+   "last": "2026-12-05"
   },
   "j2hg8fgckhI": {
    "title": "Maharani Sujata | EP:01 | Jataka Story | Audio Story | GM ORIGINAL'S",
@@ -2080,6 +2460,114 @@
    "first": "2026-12-04",
    "views": 10,
    "last": "2026-12-04"
+  },
+  "N7lX88jGx9g": {
+   "title": "ভূত ধরর কাল | Gopal Bhar (Bengali) | Double Gopal",
+   "first": "2026-12-05",
+   "views": 220424,
+   "last": "2026-12-05"
+  },
+  "fMOiLsBK4sk": {
+   "title": "বিপদের বন্ধু গোপাল | Gopal Bhar | Full Episode | Episode 535",
+   "first": "2026-12-05",
+   "views": 170364,
+   "last": "2026-12-05"
+  },
+  "1wCfWW8cLgY": {
+   "title": "গোপাল চাষ করতেন || Gopal Bhar || Latest Ep 2026 ||",
+   "first": "2026-12-05",
+   "views": 167082,
+   "last": "2026-12-05"
+  },
+  "rRB0gJvm3Hs": {
+   "title": "রাত ২ টা - জঙ্গলের সেই মেয়েটি! Bhuter Cartoon | Horror Story | Scary Animation | Bangla Bhuter Golpo",
+   "first": "2026-12-05",
+   "views": 459250,
+   "last": "2026-12-05"
+  },
+  "2xUjwKQy57c": {
+   "title": "রাজকন্যার বর বিচার | Rajkonyar Bor Bichar | নতুন বাংলা গল্প",
+   "first": "2026-12-05",
+   "views": 310645,
+   "last": "2026-12-05"
+  },
+  "C47eLSr7l-Q": {
+   "title": "😱 জাদুর সোনার হাঁস! 🦆✨| New Fox Cartoon | Bangla Cartoon | Rupkothar Golpo | Moral Story | Cartoon",
+   "first": "2026-12-05",
+   "views": 134674,
+   "last": "2026-12-05"
+  },
+  "-kWpBVEfOYE": {
+   "title": "পুকুরে তরমুজ চাষ | fox cartoon |শিয়ালের কার্টুন | bangla cartoon |ropkothar golpo| cartoon।",
+   "first": "2026-12-05",
+   "views": 85046,
+   "last": "2026-12-05"
+  },
+  "OhQEPsEJlBA": {
+   "title": "The Lazy Donkey's Reign of Lies! 😂 | Bengali Cartoon Story | Bangla Moral Story",
+   "first": "2026-12-05",
+   "views": 64664,
+   "last": "2026-12-05"
+  },
+  "zjYIPxd0_H0": {
+   "title": "সুন্দরবনে সাপ ভূত ও হায়না ও বাঘ ভূতের লড়াই। Sundarban Cartoon।Sundarban Tiger Attack।Bagher cartoon",
+   "first": "2026-12-05",
+   "views": 48604,
+   "last": "2026-12-05"
+  },
+  "0Nk20MlnL20": {
+   "title": "Naughty Little Tunoo and Kind-hearted Loo the Fox 🦆 🦊 | Bengali Cartoon Story",
+   "first": "2026-12-05",
+   "views": 47308,
+   "last": "2026-12-05"
+  },
+  "lC7FU-o2qSE": {
+   "title": "জাদুর চুড়ি গাছ | Bangla Shiyaler cinema | Fox Cartoon | Rupkothar Golpo | Thakurmar Jhuli | Cartoon",
+   "first": "2026-12-05",
+   "views": 23679,
+   "last": "2026-12-05"
+  },
+  "me6UY98e31c": {
+   "title": "সুন্দরবনের গো বাঘ || Sundarban Bagher Golpo || Bangla Animation Story || Sundarban Tiger Cartoon",
+   "first": "2026-12-05",
+   "views": 18923,
+   "last": "2026-12-05"
+  },
+  "I-CcJMzXXxY": {
+   "title": "হরিণ আর শিয়ালের মজার গল্প 😂🦌🦊 | Funny Animal Story #shorts",
+   "first": "2026-12-05",
+   "views": 16729,
+   "last": "2026-12-05"
+  },
+  "ylY4Ef4_bAs": {
+   "title": "জাদুর কোল্ড ডিংস গাছ | jadur Coca-Cola gas | Bangla cartoon | Rupkothar golpo | fox cartoon |",
+   "first": "2026-12-05",
+   "views": 16423,
+   "last": "2026-12-05"
+  },
+  "j5NBn3utVUs": {
+   "title": "মিষ্টি বিড়ালছানা | Mishti Biralchhana | Bangla Cartoon Golpo | Bengali Kids Stories",
+   "first": "2026-12-05",
+   "views": 15149,
+   "last": "2026-12-05"
+  },
+  "dqQPq10cDW4": {
+   "title": "জাদুর সোনার হাস | Jadur Sobar Has | Bangla Shiyaler Cartoon 2026 | Rupkothar Golpo | Fox Cartoon |",
+   "first": "2026-12-05",
+   "views": 14794,
+   "last": "2026-12-05"
+  },
+  "RUWV6RNbh_c": {
+   "title": "Bangla Cartoon | ছাগলের সাথে বাঘের মিটিং! মালিক বাঁশ নিয়ে তাড়া করতেই পালালো বাঘ 😂",
+   "first": "2026-12-05",
+   "views": 12998,
+   "last": "2026-12-05"
+  },
+  "_2U6b7m3_Y8": {
+   "title": "জঙ্গলের জাদু | Jongoler Jadu | Bangla Cartoon Stories | Kids Animation",
+   "first": "2026-12-05",
+   "views": 12204,
+   "last": "2026-12-05"
   }
  },
  "ideas": [
@@ -2412,53 +2900,143 @@
    "t": "The palace kitchen during a grand festival when a stray monkey steals the Queen's special sweet, creating absolute chaos.",
    "day": "2026-12-04",
    "offered": 2
+  },
+  {
+   "t": "A royal banquet in Krishnagar where Gopal Bhar serves a magical floating fish dish that exposes a greedy minister's disguise.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A haunted mustard field outside the village where Gopal tricks local imposters pretending to be headless ghosts seeking vengeance.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "The royal granary during a harsh winter frost where Gopal invents a clever heating trap to catch midnight food thieves.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A riverside village market where Gopal sets up a fake fortune-telling stall to outsmart arrogant tax collectors from the capital.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "The royal palace courtyard where Gopal trains a stubborn farm buffalo to chase corrupt courtiers who tried to steal peasant lands.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A quiet rural pond at midnight where Gopal uses glowing lanterns to trick corrupt village guards into exposing hidden stolen gold.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A royal banquet in Krishnagar where Gopal Bhar serves a magical floating fish dish that exposes a greedy minister's disguise.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A haunted mustard field outside the village where Gopal tricks local imposters pretending to be headless ghosts seeking vengeance.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "The royal granary during a harsh winter frost where Gopal invents a clever heating trap to catch midnight food thieves.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A riverside village market where Gopal sets up a fake fortune-telling stall to outsmart arrogant tax collectors from the capital.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "The royal palace courtyard where Gopal trains a stubborn farm buffalo to chase corrupt courtiers who tried to steal peasant lands.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A quiet rural pond at midnight where Gopal uses glowing lanterns to trick corrupt village guards into exposing hidden stolen gold.",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A cursed bamboo forest at midnight where a glowing golden deer tests a greedy woodcutter's honesty with a magical vanishing axe",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A deep riverbank during a stormy night where a talking water-fox offers a poor fisherman limitless fish in exchange for his shadow",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "An isolated village hut near the edge of the Sundarbans where a sly jackal convinces a foolish tiger that the moon has fallen into a honey jar",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A haunted banyan tree in a remote village where a crying phantom baby lures unsuspecting travelers into a trap of endless illusions",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A secret orchard of magical glowing watermelons guarded by a grumpy forest spirit who punishes thieves by turning them into stone statues",
+   "day": "2026-12-05",
+   "offered": 0
+  },
+  {
+   "t": "A lonely mountain pathway where a lazy donkey tries to fake a broken leg to avoid carrying heavy rice sacks, only to meet a wise old bear",
+   "day": "2026-12-05",
+   "offered": 0
   }
  ],
  "google": {
   "thakurmar jhuli cartoon": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "stories story bangla": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "what is the moral of the story bangla meaning": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রূপকথার গল্প বাংলা": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo new": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli shakchunni": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রূপকথার গল্প সংগ্রহ করেছেন এমন একজন লেখকের নাম": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli golpo pdf": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo video": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli video": {
    "days": 3,
@@ -2466,84 +3044,84 @@
    "last": "2026-12-04"
   },
   "gopal bhar photo": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রূপকথার গল্প লিখিত": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "short moral story bangla": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "moral of the story bangla lyrics": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo story": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo youtube": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo konna": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "gopal bhar bangla": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "islamic moral story bangla": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রূপকথার গল্প বাংলা কার্টুন": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo script": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "gopal bhar new episode": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-01",
-   "last": "2026-12-01"
+   "last": "2026-12-05"
   },
   "gopal bhar golpo": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli golpo": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli movie": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "গোপাল ভার": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "gopal bhar cartoon": {
    "days": 4,
@@ -2551,14 +3129,14 @@
    "last": "2026-12-04"
   },
   "রূপকথার গল্পের নাম": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "রূপকথার গল্প কার্টুন": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "gopal bhar real photo": {
    "days": 4,
@@ -2566,14 +3144,14 @@
    "last": "2026-12-04"
   },
   "রূপকথার গল্প বই": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "মোরাল স্টোরি বাংলা": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli bangla cartoon": {
    "days": 3,
@@ -2581,29 +3159,34 @@
    "last": "2026-12-04"
   },
   "moral story for kids bangla": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "bangla cartoon golpo book": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-01",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli series": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-02",
-   "last": "2026-12-02"
+   "last": "2026-12-05"
   },
   "gopal bhar video": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-02",
-   "last": "2026-12-04"
+   "last": "2026-12-05"
   },
   "thakurmar jhuli pdf": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-02",
-   "last": "2026-12-02"
+   "last": "2026-12-05"
+  },
+  "গোপাল ভার নতুন পর্ব 2026": {
+   "days": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05"
   }
  },
  "library": [
@@ -3025,28 +3608,6 @@
   ],
   "weak": [
    {
-    "title": "সায়নের কেন? পর্ব ৩: আকাশে বৃষ্টি কীভাবে তৈরি হয়? 🌧️",
-    "kind": "keno",
-    "slot": "2026-12-02@7",
-    "views": 0,
-    "yt_pct": 0,
-    "fb_s": null,
-    "likes": 1,
-    "comments": 1,
-    "opening": "sound"
-   },
-   {
-    "title": "গোপাল ভাঁড় ও অলৌকিক জলের রহস্য! 🧪👑 #shorts #gkinbangali",
-    "kind": "gopal",
-    "slot": "2026-12-02@13",
-    "views": 0,
-    "yt_pct": 0,
-    "fb_s": null,
-    "likes": 1,
-    "comments": 1,
-    "opening": "voice"
-   },
-   {
     "title": "শ্রীকৃষ্ণের লীলা পর্ব ২: ২: কৃষ্ণ ও পূতনা বধ রহস্য 🍼✨ #shorts #gkinbangali",
     "kind": "krishna",
     "slot": "2026-12-02@19",
@@ -3056,12 +3617,34 @@
     "likes": 0,
     "comments": 1,
     "opening": "sound"
+   },
+   {
+    "title": "শিখি মজায় পর্ব ৬: মেঘের দেশে জাদুকরী পাঁচ বর্ণ! | Bengali Consonants ত থ দ ধ ন ",
+    "kind": "learn",
+    "slot": "2026-12-03@7",
+    "views": 0,
+    "yt_pct": 0,
+    "fb_s": null,
+    "likes": 0,
+    "comments": 1,
+    "opening": "voice"
+   },
+   {
+    "title": "রামায়ণ পর্ব ৪: পাথরের কান্না ও অহল্যার অলৌকিক মুক্তি! 🏹✨ | Ramayan",
+    "kind": "ramayan",
+    "slot": "2026-12-03@19",
+    "views": 0,
+    "yt_pct": 0,
+    "fb_s": null,
+    "likes": 1,
+    "comments": 1,
+    "opening": "sound"
    }
   ],
   "best_kinds": [
-   "gopal",
    "mahadev",
-   "krishna"
+   "krishna",
+   "gopal"
   ],
   "n": 30
  },
@@ -3123,6 +3706,12 @@
    "day": "2026-12-04",
    "views": 679716,
    "ok": true
+  },
+  {
+   "id": "SIowlIAx6a8",
+   "day": "2026-12-05",
+   "views": 559327,
+   "ok": false
   }
  ],
  "craft": [
@@ -3179,9 +3768,10 @@
   "Transition cleanly between dialogue scenes and outdoor walking sequences to keep the story moving forward."
  ],
  "playbook_day": "2026-12-04",
- "day": "2026-12-04",
+ "day": "2026-12-05",
  "drop_done": [
   "Mmd0HWqNP_Y",
+  "Y-ANdQG9nXY",
   "zuj6Np8lx7A"
  ],
  "gap_day": "2026-12-02"

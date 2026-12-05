@@ -2785,12 +2785,12 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 11,
+   "views": 12,
    "length_s": 504,
-   "yt_views": 10,
-   "yt_avg_s": 125,
-   "yt_avg_pct": 24.9,
-   "checked": "2026-12-01T09:34+00:00"
+   "yt_views": 12,
+   "yt_avg_s": 106,
+   "yt_avg_pct": 21.2,
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2835,7 +2835,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3254,7 +3254,7 @@
    "yt_views": 6,
    "yt_avg_s": 322,
    "yt_avg_pct": 62.0,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3294,7 +3294,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3665,7 +3665,7 @@
    "yt_views": 3,
    "yt_avg_s": 18,
    "yt_avg_pct": 2,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3710,7 +3710,7 @@
    "yt_views": 6,
    "yt_avg_s": 173,
    "yt_avg_pct": 24.4,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4132,12 +4132,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 6,
+   "views": 10,
    "length_s": 935,
-   "yt_views": 6,
+   "yt_views": 7,
    "yt_avg_s": 24,
    "yt_avg_pct": 2.6,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4428,7 +4428,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-01T09:34+00:00"
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4533,6 +4533,13 @@
    "views_before": 0,
    "at": "2026-11-29T22:37+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-05",
+   "old": "মহাভারত পর্ব ৩: পাখির চোখে কার তির বিদ্ধ হলো? 🏹 দ্রোণাচার্যের গোপন পরীক্ষা! Bangla",
+   "new": "মহাভারত: দ্রোণাচার্যের পাখির চোখ পরীক্ষার আসল রহস্য কী?",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -4722,12 +4729,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 29,
+   "views": 213,
    "length_s": 832,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-01T09:34+00:00"
+   "yt_views": 179,
+   "yt_avg_s": 45,
+   "yt_avg_pct": 5.5,
+   "yt_drop_at": 4,
+   "checked": "2026-12-04T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5086,6 +5094,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-04T09:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-04T22:35+00:00",
+   "thumb": true
   }
  },
  {
@@ -5154,5 +5168,46 @@
   "fb_reel": "30314341114822450",
   "fb_story": "1745745816914886",
   "yt_short": "7lILvv_DxG4"
+ },
+ {
+  "date": "2026-12-05T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-05@7",
+  "pending_comments": [
+   {
+    "id": "2193461111295046",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1160639273534447"
+   },
+   {
+    "id": "2258928627987674",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1160639273534447"
+   }
+  ],
+  "category": "animal",
+  "idea": "A cursed bamboo forest at midnight where a glowing golden deer tests a greedy woodcutter's honesty with a magical vanishing axe (told as a animal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "অভিশপ্ত বাঁশবনে অলৌকিক সোনার হরিণ! 🦌✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "বেনু কাকার"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "লোভ মানুষকে ধ্বংসের দিকে ঠেলে দেয়, কিন্তু নিঃস্বার্থ সততা ও পরোপকার হারিয়ে যাওয়া আনন্দ ও সম্মান ফিরিয়ে আনে।",
+  "title_b": "বাঁশবনে অলৌকিক আলো! 🌟 নিঝুম রাতের mysterious সোনার হরিণ",
+  "question_post": null,
+  "facebook": "1160639273534447",
+  "youtube": "R8qje40x8Dw",
+  "fb_reel": "2193461111295046",
+  "fb_story": "1497716468952769",
+  "fb_reel2": "2258928627987674",
+  "coloring": "122141715698735948",
+  "yt_short": "kMN1KGTBius"
  }
 ]

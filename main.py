@@ -5306,7 +5306,7 @@ def owner_voice_inbox():
             continue
         d0 = int(m.get("date") or 0)
         cap = str(m.get("caption") or "").strip().lower()
-        tag = cap or next((t for d, t in texts if 0 <= d - d0 <= 600 and len(t) < 40), "")
+        tag = cap or next((t for d, t in texts if 0 <= d - d0 <= 660 and len(t) < 40), "")
         if not re.search(CARTOON_WORDS_RX, tag):
             continue                                   # (an untagged voice is the horror bot's)
         sh_ = slot_of_words(tag)

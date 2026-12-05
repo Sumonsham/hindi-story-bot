@@ -1880,7 +1880,8 @@ Return ONLY JSON with exactly these keys:
  "setting": "ENGLISH: the ONE main place of the story (landscape, buildings, plants, colors, time of day). Reused in every picture",
  "characters": [{{"name": "name in English letters", "gender": "male or female",
                   "age": "child, young, adult or old", "kind": "human or animal",
-                  "look": "ENGLISH, very specific never-changing look: species/age, body size, exact colors of fur/skin/hair, clothes with exact colors, one special accessory. 20-35 words"}}],
+                  "look": "ENGLISH, very specific never-changing look: species/age, body size, exact colors of fur/skin/hair, clothes with exact colors, one special accessory. 20-35 words",
+                  "behaviour": "ENGLISH, how this character MOVES and ACTS on screen (for the animators): walk (quick small steps / slow with a stick / bouncy), habits and gestures (scratches his head when thinking, hands on hips when cross), how the face shows feelings. 15-30 words"}}],
  "source": "ENGLISH: e.g. 'Inspired by Panchatantra' / 'Inspired by Thakurmar Jhuli' / 'From the Bhagavata Purana' / 'Original story'",
  "episode_name": "2-3 word {L['name']} episode name for the thumbnail, catchy and exact (e.g. 'রাজার ধাঁধা', 'নদীর গান', 'লোভী শেয়াল')",
  "thumbnail_image": {{"hero": "the main character's name (big in the foreground, right side)", "hero_action": "ENGLISH: the hero's pose, hand gesture and very expressive face at the story's most exciting moment, e.g. 'raising one finger with a clever smile as he answers the riddle'", "second": "the second most important character's name (or '' if none)", "second_action": "ENGLISH: how the second character reacts in the middle ground, e.g. 'the king sits on his ornate throne, astonished, hand on chin'", "place": "ENGLISH: the exact place with rich authentic details and light", "moment": "ENGLISH: one sentence - the visual story of the thumbnail (what just happened)"}},
@@ -1888,6 +1889,8 @@ Return ONLY JSON with exactly these keys:
     "characters": ["names VISIBLE in the picture"],
     "action": "ENGLISH: what happens in this scene",
     "place": "ENGLISH: where in the setting + light",
+    "nature": {{"time": "morning / noon / afternoon / evening / night", "weather": "sunny / cloudy / rain / storm / fog / clear night", "wind": "calm / breeze / strong / storm", "water": "pond / river / sea / well / none - and how it moves", "trees": "which trees or plants are there (banyan, palms, bamboo, mango, paddy) and how they move", "moving": ["1-3 ENGLISH things that move by themselves in this place, e.g. 'smoke from the kitchen', 'a flag', 'clothes on a line', 'a boat rocking', 'birds flying'"]}},
+    "blocking": "ENGLISH, for the animators: where each character starts, where they move during the scene (enters from the left, walks to the pond, sits under the tree) and who faces whom",
     "mood": "one of {MOODS}",
     "ambience": ["1-2 ENGLISH background sounds that fit this place, e.g. 'birds chirping in forest', 'village morning roosters', 'river stream', 'gentle wind in trees', 'busy village market'"],
     "lines": [{{"speaker": "narrator or a character name", "text": "{L['name']} text",
@@ -6031,6 +6034,15 @@ def main():
     painted = {}                                     # 26 Nov 2026: one painted set per place of the story
     for i, (s, lines) in enumerate(zip(scenes, scene_lines)):
         if tv_ep:                                    # the cartoon's own picture of the scene (no picture service)
+            try:                                     # (5 Dec 2026) the scene's nature sets the wind: hair, cloth,
+                nat_ = s.get("nature") if isinstance(s.get("nature"), dict) else {}   # leaves and water move with it
+                w_ = {"calm": 0.2, "breeze": 0.6, "strong": 1.0, "storm": 1.35}.get(str(nat_.get("wind", "")).strip().lower())
+                if w_ is None and str(nat_.get("weather", "")).lower() in ("storm",):
+                    w_ = 1.35
+                if w_ is not None:
+                    tv_ep["scenes"][min(i, len(tv_ep["scenes"]) - 1)].setdefault("world", {})["_wind"] = w_
+            except Exception:
+                pass
             try:
                 paint_set(tv_ep, i, s, story, painted, seed)
             except Exception as e:
@@ -8141,6 +8153,16 @@ def mock_story(lang):
         "moral": "लालच बुरी बला है।"}
 
 
+def nature_words(s):
+    """(5 Dec 2026) the scene's own weather, trees and water for the painted set (the animation moves them)"""
+    nat = s.get("nature") if isinstance(s.get("nature"), dict) else {}
+    bits = [f"{nat.get('weather')} weather" if nat.get("weather") else "",
+            f"trees and plants: {nat.get('trees')}" if nat.get("trees") and "none" not in str(nat.get("trees")).lower() else "",
+            f"water: {nat.get('water')}" if nat.get("water") and not str(nat.get("water")).lower().startswith("none") else ""]
+    t = "; ".join(b for b in bits if b)
+    return (". " + t[:240]) if t else ""
+
+
 PAINT_SKIP = ("boat", "train_inside", "bus_inside", "tram_inside")   # (their insides are drawn with the people)
 PAINT_INFO = {}                                  # painting key -> (location, room, time of day, place text)
 
@@ -8184,7 +8206,7 @@ def paint_set(tv_ep, i, s, story, painted, seed):
         return None
     ps_ = s.get("production_spec") if isinstance(s.get("production_spec"), dict) else {}
     pr = PB.prompt(s.get("place", ""), story.get("setting", ""), ps_.get("props") or [], hour, "kids",
-                   sc_tv.get("location", ""), room, s.get("action", ""))
+                   sc_tv.get("location", ""), room, (s.get("action", "") + nature_words(s)).strip())
     path = os.path.join(WORK, f"tv_paint_{len(painted):02d}.jpg")
     log(f"  painted set {len(painted) + 1} (scene {i + 1}): {str(s.get('place', ''))[:70]}")
     ok_path = None

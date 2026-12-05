@@ -4224,6 +4224,530 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_driver_1b055": {
+   "spec": {
+    "name_bn": "Driver",
+    "name_en": "lib_k_driver_1b055",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.045,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.885,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.069,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "button",
+     "nose_size": 0.98,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#120e0c",
+     "shirt": "#1e5aa8",
+     "trousers": "#2f3e5c",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Driver"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "lean anxious bulldozer driver in his 30s, dusty blue mechanic shirt and trousers, faded cap, nervous wide eyes",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "গীতার জ্ঞান পর্ব ৪: শ্রীকৃষ্ণের অলৌকিক অভয় ও প্রাচীন বটগাছের রহস্য 🌳✨",
+   "key": "",
+   "made": "2026-12-05T13:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     84578,
+     45628
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_village_head_40c18": {
+   "spec": {
+    "name_bn": "Village Head",
+    "name_en": "lib_k_village_head_40c18",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.918,
+    "heads": 4.8,
+    "head": {
+     "shape": "heart",
+     "w": 0.704,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.069,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 1.04,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040",
+     "beard": "#d8d8d0",
+     "turban": "#efe6cf",
+     "shawl": "#7a1a2a"
+    },
+    "accessories": [
+     "glasses_round",
+     "glasses_round",
+     "shawl",
+     "jewel",
+     "turban"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Village Head"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "dignified village elder about 65, white hair and trimmed beard, round spectacles, wearing a white cotton dhoti, dark-brown woollen shawl, holding a carved wooden walking stick",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "গীতার জ্ঞান পর্ব ৪: শ্রীকৃষ্ণের অলৌকিক অভয় ও প্রাচীন বটগাছের রহস্য 🌳✨",
+   "key": "",
+   "made": "2026-12-05T13:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     70499,
+     40035
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_officer_5ff4c": {
+   "spec": {
+    "name_bn": "Officer",
+    "name_en": "lib_k_officer_5ff4c",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.126,
+    "heads": 5.0,
+    "head": {
+     "shape": "oval",
+     "w": 0.862,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.07,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "pointed",
+     "nose_size": 0.86,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#120e0c",
+     "shirt": "#a89466",
+     "trousers": "#a89466",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Officer"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "tall stern forest department officer about 38, crisp khaki uniform with forest emblems, black boots, brown belt and peaked service cap",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "গীতার জ্ঞান পর্ব ৪: শ্রীকৃষ্ণের অলৌকিক অভয় ও প্রাচীন বটগাছের রহস্য 🌳✨",
+   "key": "",
+   "made": "2026-12-05T13:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     100735,
+     52662
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_titli_c11bf": {
+   "spec": {
+    "name_bn": "Titli",
+    "name_en": "lib_k_titli_c11bf",
+    "category": "girl",
+    "sample": false,
+    "age": 8,
+    "personality": "a clever, chatty girl who asks 'why?' about everything; Bappa's best friend and rival",
+    "voice": "girl",
+    "height": 0.543,
+    "heads": 3.2,
+    "head": {
+     "shape": "square",
+     "w": 0.907,
+     "ear": 0.95
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.099,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0e",
+     "nose": "broad",
+     "nose_size": 0.95,
+     "mouth_w": 0.85,
+     "lashes": true,
+     "brow_thick": 0.75,
+     "eye_y": 0.46,
+     "child": 1,
+     "blush": true
+    },
+    "hair": {
+     "style": "pigtails"
+    },
+    "body": {
+     "shoulder": 0.58,
+     "chest": 0.56,
+     "waist": 0.52,
+     "hip": 0.54,
+     "arm_r": 0.08,
+     "leg_r": 0.095,
+     "leg": 0.39,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "shoe",
+     "foot": 1.0
+    },
+    "costume": {
+     "type": "frock",
+     "sleeve": "puff"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "frock": "#7a2a22",
+     "trim": "#fffaf0",
+     "shoe": "#8b2e2e",
+     "lip": "#b5505a",
+     "ribbon": "#d62839"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Titli"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Small 8-year-old Bengali girl with wide bright eyes, short black hair, wearing a cozy yellow woolen sweater over a red skirt, red socks, and a small cloth satchel.",
+    "doing": [],
+    "gender": "female",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "অলৌকিক ক্ষীরসমুদ্রের রহস্য! | দেবী লক্ষ্মীর আগমন 🌺",
+   "key": "",
+   "made": "2026-12-05T14:05+00:00",
+   "check": {
+    "front_side_pixels": [
+     35256,
+     20171
+    ],
+    "unlike_others": 5
+   }
+  },
+  "lib_k_dadu_dfac3": {
+   "spec": {
+    "name_bn": "Dadu",
+    "name_en": "lib_k_dadu_dfac3",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.823,
+    "heads": 4.8,
+    "head": {
+     "shape": "long",
+     "w": 0.788,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.063,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 0.89,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal",
+     "belly": 0.25
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040",
+     "beard": "#f2f0e8"
+    },
+    "accessories": [
+     "glasses_round",
+     "glasses_round",
+     "shawl",
+     "rudraksha",
+     "tilak"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Dadu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Elderly Bengali grandfather with short white hair and neat white beard, silver round spectacles, wearing a brown woolen shawl over a cream dhoti-kurta and a grey monkey cap.",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "অলৌকিক ক্ষীরসমুদ্রের রহস্য! | দেবী লক্ষ্মীর আগমন 🌺",
+   "key": "",
+   "made": "2026-12-05T14:05+00:00",
+   "check": {
+    "front_side_pixels": [
+     55882,
+     35649
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_fena_danav_95d2f": {
+   "spec": {
+    "name_bn": "Fena-Danav",
+    "name_en": "lib_k_fena_danav_95d2f",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.965,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.937,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#f9c02a",
+     "nose": "broad",
+     "nose_size": 0.93,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "glow": "#ff6a5a",
+     "ghost_eyes": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#5a4a6a",
+     "hair": "#2a1a10",
+     "kurta": "#2a1a3a",
+     "dhoti": "#2a1a3a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false,
+    "ghost": {
+     "float": 0.06,
+     "alpha": 0.93,
+     "tint": "#c8b0ff"
+    }
+   },
+   "names": [
+    "Fena-Danav"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Dark shadowy bubble demon formed from black murky sea foam and venom vapors, glowing yellow eyes, swirling smokey arms, sharp teeth.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "অলৌকিক ক্ষীরসমুদ্রের রহস্য! | দেবী লক্ষ্মীর আগমন 🌺",
+   "key": "",
+   "made": "2026-12-05T14:05+00:00",
+   "check": {
+    "front_side_pixels": [
+     93716,
+     58707
+    ],
+    "unlike_others": 4
+   }
   }
  }
 }

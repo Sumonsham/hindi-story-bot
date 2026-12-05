@@ -1,0 +1,156 @@
+{
+ "agent": "Story Scout",
+ "title": "গীতার জ্ঞান পর্ব ৪: শ্রীকৃষ্ণের অলৌকিক অভয় ও প্রাচীন বটগাছের রহস্য 🌳✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v71293b",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Ratan",
+   "actor": "NEW"
+  },
+  {
+   "name": "Bhola",
+   "actor": "bhola",
+   "in_library": true
+  },
+  {
+   "name": "Driver",
+   "actor": "lib_k_driver_1b055",
+   "in_library": true
+  },
+  {
+   "name": "Krishna",
+   "actor": "krishna_v374fd3",
+   "in_library": true
+  },
+  {
+   "name": "Arjuna",
+   "actor": "lib_k_arjuna_c5a03",
+   "in_library": true
+  },
+  {
+   "name": "Village Head",
+   "actor": "lib_k_village_head_40c18",
+   "in_library": true
+  },
+  {
+   "name": "Officer",
+   "actor": "lib_k_officer_5ff4c",
+   "in_library": true
+  }
+ ],
+ "new": [
+  {
+   "name": "Ratan",
+   "name_local": "Ratan",
+   "gender": "male",
+   "age": "child",
+   "kind": "animal",
+   "species": "mouse",
+   "look": "spirited Bengali village boy about 10, dark curly hair, lively determined eyes, wheat-brown skin, wearing a green cotton kurta and beige trousers, holding a bright wooden spinning top",
+   "doing": [
+    "running running forward with clenched fists, holding his spinning top firmly fierce determination and courage",
+    "runs",
+    "standing stretching his arms wide to protect the wooden tree trunk behind him unyielding bravery",
+    "stands up",
+    "standing spreading both arms wide across the gnarled tree trunk resolute and fearless",
+    "standing holding his arms out wide beside Sayan heartened smile and courage"
+   ],
+   "story": "গীতার জ্ঞান পর্ব ৪: শ্রীকৃষ্ণের অলৌকিক অভয় ও প্রাচীন বটগাছের রহস্য 🌳✨"
+  }
+ ],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Misty village field in Nabagram, chilly winter dawn with low grey fog",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 2,
+   "place": "Right before the gnarled trunk of the banyan tree, cold misty morning",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "Under the wide aerial roots of the banyan tree, chilly morning mist clearing slightly",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 4,
+   "place": "Sumon's village house courtyard at winter night, wood fire glowing, clay bowls of nolen gur pithe",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 5,
+   "place": "The vast historic battlefield of Kurukshetra, divine golden chariot between two mighty armies, golden dawn sky",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 6,
+   "place": "Kurukshetra chariot, radiant golden light engulfing the scene",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 7,
+   "place": "Kurukshetra chariot bathed in brilliant celestial light, timeless divine realm",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 8,
+   "place": "Sumon's cozy courtyard, wood fire glowing warmly against the winter night",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 9,
+   "place": "Nabagram banyan tree field, thick dawn fog, faint bluish morning light",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 10,
+   "place": "Right before the ancient banyan tree roots, early morning mist",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 11,
+   "place": "Under the banyan tree trunk, dawn mist starting to glow with faint sunlight",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "Right before the banyan tree, mysterious soft golden dawn light glowing through leaves",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 13,
+   "place": "Nabagram village field, morning sun burning away the mist",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 14,
+   "place": "Edge of the Nabagram field beside the banyan tree, bright clear morning",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 15,
+   "place": "Under the ancient banyan tree, warm winter noon sunshine, leaves glowing green",
+   "drawn_as": "village_courtyard"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [
+  "Ratan"
+ ],
+ "minutes": 0.0,
+ "made": "2026-12-05T14:05+00:00"
+}

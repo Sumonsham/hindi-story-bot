@@ -1,0 +1,124 @@
+{
+ "agent": "Story Scout",
+ "title": "অলৌকিক ক্ষীরসমুদ্রের রহস্য! | দেবী লক্ষ্মীর আগমন 🌺",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Titli",
+   "actor": "lib_k_titli_c11bf",
+   "in_library": true
+  },
+  {
+   "name": "Dadu",
+   "actor": "lib_k_dadu_dfac3",
+   "in_library": true
+  },
+  {
+   "name": "Indra",
+   "actor": "lib_k_indra_bf294",
+   "in_library": true
+  },
+  {
+   "name": "Fena-Danav",
+   "actor": "lib_k_fena_danav_95d2f",
+   "in_library": true
+  },
+  {
+   "name": "Mother Lakshmi",
+   "actor": "lakshmi_vc5b520",
+   "in_library": true
+  },
+  {
+   "name": "Lord Vishnu",
+   "actor": "lib_k_lord_vishnu_173b0",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Vintage Kolkata clock shop filled with antique ticking clocks, foggy winter night visible outside the window.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "Inside the glowing clock shop portal light.",
+   "drawn_as": "ghar",
+   "room": "shed"
+  },
+  {
+   "scene": 3,
+   "place": "The shore of the cosmic Ocean of Milk with golden sky and golden Mandara mountain visible in background.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 4,
+   "place": "Milky ocean shore with the grand churning setup visible far away.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 5,
+   "place": "Milky ocean shore with sparkling divine gems emerging from waves.",
+   "drawn_as": "boat"
+  },
+  {
+   "scene": 6,
+   "place": "Milky ocean shore suddenly darkened by toxic black sea vapor.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 7,
+   "place": "Milky ocean shore with the foam demon hovering.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 8,
+   "place": "Ocean shore as toxic mist clears up into golden sunlight.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 9,
+   "place": "Ocean shore filled with intense golden divine aura.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 10,
+   "place": "Lotus altar on milky sea.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 11,
+   "place": "Cosmic Ocean ocean with blue-golden sky light.",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 12,
+   "place": "Cosmic ocean shore filled with divine light.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 13,
+   "place": "Milky ocean shore with the light portal reappearing.",
+   "drawn_as": "seaside"
+  },
+  {
+   "scene": 14,
+   "place": "Vintage Kolkata clock shop at winter night.",
+   "drawn_as": "ghar",
+   "room": "shed"
+  },
+  {
+   "scene": 15,
+   "place": "Glow-filled old clock shop, cozy and divine atmosphere.",
+   "drawn_as": "ghar",
+   "room": "shed"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-05T14:05+00:00"
+}

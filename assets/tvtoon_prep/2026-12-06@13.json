@@ -1,0 +1,127 @@
+{
+ "agent": "Story Scout",
+ "title": "কথা বলা মিষ্টি কুমড়ো ও গোপালের কেরামতি | Gopal Bhar O Kotha Bola Kumro 🎃✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v8210f9",
+   "in_library": true
+  },
+  {
+   "name": "Gopal's wife",
+   "actor": "gopal_bou_vd27100",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Bonik",
+   "actor": "bonik_vd9b0d9",
+   "in_library": true
+  },
+  {
+   "name": "Chashi",
+   "actor": "chashi_vf25d81",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "foggy morning village haat with vegetable stalls and grain sacks",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 2,
+   "place": "misty winter village lane lined with bamboo groves and mud huts",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 3,
+   "place": "cozy clay courtyard of Gopal's house with kitchen smoke and pumpkins lying around",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 4,
+   "place": "grand royal court of Krishnanagar with golden throne, pillars and red carpets",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 5,
+   "place": "sunny afternoon village dirt road leading to the haat",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 6,
+   "place": "crowded afternoon village market in front of merchant Bonik's stall",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 7,
+   "place": "the market space around the pumpkin stall",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 8,
+   "place": "the market space outside Bonik's shop",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 9,
+   "place": "the pumpkin stall in the haat",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 10,
+   "place": "haat market ground in front of villagers",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 11,
+   "place": "haat market counter area",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 12,
+   "place": "pumpkin stall in the market",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 13,
+   "place": "haat market front area with villagers gathering",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 14,
+   "place": "bright sunny Krishnanagar court morning",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  }
+ ],
+ "missing_elements": [
+  "bright sunny Krishnanagar court morning"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-05T14:05+00:00"
+}

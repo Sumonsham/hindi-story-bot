@@ -42,7 +42,6 @@ S.eevee.taa_render_samples = 4 if FAST else 12
 S.view_settings.view_transform = "Standard"
 W = bpy.data.worlds.new("w")
 S.world = W
-W.use_nodes = True
 W.node_tree.nodes["Background"].inputs[0].default_value = (0.7, 0.8, 0.9, 1)
 
 # ------------------------------------------------------------------------------------------------ the camera
@@ -230,10 +229,87 @@ try:
     SH.surface_render_method = "BLENDED"
 except Exception:
     pass
+# ---- where can people stand? (never on the painted water, never in the far distance)
+import numpy as np  # noqa: E402
+
+
+def _pix(path):
+    im = bpy.data.images.load(path)
+    w, h = im.size
+    a = np.array(im.pixels[:], dtype=np.float32).reshape(h, w, im.channels)[::-1, :, 0]   # (top row first)
+    return a
+
+
+WATER = _pix(os.path.join(SC, "live_water.png"))
+DEPTH = _pix(os.path.join(SC, "depth.png"))
+PLATE_RGB = None
+
+
+def ground_ok(x, y):
+    """0 = good ground under the feet at (x, y) seen from the start camera; higher = water or far away"""
+    cx, cy, cz = moves[0][1], moves[0][2], CAM_Z
+    t = (PD - cy) / max(0.1, (y - cy))
+    px, pz = cx + t * (x - cx), cz + t * (0.0 - cz)
+    u, v = px / pw + 0.5, 1.0 - ((pz - (CAM_Z + ph * 0.06)) / ph + 0.5)
+    if not (0.02 < u < 0.98 and 0.02 < v < 0.98):
+        return 9.0
+    h_, w_ = WATER.shape
+    i, j = int(v * (h_ - 1)), int(u * (w_ - 1))
+    # (the painting is asked for open ground in its bottom third: feet higher up stand on far things or water)
+    return float(WATER[i, j]) * 3.0 + max(0.0, 0.45 - float(DEPTH[i, j])) * 4.0 + max(0.0, 0.68 - v) * 6.0
+
+
+def place(c):
+    """move a character (and its walks) sideways / in depth until its whole path stands on the ground"""
+    xs = [float(c["x0"])] + [float(a["to_x"]) for a in c["actions"] if "to_x" in a]
+    best = None
+    for dy in (0.0, 0.6, -0.4, 1.2, 1.8):
+        for dx in (0.0, 0.8, -0.8, 1.6, -1.6, 2.5, -2.5, 3.5, -3.5):
+            y = 1.0 + float(c.get("depth", 0.0)) * 6.0 + dy
+            sc_ = sum(ground_ok(x + dx, y) for x in xs) + 0.05 * abs(dx) + 0.08 * abs(dy)
+            if best is None or sc_ < best[0]:
+                best = (sc_, dx, dy)
+    _s, dx, dy = best
+    c["x0"] = float(c["x0"]) + dx
+    for a in c["actions"]:
+        if "to_x" in a:
+            a["to_x"] = float(a["to_x"]) + dx
+    c["_y"] = 1.0 + float(c.get("depth", 0.0)) * 6.0 + dy
+    if dx or dy:
+        print(f"{c['name']}: moved {dx:+.1f} m sideways, {dy:+.1f} m in depth to stand on the ground", flush=True)
+
+
+# ---- the characters take the painting's light (a soft tint of its ground colour)
+_pl = bpy.data.images.load(os.path.join(SC, "plate.png"))
+_pa = np.array(_pl.pixels[:], dtype=np.float32).reshape(_pl.size[1], _pl.size[0], _pl.channels)
+_low = _pa[: _pl.size[1] // 2, :, :3].reshape(-1, 3).mean(axis=0)            # (pixels start at the bottom)
+TINT = tuple(float(v) for v in (_low / max(1e-3, float(_low.max()))))
+
+
+def tint(prefix, k=0.2):
+    for m_ in bpy.data.materials:
+        if not m_.name.startswith(prefix + "_") or not m_.use_nodes:
+            continue
+        ntm = m_.node_tree
+        texn = next((n for n in ntm.nodes if n.type == "TEX_IMAGE"), None)
+        emn = next((n for n in ntm.nodes if n.type == "EMISSION"), None)
+        if not texn or not emn:
+            continue
+        mx = ntm.nodes.new("ShaderNodeMixRGB")
+        mx.blend_type = "MULTIPLY"
+        mx.inputs[0].default_value = k
+        mx.inputs[2].default_value = (*TINT, 1)
+        ntm.links.new(texn.outputs["Color"], mx.inputs[1])
+        ntm.links.new(mx.outputs[0], emn.inputs["Color"])
+
+
+for c in ACT["chars"]:
+    place(c)
 for c in ACT["chars"]:
     d_ = float(c.get("depth", 0.0))
-    rg = CR.Rig(os.path.join(STORY, c["rig"]), float(c.get("height", 1.8)), x=float(c["x0"]), y=1.0 + d_ * 6.0,
+    rg = CR.Rig(os.path.join(STORY, c["rig"]), float(c.get("height", 1.8)), x=float(c["x0"]), y=c.get("_y", 1.0 + d_ * 6.0),
                 name=c["name"])
+    tint(c["name"])
     rg.perform([dict(a) for a in c["actions"]], FPS, N)
     bpy.ops.mesh.primitive_circle_add(radius=0.42, vertices=32, fill_type="NGON", location=(0, 0, 0.02))
     sh = bpy.context.object

@@ -24,8 +24,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from char_ai import _post  # noqa: E402
 
 STYLE = ("wide establishing shot, background painting for a high quality 2D animated film, rich detailed painted "
-         "environment, natural realistic light and colours, atmospheric depth, soft clouds, eye level camera, the ground "
-         "clearly visible in the lower third, empty of people")
+         "environment, natural realistic light and colours, atmospheric depth, soft clouds, eye level camera, a wide open "
+         "flat dry earthen ground filling the whole bottom third of the picture (where people will stand, no water "
+         "there), empty of people")
 NEG = ("people, person, man, woman, child, character, face, crowd, animal, text, letters, watermark, logo, frame, "
        "border, blurry, low quality, photo, 3d render, distorted, tilted horizon")
 MIDAS_URL = "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small.onnx"

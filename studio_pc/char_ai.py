@@ -86,9 +86,9 @@ def seed_of(ch, title):
 STYLE = ("character design for a high quality 2D animated film, semi-realistic natural human proportions, detailed "
          "soft painted shading, clean outlines, realistic Bengali Indian person, natural skin and fabric folds, full "
          "body from head to feet, standing straight facing the viewer, arms hanging a little away from the body, both "
-         "hands EMPTY and open, legs slightly apart, feet visible, plain pure white background, nothing else in the picture")
+         "hands EMPTY and open with the palms at the sides, nothing held, legs slightly apart, feet visible, plain pure white background, nothing else in the picture")
 NEG = ("photo, 3d render, plastic, chibi, big head, blurry, extra arms, extra legs, extra fingers, missing hands, cropped "
-       "feet, cut off, holding objects, props, stick, umbrella, bag in hand, cloth in hand, weapon, halo, ornament frame, "
+       "feet, cut off, holding, holding objects, ball, pot, basket, towel in hand, props, stick, umbrella, bag in hand, cloth in hand, weapon, halo, ornament frame, "
        "mandala, decorative border, sparkles, text, watermark, logo, frame, multiple people, background scenery, grey "
        "background, gradient background, floor, shadow on the ground, nsfw")
 
@@ -165,13 +165,18 @@ def cut_out(src):
                     continue
         out = remove(Image.open(src).convert("RGB"), session=_RB)
         if out.mode == "RGBA" and out.split()[3].getbbox():
+            # the white gaps between an arm and the body (open to the outside) go too: the white background
+            # reached from the picture's edges is cleared, whatever the AI kept
+            from PIL import ImageChops
+            outside = _cut_white(src).split()[3]
+            out.putalpha(ImageChops.multiply(out.split()[3], outside))
             return out
     except Exception:
         pass
     return _cut_white(src)
 
 
-def quality(rgba, k):
+def quality(rgba, k, hd_px=None):
     """a usable cut-out? one figure, about the size of the pose guide, not a box -> (ok, why)"""
     a = rgba.split()[3].point(lambda v: 255 if v > 128 else 0)
     bb = a.getbbox()
@@ -189,6 +194,25 @@ def quality(rgba, k):
         return False, "the figure is not full height"
     if bb[0] < 2 or bb[2] > w - 2:
         return False, "something touches the side edges (a prop or a frame)"
+    # nothing big outside the body: a held stick, a cloth, a ball, a pot, a halo (the skirt / saree may be wide)
+    hd = hd_px or (bot_k - top_k) * 0.15
+    body = Image.new("L", rgba.size, 0)
+    d = ImageDraw.Draw(body)
+    for a_, b_ in ((2, 3), (3, 4), (5, 6), (6, 7), (8, 9), (9, 10), (11, 12), (12, 13), (1, 8), (1, 11), (2, 5), (8, 11)):
+        d.line([k[a_], k[b_]], fill=255, width=int(hd * 0.95))
+        for p_ in (k[a_], k[b_]):
+            d.ellipse([p_[0] - hd * 0.5, p_[1] - hd * 0.5, p_[0] + hd * 0.5, p_[1] + hd * 0.5], fill=255)
+    d.ellipse([k[0][0] - hd * 0.75, k[0][1] - hd * 0.85, k[0][0] + hd * 0.75, k[0][1] + hd * 0.7], fill=255)
+    hip_y = (k[8][1] + k[11][1]) / 2
+    cx = (k[8][0] + k[11][0]) / 2
+    d.polygon([(cx - hd * 0.8, hip_y), (cx + hd * 0.8, hip_y), (cx + hd * 2.6, bot_k + hd * 0.3), (cx - hd * 2.6, bot_k + hd * 0.3)], fill=255)
+    for p_ in (k[4], k[7]):                              # the open hands
+        d.ellipse([p_[0] - hd * 0.6, p_[1] - hd * 0.3, p_[0] + hd * 0.6, p_[1] + hd * 0.9], fill=255)
+    from PIL import ImageChops
+    stray = ImageChops.subtract(a, body.filter(ImageFilter.MaxFilter(9)))
+    ratio = sum(stray.histogram()[255:]) / float(max(1, sum(a.histogram()[255:])))
+    if ratio > 0.09:
+        return False, f"something big outside the body ({ratio:.0%}): a prop, a cloth or a frame"
     return True, ""
 
 
@@ -319,7 +343,7 @@ def make_all(story, out_root, server, comfy_dir, log=print):
             log(f"  {name}: painting ({attempt + 1}) ...")
             src = paint(server, comfy_dir, prompt, seed + 7919 * attempt, pose, f"sks_{name}", log)
             rgba = cut_out(src)
-            ok, why = quality(rgba, k)
+            ok, why = quality(rgba, k, hd)
             if ok:
                 break
             log(f"  {name}: not usable - {why}")

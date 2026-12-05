@@ -3750,7 +3750,7 @@
    "yt_views": 6,
    "yt_avg_s": 5,
    "yt_avg_pct": 1.4,
-   "checked": "2026-12-01T22:36+00:00"
+   "checked": "2026-12-05T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4184,10 +4184,10 @@
    "comments": 1,
    "views": 2,
    "length_s": 735,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-01T22:36+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 205,
+   "yt_avg_pct": 27.5,
+   "checked": "2026-12-05T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4478,12 +4478,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 4,
+   "views": 8,
    "length_s": 742,
-   "yt_views": 3,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-01T22:36+00:00"
+   "yt_views": 8,
+   "yt_avg_s": 38,
+   "yt_avg_pct": 5.2,
+   "checked": "2026-12-05T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4785,7 +4785,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-01T22:36+00:00"
+   "checked": "2026-12-05T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4823,12 +4823,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 436,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-01T22:36+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 2,
+   "yt_avg_pct": 0.6,
+   "checked": "2026-12-05T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5137,6 +5137,22 @@
   "riddle": {
    "q": "তিনটি চোখ আছে তার কিন্তু দেখতে পায় না, জল ফেলে ঝরঝর তবুও কাঁদে না। বল তো আমি কে?",
    "a": "ডাব বা নারকেল"
+  },
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 0,
+   "length_s": 773,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-05T09:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-05T09:33+00:00",
+   "thumb": true
   }
  },
  {
@@ -5167,7 +5183,17 @@
   "youtube": "m9MNLroTSas",
   "fb_reel": "30314341114822450",
   "fb_story": "1745745816914886",
-  "yt_short": "7lILvv_DxG4"
+  "yt_short": "7lILvv_DxG4",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 823,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-05T09:33+00:00"
+  }
  },
  {
   "date": "2026-12-05T01:31+00:00",
@@ -5200,5 +5226,40 @@
   "fb_reel2": "2258928627987674",
   "coloring": "122141715698735948",
   "yt_short": "kMN1KGTBius"
+ },
+ {
+  "date": "2026-12-05T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-05@19",
+  "pending_comments": [
+   {
+    "id": "1164509066504361",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1082899344766092"
+   }
+  ],
+  "category": "mahabharat",
+  "idea": "Ekalavya's devotion to his guru",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "মহাভারত পর্ব ৪: শীতের রাতে বনের গোপন তীরন্দাজ! 🏹 | অলৌকিক ভক্তি নাকি চরম পরীক্ষা?",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "আচার্য দ্রোণাচার্য"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "বিদ্যা অর্জনের চেয়েও বড় হলো হৃদয়ের অহংকারহীন ভক্তি ও আত্মত্যাগ।",
+  "title_b": "মহাভারত পর্ব ৪: একলব্যের মহৎ ত্যাগ ও গুরুদক্ষিণার অলৌকিক গল্প 🏹✨",
+  "question_post": null,
+  "facebook": "1082899344766092",
+  "youtube": "bvhIxN2fpVQ",
+  "fb_reel": "1164509066504361",
+  "fb_story": "1144932001763835",
+  "yt_short": "MxRKEhoG6g0"
  }
 ]

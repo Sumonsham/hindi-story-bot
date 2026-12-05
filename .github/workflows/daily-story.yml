@@ -141,6 +141,12 @@ jobs:
           key: openvoice-v2-${{ github.run_id }}
           restore-keys: openvoice-v2-
 
+      - name: Cache the free depth model (MiDaS small, for the 2.5D parallax)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sks_depth
+          key: midas-small-v21
+
       - name: Make the video and post it
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -83,11 +83,14 @@ def seed_of(ch, title):
     return int(hashlib.sha1(f"{title}|{ch.get('name')}|{ch.get('look')}".encode("utf-8")).hexdigest()[:8], 16)
 
 
-STYLE = ("2d cartoon character for a Bengali children's TV series, flat colours, clean bold dark outlines, simple soft "
-         "cel shading, friendly expressive face, big eyes, full body from head to feet, standing straight facing the "
-         "viewer, arms slightly away from the body, legs slightly apart, plain pure white background")
-NEG = ("photo, realistic, 3d render, blurry, extra arms, extra legs, extra fingers, missing hands, cropped feet, cut off, "
-       "text, watermark, logo, frame, multiple people, background scenery, floor shadow, gradient background, nsfw")
+STYLE = ("character design for a high quality 2D animated film, semi-realistic natural human proportions, detailed "
+         "soft painted shading, clean outlines, realistic Bengali Indian person, natural skin and fabric folds, full "
+         "body from head to feet, standing straight facing the viewer, arms hanging a little away from the body, both "
+         "hands EMPTY and open, legs slightly apart, feet visible, plain pure white background, nothing else in the picture")
+NEG = ("photo, 3d render, plastic, chibi, big head, blurry, extra arms, extra legs, extra fingers, missing hands, cropped "
+       "feet, cut off, holding objects, props, stick, umbrella, bag in hand, cloth in hand, weapon, halo, ornament frame, "
+       "mandala, decorative border, sparkles, text, watermark, logo, frame, multiple people, background scenery, grey "
+       "background, gradient background, floor, shadow on the ground, nsfw")
 
 
 def workflow(prompt, neg, seed, pose_name, prefix, ckpt, cnet):
@@ -145,6 +148,40 @@ def paint(server, comfy_dir, prompt, seed, pose_path, prefix, log=print):
 
 # ---------------------------------------------------------------------------------------------- cutting
 def cut_out(src):
+    """RGBA without the background: rembg (U2-Net, MIT, on the PC) first - it works on any background colour; the
+    white-background flood fill when rembg is not installed"""
+    try:
+        from rembg import remove
+        out = remove(Image.open(src).convert("RGB"))
+        if out.mode == "RGBA" and out.split()[3].getbbox():
+            return out
+    except Exception:
+        pass
+    return _cut_white(src)
+
+
+def quality(rgba, k):
+    """a usable cut-out? one figure, about the size of the pose guide, not a box -> (ok, why)"""
+    a = rgba.split()[3].point(lambda v: 255 if v > 128 else 0)
+    bb = a.getbbox()
+    if not bb:
+        return False, "nothing left after the background was removed"
+    w, h = rgba.size
+    cover = sum(a.histogram()[255:]) / float(w * h)
+    if cover > 0.55:
+        return False, "the background was not removed (a box)"
+    if cover < 0.05:
+        return False, "the figure is too small"
+    top_k = min(p[1] for p in k.values())
+    bot_k = max(p[1] for p in k.values())
+    if bb[3] - bb[1] < 0.75 * (bot_k - top_k):
+        return False, "the figure is not full height"
+    if bb[0] < 2 or bb[2] > w - 2:
+        return False, "something touches the side edges (a prop or a frame)"
+    return True, ""
+
+
+def _cut_white(src):
     """RGBA: the white background connected to the picture's edges becomes clear"""
     im = Image.open(src).convert("RGB")
     w, h = im.size
@@ -266,10 +303,16 @@ def make_all(story, out_root, server, comfy_dir, log=print):
         who = (f"{'a little ' if child else 'an old ' if str(ch.get('age')).lower() == 'old' else 'a '}"
                f"{'girl' if child and str(ch.get('gender')).startswith('f') else 'boy' if child else 'woman' if str(ch.get('gender')).startswith('f') else 'man'}")
         prompt = f"{who}, {ch.get('look', '')}, {STYLE}"
-        log(f"  {name}: painting ...")
-        src = paint(server, comfy_dir, prompt, seed_of(ch, story.get("title", "")), pose, f"sks_{name}", log)
+        seed = seed_of(ch, story.get("title", ""))
+        for attempt in range(3):                              # a bad picture is painted again (another seed)
+            log(f"  {name}: painting ({attempt + 1}) ...")
+            src = paint(server, comfy_dir, prompt, seed + 7919 * attempt, pose, f"sks_{name}", log)
+            rgba = cut_out(src)
+            ok, why = quality(rgba, k)
+            if ok:
+                break
+            log(f"  {name}: not usable - {why}")
         Image.open(src).save(os.path.join(d, "full.png"))
-        rgba = cut_out(src)
         rgba.save(os.path.join(d, "cutout.png"))
         parts(rgba, k, hd, d, name)
         done[name] = d

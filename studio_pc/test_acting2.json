@@ -1,0 +1,139 @@
+{
+ "seconds": 30,
+ "fps": 24,
+ "chars": [
+  {
+   "name": "Nitai",
+   "rig": "Nitai",
+   "height": 2.0,
+   "depth": 0.0,
+   "x0": -4.2,
+   "actions": [
+    {
+     "t0": 1.5,
+     "t1": 6.5,
+     "do": "walk",
+     "to_x": -0.96
+    },
+    {
+     "t0": 6.5,
+     "t1": 10.5,
+     "do": "talk"
+    },
+    {
+     "t0": 19,
+     "t1": 21,
+     "do": "idle"
+    },
+    {
+     "t0": 24,
+     "t1": 28.5,
+     "do": "walk",
+     "to_x": 1.5
+    }
+   ]
+  },
+  {
+   "name": "Kamala",
+   "rig": "Kamala",
+   "height": 1.85,
+   "depth": 0.0,
+   "x0": 0.6,
+   "actions": [
+    {
+     "t0": 10.5,
+     "t1": 15,
+     "do": "talk"
+    },
+    {
+     "t0": 21,
+     "t1": 24,
+     "do": "talk"
+    }
+   ]
+  },
+  {
+   "name": "Haru",
+   "rig": "Haru",
+   "height": 1.8,
+   "depth": 0.25,
+   "x0": 1.92,
+   "actions": [
+    {
+     "t0": 15,
+     "t1": 19,
+     "do": "wave"
+    }
+   ]
+  },
+  {
+   "name": "Tukun",
+   "rig": "Tukun",
+   "height": 1.25,
+   "depth": 0.45,
+   "x0": -2.4,
+   "actions": [
+    {
+     "t0": 0,
+     "t1": 7,
+     "do": "run",
+     "to_x": 2.4
+    },
+    {
+     "t0": 7,
+     "t1": 14,
+     "do": "run",
+     "to_x": -2.4
+    },
+    {
+     "t0": 14,
+     "t1": 21,
+     "do": "run",
+     "to_x": 2.4
+    },
+    {
+     "t0": 21,
+     "t1": 30,
+     "do": "run",
+     "to_x": -2.4
+    }
+   ]
+  },
+  {
+   "name": "Pinki",
+   "rig": "Pinki",
+   "height": 1.2,
+   "depth": 0.45,
+   "x0": 2.7,
+   "actions": [
+    {
+     "t0": 0,
+     "t1": 7,
+     "do": "run",
+     "to_x": -2.1
+    },
+    {
+     "t0": 7,
+     "t1": 14,
+     "do": "run",
+     "to_x": 2.7
+    },
+    {
+     "t0": 14,
+     "t1": 21,
+     "do": "run",
+     "to_x": -2.1
+    },
+    {
+     "t0": 21,
+     "t1": 30,
+     "do": "run",
+     "to_x": 2.7
+    }
+   ]
+  }
+ ],
+ "scene": "pond",
+ "wind": 0.6,
+ "depth_m": 7.0
+}

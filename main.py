@@ -3712,6 +3712,26 @@ def font(size):
 
 
 # ----------------------------------------------------------------- 5. thumbnail
+def thumb_bg_prompt(bp, ti, cast, dsg, fix=""):
+    """(owner, 5 Dec 2026: "cartoon eo Cloudflare diyei banaben, tar sathe amader vector") the thumbnail's BACKGROUND
+    only - the story's own place, its key object and mood in the 2D Bengali TV-cartoon look; NO people (our own vector
+    characters are drawn in front of it, so they always look exactly like the video)"""
+    import thumb_story as TS
+    bp = bp or {}
+    place = TS.safe(bp.get("place") or (ti or {}).get("place") or getattr(cast, "setting", "") or "a Bengal village", "cartoon")
+    obj = TS.safe(bp.get("object") or "", "cartoon")
+    atmo = TS.safe(bp.get("atmosphere") or "", "cartoon")
+    pal = (dsg or {}).get("palette_words") or "bright warm colours"
+    side = {"left": "the left two-thirds kept simple and open for the characters, the place's details on the right",
+            "right": "the right two-thirds kept simple and open for the characters, the place's details on the left"}.get(
+        (dsg or {}).get("subject"), "the middle kept open for the characters, the place's details at the sides")
+    p = (f"Wide 16:9 background for a children's cartoon thumbnail: {place}." + (f" Key object in the scene: {obj}." if obj else "")
+         + (f" Mood: {atmo}." if atmo else "") + f" {TS.CARTOON_STYLE}. Colour palette: {pal}, no red. Composition: "
+         f"{side}. EMPTY of people - no humans, no characters, no faces, no animals unless they are the key object. "
+         + (f"Fix: {fix}. " if fix else "") + "No text, no letters, no watermark, no logo. No photorealism, no 3D render.")
+    return p[:1990]
+
+
 def make_thumbnail(base_img, text, out, label):
     """Professional kids-channel thumbnail: bright punchy picture with the character big on the right,
     huge 2-line text on the left (yellow + white on a colour banner) with thick outline and glow,
@@ -6178,12 +6198,23 @@ def main():
         nonlocal_moment = " ".join(str(x) for x in (ti.get("moment"), ti.get("hero_action")) if x)
         if bp_ and (bp_.get("scene") or {}).get("what"):   # 1 = the same characters in another scene, 2 = a painted one
             nonlocal_moment = bp_["scene"]["what"]
-        if tv_ep and env("VECTOR_THUMB") != "0" and attempt < 2:
+        if tv_ep and env("VECTOR_THUMB") != "0" and attempt < 3:
             try:
-                pref_ = best_scene_ if attempt == 0 else None
+                pref_ = best_scene_ if attempt != 1 else None
+                bgimg_ = None
+                if attempt < 2 and env("THUMB_CF_BG") != "0" and not MOCK:   # (owner, 5 Dec 2026) Cloudflare paints
+                    try:                                                     # the story's own place, OUR characters
+                        bgimg_ = os.path.join(WORK, f"thumb_bg_{attempt + 1}.jpg")   # stand in front of it
+                        save_picture(cf_request(CF_MODEL, thumb_bg_prompt(bp_, ti, cast, dsg, fix), None,
+                                                seed=seed + 313 * (attempt + 1)), bgimg_)
+                    except Exception as e:
+                        log("  painted thumbnail background skipped:", str(e)[:120])
+                        bgimg_ = None
                 tvk.poster(tv_ep, hero or (list((tv_ep.get("cast") or {}).keys()) or [""])[0], second, thumb_base,
-                           1280, 720, nonlocal_moment, subject=(dsg or {}).get("subject", "center"), prefer=pref_)
-                log("Thumbnail: drawn with our own cartoon characters" + (f" (scene {pref_ + 1})" if pref_ is not None else ""))
+                           1280, 720, nonlocal_moment, subject=(dsg or {}).get("subject", "center"), prefer=pref_,
+                           bg_image=bgimg_)
+                log("Thumbnail: our own cartoon characters" + (" on a painted story background" if bgimg_ else "")
+                    + (f" (scene {pref_ + 1})" if pref_ is not None else ""))
                 return True
             except Exception as e:
                 log("  cartoon-character thumbnail skipped:", str(e)[:150])

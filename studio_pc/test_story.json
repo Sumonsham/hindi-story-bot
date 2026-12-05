@@ -1,0 +1,35 @@
+{
+ "title": "পুকুরপাড়ের বিকেল",
+ "characters": [
+  {
+   "name": "Nitai",
+   "gender": "male",
+   "age": "adult",
+   "look": "tall thin Bengali farmer, dark skin, short black hair, thin moustache, white vest, green checked lungi, red gamchha towel on the shoulder, barefoot"
+  },
+  {
+   "name": "Kamala",
+   "gender": "female",
+   "age": "adult",
+   "look": "plump cheerful Bengali woman, wheat skin, black hair in a bun, yellow saree with a blue border, red bindi, glass bangles"
+  },
+  {
+   "name": "Haru",
+   "gender": "male",
+   "age": "old",
+   "look": "old Bengali village postman, bald head with white side hair, round glasses, khaki shirt and khaki trousers, a brown satchel"
+  },
+  {
+   "name": "Tukun",
+   "gender": "male",
+   "age": "child",
+   "look": "small Bengali boy, curly black hair, orange t-shirt, blue shorts"
+  },
+  {
+   "name": "Pinki",
+   "gender": "female",
+   "age": "child",
+   "look": "little Bengali girl, two pigtails with red ribbons, pink frock"
+  }
+ ]
+}

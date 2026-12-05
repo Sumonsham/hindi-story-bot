@@ -20,8 +20,29 @@ import bpy
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
 CARDS, OUT = os.path.abspath(argv[0]), os.path.abspath(argv[1])
 FAST = "--fast" in argv
-TR = json.load(open(os.path.join(CARDS, "track.json"), encoding="utf-8"))
-FPS, N = TR["fps"], TR["frames"]
+MODE = "rigs" if os.path.exists(os.path.join(CARDS, "acting.json")) else "cards"
+U = 1 / 200.0                                       # tvtoon world units -> metres
+X0 = 1600.0
+if MODE == "rigs":                                  # characters painted on the PC (char_ai.py + cutout_rig.py)
+    ACT = json.load(open(os.path.join(CARDS, "acting.json"), encoding="utf-8"))
+    FPS = int(ACT.get("fps", 24))
+    N = int(round(float(ACT["seconds"]) * FPS))
+    TR = {"fps": FPS, "frames": N, "seconds": float(ACT["seconds"]), "chars": {}}
+    for c in ACT["chars"]:
+        xs, x = [], float(c["x0"])
+        for f in range(1, N + 1):
+            t = (f - 1) / FPS
+            a_ = next((a for a in c["actions"] if a["t0"] <= t < a["t1"] and "to_x" in a), None)
+            if a_:
+                a_.setdefault("_from", x)
+                x = a_["_from"] + (a_["to_x"] - a_["_from"]) * (t - a_["t0"]) / max(0.01, a_["t1"] - a_["t0"])
+            xs.append(x / (U * 1.25 * (1.0 + c.get("depth", 0) * 0.4)) + X0)
+        for a_ in c["actions"]:
+            a_.pop("_from", None)
+        TR["chars"][c["name"]] = {"depth": float(c.get("depth", 0)), "height": 0, "x": xs, "lift": [0] * N}
+else:
+    TR = json.load(open(os.path.join(CARDS, "track.json"), encoding="utf-8"))
+    FPS, N = TR["fps"], TR["frames"]
 WIND = float(os.environ.get("STAGE_WIND", "0.8"))
 rnd = random.Random(7)
 
@@ -334,8 +355,6 @@ for i in range(5):
     b0.keyframe_insert("location", frame=N)
 
 # ------------------------------------------------------------------------------------------------ our characters
-U = 1 / 200.0                                       # tvtoon world units -> metres
-X0 = 1600.0
 
 
 def card(cid, info):
@@ -401,7 +420,28 @@ def card(cid, info):
     return pl
 
 
-CARDS_OB = {cid: card(cid, info) for cid, info in TR["chars"].items()}
+if MODE == "cards":
+    CARDS_OB = {cid: card(cid, info) for cid, info in TR["chars"].items()}
+else:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import cutout_rig as CR
+    RIGS = {}
+    for c in ACT["chars"]:
+        d_ = c.get("depth", 0.0)
+        rg = CR.Rig(os.path.join(CARDS, c["rig"]), float(c.get("height", 2.0)) * (1.0 - 0.0 * d_), x=float(c["x0"]),
+                    y=1.2 + d_ * 9.0, name=c["name"])
+        rg.perform([dict(a) for a in c["actions"]], FPS, N)
+        sh = add("primitive_circle_add", f"shadow_{c['name']}", mat(f"sh_{c['name']}", (0, 0, 0)), ink=False,
+                 radius=0.45, fill_type="NGON", location=(0, 0, 0.03))
+        sh.scale = (1, 0.35, 1)
+        sm = sh.data.materials[0]
+        sm.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value = 0.25
+        try:
+            sm.surface_render_method = "BLENDED"
+        except Exception:
+            pass
+        sh.parent = rg.root
+        RIGS[c["name"]] = rg
 
 # the children's ball: thrown from one child to the other whenever they pass
 kids = [cid for cid, i in TR["chars"].items() if i["depth"] >= 0.6][:2]
@@ -415,7 +455,7 @@ if len(kids) == 2:
         frm, to = (ka, kb) if ((f - 1) // period) % 2 == 0 else (kb, ka)
         x0_ = (frm["x"][f - 1] - X0) * U * 1.25 * (1 + frm["depth"] * 0.4)
         x1_ = (to["x"][f - 1] - X0) * U * 1.25 * (1 + to["depth"] * 0.4)
-        ball.location = (x0_ + (x1_ - x0_) * ph, y_k, 0.9 + 2.2 * math.sin(math.pi * ph))
+        ball.location = (x0_ + (x1_ - x0_) * ph, y_k, 0.6 + 1.1 * math.sin(math.pi * ph))
         ball.keyframe_insert("location", frame=f)
 
 # ------------------------------------------------------------------------------------------------ the camera

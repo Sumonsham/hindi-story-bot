@@ -6199,8 +6199,8 @@ def main():
             except Exception as e:
                 log("  cartoon poster skipped:", str(e)[:150])
         p_ = t_prompt if not fix else (t_prompt[:1650].rstrip() + " FIX: " + fix)[:1990]
-        if extras.hq_image(p_, thumb_base, seed + 7919 * attempt):
-            return True
+        if attempt == 0 and extras.hq_image(p_, thumb_base, seed):   # (Lucid Origin: only ~2 free pictures a day -
+            return True                                              # a retry uses the cheaper FLUX.2 model)
         if make_image(cast, p_, "", [n for n in (hero, second) if n], thumb_base, seed + 7919 * attempt):
             return True
         if attempt == 0:

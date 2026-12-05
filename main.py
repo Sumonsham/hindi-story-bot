@@ -6159,32 +6159,60 @@ def main():
             dsg = None
     poster_done = False
     own_thumb = owner_thumb(slot_hour) if not (MOCK or DRY_RUN) else {}
+    bp_ = (bits_ or {}).get("_bp") if dsg and isinstance(locals().get("bits_"), dict) else None
+    tv_scenes_ = (tv_ep or {}).get("scenes") or [] if tv_ep else []
+    best_scene_ = None
+    if bp_:                                          # (5 Dec 2026) the story's best scene -> the cartoon's own scene
+        try:
+            n_story_ = len(story.get("scenes") or [])
+            k_ = int((bp_.get("scene") or {}).get("scene") or 0) - 1
+            if 0 <= k_ < n_story_ and tv_scenes_:
+                best_scene_ = min(len(tv_scenes_) - 1, int(round(k_ * len(tv_scenes_) / max(1, n_story_))))
+            people_ = [c.get("name") for c in (bp_.get("characters") or []) if c.get("name")]
+            if not hero and people_:
+                hero = people_[0]
+        except Exception:
+            best_scene_ = None
+
+    def _thumb_picture(attempt=0, fix=""):         # attempt 0 = the cartoon's own characters in the best scene,
+        nonlocal_moment = " ".join(str(x) for x in (ti.get("moment"), ti.get("hero_action")) if x)
+        if bp_ and (bp_.get("scene") or {}).get("what"):   # 1 = the same characters in another scene, 2 = a painted one
+            nonlocal_moment = bp_["scene"]["what"]
+        if tv_ep and env("VECTOR_THUMB") != "0" and attempt < 2:
+            try:
+                pref_ = best_scene_ if attempt == 0 else None
+                tvk.poster(tv_ep, hero or (list((tv_ep.get("cast") or {}).keys()) or [""])[0], second, thumb_base,
+                           1280, 720, nonlocal_moment, subject=(dsg or {}).get("subject", "center"), prefer=pref_)
+                log("Thumbnail: drawn with our own cartoon characters" + (f" (scene {pref_ + 1})" if pref_ is not None else ""))
+                return True
+            except Exception as e:
+                log("  cartoon-character thumbnail skipped:", str(e)[:150])
+        if attempt == 0 and rig and rig(hero):       # poster from our own characters: they look exactly like the video
+            try:
+                r1, r2 = rig(hero), (rig(second) if second else None)
+                bgs = [p["bg"] for p in pups if p and p.get("bg") and r1 in p["cast"]] or \
+                      [p["bg"] for p in pups if p and p.get("bg")]
+                if bgs:
+                    puppet.poster(bgs[0], (r1, f"{ti.get('hero_action', '')} {ti.get('moment', '')}"),
+                                  (r2, ti.get("second_action", "")) if r2 and r2 != r1 else None, thumb_base)
+                    return True
+            except Exception as e:
+                log("  cartoon poster skipped:", str(e)[:150])
+        p_ = t_prompt if not fix else (t_prompt[:1650].rstrip() + " FIX: " + fix)[:1990]
+        if extras.hq_image(p_, thumb_base, seed + 7919 * attempt):
+            return True
+        if make_image(cast, p_, "", [n for n in (hero, second) if n], thumb_base, seed + 7919 * attempt):
+            return True
+        if attempt == 0:
+            shutil.copy(first_ok, thumb_base)
+            return True
+        return False
     if own_thumb.get("l"):                           # YOUR picture from Telegram (used as it is, your own words)
         shutil.copy(own_thumb["l"], thumb_base)
         poster_done = True
-    elif tv_ep and env("VECTOR_THUMB") != "0":       # 29 Nov 2026: the thumbnail drawn with OUR vector characters
-        try:
-            tvk.poster(tv_ep, hero or (list((tv_ep.get("cast") or {}).keys()) or [""])[0], second, thumb_base, 1280, 720,
-                       " ".join(str(x) for x in (ti.get("moment"), ti.get("hero_action")) if x),
-                       subject=(dsg or {}).get("subject", "center"))
-            poster_done = True
-            log("Thumbnail: drawn with our own cartoon characters")
-        except Exception as e:
-            log("  cartoon-character thumbnail skipped:", str(e)[:150])
-    if not poster_done and rig and rig(hero):        # poster from our own characters: they look exactly like the video
-        try:
-            r1, r2 = rig(hero), (rig(second) if second else None)
-            bgs = [p["bg"] for p in pups if p and p.get("bg") and r1 in p["cast"]] or \
-                  [p["bg"] for p in pups if p and p.get("bg")]
-            if bgs:
-                puppet.poster(bgs[0], (r1, f"{ti.get('hero_action', '')} {ti.get('moment', '')}"),
-                              (r2, ti.get("second_action", "")) if r2 and r2 != r1 else None, thumb_base)
-                poster_done = True
-        except Exception as e:
-            log("  cartoon poster skipped:", str(e)[:150])
-    if not poster_done and not extras.hq_image(t_prompt, thumb_base, seed):
-        if not make_image(cast, t_prompt, "", [n for n in (hero, second) if n], thumb_base, seed):
-            shutil.copy(first_ok, thumb_base)
+    elif not (dsg and env("THUMB_QC") != "0" and env("POSTER_STYLE") != "old"):
+        _thumb_picture(0)
+        poster_done = True
     thumb = os.path.join(WORK, "thumbnail.jpg")
     series_bn = L.get("series_titles", {}).get(category)
     big = re.sub(r"[^\w\sঀ-৿ऀ-ॿ!?,।'’-]", " ", re.sub(r"\s*\|.*$", "", title))   # the title on the thumbnail
@@ -6201,6 +6229,23 @@ def main():
         small = " · ".join(x for x in (extras.TRUE_LABEL.get(lang, extras.TRUE_LABEL["bn"]), small) if x)
     done_ = False
     tw = own if (env("THUMB_WORDS") == "title" or dsg) else extras.thumb_words(story, title)
+    if not poster_done:                              # (5 Dec 2026) story-aware: picture -> exact title -> quality check
+        try:                                         # -> a better picture if needed (at most 3 pictures)
+            import thumb_story as TS
+            import thumb_director as TD
+            bp2_ = bp_ or TS.blueprint(story, title, "cartoon", log)
+            trep_ = TS.run(_thumb_picture, lambda: extras.title_poster(thumb_base, tw, thumb, tkind, small=small,
+                                                                     fallback_font=FONT, design=dsg),
+                           thumb_base, thumb, tw, bp2_, "cartoon", WORK, log=log)
+            STATE["thumb_quality"] = {"score": trep_.get("score"), "attempts": len(trep_.get("attempts") or []),
+                                      "passed": trep_.get("passed")}
+            if not MOCK and not DRY_RUN and SLOT:
+                TS.ledger(os.path.join(HERE, "assets"), SLOT, trep_, TD.tokens(dsg))
+        except Exception as e:
+            log("  thumbnail quality loop skipped:", str(e)[:150])
+            if not os.path.exists(thumb_base):
+                _thumb_picture(0)
+        poster_done = True
     if env("POSTER_STYLE") != "old":
         try:
             extras.title_poster(thumb_base, tw, thumb, tkind, small=small, fallback_font=FONT, design=dsg)

@@ -147,12 +147,23 @@ def paint(server, comfy_dir, prompt, seed, pose_path, prefix, log=print):
 
 
 # ---------------------------------------------------------------------------------------------- cutting
+_RB = None
+
+
 def cut_out(src):
     """RGBA without the background: rembg (U2-Net, MIT, on the PC) first - it works on any background colour; the
     white-background flood fill when rembg is not installed"""
     try:
-        from rembg import remove
-        out = remove(Image.open(src).convert("RGB"))
+        from rembg import new_session, remove
+        global _RB
+        if _RB is None:                    # a SMALL model (~170 MB): the big default (1 GB) runs out of memory
+            for nm in ("isnet-anime", "u2net"):
+                try:
+                    _RB = new_session(nm, providers=["CPUExecutionProvider"])
+                    break
+                except Exception:
+                    continue
+        out = remove(Image.open(src).convert("RGB"), session=_RB)
         if out.mode == "RGBA" and out.split()[3].getbbox():
             return out
     except Exception:

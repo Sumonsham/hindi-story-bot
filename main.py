@@ -2728,7 +2728,7 @@ def age_group(a):
 
 class Voices:
     """Gives every character their own voice: different speaker, pitch and speed.
-    Ghosts get a deep, echoing voice."""
+    Ghosts get a deep voice (never an echo)."""
 
     def __init__(self, lang, cast):
         self.L = LANGS[lang]
@@ -3164,7 +3164,7 @@ def tts_line(text, voice_spec, gtts_lang, out_wav, emotion="normal"):
              "[b]asetrate=44100*1.08,aresample=44100,atempo=0.83,highpass=f=1800,volume=0.45,adelay=70[air];"
              "[c]asetrate=44100*0.62,aresample=44100,atempo=1.445,lowpass=f=700,volume=0.55,adelay=20[growl];"
              "[deep][air][growl]amix=inputs=3:normalize=0,"
-             "aecho=0.8:0.8:120|260:0.3|0.15,lowpass=f=7000,"
+             "lowpass=f=7000,"                    # (owner, 6 Dec 2026: no echo on any voice)
              "dynaudnorm=f=150:g=7,volume=1.1[out]")
         run(["ffmpeg", "-y", "-i", mp3, "-filter_complex", g, "-map", "[out]", "-ac", "1", "-ar", str(SR), out_wav])
         return duration(out_wav)

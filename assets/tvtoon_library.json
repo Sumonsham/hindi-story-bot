@@ -4748,6 +4748,350 @@
     ],
     "unlike_others": 4
    }
+  },
+  "lib_k_puli_0c924": {
+   "spec": {
+    "name_bn": "Puli",
+    "name_en": "lib_k_puli_0c924",
+    "category": "girl",
+    "age": 12,
+    "cast": "story_lib",
+    "personality": "the ojha's young helper; quiet, watchful, braver than the grown-ups",
+    "voice": "young girl",
+    "height": 0.725,
+    "heads": 3.8,
+    "head": {
+     "shape": "oval",
+     "w": 0.812,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.093,
+     "eye_spacing": 0.44,
+     "iris": "#24140a",
+     "nose": "pointed",
+     "nose_size": 1.02,
+     "mouth_w": 0.85,
+     "lashes": true,
+     "brow_thick": 0.8,
+     "child": 1,
+     "blush": true
+    },
+    "hair": {
+     "style": "braid_long"
+    },
+    "body": {
+     "shoulder": 0.58,
+     "chest": 0.56,
+     "waist": 0.5,
+     "hip": 0.54,
+     "arm_r": 0.075,
+     "leg_r": 0.09,
+     "leg": 0.42,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.9
+    },
+    "costume": {
+     "type": "frock",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "frock": "#f9c02a",
+     "trim": "#ffd54f",
+     "shoe": "#5a2a2a",
+     "lip": "#a0505a",
+     "ribbon": "#ffd54f"
+    },
+    "accessories": [
+     "bindi",
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Puli"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "a gentle 10-year-old Bengali village girl, soft dark eyes, black hair tied in two neat braids, wearing a simple yellow cotton saree with a brown woollen shawl wrapped tight, bare feet",
+    "doing": [],
+    "gender": "female",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "জাদুকরী হাঁড়ি ও শীতের অলৌকিক ক্ষীর! 🥣✨ | Episode 19",
+   "key": "",
+   "made": "2026-12-06T15:13+00:00",
+   "check": {
+    "front_side_pixels": [
+     50233,
+     28507
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_kanai_e9984": {
+   "spec": {
+    "name_bn": "Kanai",
+    "name_en": "lib_k_kanai_e9984",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.912,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.946,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.079,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 1.01,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#120e0c",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0",
+     "beard": "#120e0c"
+    },
+    "accessories": [
+     "tilak",
+     "rudraksha"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Kanai"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "a plump 28-year-old Bengali villager, greedy sharp eyes, wearing a navy blue kurta, dark green sweater, and a black monkey cap",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "জাদুকরী হাঁড়ি ও শীতের অলৌকিক ক্ষীর! 🥣✨ | Episode 19",
+   "key": "",
+   "made": "2026-12-06T15:13+00:00",
+   "check": {
+    "front_side_pixels": [
+     86403,
+     54001
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_bimala_57a36": {
+   "spec": {
+    "name_bn": "Bimala",
+    "name_en": "lib_k_bimala_57a36",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.884,
+    "heads": 5.0,
+    "head": {
+     "shape": "oval",
+     "w": 0.866,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "round",
+     "nose_size": 1.06,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#120e0c",
+     "saree": "#6a3a8a",
+     "border": "#6a6a2a",
+     "blouse": "#5a3a7a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings",
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bimala"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "an arrogant 25-year-old Bengali woman, sharp features, wearing a bright purple saree with a dark gray woollen shawl",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "জাদুকরী হাঁড়ি ও শীতের অলৌকিক ক্ষীর! 🥣✨ | Episode 19",
+   "key": "",
+   "made": "2026-12-06T15:13+00:00",
+   "check": {
+    "front_side_pixels": [
+     77761,
+     38159
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_nandi_221e1": {
+   "spec": {
+    "name_bn": "Nandi",
+    "name_en": "lib_k_nandi_221e1",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.971,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.954,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.079,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 1.06,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#1e1410",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Nandi"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Mighty divine bull-headed warrior attendant, sturdy muscular frame, white-gold dhoti, rudraksha garlands around chest, folded hands.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মহাদেবের কথা পর্ব ৩: কেন কঙ্কলের যজ্ঞকুণ্ডে সতী দিলেন চরম আত্মত্যাগ? 🕉️🔥 | Mahadev Episode 3",
+   "key": "",
+   "made": "2026-12-06T15:45+00:00",
+   "check": {
+    "front_side_pixels": [
+     93672,
+     55942
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

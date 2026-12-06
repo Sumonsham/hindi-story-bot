@@ -1,0 +1,130 @@
+{
+ "agent": "Story Scout",
+ "title": "মহাদেবের কথা পর্ব ৩: কেন কঙ্কলের যজ্ঞকুণ্ডে সতী দিলেন চরম আত্মত্যাগ? 🕉️🔥 | Mahadev Episode 3",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Mahadev",
+   "actor": "shiva_vb7866d",
+   "in_library": true
+  },
+  {
+   "name": "Sati",
+   "actor": "lib_k_sati_14bb1",
+   "in_library": true
+  },
+  {
+   "name": "Daksha",
+   "actor": "lib_k_daksha_ffc4c",
+   "in_library": true
+  },
+  {
+   "name": "Nandi",
+   "actor": "lib_k_nandi_221e1",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v62801b",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Kankhal grand yajna pavilion with massive blazing fire pit, early winter foggy morning light.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "Whispering Woods forest, foggy winter morning, soft golden sun rays breaking through pine canopy.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 3,
+   "place": "Under the ancient banyan tree, golden sunbeams streaming through green leaves, lotus pond nearby.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 4,
+   "place": "Deep forest clearing near banyan tree, winter sunlight warming the mossy ground.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 5,
+   "place": "Royal Fair Ground in Kankhal, winter afternoon, decorated stalls with traditional sweets, colorful flags.",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 6,
+   "place": "Royal Sabha Hall of Daksha, massive golden pillars, ornate throne, late winter afternoon light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 7,
+   "place": "Central court assembly, glowing golden chandeliers, tense gods sitting in silence.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "Daksha's private chamber, heavy velvet curtains, map of Kankhal yajna layout on table.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 9,
+   "place": "Kailash Peak, snow-capped blue peaks, evening pink winter sky, glowing holy fire.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 10,
+   "place": "Edge of Kailash, snowy mountain ledge, glowing starlight.",
+   "drawn_as": "mountain"
+  },
+  {
+   "scene": 11,
+   "place": "Entrance of Kankhal Yajna Hall, massive golden archways, blazing fires everywhere.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 12,
+   "place": "Yajna Mandap floor, right before the roaring sacrificial altar.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 13,
+   "place": "Center of the Kankhal Yajna fire pit, intense golden divine flames rising up.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 14,
+   "place": "Kankhal yajna pit covered in quiet glowing embers and white ash, dark sky overhead.",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 15,
+   "place": "Kailash Peak, roaring cosmic winds, third eye mark gleaming red, storm clouds over peak.",
+   "drawn_as": "mountain"
+  }
+ ],
+ "missing_elements": [
+  "Central court assembly, glowing golden chandeliers, tense gods sitting in silence.",
+  "Daksha's private chamber, heavy velvet curtains, map of Kankhal yajna layout on table.",
+  "Entrance of Kankhal Yajna Hall, massive golden archways, blazing fires everywhere.",
+  "Yajna Mandap floor, right before the roaring sacrificial altar."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-06T15:45+00:00"
+}

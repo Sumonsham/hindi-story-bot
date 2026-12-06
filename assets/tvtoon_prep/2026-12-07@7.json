@@ -1,0 +1,111 @@
+{
+ "agent": "Story Scout",
+ "title": "জাদুকরী হাঁড়ি ও শীতের অলৌকিক ক্ষীর! 🥣✨ | Episode 19",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Puli",
+   "actor": "lib_k_puli_0c924",
+   "in_library": true
+  },
+  {
+   "name": "Kanai",
+   "actor": "lib_k_kanai_e9984",
+   "in_library": true
+  },
+  {
+   "name": "Bimala",
+   "actor": "lib_k_bimala_57a36",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "A misty village pond surrounded by frost-covered bamboo trees",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 2,
+   "place": "A traditional mud house courtyard in Sonarpur village",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 3,
+   "place": "An old stone bench near a giant banyan tree by the woods",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 4,
+   "place": "Under the ancient banyan tree",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 5,
+   "place": "Edge of the village bamboo grove path",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 6,
+   "place": "Under the bamboo grove near stone bench",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 7,
+   "place": "Behind a thick clump of bamboo bushes",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 8,
+   "place": "Bamboo clearing near the stone bench",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 9,
+   "place": "Bamboo clearing",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 10,
+   "place": "Sonarpur village square path",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 11,
+   "place": "Village courtyard near the mud house",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 12,
+   "place": "Center of Sonarpur village courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 13,
+   "place": "Village courtyard under evening lamps",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 14,
+   "place": "Warmly lit courtyard under starry winter sky",
+   "drawn_as": "village_courtyard"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-06T15:45+00:00"
+}

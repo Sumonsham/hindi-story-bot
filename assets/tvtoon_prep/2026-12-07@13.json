@@ -1,0 +1,141 @@
+{
+ "agent": "Story Scout",
+ "title": "রাজকীয় আমবাগান ও মহাজনের ভোজ | গোপাল ভাঁড়ের সেরা বুদ্ধি! 🥭📜",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v8210f9",
+   "in_library": true
+  },
+  {
+   "name": "Gopal's wife",
+   "actor": "gopal_bou_vd27100",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Mahajan",
+   "actor": "mahajan_vaa9e01",
+   "in_library": true
+  },
+  {
+   "name": "Chashi",
+   "actor": "chashi_vf25d81",
+   "in_library": true
+  },
+  {
+   "name": "Village woman",
+   "actor": "gramer_bou_v79b636",
+   "in_library": true
+  },
+  {
+   "name": "Moyra",
+   "actor": "moyra_va757b1",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "A frosty winter morning field at the edge of the royal mango orchard",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 2,
+   "place": "Inside Gopal's simple cozy mud hut, warm clay stove glowing",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 3,
+   "place": "A quiet village path lined with trees and bamboo bushes in winter morning",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 4,
+   "place": "Edge of royal mango orchard with lush trees and sunny grass",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 5,
+   "place": "Quiet bamboo forest in warm noon sunlight",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 6,
+   "place": "Village path under a big banyan tree shade in afternoon",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 7,
+   "place": "Village path in afternoon light",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 8,
+   "place": "Village sweet market with brass pots and sweet aromas",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 9,
+   "place": "Open market square in afternoon sunlight, banana leaf feast dining",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 10,
+   "place": "Late afternoon village path with golden light and trees",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 11,
+   "place": "Village path in golden late afternoon light",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 12,
+   "place": "Grand ornate royal court with golden throne and red carpet",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 13,
+   "place": "Royal court chamber",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 14,
+   "place": "Royal court chamber",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 15,
+   "place": "Royal court chamber filled with laughter",
+   "drawn_as": "ghar",
+   "room": "hall"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-06T15:45+00:00"
+}

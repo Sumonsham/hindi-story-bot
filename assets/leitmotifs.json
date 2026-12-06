@@ -1,7 +1,7 @@
 {
  "moyra": {
   "motif": "soft eerie music box melody",
-  "stories": 1
+  "stories": 2
  },
  "pandit": {
   "motif": "eerie flute melody",
@@ -9,27 +9,27 @@
  },
  "chashi": {
   "motif": "single piano note reverb",
-  "stories": 2
+  "stories": 3
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 9
+  "stories": 11
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 5
+  "stories": 6
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
-  "stories": 4
+  "stories": 5
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 5
+  "stories": 6
  },
  "mantri": {
   "motif": "single piano note reverb",
-  "stories": 5
+  "stories": 7
  },
  "palace guard": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 4
+  "stories": 5
  },
  "mithu": {
   "motif": "low cello drone",
@@ -213,6 +213,46 @@
  },
  "mother lakshmi": {
   "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "nitai": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "champa": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "puli": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "ma": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "mahajan": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "village woman": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "sati": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "daksha": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "nandi": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "mahadev": {
+  "motif": "gentle santoor melody",
   "stories": 1
  }
 }

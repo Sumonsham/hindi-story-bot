@@ -270,7 +270,10 @@ jobs:
           VOICE: ${{ secrets.VOICE }}
           FORCE_CATEGORY: ${{ github.event.inputs.story_type }}
           DRY_RUN: ${{ github.event.inputs.test_only }}
-        run: python main.py
+          HEAL_IN: ${{ github.event.inputs.heal }}   # self-heal second try: "1:SWITCH,SWITCH" = those extras off
+        run: |
+          case "$HEAL_IN" in 1:*) for k in $(echo "${HEAL_IN#1:}" | tr ',' ' '); do case "$k" in ""|*[!A-Z0-9_]*) ;; QC_GATE|MONETIZE_GATE|POLICY_OFFICER|CENSOR) ;; *) export "$k=0"; echo "self-heal: $k=0 for this second try";; esac; done;; esac
+          PYTHONUNBUFFERED=1 python main.py 2>&1 | tee run_log.txt; st=${PIPESTATUS[0]}; tail -c 4000 run_log.txt > run_log_tail.txt; exit $st
 
       - name: Remember this story
         if: success()

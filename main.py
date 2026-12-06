@@ -1638,6 +1638,11 @@ STORY STRENGTH (the owner's rule, 23 Nov 2026 - read it before writing a single 
 8. The plot holds together from the first line to the last: every event follows from the one before, the same
    character keeps the same name, the same place stays the same place, nothing is forgotten or contradicted,
    and the ending answers the problem of the beginning.
+9. COMPACT, NO PADDING (owner, 6 Dec 2026): every line moves the story, sets up / pays off a joke or a clue, or
+   shows a feeling - nothing is named that does not matter later; length comes only from more EVENTS.
+10. EVERY LINE CONNECTS TO THE LINE BEFORE IT: a question is answered, a sound is reacted to, a try is followed.
+11. WHO SPEAKS: every word a character says aloud is THAT character's own line in their own voice - the narrator
+   never quotes a character; and each character's line carries its feeling (the voice acts it).
 """
 
 # owner 29 Nov 2026: "no story may be of the same kind as another" - every story gets its own PLOT SHAPE, the one
@@ -2914,6 +2919,27 @@ def prepare_voices(parts_lines, voices, lang):
         mine = lambda v: [it for it, w in zip(items, who_of) if w == v]
         left = extras.tts_budget_left(TTS_USAGE) if extras.tts_keys() else 0
         log(f"Gemini voices for all {len(todo)} lines ({len(order)} characters) - today's free requests left: {left}")
+        # (owner, 6 Dec 2026: "cartoon 1 tar video asche na") Google's voice day runs 13:30 -> 13:30 India time and
+        # holds the 7 PM, the 7 AM and the 1 PM video - the first two used it all and the 1 PM run always stopped.
+        # Now every video keeps to its FAIR SHARE (what is left / the videos still to come in this voice day) and its
+        # requests are made fuller until the whole cast fits in that share.
+        try:
+            hr_ = int(str(SLOT or "").split("@")[1]) if SLOT and "@" in str(SLOT) else None
+        except (ValueError, IndexError):
+            hr_ = None
+        win_ = [h_ for h_ in (19, 7, 13) if h_ in {t_[2] for t_ in TRIGGERS}]
+        if left and hr_ in win_ and env("VOICE_FAIR_SHARE") != "0":
+            rest_ = len(win_) - win_.index(hr_)
+            share_ = max(1, -(-left // rest_))
+            for pieces_, chars_ in ((20, 1700), (28, 2300), (36, 2900), (44, 3400)):
+                extras.TTS_PLAN.update({"pieces": pieces_, "chars": chars_})
+                if sum(len(extras.tts_groups(mine(v))) for v in order) <= share_:
+                    break
+            if share_ < left:
+                log(f"  fair share: this video uses at most {share_} of the {left} voice requests "
+                    f"({rest_} video(s) still to come before Google's reset), requests of up to "
+                    f"{extras.TTS_PLAN['pieces']} sentences / {extras.TTS_PLAN['chars']} letters")
+                left = share_
         done = set()
         extras.TTS_USED[0] = 0
         for v in order:
@@ -5778,6 +5804,24 @@ def write_story(history, lang, L, FONT):
                 log("  episode shape: " + b_[b_.find(":") + 1:][:160])
         except Exception as e:
             log("  story variety skipped:", str(e)[:100])
+    if part < 2:                                     # (owner, 6 Dec 2026, strict) the craft school + one web story a day
+        try:
+            import craft_school as CS
+            cpath_ = os.path.join(HERE, "assets", "craft_skills.json")
+            sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
+            key_ = env("GEMINI_API_KEY")
+            if CS.on() and key_ and not MOCK:
+                CS.learn_today(cpath_, key_, gemini_models(key_)[:3], what="Bengali children's cartoon stories",
+                               log=log, bot="cartoon", history=history)
+            cr_ = CS.rule(cpath_, sk_)
+            if cr_:
+                extra += cr_
+                log("  craft school: this episode is built with - " + "; ".join(
+                    ln_.split("] ", 1)[-1].split(":", 1)[0] for ln_ in cr_.splitlines() if ln_.startswith("* [")))
+            if key_ and not MOCK and str(sk_).endswith("@19") and category not in MYTH:
+                extra += CS.web_seed(cpath_, "cartoon", key_, gemini_models(key_)[:3], sk_, log=log)
+        except Exception as e:
+            log("  craft school skipped:", str(e)[:100])
     if tr and category not in MYTH and category != "gopal" and part < 2:
             extra += ("\nTRENDING THIS WEEK (Indian families are watching these - if one fits today's kind of story, "
                       "build on it): " + " | ".join(tr) + "\n")

@@ -2878,7 +2878,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -2897,12 +2897,12 @@
   "stats": {
    "likes": 3,
    "comments": 0,
-   "views": 7,
+   "views": 8,
    "length_s": 5964,
-   "yt_views": 6,
-   "yt_avg_s": 33,
-   "yt_avg_pct": 0.6,
-   "checked": "2026-12-02T09:34+00:00"
+   "yt_views": 8,
+   "yt_avg_s": 28,
+   "yt_avg_pct": 0.5,
+   "checked": "2026-12-05T22:34+00:00"
   }
  },
  {
@@ -2945,7 +2945,7 @@
    "yt_views": 3,
    "yt_avg_s": 467,
    "yt_avg_pct": 75.3,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3334,12 +3334,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 1,
+   "views": 2,
    "length_s": 410,
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3386,7 +3386,7 @@
    "yt_views": 3,
    "yt_avg_s": 1,
    "yt_avg_pct": 0.3,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3795,7 +3795,7 @@
    "yt_views": 2,
    "yt_avg_s": 7,
    "yt_avg_pct": 0.8,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3840,7 +3840,7 @@
    "yt_views": 7,
    "yt_avg_s": 159,
    "yt_avg_pct": 18.1,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4239,7 +4239,7 @@
    "yt_views": 20,
    "yt_avg_s": 21,
    "yt_avg_pct": 1.8,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4521,12 +4521,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 825,
-   "yt_views": 0,
+   "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-02T09:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4632,6 +4632,13 @@
    "views_before": 0,
    "at": "2026-11-30T22:38+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-06",
+   "old": "দেবদেবীর জন্মকথা পর্ব ২: মা কালী ও রক্তবীজের রহস্য | দেবদেবীর 🌺",
+   "new": "মা কালী ও রক্তবীজের ভয়ংকর যুদ্ধ: কীভাবে জন্ম হলো দেবীর?",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -4867,12 +4874,12 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 1,
+   "views": 0,
    "length_s": 770,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-02T09:34+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 73,
+   "yt_avg_pct": 9.5,
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4916,7 +4923,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-02T22:34+00:00"
+   "checked": "2026-12-05T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5193,6 +5200,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-05T09:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 1,
+   "at": "2026-12-05T22:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -5225,7 +5238,17 @@
   "fb_story": "1497716468952769",
   "fb_reel2": "2258928627987674",
   "coloring": "122141715698735948",
-  "yt_short": "kMN1KGTBius"
+  "yt_short": "kMN1KGTBius",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 902,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-05T22:34+00:00"
+  }
  },
  {
   "date": "2026-12-05T13:31+00:00",
@@ -5256,5 +5279,46 @@
   "fb_reel": "1164509066504361",
   "fb_story": "1144932001763835",
   "yt_short": "MxRKEhoG6g0"
+ },
+ {
+  "date": "2026-12-06T01:41+00:00",
+  "lang": "bn",
+  "slot": "2026-12-06@7",
+  "pending_comments": [
+   {
+    "id": "1703348947871259",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1166929305785968"
+   },
+   {
+    "id": "1225967266432807",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1166929305785968"
+   }
+  ],
+  "category": "gita",
+  "idea": "Chapter 4 - whenever dharma declines, I come (4.7-4.8)",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "গীতার জ্ঞান পর্ব ৪: গীতার শ্রীকৃষ্ণের অলৌকিক অভয় ও প্রাচীন বটগাছের রহস্য 🌳✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "অধর্মের নাশ ও সাধুদের রক্ষায়"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অন্যায়ের সামনে মাথা নত না করে সত্যের পক্ষে দাঁড়ালে শ্রীকৃষ্ণের দিব্য শক্তি আমাদের অন্তরেই জেগে ওঠে।",
+  "title_b": "বুলডোজার থামাতে শ্রীকৃষ্ণের অলৌকিক আলো? গীতার পরম অভয়! 🕉️⚡",
+  "question_post": null,
+  "facebook": "1166929305785968",
+  "youtube": "zsdaRfnxfkc",
+  "fb_reel": "1703348947871259",
+  "fb_story": "1636602524236629",
+  "fb_reel2": "1225967266432807",
+  "coloring": "122141828924735948",
+  "yt_short": "qczB3lJsziw"
  }
 ]

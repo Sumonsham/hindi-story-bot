@@ -8209,6 +8209,26 @@ def nature_words(s):
 
 PAINT_SKIP = ("boat", "train_inside", "bus_inside", "tram_inside")   # (their insides are drawn with the people)
 PAINT_INFO = {}                                  # painting key -> (location, room, time of day, place text)
+CINEMA_NOTE = [None]                             # (6 Dec 2026) this episode's cinema-school skills (None = not yet)
+
+
+def set_cinema():
+    """(owner, 6 Dec 2026: "cinematic skill") the cinema school (craft_school.py, school='cinema'): learns once a day
+    and gives this episode its own picture skills (light, colour, composition) for every painted set"""
+    CINEMA_NOTE[0] = ""
+    try:
+        import craft_school as CS
+        path_ = os.path.join(HERE, "assets", "cinema_skills.json")
+        key_ = env("GEMINI_API_KEY")
+        if key_ and not MOCK and env("CINEMA_SCHOOL") != "0":
+            CS.learn_today(path_, key_, gemini_models(key_)[:3], what="Bengali children's cartoon episodes",
+                           log=log, bot="cartoon", school="cinema")
+        sk_ = SLOT or dt.datetime.now(extras.IST).strftime("%Y-%m-%d@%H")
+        CINEMA_NOTE[0] = CS.cinema_rule(path_, sk_)
+        if CINEMA_NOTE[0]:
+            log("  cinema school: this episode is painted with -" + CINEMA_NOTE[0][17:220])
+    except Exception as e:
+        log("  cinema school skipped:", str(e)[:120])
 
 
 def paint_set(tv_ep, i, s, story, painted, seed):
@@ -8251,6 +8271,11 @@ def paint_set(tv_ep, i, s, story, painted, seed):
     ps_ = s.get("production_spec") if isinstance(s.get("production_spec"), dict) else {}
     pr = PB.prompt(s.get("place", ""), story.get("setting", ""), ps_.get("props") or [], hour, "kids",
                    sc_tv.get("location", ""), room, (s.get("action", "") + nature_words(s)).strip())
+    if CINEMA_NOTE[0] is None:
+        set_cinema()
+    if CINEMA_NOTE[0]:
+        pr = (pr + CINEMA_NOTE[0].replace("CINEMATOGRAPHY:", "LIGHT, COLOUR AND COMPOSITION (keep it bright and "
+                                                              "friendly for children):"))[:2000]
     path = os.path.join(WORK, f"tv_paint_{len(painted):02d}.jpg")
     log(f"  painted set {len(painted) + 1} (scene {i + 1}): {str(s.get('place', ''))[:70]}")
     ok_path = None

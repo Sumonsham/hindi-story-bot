@@ -3005,7 +3005,7 @@
    "yt_views": 8,
    "yt_avg_s": 10,
    "yt_avg_pct": 1.9,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3431,7 +3431,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3475,7 +3475,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3883,7 +3883,7 @@
    "yt_views": 2,
    "yt_avg_s": 22,
    "yt_avg_pct": 1.8,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3907,7 +3907,7 @@
    "yt_views": 4,
    "yt_avg_s": 9,
    "yt_avg_pct": 0.1,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   }
  },
  {
@@ -3947,7 +3947,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4283,7 +4283,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4577,10 +4577,10 @@
    "comments": 1,
    "views": 2,
    "length_s": 851,
-   "yt_views": 1,
+   "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-03T01:35+00:00"
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4964,12 +4964,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 763,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-03T01:35+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 18,
+   "yt_avg_pct": 2.4,
+   "checked": "2026-12-06T01:45+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5248,6 +5248,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-05T22:34+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-06T01:45+00:00",
+   "thumb": true
   }
  },
  {
@@ -5284,16 +5290,7 @@
   "date": "2026-12-06T01:41+00:00",
   "lang": "bn",
   "slot": "2026-12-06@7",
-  "pending_comments": [
-   {
-    "id": "1703348947871259",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1166929305785968"
-   },
-   {
-    "id": "1225967266432807",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1166929305785968"
-   }
-  ],
+  "pending_comments": [],
   "category": "gita",
   "idea": "Chapter 4 - whenever dharma declines, I come (4.7-4.8)",
   "episode": 4,

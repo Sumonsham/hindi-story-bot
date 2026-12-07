@@ -3051,7 +3051,7 @@
    "yt_views": 4,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3097,7 +3097,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3154,12 +3154,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 3,
+   "views": 7,
    "length_s": 556,
-   "yt_views": 2,
-   "yt_avg_s": 55,
-   "yt_avg_pct": 10,
-   "checked": "2026-12-04T03:52+00:00"
+   "yt_views": 6,
+   "yt_avg_s": 20,
+   "yt_avg_pct": 3.7,
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3206,7 +3206,7 @@
    "yt_views": 6,
    "yt_avg_s": 14,
    "yt_avg_pct": 2.6,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3526,7 +3526,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3571,7 +3571,7 @@
    "yt_views": 3,
    "yt_avg_s": 7,
    "yt_avg_pct": 1.0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3614,7 +3614,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.4,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3999,7 +3999,7 @@
    "yt_views": 2,
    "yt_avg_s": 12,
    "yt_avg_pct": 1.6,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4043,7 +4043,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4089,12 +4089,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 4,
+   "views": 5,
    "length_s": 833,
    "yt_views": 4,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4335,7 +4335,7 @@
    "yt_views": 7,
    "yt_avg_s": 27,
    "yt_avg_pct": 6.1,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4385,7 +4385,7 @@
    "yt_views": 4,
    "yt_avg_s": 13,
    "yt_avg_pct": 1.6,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4625,7 +4625,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4656,7 +4656,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   }
  },
  {
@@ -4695,7 +4695,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5064,7 +5064,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T03:52+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5102,12 +5102,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 0,
+   "views": 2,
    "length_s": 795,
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T09:33+00:00"
+   "checked": "2026-12-07T09:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5351,6 +5351,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-06T22:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 1,
+   "at": "2026-12-07T09:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -5381,7 +5387,17 @@
   "youtube": "0NiYTSVexdU",
   "fb_reel": "29890543847231336",
   "fb_story": "1153655067278407",
-  "yt_short": "tSnf0OIYtJE"
+  "yt_short": "tSnf0OIYtJE",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 101,
+   "length_s": 839,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-07T09:33+00:00"
+  }
  },
  {
   "date": "2026-12-06T15:48+00:00",
@@ -5427,5 +5443,40 @@
    "q": "গায়ে তার সাদা ছাল, পেটে তার লাল ঝাল, শীতের দিনে গরম চায়ে তার ভারী চাল! জিনিসটি কী?",
    "a": "আদা (Ginger)"
   }
+ },
+ {
+  "date": "2026-12-07T13:48+00:00",
+  "lang": "bn",
+  "slot": "2026-12-07@19",
+  "pending_comments": [
+   {
+    "id": "1494727142610590",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2192912941616572"
+   }
+  ],
+  "category": "mahadev",
+  "idea": "Daksha's yajna and Sati's sacrifice",
+  "episode": 3,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "মহাদেবের কথা পর্ব ৩: মহাদেবের কেন কঙ্কলের যজ্ঞকুণ্ডে সতী দিলেন চরম আত্মত্যাগ? 🕉️🔥 | Mahadev Ep",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "কঙ্কলের যজ্ঞকুণ্ডে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": null,
+  "title_b": "মহাদেবের কথা পর্ব ৩: সতীর দেহত্যাগ ও প্রজাপতি দক্ষের দম্ভ চূর্ণ! 🕉️",
+  "question_post": null,
+  "facebook": "2192912941616572",
+  "youtube": "l5XEQ8n-9RU",
+  "fb_reel": "1494727142610590",
+  "fb_story": "28328344576841208",
+  "yt_short": "QddSBBVL2xY"
  }
 ]

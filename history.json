@@ -4702,6 +4702,13 @@
    "views_before": 0,
    "at": "2026-12-01T01:35+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-07",
+   "old": "শিখি মজায় পর্ব ৫: তোরণের রহস্য ও ৫টি জাদুকরী বর্ণ | Learn Letters 🎨✨",
+   "new": "বর্ণ শেখার জাদুকরী তোরণ: শিখি মজায় পর্ব ৫",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -5160,7 +5167,8 @@
    "views_before": 0,
    "at": "2026-12-05T09:33+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-04T13:31+00:00",
@@ -5206,7 +5214,8 @@
    "views_before": 1,
    "at": "2026-12-05T22:34+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-05T01:31+00:00",
@@ -5294,6 +5303,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-06T09:32+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-06T22:36+00:00",
+   "thumb": true
   }
  },
  {
@@ -5326,7 +5341,17 @@
   "fb_story": "1636602524236629",
   "fb_reel2": "1225967266432807",
   "coloring": "122141828924735948",
-  "yt_short": "qczB3lJsziw"
+  "yt_short": "qczB3lJsziw",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 1,
+   "length_s": 933,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-06T22:36+00:00"
+  }
  },
  {
   "date": "2026-12-06T13:31+00:00",
@@ -5365,5 +5390,51 @@
   "title": "🌙 ঘুমপাড়ানি গল্প | 105 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
   "facebook": "1793805028354901",
   "youtube": "CkhyYc-afm4"
+ },
+ {
+  "date": "2026-12-07T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-07@7",
+  "pending_comments": [
+   {
+    "id": "1450760246948570",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1447293037390625"
+   },
+   {
+    "id": "1401197965232190",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1447293037390625"
+   }
+  ],
+  "category": "poribar",
+  "idea": "A rural Bengali village in winter where a neglected youngest daughter discovers a magical cooking pot that only feeds the kind-hearted. (told as a poribar story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "জাদুকরী হাঁড়ি ও শীতের অলৌকিক ক্ষীর! 🥣✨ | Episode ১৯",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "দয়ালু মানুষকে"
+  },
+  "hook_style": "sound",
+  "shape": "trickster",
+  "moral": "খাঁটি মনের দয়াই হলো পৃথিবীর সেরা জাদু, যা লোভ জয় করতে পারে।",
+  "title_b": "সোনারপুরের অলৌকিক হাঁড়ি ও পুটুলির গল্প! ❄️🍯",
+  "question_post": null,
+  "facebook": "1447293037390625",
+  "youtube": "SS-0jdBmLL4",
+  "fb_reel": "1450760246948570",
+  "fb_story": "2450111262490450",
+  "fb_reel2": "1401197965232190",
+  "coloring": "122141925626735948",
+  "yt_short": "l34tRiW3E5k",
+  "riddle_post": "122141929580735948",
+  "riddle": {
+   "q": "গায়ে তার সাদা ছাল, পেটে তার লাল ঝাল, শীতের দিনে গরম চায়ে তার ভারী চাল! জিনিসটি কী?",
+   "a": "আদা (Ginger)"
+  }
  }
 ]

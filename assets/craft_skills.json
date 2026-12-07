@@ -4,8 +4,18 @@
   "2026-12-07": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-08": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 0
   }
  },
  "uses": {},
- "credited": []
+ "credited": [],
+ "studied": [
+  "wiki:Children's literature",
+  "writer:Sukumar Ray (Abol Tabol, Ha-Ja-Ba-Ra-La)"
+ ]
 }

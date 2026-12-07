@@ -1,0 +1,141 @@
+{
+ "agent": "Story Scout",
+ "title": "গোপাল ভাঁড় ও রাজকোষের ঝাল পায়েস! 🍯🔥",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Palace guard",
+   "actor": "paharadar_v7ad3a0",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Village path surrounded by mustard fields and misty morning fog, soft golden sunlight breaking through trees",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 2,
+   "place": "Village path next to a bamboo grove, cold winter morning light",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 3,
+   "place": "Village path near an old banyan tree, morning sun",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 4,
+   "place": "Inside the royal granary room at midnight, pitch dark with faint moonlight filtering through high barred windows",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 5,
+   "place": "Inside the royal granary room at midnight, dark shadows",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 6,
+   "place": "Inside the royal granary room at midnight, dramatic shadows",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 7,
+   "place": "Inside the royal granary room at midnight, dark shadows",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 8,
+   "place": "Inside the royal granary room at midnight, moonlight beam",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 9,
+   "place": "Inside the royal granary room at midnight, dim torch and moonlight",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 10,
+   "place": "Inside the royal granary room at midnight, dramatic lighting",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 11,
+   "place": "Inside the royal granary room at midnight, dim moonlight",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 12,
+   "place": "Inside the royal granary room at midnight, dim lighting",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 13,
+   "place": "Inside the royal granary room at midnight, bright torchlight suddenly flashing",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 14,
+   "place": "Inside the royal granary room at midnight, bright torchlight",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 15,
+   "place": "Inside the royal granary room at midnight, torchlight",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 16,
+   "place": "Inside the royal granary room at midnight, torchlight",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 17,
+   "place": "Grand royal court room ('court') with marble pillars, gold carpets, Raja seated on his ornate throne",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 18,
+   "place": "Grand royal court room ('court') with marble pillars, gold carpets, bright morning sunlight",
+   "drawn_as": "ghar",
+   "room": "hall"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-07T14:47+00:00"
+}

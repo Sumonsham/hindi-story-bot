@@ -1,0 +1,98 @@
+{
+ "agent": "Story Scout",
+ "title": "হনুমান ও দেবতাদের অমর বরদান! | হনুমানের কথা পর্ব ৩ 🕉️",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Lord Hanuman",
+   "actor": "hanuman_v7b47eb",
+   "in_library": true
+  },
+  {
+   "name": "Lord Shiva",
+   "actor": "shiva_vb7866d",
+   "in_library": true
+  },
+  {
+   "name": "Vayu Dev",
+   "actor": "lib_k_vayu_dev_a7fe8",
+   "in_library": true
+  },
+  {
+   "name": "Lord Brahma",
+   "actor": "lib_k_lord_brahma_94473",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Inside a deep Himalayan cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 2,
+   "place": "Inside the cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 3,
+   "place": "Inside the cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 4,
+   "place": "Inside the cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 5,
+   "place": "Inside the cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 6,
+   "place": "Inside the cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 7,
+   "place": "Inside the cave",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "Outside the cave on a snowy mountain ledge",
+   "drawn_as": "mountain"
+  }
+ ],
+ "missing_elements": [
+  "Inside a deep Himalayan cave",
+  "Inside the cave",
+  "Inside the cave",
+  "Inside the cave",
+  "Inside the cave",
+  "Inside the cave",
+  "Inside the cave"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-07T14:47+00:00"
+}

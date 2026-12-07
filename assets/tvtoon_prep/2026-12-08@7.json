@@ -1,0 +1,115 @@
+{
+ "agent": "Story Scout",
+ "title": "কুয়াশার চাদরে সোনার খেজুর গাছ ও লোভী মহাজন! 🌴✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sarala",
+   "actor": "lib_k_sarala_5a20a",
+   "in_library": true
+  },
+  {
+   "name": "Moneylender",
+   "actor": "mahajan_vfd1657",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Village courtyard in winter fog",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "Sarala's mud hut doorway",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 3,
+   "place": "Near the date-palm tree trunk",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 4,
+   "place": "Centre of the courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 5,
+   "place": "Under the morning sun",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 6,
+   "place": "Behind the bamboo fence",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 7,
+   "place": "Muddy courtyard path",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 8,
+   "place": "Near the date-palm tree",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 9,
+   "place": "Beside the tulsi plant",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 10,
+   "place": "Foot of the magic tree",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 11,
+   "place": "Trunk of the date-palm tree",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "Hanging clay pot area",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 13,
+   "place": "Muddy village ditch",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 14,
+   "place": "Under the winter sky",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 15,
+   "place": "Quiet village path",
+   "drawn_as": "village_road"
+  }
+ ],
+ "missing_elements": [
+  "Sarala's mud hut doorway"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-07T14:47+00:00"
+}

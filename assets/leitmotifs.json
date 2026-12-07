@@ -13,11 +13,11 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 11
+  "stories": 13
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 6
+  "stories": 7
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
@@ -25,7 +25,7 @@
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 6
+  "stories": 7
  },
  "mantri": {
   "motif": "single piano note reverb",
@@ -33,7 +33,7 @@
  },
  "palace guard": {
   "motif": "gentle santoor melody",
-  "stories": 3
+  "stories": 4
  },
  "mother yashoda": {
   "motif": "low cello drone",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 5
+  "stories": 6
  },
  "mithu": {
   "motif": "low cello drone",
@@ -205,7 +205,7 @@
  },
  "indra": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "fena-danav": {
   "motif": "single piano note reverb",
@@ -253,6 +253,58 @@
  },
  "mahadev": {
   "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "sarala": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "moneylender": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "vayu": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "agni": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "anjana": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "kesari": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "brahma": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "hanuman": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "varuna": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "surya": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "yama": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "kubera": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "vishwakarma": {
+  "motif": "dark sitar drone",
   "stories": 1
  }
 }

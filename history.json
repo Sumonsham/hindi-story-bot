@@ -5509,16 +5509,7 @@
   "date": "2026-12-08T01:31+00:00",
   "lang": "bn",
   "slot": "2026-12-08@7",
-  "pending_comments": [
-   {
-    "id": "2182200812688787",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1143547148384031"
-   },
-   {
-    "id": "2268172844118448",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1143547148384031"
-   }
-  ],
+  "pending_comments": [],
   "category": "gram",
   "idea": "A poor widow in a foggy Bengal village discovers a magical winter date-palm tree that drops gold coins instead of sap, drawing the greed of the local moneylende (told as a gram story for children)",
   "episode": null,
@@ -5550,5 +5541,48 @@
    "q": "গাছ আছে কিন্তু পাতা নেই, রান্নায় লাগে কিন্তু সবজি নয়—জিনিসটা কী বল তো?",
    "a": "কাঠ (বা জ্বালানি কাঠ)"
   }
+ },
+ {
+  "date": "2026-12-08T03:28+00:00",
+  "lang": "bn",
+  "slot": "2026-12-08@13",
+  "pending_comments": [
+   {
+    "id": "1827843154933552",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2425615334847133"
+   },
+   {
+    "id": "2425615334847133",
+    "text": "লোভী ট্যাক্স কালেক্টরের জায়গায় আপনি হলে কী করতেন? 🤔\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1827843154933552",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/2425615334847133"
+   }
+  ],
+  "category": "gopal",
+  "idea": "A clever village youth tricks a greedy royal tax collector into eating spicy mud by pretending it is royal pudding inside an ancient royal granary. (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "গোপাল ভাঁড় ও রাজকোষের ঝাল পায়েস! 🍯🔥",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "লঙ্কা মাখা কাদা মাটি"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "লোভের ফল সবসময় খারাপ হয়, বুদ্ধির জয় সর্বত্র!",
+  "title_b": "চোরের ওপর বাটপারি! গোপালের চরম বুদ্ধি 😂",
+  "question_post": null,
+  "facebook": "2425615334847133",
+  "youtube": "erJFkBUv0Q4",
+  "fb_reel": "1827843154933552",
+  "fb_story": "1149888651179236",
+  "yt_short": "YuUp68BvkPQ"
  }
 ]

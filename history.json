@@ -3750,7 +3750,7 @@
    "yt_views": 6,
    "yt_avg_s": 5,
    "yt_avg_pct": 1.4,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4187,7 +4187,7 @@
    "yt_views": 2,
    "yt_avg_s": 205,
    "yt_avg_pct": 27.5,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4478,12 +4478,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 8,
+   "views": 10,
    "length_s": 742,
    "yt_views": 8,
    "yt_avg_s": 38,
    "yt_avg_pct": 5.2,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4799,7 +4799,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4849,7 +4849,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.6,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5167,7 +5167,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5209,12 +5209,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 823,
-   "yt_views": 0,
+   "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T09:33+00:00"
+   "checked": "2026-12-08T09:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5473,6 +5473,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-07T22:34+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-08T09:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -5546,20 +5552,7 @@
   "date": "2026-12-08T03:28+00:00",
   "lang": "bn",
   "slot": "2026-12-08@13",
-  "pending_comments": [
-   {
-    "id": "1827843154933552",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2425615334847133"
-   },
-   {
-    "id": "2425615334847133",
-    "text": "লোভী ট্যাক্স কালেক্টরের জায়গায় আপনি হলে কী করতেন? 🤔\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1827843154933552",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/2425615334847133"
-   }
-  ],
+  "pending_comments": [],
   "category": "gopal",
   "idea": "A clever village youth tricks a greedy royal tax collector into eating spicy mud by pretending it is royal pudding inside an ancient royal granary. (told as a gopal story for children)",
   "episode": null,
@@ -5584,5 +5577,39 @@
   "fb_reel": "1827843154933552",
   "fb_story": "1149888651179236",
   "yt_short": "YuUp68BvkPQ"
+ },
+ {
+  "date": "2026-12-08T13:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-08@19",
+  "pending_comments": [
+   {
+    "id": "1116766277984560",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1462927208763426"
+   }
+  ],
+  "category": "hanuman",
+  "idea": "the gods' boons to Hanuman",
+  "episode": 3,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "হনুমানের কথা পর্ব ৩: হনুমান ও দেবতাদের অমর বরদান! | হনুমানের 🕉️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "বজ্র"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "শক্তি অহংকারের জন্য নয়, বরং সেবা ও ভক্তির জন্য ব্যবহার করাই শ্রেষ্ঠ ধর্ম।",
+  "title_b": "দেবতাদের কৃপায় বজরঙ্গবলীর দিব্য শক্তি! | হনুমানের কথা 🐒",
+  "question_post": null,
+  "facebook": "1462927208763426",
+  "youtube": "icnUm2jlLtw",
+  "fb_reel": "1116766277984560",
+  "fb_story": "1385521580214717"
  }
 ]

@@ -1,0 +1,147 @@
+{
+ "agent": "Story Scout",
+ "title": "শ্রীকৃষ্ণের লীলা পর্ব ৩: শকটাসুর ও তৃণাবর্ত বধ রহস্য! 🕉️✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Yashoda",
+   "actor": "yashoda_v4f9955",
+   "in_library": true
+  },
+  {
+   "name": "Nanda",
+   "actor": "lib_k_nanda_2dbb4",
+   "in_library": true
+  },
+  {
+   "name": "Gopa Boy 1",
+   "actor": "lib_k_gopa_boy_1_b1899",
+   "in_library": true
+  },
+  {
+   "name": "Gopa Boy 2",
+   "actor": "lib_k_gopa_boy_2_4bad6",
+   "in_library": true
+  },
+  {
+   "name": "Rohini",
+   "actor": "lib_k_rohini_2e775",
+   "in_library": true
+  },
+  {
+   "name": "Shakatasura",
+   "actor": "lib_k_shakatasura_26c78",
+   "in_library": true
+  },
+  {
+   "name": "Krishna",
+   "actor": "krishna_v374fd3",
+   "in_library": true
+  },
+  {
+   "name": "Trinavarta",
+   "actor": "lib_k_trinavarta_5334c",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Gokul Courtyard under warm morning light",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "Gokul Village Path with warm morning sunlight",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 3,
+   "place": "Courtyard Under Cart in soft morning light",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 4,
+   "place": "Kitchen Area under bright morning cooking smoke",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 5,
+   "place": "Near Wooden Cart under sinister creeping shadows",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 6,
+   "place": "Under the Cart illuminated by golden divine light",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 7,
+   "place": "Courtyard under explosive explosion of wood splinters",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 8,
+   "place": "Courtyard amid shattered wooden cart pieces",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 9,
+   "place": "Courtyard under bright morning sun",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 10,
+   "place": "Gokul Porch in bright winter sunshine",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 11,
+   "place": "Courtyard Grass in soft winter daylight",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "Open Gokul Field under dark swirling dust storm",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 13,
+   "place": "High Sky and Gokul field obscured by thick brown dust storm",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 14,
+   "place": "Gokul Village Road under fading storm wind",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 15,
+   "place": "Above the Clouds in radiant cosmic sky",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 16,
+   "place": "Rocky Hilltop under clear returning sunlight",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 17,
+   "place": "Near the Boulder under glowing midday sun",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 18,
+   "place": "Gokul Courtyard under festive afternoon sunshine",
+   "drawn_as": "village_courtyard"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-08T13:57+00:00"
+}

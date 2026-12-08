@@ -1,24 +1,24 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-07T03:00+00:00",
+  "made": "2026-12-09T03:00+00:00",
   "lessons": [
-   "Open with a strong hook or immediate action, as videos with very low watch percentages (like many at 0% or <2%) suffer from weak introductions.",
-   "Keep total story pacing tight and engaging, especially ensuring that scenes in mythology and educational formats do not drag.",
-   "Focus on popular character-driven content like Gopal Bhar and Hanuman, which consistently capture higher initial interest compared to niche educational series.",
-   "Maintain clear narrative arcs with high stakes early in the story to reduce drop-offs in the middle chapters.",
-   "Deliver satisfying and clear resolutions to keep engagement stable through to the end of the video."
+   "Focus heavily on well-known mythological figures like Mahadev and Devi Lakshmi, as they drive the highest view counts compared to original educational or conceptual series.",
+   "Keep compilation videos extremely targeted, as multi-hour long videos currently show very low overall viewership and engagement.",
+   "Structure narrative pacing carefully around the 4% to 10% retention marks where viewers tend to drop off, making intermediate chapters punchier.",
+   "Incorporate familiar characters like Gopal Bhar consistently, as they maintain steady baseline interaction.",
+   "Ensure educational and science-based segments ('Sayaner Keno') have extremely high visual stakes early on to build upon modest initial retention wins."
   ],
   "titles": [
-   "Titles that use direct questions or high-stakes phrasing ('ভণ্ড জ্যোতিষী ও গোপালের মোক্ষম চাল!', 'হনুমান কি সত্যিই সূর্য গিলেছিল?') drive significantly better initial curiosity.",
-   "Shorter, punchier titles with vivid emotional or mystery keywords outperform overly descriptive or lengthy titles.",
-   "Including recognizable character names and specific plot triggers ('গোপাল ভাঁড়', 'শ্রীকৃষ্ণ', 'হনুমান') directly boosts click-through intent."
+   "Titles emphasizing direct miraculous events and divine reveals (e.g., Mahadev and Devi Lakshmi) outperform abstract conceptual phrasing.",
+   "Testing alternative titles (Title B) successfully salvaged click-throughs for lower-performing educational and mythological deep-dives.",
+   "Using high-urgency emotional keywords like 'রহস্য' (mystery), 'অলৌকিক' (miraculous), and clear character names drives stronger initial engagement."
   ],
   "requests": [
-   "A ghost story or mysterious supernatural encounter",
-   "A new adventure set in a magical place or kingdom",
-   "Stories featuring animal characters with clever traits",
-   "More episodes focused on Gopal Bhar's quick wit",
-   "Interactive quiz elements within the stories"
+   "Stories featuring Devidevi and Goddess Mahalakshmi",
+   "Tales highlighting kind-hearted characters like Putuli",
+   "Interactive winter-themed story elements like date palm sap (खेजूर रस)",
+   "Moral conflict scenarios involving greedy characters or tax collectors",
+   "Superpower-themed adventures inspired by Hanuman"
   ]
  }
 }

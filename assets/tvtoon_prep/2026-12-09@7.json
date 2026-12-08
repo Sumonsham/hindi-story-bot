@@ -1,0 +1,116 @@
+{
+ "agent": "Story Scout",
+ "title": "সায়নের কেন?: আকাশে কেন ফুটে ওঠে সাতরঙা রামধনু? 🌈✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v197f66",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Trisha",
+   "actor": "trisha_v30c654",
+   "in_library": true
+  },
+  {
+   "name": "Chhanda",
+   "actor": "chhanda_va08c9e",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Sunlit courtyard of a Bengali household with mango tree shadows on red patio tiles",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 2,
+   "place": "Corner of courtyard near a metal water tap and a bright patch of sunlight",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "Middle of sunlit red-tiled courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 4,
+   "place": "Beside whitewashed courtyard wall in direct sunlight path",
+   "drawn_as": "ghar",
+   "room": "shed"
+  },
+  {
+   "scene": 5,
+   "place": "Beside courtyard whitewashed wall under noon sunshine",
+   "drawn_as": "ghar",
+   "room": "shed"
+  },
+  {
+   "scene": 6,
+   "place": "Wooden bench under warm sun in green courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 7,
+   "place": "Courtyard patio near wooden bench",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 8,
+   "place": "Beside wall spectrum in sunlit courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 9,
+   "place": "Courtyard patio wooden table area",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 10,
+   "place": "Bench area in sunlit courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 11,
+   "place": "Bench area in courtyard",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "Cozy darkened Bengali bedroom with wooden desk and lamp shadow",
+   "drawn_as": "ghar",
+   "room": "office"
+  },
+  {
+   "scene": 13,
+   "place": "Darkened bedroom illuminated by rainbow glow on wall",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 14,
+   "place": "Cozy sunlit family living room with sofa and indoor plants",
+   "drawn_as": "ghar",
+   "room": "bedroom"
+  },
+  {
+   "scene": 15,
+   "place": "Warm sunlit veranda overlooking garden flowers",
+   "drawn_as": "village_courtyard"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-08T13:57+00:00"
+}

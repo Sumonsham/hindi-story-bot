@@ -2835,7 +2835,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3254,7 +3254,7 @@
    "yt_views": 6,
    "yt_avg_s": 322,
    "yt_avg_pct": 62.0,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3294,7 +3294,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3665,7 +3665,7 @@
    "yt_views": 3,
    "yt_avg_s": 18,
    "yt_avg_pct": 2,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3710,7 +3710,7 @@
    "yt_views": 6,
    "yt_avg_s": 173,
    "yt_avg_pct": 24.4,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4132,12 +4132,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 10,
+   "views": 11,
    "length_s": 935,
-   "yt_views": 7,
+   "yt_views": 10,
    "yt_avg_s": 24,
    "yt_avg_pct": 2.6,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4423,12 +4423,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 975,
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4743,13 +4743,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 213,
+   "views": 217,
    "length_s": 832,
-   "yt_views": 179,
-   "yt_avg_s": 45,
-   "yt_avg_pct": 5.5,
+   "yt_views": 215,
+   "yt_avg_s": 47,
+   "yt_avg_pct": 5.7,
    "yt_drop_at": 4,
-   "checked": "2026-12-04T22:34+00:00"
+   "checked": "2026-12-07T22:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4806,6 +4806,13 @@
    "views_before": 0,
    "at": "2026-12-02T01:36+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-08",
+   "old": "রোবট রবি: বাঁশের মেক-রোবট বনাম নদীর দানব 😱🔥",
+   "new": "রোবট রবি আর নদীর দানব: বাঁশের তৈরি রোবটের মজার অভিযান",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -5397,6 +5404,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-07T09:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 101
   }
  },
  {
@@ -5405,7 +5416,17 @@
   "kind": "compilation",
   "title": "🌙 ঘুমপাড়ানি গল্প | 105 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
   "facebook": "1793805028354901",
-  "youtube": "CkhyYc-afm4"
+  "youtube": "CkhyYc-afm4",
+  "stats": {
+   "likes": 1,
+   "comments": 0,
+   "views": 0,
+   "length_s": 6327,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-07T22:34+00:00"
+  }
  },
  {
   "date": "2026-12-07T01:31+00:00",
@@ -5442,6 +5463,16 @@
   "riddle": {
    "q": "গায়ে তার সাদা ছাল, পেটে তার লাল ঝাল, শীতের দিনে গরম চায়ে তার ভারী চাল! জিনিসটি কী?",
    "a": "আদা (Ginger)"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 517,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-07T22:34+00:00"
   }
  },
  {
@@ -5473,5 +5504,51 @@
   "fb_reel": "1494727142610590",
   "fb_story": "28328344576841208",
   "yt_short": "QddSBBVL2xY"
+ },
+ {
+  "date": "2026-12-08T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-08@7",
+  "pending_comments": [
+   {
+    "id": "2182200812688787",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1143547148384031"
+   },
+   {
+    "id": "2268172844118448",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1143547148384031"
+   }
+  ],
+  "category": "gram",
+  "idea": "A poor widow in a foggy Bengal village discovers a magical winter date-palm tree that drops gold coins instead of sap, drawing the greed of the local moneylende (told as a gram story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশার চাদরে সোনার খেজুর গাছ ও লোভী মহাজন! 🌴✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "সোনার মোহর"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "সততার ফল সবসময় মিষ্টি হয়, লোভ করলে সব হারিয়ে যায়।",
+  "title_b": "জাদুকরী শীতের খেজুর গাছ ও লোভী মহাজনের সাজা! ❄️🪙",
+  "question_post": null,
+  "facebook": "1143547148384031",
+  "youtube": "J19bYr-WYaY",
+  "fb_reel": "2182200812688787",
+  "fb_story": "1185058260701330",
+  "fb_reel2": "2268172844118448",
+  "coloring": "122142054038735948",
+  "yt_short": "DBQkn4kzqR8",
+  "riddle_post": "122142058280735948",
+  "riddle": {
+   "q": "গাছ আছে কিন্তু পাতা নেই, রান্নায় লাগে কিন্তু সবজি নয়—জিনিসটা কী বল তো?",
+   "a": "কাঠ (বা জ্বালানি কাঠ)"
+  }
  }
 ]

@@ -1,10 +1,69 @@
 {
- "skills": [],
+ "skills": [
+  {
+   "id": "ada1f6bd1c",
+   "kind": "composition",
+   "name": "Partial Concealment Foreground Framing",
+   "how": "Place foreground elements like long unkempt hair, sheer curtains, or visual clutter directly in front of a character's face to partially hide their features. This forces the viewer's imagination to fill in the missing details, creating psychological tension without relying on explicit violence.",
+   "check": "The character's facial features are visually veiled by overlapping foreground elements rather than shown in a clear shot.",
+   "source": "wikipedia",
+   "source_title": "Japanese horror",
+   "url": "https://en.wikipedia.org/wiki/Japanese_horror",
+   "day": "2026-12-08",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-08@7"
+  },
+  {
+   "id": "5b5d2f040a",
+   "kind": "lighting",
+   "name": "Unnatural Uplighting for Feature Distortion",
+   "how": "Position a single hard key light at a low angle pointing steeply upward toward a character while keeping the background severely underexposed. This inverts natural shadow patterns across the nose and brow, giving facial expressions a unsettling, mask-like appearance.",
+   "check": "Shadows fall upward across the forehead and cheeks, dramatically reshaping the subject's visual geometry.",
+   "source": "wikipedia",
+   "source_title": "Japanese horror",
+   "url": "https://en.wikipedia.org/wiki/Japanese_horror",
+   "day": "2026-12-08",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-08@7"
+  },
+  {
+   "id": "b9ecc42a1c",
+   "kind": "editing",
+   "name": "Restrained Pace Static Holds",
+   "how": "Hold static framing on quiet, environmental shots for several seconds longer than traditional scenes, avoiding fast cuts or sudden visual shocks. Let tension build gradually through prolonged observation of a seemingly mundane space.",
+   "check": "The shot lingers motionless on a setting for an extended period without cutting away during tension-building moments.",
+   "source": "wikipedia",
+   "source_title": "Japanese horror",
+   "url": "https://en.wikipedia.org/wiki/Japanese_horror",
+   "day": "2026-12-08",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-08@7"
+  }
+ ],
  "days": {
   "2026-12-07": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-08": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
- "uses": {}
+ "uses": {
+  "2026-12-08@7": [
+   "5b5d2f040a",
+   "ada1f6bd1c",
+   "b9ecc42a1c"
+  ]
+ },
+ "studied": [
+  "wiki:J-horror",
+  "writer:Pixar's colour scripts"
+ ]
 }

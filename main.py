@@ -6316,6 +6316,12 @@ def main():
         small = " · ".join(x for x in (extras.TRUE_LABEL.get(lang, extras.TRUE_LABEL["bn"]), small) if x)
     done_ = False
     tw = own if (env("THUMB_WORDS") == "title" or dsg) else extras.thumb_words(story, title)
+    try:                                             # (owner, 10 Dec 2026) the hook line ABOVE the title
+        import thumb_story as TS
+        extras.THUMB_HOOK["text"] = TS.hook_line(story, title, "cartoon", log) if dsg else ""
+    except Exception as e_:
+        extras.THUMB_HOOK["text"] = ""
+        log("  thumbnail hook line skipped:", str(e_)[:100])
     if not poster_done:                              # (5 Dec 2026) story-aware: picture -> exact title -> quality check
         try:                                         # -> a better picture if needed (at most 3 pictures)
             import thumb_story as TS
@@ -7618,7 +7624,9 @@ def character_short(history, lang, story=None):
     spec = tvk_.part_spec(ep, si, [{"speaker": name, "text": say, "emotion": "happy"}], [(lead, du, False, say)],
                           [wav], du + lead + 0.8, 1080, 1920, 25)
     spec["cast"] = [c for c in spec["cast"] if c.get("id") == cid] or spec["cast"][:1]
-    spec["life"] = False
+    keep_ = {c.get("id") for c in spec["cast"]} | set((spec.get("vehicles") or {}) if isinstance(spec.get("vehicles"), dict) else [])
+    spec["beats"] = [b for b in spec.get("beats") or [] if not b.get("who") or b.get("who") in keep_]   # (10 Dec 2026)
+    spec["life"] = False                              # a beat for a character not in this Short crashed it ('acts')
     clip = os.path.join(WORK, "char_short.mp4")
     tvk_.render_part(spec, full, clip, 1080, 1920, 25, SR, WORK)
     nm_ = str(sp.get("name_bn") or "")

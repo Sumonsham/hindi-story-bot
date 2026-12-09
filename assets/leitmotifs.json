@@ -1,7 +1,7 @@
 {
  "moyra": {
   "motif": "soft eerie music box melody",
-  "stories": 2
+  "stories": 3
  },
  "pandit": {
   "motif": "eerie flute melody",
@@ -13,23 +13,23 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 15
+  "stories": 17
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 8
+  "stories": 9
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
-  "stories": 6
+  "stories": 7
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 8
+  "stories": 9
  },
  "mantri": {
   "motif": "single piano note reverb",
-  "stories": 8
+  "stories": 9
  },
  "palace guard": {
   "motif": "gentle santoor melody",
@@ -57,15 +57,15 @@
  },
  "lumi didi": {
   "motif": "low cello drone",
-  "stories": 2
+  "stories": 3
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 7
+  "stories": 8
  },
  "mithu": {
   "motif": "low cello drone",
-  "stories": 1
+  "stories": 2
  },
  "senapati": {
   "motif": "glass wind chimes",
@@ -81,15 +81,15 @@
  },
  "lakshmana": {
   "motif": "low tanpura drone",
-  "stories": 1
+  "stories": 2
  },
  "rama": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "vishwamitra": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "ahalya": {
   "motif": "slow harmonium chord",
@@ -313,7 +313,7 @@
  },
  "chhanda": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "gopal me": {
   "motif": "bansuri flute soft",
@@ -341,6 +341,26 @@
  },
  "trinavarta": {
   "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "janaka": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "sita": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "parvati": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "proud king 1": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "proud king 2": {
+  "motif": "slow harmonium chord",
   "stories": 1
  }
 }

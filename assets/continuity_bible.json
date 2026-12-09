@@ -1,17 +1,5 @@
 {
  "facts": [
-  "(কথা বলা মিষ্টি কুমড়ো ও গোপালের কেরামতি |) Sumon is a young friend and companion of Gopal who often assists him in his clever schemes.",
-  "(কথা বলা মিষ্টি কুমড়ো ও গোপালের কেরামতি |) Gopal is married, and his wife helps him with household chores like cooking and making pitha.",
-  "(কথা বলা মিষ্টি কুমড়ো ও গোপালের কেরামতি |) Gopal used hollow sweet pumpkins and hidden ducklings to trick the merchant into confessing his theft.",
-  "(কথা বলা মিষ্টি কুমড়ো ও গোপালের কেরামতি |) Raja Krishnachandra fined the merchant 500 gold coins and ordered his stolen rice distributed to the poor.",
-  "(সোনারপুরের অলৌকিক হাঁড়ি ও ছোট মেয়ের মন) Puli is a kind-hearted young girl living in Sonarpur who cares for animals and helps others.",
-  "(সোনারপুরের অলৌকিক হাঁড়ি ও ছোট মেয়ের মন) Nitai and Champa are Puli's older brother and sister who initially showed selfish and greedy traits.",
-  "(সোনারপুরের অলৌকিক হাঁড়ি ও ছোট মেয়ের মন) Sumon and his son Sayan are travelers who understand the mystical nature of the magical pot.",
-  "(সোনারপুরের অলৌকিক হাঁড়ি ও ছোট মেয়ের মন) The magical clay pot operates without fire and produces sweet rice pudding (payesh) only when treated with genuine love, kindness, and selflessness rather than ",
-  "(সোনারপুরের অলৌকিক হাঁড়ি ও ছোট মেয়ের মন) The miraculous pot turns contents into bitter neem leaves and dirty mud when approached with greed and false affection.",
-  "(সোনারপুরের অলৌকিক হাঁড়ি ও ছোট মেয়ের মন) At the end of the story, Nitai and Champa repent for their selfishness, clean the pond, help the villagers, and share the magical pot with everyone in Sonarpur.",
-  "(রাজকীয় আমবাগান ও মহাজনের ভোজ | গোপাল ভা) Gopal Bhard is a clever man known for his wit and intelligence in the village.",
-  "(রাজকীয় আমবাগান ও মহাজনের ভোজ | গোপাল ভা) Ratan is a greedy village Mahajan (tax collector/moneylender) who loves flattery and titles.",
   "(রাজকীয় আমবাগান ও মহাজনের ভোজ | গোপাল ভা) King Krishnachandra rules the kingdom and holds royal court sessions.",
   "(রাজকীয় আমবাগান ও মহাজনের ভোজ | গোপাল ভা) Sumon is a friend of Gopal who gives him information about the Mahajan's weaknesses.",
   "(রাজকীয় আমবাগান ও মহাজনের ভোজ | গোপাল ভা) The story is set in a village featuring a royal mango orchard.",
@@ -39,6 +27,18 @@
   "(গোপাল ভাঁড় ও অলৌকিক অদৃশ্য মাছ | Gopal B) Sumon is Gopal's agile and supportive friend who often assists him and witnesses his plans in the market.",
   "(গোপাল ভাঁড় ও অলৌকিক অদৃশ্য মাছ | Gopal B) King Krishnachandra rules the kingdom and holds court where he rewards cleverness and dispenses justice.",
   "(গোপাল ভাঁড় ও অলৌকিক অদৃশ্য মাছ | Gopal B) Chashi is a poor farmer who struggles against unjust taxation by the Mahajan.",
-  "(গোপাল ভাঁড় ও অলৌকিক অদৃশ্য মাছ | Gopal B) Gopal's wife stays at home, makes winter treats like pitha, and supports Gopal's clever schemes."
+  "(গোপাল ভাঁড় ও অলৌকিক অদৃশ্য মাছ | Gopal B) Gopal's wife stays at home, makes winter treats like pitha, and supports Gopal's clever schemes.",
+  "(শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও ) Chef Phulki and Lumi Didi possess a magical kitchen where learning letters creates a magical rocket.",
+  "(শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও ) Sayan, Sumon, Chhanda, and Mithu are family members participating in the magical kitchen adventures.",
+  "(শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও ) Mithu is a young child who loves sweets, fun rhymes, and space adventures.",
+  "(শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও ) Lumi Didi teaches the children Bengali consonants (প, ফ, ব, ভ, ম) through interactive objects in the kitchen.",
+  "(শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও ) The magical kitchen adventure concludes with a rocket made from kitchen ingredients ready for a space journey.",
+  "(শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও ) Sumon rewards Sayan with warm nolen gur pitha after the successful learning session.",
+  "(গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রী) Gopal is a clever and witty advisor in King Krishnachandra's royal court.",
+  "(গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রী) King Krishnachandra is the ruler of the kingdom where the story takes place.",
+  "(গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রী) The Minister is characterized by his arrogance, greed, and pride regarding his wealth.",
+  "(গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রী) Sumon is a young, clever friend of Gopal who assists him in his schemes.",
+  "(গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রী) Sonapur is the name of the town where the market and the river are located.",
+  "(গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রী) Gopal uses his wit and humor to teach lessons to those who are arrogant or greedy."
  ]
 }

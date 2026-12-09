@@ -1,0 +1,130 @@
+{
+ "agent": "Story Scout",
+ "title": "শিখি মজায়: শেফ ফুলকির জাদুকরী হেঁশেল ও রকেটের রহস্য! 🚀✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Lumi Didi",
+   "actor": "lumi_didi_v4c5cf6",
+   "in_library": true
+  },
+  {
+   "name": "Mithu",
+   "actor": "mithu",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Chhanda",
+   "actor": "chhanda_va08c9e",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Chef Phulki's magical kitchen, morning light through arch window.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 2,
+   "place": "Chef Phulki's kitchen table area.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 3,
+   "place": "Kitchen wooden counter near brass utensils.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 4,
+   "place": "Chef Phulki's kitchen table area.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 5,
+   "place": "Kitchen baking table center.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 6,
+   "place": "Chef Phulki's kitchen table area.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 7,
+   "place": "Kitchen wooden counter center.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 8,
+   "place": "Chef Phulki's kitchen table area.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 9,
+   "place": "Kitchen floor center.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 10,
+   "place": "Chef Phulki's kitchen table area.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 11,
+   "place": "Chef Phulki's kitchen fully transforming into a magical rocket.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 12,
+   "place": "Inside magical rocket cabin, soft glowing seats, starry blue windows.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 13,
+   "place": "Inside magical rocket cabin window view.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 14,
+   "place": "Chef Phulki's warm kitchen as fog clears into warm sun.",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  }
+ ],
+ "missing_elements": [
+  "Inside magical rocket cabin, soft glowing seats, starry blue windows.",
+  "Inside magical rocket cabin window view."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-09T14:10+00:00"
+}

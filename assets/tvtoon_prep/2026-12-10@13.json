@@ -1,0 +1,131 @@
+{
+ "agent": "Story Scout",
+ "title": "গোপাল ভাঁড় ও অলৌকিক চাঁদের মনি | মন্ত্রীর অহংকার ও শীতের মিষ্টির রহস্য 🪙✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v8210f9",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Gopal's wife",
+   "actor": "gopal_bou_vd27100",
+   "in_library": true
+  },
+  {
+   "name": "Moyra",
+   "actor": "moyra_va757b1",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Royal Court of Krishnanagar, brightly lit indoor morning scene with golden royal seat.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 2,
+   "place": "Foggy Bengali village dirt path lined with coconut trees, soft winter morning light.",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 3,
+   "place": "Misty Bengali riverbank, cold blue flowing water, smooth red pebbles on muddy bank.",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 4,
+   "place": "Warm indoor hut of Gopal Bhar, earthen walls, steaming brass plate with pithe sweets.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 5,
+   "place": "Sonapur Haat, bustling Bengali rural market with wooden stalls, brass pots, winter crowd.",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 6,
+   "place": "Sonapur Haat market stall corner, sunny afternoon.",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 7,
+   "place": "Sonapur Haat market stall, bright sun.",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 8,
+   "place": "Sonapur Haat market stall, afternoon.",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 9,
+   "place": "Village sweet shop, steaming kadai of nolen gur, rows of fresh sweets on brass trays.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 10,
+   "place": "Warm sunny village lane in afternoon, golden sunlight filtering through leaves.",
+   "drawn_as": "city_street"
+  },
+  {
+   "scene": 11,
+   "place": "Royal Court of Krishnanagar, bright next morning light.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 12,
+   "place": "Royal Court of Krishnanagar.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 13,
+   "place": "Royal Court of Krishnanagar.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 14,
+   "place": "Royal Court of Krishnanagar.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 15,
+   "place": "Royal Court of Krishnanagar, bright celebratory ending.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  }
+ ],
+ "missing_elements": [
+  "Warm indoor hut of Gopal Bhar, earthen walls, steaming brass plate with pithe sweets."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-09T14:10+00:00"
+}

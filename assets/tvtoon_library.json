@@ -5878,6 +5878,265 @@
     ],
     "unlike_others": 4
    }
+  },
+  "lib_k_janaka_e0d4b": {
+   "spec": {
+    "name_bn": "Janaka",
+    "name_en": "lib_k_janaka_e0d4b",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.993,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.902,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 1.09,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#120e0c",
+     "kurta": "#7a1a2a",
+     "dhoti": "#1f5f7a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "beard": "#2a2a2a",
+     "shawl": "#7a1a2a"
+    },
+    "accessories": [
+     "crown",
+     "shawl",
+     "jewel"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Janaka"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Noble king of Mithila, dark maroon silk royal robes with gold embroidery, gold crown, neat black beard mixed with grey, regal yet compassionate face.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "রামায়ণ পর্ব ৫: হরধনু ভঙ্গ ও সীতার শুভ বিবাহ! 🏹✨",
+   "key": "",
+   "made": "2026-12-09T14:10+00:00",
+   "check": {
+    "front_side_pixels": [
+     97286,
+     62265
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_proud_king_1_72c5b": {
+   "spec": {
+    "name_bn": "Proud King 1",
+    "name_en": "lib_k_proud_king_1_72c5b",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.996,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.987,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.073,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 1.1,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a1a10",
+     "kurta": "#6a3a8a",
+     "dhoti": "#2f3e5c",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#2a2a2a"
+    },
+    "accessories": [
+     "crown",
+     "jewel"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Proud King 1"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Boastful prince, heavy build, loud purple silk robes, gold crown, thick black moustache, arrogant expression.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "রামায়ণ পর্ব ৫: হরধনু ভঙ্গ ও সীতার শুভ বিবাহ! 🏹✨",
+   "key": "",
+   "made": "2026-12-09T14:10+00:00",
+   "check": {
+    "front_side_pixels": [
+     99208,
+     60476
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_proud_king_2_0b3ad": {
+   "spec": {
+    "name_bn": "Proud King 2",
+    "name_en": "lib_k_proud_king_2_0b3ad",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 1.036,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.984,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.071,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 0.97,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#1e1410",
+     "kurta": "#3a3a3a",
+     "dhoti": "#5a3a7a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "shawl": "#7a1a2a"
+    },
+    "accessories": [
+     "crown",
+     "shawl",
+     "jewel"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Proud King 2"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Tall haughty warrior king, dark blue armor and gold trim, tall crown, proud face with sharp eyes.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "রামায়ণ পর্ব ৫: হরধনু ভঙ্গ ও সীতার শুভ বিবাহ! 🏹✨",
+   "key": "",
+   "made": "2026-12-09T14:10+00:00",
+   "check": {
+    "front_side_pixels": [
+     106905,
+     68739
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

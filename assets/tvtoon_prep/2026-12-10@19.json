@@ -1,0 +1,141 @@
+{
+ "agent": "Story Scout",
+ "title": "রামায়ণ পর্ব ৫: হরধনু ভঙ্গ ও সীতার শুভ বিবাহ! 🏹✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Rama",
+   "actor": "rama_vf16417",
+   "in_library": true
+  },
+  {
+   "name": "Sita",
+   "actor": "sita_v514b41",
+   "in_library": true
+  },
+  {
+   "name": "Lakshmana",
+   "actor": "lib_k_lakshmana_3a2dd",
+   "in_library": true
+  },
+  {
+   "name": "Vishwamitra",
+   "actor": "lib_k_vishwamitra_72084",
+   "in_library": true
+  },
+  {
+   "name": "Janaka",
+   "actor": "lib_k_janaka_e0d4b",
+   "in_library": true
+  },
+  {
+   "name": "Parvati",
+   "actor": "parvati_v3eabbe",
+   "in_library": true
+  },
+  {
+   "name": "Proud King 1",
+   "actor": "lib_k_proud_king_1_72c5b",
+   "in_library": true
+  },
+  {
+   "name": "Proud King 2",
+   "actor": "lib_k_proud_king_2_0b3ad",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Mithila City Gate, misty winter morning with grand decorated arches",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "King Janaka's Palace Courtyard, decorated with marigold garlands and warm brass braziers",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 3,
+   "place": "Royal Court Room, decorated with grand banners and royal thrones",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 4,
+   "place": "Parvati Temple in palace garden, surrounded by blossoming white lotus ponds and winter mist",
+   "drawn_as": "temple"
+  },
+  {
+   "scene": 5,
+   "place": "Swayamvar Hall, crowded with princes, kings, and Mithila citizens",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 6,
+   "place": "Swayamvar Arena center platform",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 7,
+   "place": "Royal Court Room, atmosphere filled with disappointment",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 8,
+   "place": "Royal Court Room, high tension moment",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 9,
+   "place": "Vishwamitra's seat area in Swayamvar court",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 10,
+   "place": "Swayamvar Stage center, bathed in celestial light",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 11,
+   "place": "Near Shiva's Bow platform",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 12,
+   "place": "Bow Platform in assembly center",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 13,
+   "place": "Bow Platform, instant of cosmic bow breaking",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 14,
+   "place": "Swayamvar Pavilion, illuminated with gold lamps and raining flower petals",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 15,
+   "place": "Janaka's Palace Courtyard, evening twilight festive atmosphere",
+   "drawn_as": "zamindar_bari"
+  }
+ ],
+ "missing_elements": [
+  "Swayamvar Hall, crowded with princes, kings, and Mithila citizens",
+  "Vishwamitra's seat area in Swayamvar court"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-09T14:10+00:00"
+}

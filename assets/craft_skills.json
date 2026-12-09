@@ -14,12 +14,20 @@
   "2026-12-09": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-10": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 0
   }
  },
  "uses": {},
  "credited": [],
  "studied": [
   "wiki:Children's literature",
-  "writer:Sukumar Ray (Abol Tabol, Ha-Ja-Ba-Ra-La)"
+  "writer:Sukumar Ray (Abol Tabol, Ha-Ja-Ba-Ra-La)",
+  "writer:the Brothers Grimm",
+  "wiki:Slapstick"
  ]
 }

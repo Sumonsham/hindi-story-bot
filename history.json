@@ -2940,12 +2940,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 3,
+   "views": 4,
    "length_s": 620,
-   "yt_views": 3,
-   "yt_avg_s": 467,
-   "yt_avg_pct": 75.3,
-   "checked": "2026-12-05T22:34+00:00"
+   "yt_views": 4,
+   "yt_avg_s": 237,
+   "yt_avg_pct": 38.3,
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3336,10 +3336,10 @@
    "comments": 1,
    "views": 2,
    "length_s": 410,
-   "yt_views": 1,
+   "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3386,7 +3386,7 @@
    "yt_views": 3,
    "yt_avg_s": 1,
    "yt_avg_pct": 0.3,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3795,7 +3795,7 @@
    "yt_views": 2,
    "yt_avg_s": 7,
    "yt_avg_pct": 0.8,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3840,7 +3840,7 @@
    "yt_views": 7,
    "yt_avg_s": 159,
    "yt_avg_pct": 18.1,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4234,12 +4234,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 20,
+   "views": 24,
    "length_s": 1204,
-   "yt_views": 20,
-   "yt_avg_s": 21,
-   "yt_avg_pct": 1.8,
-   "checked": "2026-12-05T22:34+00:00"
+   "yt_views": 21,
+   "yt_avg_s": 65,
+   "yt_avg_pct": 5.5,
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4526,7 +4526,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4890,16 +4890,23 @@
    "comments": 1,
    "views": 0,
    "length_s": 770,
-   "yt_views": 1,
-   "yt_avg_s": 73,
-   "yt_avg_pct": 9.5,
-   "checked": "2026-12-05T22:34+00:00"
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
    "views_before": 0,
    "at": "2026-12-02T22:34+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-09",
+   "old": "হনুমানের কথা পর্ব ২: সূর্যটাকে খেতে চাইল হনুমান! ☀️🔥 আকাশ কাঁপানো অলৌকিক কাণ্ড!",
+   "new": "হনুমানের সূর্য গিলে খাওয়ার গল্প: হনুমানের কথা পর্ব ২",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -4937,7 +4944,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5263,7 +5270,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-05T22:34+00:00"
+   "checked": "2026-12-08T22:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5364,7 +5371,8 @@
    "views_before": 1,
    "at": "2026-12-07T09:34+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-06T13:31+00:00",
@@ -5408,7 +5416,8 @@
   "title_test": {
    "result": "kept",
    "views": 101
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-06T15:48+00:00",
@@ -5509,7 +5518,23 @@
   "youtube": "l5XEQ8n-9RU",
   "fb_reel": "1494727142610590",
   "fb_story": "28328344576841208",
-  "yt_short": "QddSBBVL2xY"
+  "yt_short": "QddSBBVL2xY",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 0,
+   "length_s": 834,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-08T22:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-08T22:36+00:00",
+   "thumb": true
+  }
  },
  {
   "date": "2026-12-08T01:31+00:00",
@@ -5546,6 +5571,16 @@
   "riddle": {
    "q": "গাছ আছে কিন্তু পাতা নেই, রান্নায় লাগে কিন্তু সবজি নয়—জিনিসটা কী বল তো?",
    "a": "কাঠ (বা জ্বালানি কাঠ)"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 684,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-08T22:36+00:00"
   }
  },
  {
@@ -5606,5 +5641,51 @@
   "youtube": "icnUm2jlLtw",
   "fb_reel": "1116766277984560",
   "fb_story": "1385521580214717"
+ },
+ {
+  "date": "2026-12-09T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-09@7",
+  "pending_comments": [
+   {
+    "id": "2129408361016934",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1439622844921682"
+   },
+   {
+    "id": "1177030854695182",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1439622844921682"
+   }
+  ],
+  "category": "keno",
+  "idea": "why we see a rainbow",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সায়নের কেন? পর্ব ৪: আকাশে কেন ফুটে ওঠে সাতরঙা রামধনু? 🌈✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "বেগুনী রং"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "প্রতিদিনের ছোট পরীক্ষার মধ্য দিয়েই লুকানো বিজ্ঞানের আনন্দ ফুটে ওঠে।",
+  "title_b": "সায়নের কেন?: কাচের বাটি আর জলে তৈরি হলো রামধনু! 🌈",
+  "question_post": null,
+  "facebook": "1439622844921682",
+  "youtube": "_wCft4SGI9k",
+  "fb_reel": "2129408361016934",
+  "fb_story": "3686989021459090",
+  "fb_reel2": "1177030854695182",
+  "coloring": "122142163238735948",
+  "yt_short": "0iefk8h1Evw",
+  "riddle_post": "122142164354735948",
+  "riddle": {
+   "q": "সোজা চললে আলো পাই, গুটিয়ে রাখলে আঁধার ছাই, ছাতা নয় তবু বৃষ্টিতে মাথায় দিয়ে যাই। জিনিসটা কী?",
+   "a": "রোদ-বৃষ্টির ছাতা"
+  }
  }
 ]

@@ -3457,6 +3457,14 @@ def _decode(path, max_sec):
     return a / peak * 0.8 if peak > 0 else a
 
 
+SOUND_BAN = re.compile(r"(?i)orgasm|\bsex(?:y|ual)?\b|\bmoan|porn|\bnude\b|naked|erotic|\blust\b|kinky|fetish|"
+                       r"\bbdsm\b|bondage|\bkiss|vomit|\bpuke|\bfart\b|toilet|\burin|\bpoop|drunk|cocaine|"
+                       r"\bdrugs?\b|fuck|\bshit\b|bitch|gunshot|\bguns?\b|rifle|pistol|explosion|\bgore\b|torture|"
+                       r"suicide")
+# (10 Dec 2026) a sound named 'Hush Rachel Orgasm' was put under a children's cartoon - never again: such names and
+# tags are refused in both bots, whatever the query
+
+
 def freesound(query, loop):
     """Real recorded sound from freesound.org (only Creative-Commons-0 = free for any use)."""
     key = env("FREESOUND_API_KEY")
@@ -3476,9 +3484,16 @@ def freesound(query, loop):
         res = []
         for q in dict.fromkeys(t for t in tries if t):
             r = requests.get("https://freesound.org/apiv2/search/", timeout=30, params={
-                "query": q, "token": key, "fields": "id,name,duration,previews,avg_rating,num_downloads",
-                "filter": f'license:"Creative Commons 0" duration:{dur}', "sort": "score", "page_size": 8})
-            res = r.json().get("results", []) if r.ok else []
+                "query": q, "token": key, "fields": "id,name,tags,duration,previews,avg_rating,num_downloads",
+                "filter": f'license:"Creative Commons 0" duration:{dur}', "sort": "score", "page_size": 12})
+            # (10 Dec 2026) only recordings whose NAME says what the story asks for ('Crashing Starship' was used
+            # for 'spiritual trumpet tone'), never an adult / violent name or tag (SOUND_BAN)
+            keyw = [w[:-1] if w.endswith("s") and len(w) > 4 else w for w in core if len(w) > 2 and w not in {
+                "soft", "loud", "gentle", "distant", "faint", "deep", "low", "high", "sound", "sounds", "music",
+                "noise", "ambient", "ambience", "atmosphere", "quiet", "heavy", "light", "slow", "fast", "small", "big"}]
+            res = [x for x in (r.json().get("results", []) if r.ok else [])
+                   if not SOUND_BAN.search(str(x.get("name", "")) + " " + " ".join(x.get("tags") or []))
+                   and (not keyw or any(w in str(x.get("name", "")).lower() for w in keyw))]
             if res:
                 # among the most relevant, prefer well-liked, much-used recordings (better quality)
                 res = sorted(res[:5], key=lambda x: (x.get("avg_rating") or 0) * 10 + min(x.get("num_downloads") or 0, 5000) / 500,

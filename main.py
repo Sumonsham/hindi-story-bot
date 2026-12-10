@@ -2940,6 +2940,41 @@ def prepare_voices(parts_lines, voices, lang):
                     f"({rest_} video(s) still to come before Google's reset), requests of up to "
                     f"{extras.TTS_PLAN['pieces']} sentences / {extras.TTS_PLAN['chars']} letters")
                 left = share_
+        # (owner, 10 Dec 2026: "dupur 1 tai video toiri hochhe na") every speaking character costs at least ONE voice
+        # request; the 1 PM story had 12 characters for 7 requests -> STOPPED. Now, when the cast does not fit, the
+        # smallest parts (<= 3 lines, never the narrator) speak with a voice of the same gender and age-group that is
+        # already in the video, until it fits - a small part in a borrowed voice is better than no video at all.
+        if left and env("VOICE_MERGE") != "0":
+            gender_of = {v_: g_ for (g_, a_), vs_ in GEMINI_POOL.items() for v_ in vs_}
+            age_of = {v_: a_ for (g_, a_), vs_ in GEMINI_POOL.items() for v_ in vs_}
+            need_ = lambda: sum(len(extras.tts_groups(mine(v_))) for v_ in set(who_of))
+            merged_ = []
+            while need_() > left:
+                cnt_ = {v_: who_of.count(v_) for v_ in set(who_of)}
+                small_ = [v_ for v_ in cnt_ if v_ != NARRATOR_GEMINI[0] and cnt_[v_] <= 3 and v_ in gender_of]
+                small_.sort(key=lambda v_: cnt_[v_])
+                moved_ = False
+                for v_ in small_:
+                    host_ = [h_ for h_ in cnt_ if h_ != v_ and h_ != NARRATOR_GEMINI[0] and gender_of.get(h_) ==
+                             gender_of[v_] and (age_of.get(h_) == age_of[v_] or {age_of.get(h_), age_of[v_]} <=
+                                                {"young", "adult"} or {age_of.get(h_), age_of[v_]} <= {"adult", "old"})]
+                    if not host_:
+                        continue
+                    h_ = max(host_, key=lambda x_: cnt_[x_])
+                    for k_, w_ in enumerate(who_of):
+                        if w_ == v_:
+                            who_of[k_] = h_
+                            items[k_]["voice"] = items[k_]["spk"] = h_
+                    merged_.append(f"{v_}->{h_}")
+                    moved_ = True
+                    break
+                if not moved_:
+                    break
+            if merged_:
+                order = sorted(set(who_of), key=lambda v: (v != NARRATOR_GEMINI[0], -who_of.count(v)))
+                log(f"  small parts share a voice so the whole cast fits in {left} requests: {', '.join(merged_)}"
+                    f" (now {need_()} requests)")
+        share_cap = left
         done = set()
         extras.TTS_USED[0] = 0
         for v in order:
@@ -2999,7 +3034,8 @@ def prepare_voices(parts_lines, voices, lang):
                     ok_ = False
                     try:
                         if (extras.tts_keys() and extras.gemini_quota_left() and gem_n[0] < int(env("VOICE_REMAKES") or 8)
-                                and extras.tts_budget_left(TTS_USAGE) > 0):
+                                and extras.tts_budget_left(TTS_USAGE) > 0
+                                and extras.TTS_USED[0] < share_cap + 2):   # (10 Dec) remakes stay in the fair share
                             gem_n[0] += 1
                             extras.TTS_STATE["off"] = False
                             extras.TTS_USED[0] += 1

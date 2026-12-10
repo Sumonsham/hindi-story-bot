@@ -10,9 +10,9 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 6,
+   "used": 7,
    "score": 0.0,
-   "last_used": "2026-12-09@19"
+   "last_used": "2026-12-10@7"
   },
   {
    "id": "5b5d2f040a",
@@ -24,9 +24,9 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 6,
+   "used": 7,
    "score": 0.0,
-   "last_used": "2026-12-09@19"
+   "last_used": "2026-12-10@7"
   },
   {
    "id": "b9ecc42a1c",
@@ -38,9 +38,9 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 6,
+   "used": 7,
    "score": 0.0,
-   "last_used": "2026-12-09@19"
+   "last_used": "2026-12-10@7"
   }
  ],
  "days": {
@@ -56,6 +56,12 @@
   },
   "2026-12-09": {
    "sources": [],
+   "new": 0
+  },
+  "2026-12-10": {
+   "sources": [
+    "wikipedia"
+   ],
    "new": 0
   }
  },
@@ -89,10 +95,17 @@
    "5b5d2f040a",
    "ada1f6bd1c",
    "b9ecc42a1c"
+  ],
+  "2026-12-10@7": [
+   "5b5d2f040a",
+   "ada1f6bd1c",
+   "b9ecc42a1c"
   ]
  },
  "studied": [
   "wiki:J-horror",
-  "writer:Pixar's colour scripts"
+  "writer:Pixar's colour scripts",
+  "writer:Studio Ghibli (Hayao Miyazaki)",
+  "wiki:Rule of thirds"
  ]
 }

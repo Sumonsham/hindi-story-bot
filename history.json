@@ -4951,6 +4951,13 @@
    "views_before": 0,
    "at": "2026-12-03T01:35+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-10",
+   "old": "সায়নের কেন? পর্ব ৩: আকাশে বৃষ্টি কীভাবে তৈরি হয়? 🌧️",
+   "new": "সায়ন ও বৃষ্টির রহস্য: আকাশ থেকে জল কীভাবে পড়ে?",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -5323,7 +5330,8 @@
    "views_before": 0,
    "at": "2026-12-06T22:36+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-06T01:41+00:00",
@@ -5488,7 +5496,8 @@
    "views_before": 0,
    "at": "2026-12-08T09:34+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-07T13:48+00:00",
@@ -5672,6 +5681,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-09T09:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-09T22:35+00:00",
+   "thumb": true
   }
  },
  {
@@ -5709,6 +5724,16 @@
   "riddle": {
    "q": "সোজা চললে আলো পাই, গুটিয়ে রাখলে আঁধার ছাই, ছাতা নয় তবু বৃষ্টিতে মাথায় দিয়ে যাই। জিনিসটা কী?",
    "a": "রোদ-বৃষ্টির ছাতা"
+  },
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 30,
+   "length_s": 592,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-09T22:35+00:00"
   }
  },
  {
@@ -5740,5 +5765,46 @@
   "fb_reel": "1679527150278444",
   "fb_story": "2207319956833138",
   "yt_short": "xlqIOTUCQ0o"
+ },
+ {
+  "date": "2026-12-10T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-10@7",
+  "pending_comments": [
+   {
+    "id": "1709092390889567",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1713779706803270"
+   },
+   {
+    "id": "2441437653332360",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1713779706803270"
+   }
+  ],
+  "category": "learn",
+  "idea": "consonants 21-25 (Bengali: প ফ ব ভ ম / Hindi: प फ ब भ म)",
+  "episode": 7,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শিখি মজায় পর্ব ৭: শেফ ফুলকির জাদুকরী হেঁশেল ও রকেটের রহস্য! 🚀✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "উজ্জ্বল রকেটে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "সততা, মনোযোগ আর আনন্দ নিয়ে শিখলে যেকোনো কঠিন কাজই খুব সহজ হয়ে যায়!",
+  "title_b": "শিখি মজায়: প ফ ব ভ ম ও জাদুকরী রকেট মহাকাশ অভিযান! 🚀",
+  "question_post": null,
+  "facebook": "1713779706803270",
+  "youtube": "eFSMmCBBL6c",
+  "fb_reel": "1709092390889567",
+  "fb_story": "1949031156476368",
+  "fb_reel2": "2441437653332360",
+  "coloring": "122142263018735948",
+  "yt_short": "WZrGtD7jnLw"
  }
 ]

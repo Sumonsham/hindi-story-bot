@@ -1,0 +1,126 @@
+{
+ "agent": "Story Scout",
+ "title": "গোপাল ভাঁড় ও ভাসমান আমের রহস্য | Gopal Bhar Story 🥭✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Gopal",
+   "actor": "gopal_v87a06d",
+   "in_library": true
+  },
+  {
+   "name": "Raja",
+   "actor": "raja_v060f84",
+   "in_library": true
+  },
+  {
+   "name": "Mantri",
+   "actor": "mantri_v8210f9",
+   "in_library": true
+  },
+  {
+   "name": "Gopal's wife",
+   "actor": "gopal_bou_vd27100",
+   "in_library": true
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v2477ee",
+   "in_library": true
+  },
+  {
+   "name": "Mahajan",
+   "actor": "mahajan_vaa9e01",
+   "in_library": true
+  },
+  {
+   "name": "Chashi",
+   "actor": "chashi_vf25d81",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "bustling outdoor village market in Sonarampur, morning fog, wooden stalls",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 2,
+   "place": "foggy village path with mud huts and bamboo groves",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 3,
+   "place": "village path near riverside under a large palm tree",
+   "drawn_as": "pukur_ghat"
+  },
+  {
+   "scene": 4,
+   "place": "Gopal's modest mud hut kitchen courtyard with earthen stove",
+   "drawn_as": "ghar",
+   "room": "kitchen"
+  },
+  {
+   "scene": 5,
+   "place": "grand royal court hall with golden throne and ornate carpets",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 6,
+   "place": "royal court hall of Raja Krishnachandra",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 7,
+   "place": "royal court hall of Raja Krishnachandra",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 8,
+   "place": "foggy village path in Sonarampur morning mist",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 9,
+   "place": "Sonarampur village market under a large shady banyan tree",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 10,
+   "place": "Sonarampur village market under banyan tree",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 11,
+   "place": "Sonarampur village market under banyan tree",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 12,
+   "place": "Sonarampur village market under banyan tree",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 13,
+   "place": "Sonarampur village market under banyan tree",
+   "drawn_as": "market"
+  },
+  {
+   "scene": 14,
+   "place": "royal court hall of Raja Krishnachandra",
+   "drawn_as": "ghar",
+   "room": "hall"
+  }
+ ],
+ "missing_elements": [],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-10T13:43+00:00"
+}

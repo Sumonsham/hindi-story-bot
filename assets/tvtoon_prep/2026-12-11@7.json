@@ -1,0 +1,137 @@
+{
+ "agent": "Story Scout",
+ "title": "পাতালপুরীর অভিশপ্ত সোনা | Ancient Bengal Mystery! 🪙",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Sumon",
+   "actor": "saheb_v2288c8",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Gobindo",
+   "actor": "lib_k_gobindo_2e776",
+   "in_library": true
+  },
+  {
+   "name": "Ancient Spirit Leader",
+   "actor": "lib_k_ancient_spirit_l_7c831",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "ENGLISH: A foggy winter morning in a rural Bengal forest near an old mud hut. Light is hazy orange-yellow from the ground.",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 2,
+   "place": "ENGLISH: Inside a cluttered rural pottery hut filled with earthen pots, dim morning light filtering through a thatched roof hole.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 3,
+   "place": "ENGLISH: Edge of the underground pit inside the mud hut, illuminated by weak morning light and Sumon's carrying pouch.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 4,
+   "place": "ENGLISH: Entrance of the underground palace with massive stone pillars, statues, and eerie blue-orange torchlight.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 5,
+   "place": "ENGLISH: Massive underground treasury vault gleaming with ancient gold coins, gem-encrusted urns, and towering pillars.",
+   "drawn_as": "ghar",
+   "room": "flat"
+  },
+  {
+   "scene": 6,
+   "place": "ENGLISH: In front of a massive ancient stone pillar carved with glowing historical scripts inside the royal vault.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 7,
+   "place": "ENGLISH: Center of the glowing treasury chamber surrounded by swirling ancient mists and piles of gold.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "ENGLISH: Center of the treasury vault with ancient golden pillars and swirling mists.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 9,
+   "place": "ENGLISH: Center of the grand underground vault decorated with glowing ancient banners and piles of gold.",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 10,
+   "place": "ENGLISH: Grand entrance hall of the underground palace surrounded by swirling mists and ancient stone pillars.",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 11,
+   "place": "ENGLISH: Grand underground feast hall glowing with warm golden lights, laden tables, and happy spirits.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 12,
+   "place": "ENGLISH: Center of the glowing banquet hall filled with magical lights and celebrating spirits.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 13,
+   "place": "ENGLISH: Entrance gateway of the underground vault where frozen golden statues begin to stir and blink.",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 14,
+   "place": "ENGLISH: Underground hall where glowing spirits float upward and fade into sparkling light beams.",
+   "drawn_as": "ghar",
+   "room": "hospital"
+  },
+  {
+   "scene": 15,
+   "place": "ENGLISH: Sunny winter morning in a lush green rural Bengal forest outside the mud hut with warm sunlight filtering through trees.",
+   "drawn_as": "bansh_bon"
+  }
+ ],
+ "missing_elements": [
+  "ENGLISH: Inside a cluttered rural pottery hut filled with earthen pots, dim morning light filtering through a thatched roof hole.",
+  "ENGLISH: Edge of the underground pit inside the mud hut, illuminated by weak morning light and Sumon's carrying pouch.",
+  "ENGLISH: In front of a massive ancient stone pillar carved with glowing historical scripts inside the royal vault.",
+  "ENGLISH: Center of the glowing treasury chamber surrounded by swirling ancient mists and piles of gold.",
+  "ENGLISH: Grand underground feast hall glowing with warm golden lights, laden tables, and happy spirits.",
+  "ENGLISH: Center of the glowing banquet hall filled with magical lights and celebrating spirits.",
+  "ENGLISH: Entrance gateway of the underground vault where frozen golden statues begin to stir and blink."
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-10T13:43+00:00"
+}

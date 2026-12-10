@@ -1,0 +1,140 @@
+{
+ "agent": "Story Scout",
+ "title": "জগন্নাথের কথা পর্ব ৪: অসম্পূর্ণ বিগ্রহের গোপন রহস্য! 🕉️✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Indradyumna",
+   "actor": "lib_k_indradyumna_cd75e",
+   "in_library": true
+  },
+  {
+   "name": "Sculptor_1",
+   "actor": "lib_k_sculptor_1_975de",
+   "in_library": true
+  },
+  {
+   "name": "Sculptor_2",
+   "actor": "lib_k_sculptor_2_29139",
+   "in_library": true
+  },
+  {
+   "name": "Vishwakarma",
+   "actor": "lib_k_vishwakarma_c251e",
+   "in_library": true
+  },
+  {
+   "name": "Balaram",
+   "actor": "balarama_v396592",
+   "in_library": true
+  },
+  {
+   "name": "Gundicha",
+   "actor": "lib_k_gundicha_58600",
+   "in_library": true
+  },
+  {
+   "name": "Lord Jagannath",
+   "actor": "lib_k_lord_jagannath_beacf",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Puri beach temple grounds near the roaring ocean waves with winter fog",
+   "drawn_as": "boat"
+  },
+  {
+   "scene": 2,
+   "place": "Royal Palace Courtyard with stone pillars and winter morning fog",
+   "drawn_as": "zamindar_bari"
+  },
+  {
+   "scene": 3,
+   "place": "Temple Courtyard outside Gundicha Temple with carved wooden doors",
+   "drawn_as": "temple"
+  },
+  {
+   "scene": 4,
+   "place": "Inside Gundicha Temple Sanctum, dark wood interior illuminated by warm oil lamps",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 5,
+   "place": "Inside Gundicha Sanctum, glowing with magical golden light",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 6,
+   "place": "Inside Gundicha Temple Sanctum glowing with celestial lotus light",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 7,
+   "place": "Inside Gundicha Sanctum near warm brass lamps during late winter night",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "Royal Palace Corridor with winter morning light and fog",
+   "drawn_as": "ghar",
+   "room": "corridor"
+  },
+  {
+   "scene": 9,
+   "place": "Gundicha Temple Outer Gates, foggy morning",
+   "drawn_as": "temple"
+  },
+  {
+   "scene": 10,
+   "place": "Inside Sanctum glowing warm gold",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 11,
+   "place": "Temple Sanctum entrance illuminated by sudden daylight",
+   "drawn_as": "ghar",
+   "room": "hall"
+  },
+  {
+   "scene": 12,
+   "place": "Temple Sanctum filled with blinding silver divine radiance",
+   "drawn_as": "temple"
+  },
+  {
+   "scene": 13,
+   "place": "Temple Sanctum before the three wooden deities",
+   "drawn_as": "temple"
+  },
+  {
+   "scene": 14,
+   "place": "Temple Sanctum bathed in golden divine aura",
+   "drawn_as": "temple"
+  },
+  {
+   "scene": 15,
+   "place": "Puri Temple Sanctum illuminated with golden divine light and flowers",
+   "drawn_as": "seaside"
+  }
+ ],
+ "missing_elements": [
+  "Inside Gundicha Sanctum, glowing with magical golden light",
+  "Inside Gundicha Sanctum near warm brass lamps during late winter night",
+  "Inside Sanctum glowing warm gold"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-10T13:43+00:00"
+}

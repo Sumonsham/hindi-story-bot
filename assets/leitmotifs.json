@@ -9,27 +9,27 @@
  },
  "chashi": {
   "motif": "single piano note reverb",
-  "stories": 4
+  "stories": 5
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 17
+  "stories": 19
  },
  "gopal": {
   "motif": "gentle santoor melody",
-  "stories": 9
+  "stories": 10
  },
  "gopal's wife": {
   "motif": "gentle santoor melody",
-  "stories": 7
+  "stories": 8
  },
  "raja": {
   "motif": "glass wind chimes",
-  "stories": 9
+  "stories": 10
  },
  "mantri": {
   "motif": "single piano note reverb",
-  "stories": 9
+  "stories": 10
  },
  "palace guard": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 8
+  "stories": 9
  },
  "mithu": {
   "motif": "low cello drone",
@@ -233,7 +233,7 @@
  },
  "mahajan": {
   "motif": "low tanpura drone",
-  "stories": 2
+  "stories": 3
  },
  "village woman": {
   "motif": "eerie flute melody",
@@ -305,7 +305,7 @@
  },
  "vishwakarma": {
   "motif": "dark sitar drone",
-  "stories": 1
+  "stories": 2
  },
  "trisha": {
   "motif": "soft ghostly choir",
@@ -361,6 +361,38 @@
  },
  "proud king 2": {
   "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "gobindo": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "ancient spirit leader": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "sculptor_1": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "indradyumna": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "sculptor_2": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "balaram": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "gundicha": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "lord jagannath": {
+  "motif": "single piano note reverb",
   "stories": 1
  }
 }

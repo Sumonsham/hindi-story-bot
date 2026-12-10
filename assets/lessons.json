@@ -1,24 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-09T03:00+00:00",
+  "made": "2026-12-11T09:00+00:00",
   "lessons": [
-   "Focus heavily on well-known mythological figures like Mahadev and Devi Lakshmi, as they drive the highest view counts compared to original educational or conceptual series.",
-   "Keep compilation videos extremely targeted, as multi-hour long videos currently show very low overall viewership and engagement.",
-   "Structure narrative pacing carefully around the 4% to 10% retention marks where viewers tend to drop off, making intermediate chapters punchier.",
-   "Incorporate familiar characters like Gopal Bhar consistently, as they maintain steady baseline interaction.",
-   "Ensure educational and science-based segments ('Sayaner Keno') have extremely high visual stakes early on to build upon modest initial retention wins."
+   "Mythological and divine relationship stories (e.g., Mahadev & Sati, Devi Lakshmi birth) outperform other themes significantly in early viewership and retention.",
+   "Target 3-5 minute tight chapter pacing to prevent mid-video drop-offs, especially noted around chapter 4 in higher-view content.",
+   "Educational 'Keno' (Why) series formats with everyday curiosity hooks maintain strong mid-tier watch percentages (around 27.5%).",
+   "Avoid overly long compilation videos or zero-slot uploads as they yield negligible views and zero retention.",
+   "Keep character-driven narrative arcs focused on immediate wonder, mystery, or emotional sacrifice in the first 30 seconds."
   ],
   "titles": [
-   "Titles emphasizing direct miraculous events and divine reveals (e.g., Mahadev and Devi Lakshmi) outperform abstract conceptual phrasing.",
-   "Testing alternative titles (Title B) successfully salvaged click-throughs for lower-performing educational and mythological deep-dives.",
-   "Using high-urgency emotional keywords like 'রহস্য' (mystery), 'অলৌকিক' (miraculous), and clear character names drives stronger initial engagement."
+   "Titles featuring direct questions or high-stakes emotional curiosity ('কীভাবে বর পেলেন সতী?') drive higher initial clicks.",
+   "Using bright emojis combined with dramatic mythological or mystery keywords creates strong visual hooks on both YouTube and Facebook feeds.",
+   "Swapping underperforming original titles to cleaner, curiosity-driven alternatives ('title_b') is essential for reviving stagnant slots."
   ],
   "requests": [
-   "Stories featuring Devidevi and Goddess Mahalakshmi",
-   "Tales highlighting kind-hearted characters like Putuli",
-   "Interactive winter-themed story elements like date palm sap (खेजूर रस)",
-   "Moral conflict scenarios involving greedy characters or tax collectors",
-   "Superpower-themed adventures inspired by Hanuman"
+   "Interactive quizzes where viewers choose options (ক / খ / গ)",
+   "Scenarios involving superpowers and choosing who to help",
+   "Simple science experiments done at home like making a rainbow with water and light",
+   "Expressing personal opinions on divine or moral strengths of characters",
+   "Favorite letter or alphabet picking games for learning segments",
+   "Writing devotional phrases like 'Jai Shri Ram' in the comments"
   ]
  }
 }

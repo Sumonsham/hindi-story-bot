@@ -3249,12 +3249,12 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 6,
+   "views": 7,
    "length_s": 519,
    "yt_views": 6,
    "yt_avg_s": 322,
    "yt_avg_pct": 62.0,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -3294,7 +3294,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3665,7 +3665,7 @@
    "yt_views": 3,
    "yt_avg_s": 18,
    "yt_avg_pct": 2,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3710,7 +3710,7 @@
    "yt_views": 6,
    "yt_avg_s": 173,
    "yt_avg_pct": 24.4,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4132,12 +4132,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 11,
+   "views": 14,
    "length_s": 935,
-   "yt_views": 10,
-   "yt_avg_s": 24,
-   "yt_avg_pct": 2.6,
-   "checked": "2026-12-07T22:34+00:00"
+   "yt_views": 13,
+   "yt_avg_s": 101,
+   "yt_avg_pct": 10.8,
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4425,10 +4425,10 @@
    "comments": 1,
    "views": 1,
    "length_s": 975,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-07T22:34+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 9,
+   "yt_avg_pct": 1.0,
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4740,13 +4740,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 217,
+   "views": 223,
    "length_s": 832,
-   "yt_views": 215,
-   "yt_avg_s": 47,
-   "yt_avg_pct": 5.7,
+   "yt_views": 221,
+   "yt_avg_s": 46,
+   "yt_avg_pct": 5.5,
    "yt_drop_at": 4,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5447,7 +5447,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   }
  },
  {
@@ -5489,12 +5489,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 517,
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-07T22:34+00:00"
+   "checked": "2026-12-11T01:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5831,6 +5831,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-10T22:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 1,
+   "at": "2026-12-11T01:59+00:00",
+   "thumb": true
   }
  },
  {
@@ -5867,16 +5873,7 @@
   "date": "2026-12-11T01:53+00:00",
   "lang": "bn",
   "slot": "2026-12-11@7",
-  "pending_comments": [
-   {
-    "id": "1761024445645396",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1486104513481586"
-   },
-   {
-    "id": "3664282320405872",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1486104513481586"
-   }
-  ],
+  "pending_comments": [],
   "category": "itihas",
   "idea": "A forgotten underground kingdom beneath medieval Bengal where a peasant stumbles upon the lost treasury of a vanished dynasty, only to realize the gold is curse (told as a itihas story for children)",
   "episode": null,
@@ -5905,5 +5902,45 @@
    "q": "কোন জিনিস যতই টানবে, ততই ছোট হয়ে যাবে?",
    "a": "সিগারেট বা মোমবাতি / পেন্সিল!"
   }
+ },
+ {
+  "date": "2026-12-11T05:06+00:00",
+  "lang": "bn",
+  "slot": "2026-12-11@13",
+  "pending_comments": [
+   {
+    "id": "2268911260708258",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1669299114944281"
+   },
+   {
+    "id": "1669299114944281",
+    "text": "গোপালের এই ভাসমান আমের বুদ্ধিটা কেমন লাগল? কমেন্টে জানাও! 🥭\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2268911260708258",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1669299114944281"
+   }
+  ],
+  "category": "gopal",
+  "idea": "A remote village market where a cunning fruit seller tricks a royal tax collector using magical floating mangoes (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "গোপাল ভাঁড় ও ভাসমান আমের রহস্য | Gopal Bhar Story 🥭✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অতিরিক্ত লোভ মানুষের বুদ্ধি নাশ করে, আর চতুর বুদ্ধি দিয়ে যেকোনো অন্যায় দূর করা যায়।",
+  "title_b": "গোপাল ভাঁড়ের সেরা বুদ্ধি: স্বর্গের অলৌকিক ভাসমান আম! 🥭",
+  "question_post": null,
+  "facebook": "1669299114944281",
+  "youtube": "KBNv5Sgx8xc",
+  "fb_reel": "2268911260708258",
+  "fb_story": "2734559216971964",
+  "yt_short": "cSvtfcuWDvI"
  }
 ]

@@ -3750,7 +3750,7 @@
    "yt_views": 6,
    "yt_avg_s": 5,
    "yt_avg_pct": 1.4,
-   "checked": "2026-12-08T09:34+00:00"
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4187,7 +4187,7 @@
    "yt_views": 2,
    "yt_avg_s": 205,
    "yt_avg_pct": 27.5,
-   "checked": "2026-12-08T09:34+00:00"
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4478,12 +4478,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 10,
+   "views": 11,
    "length_s": 742,
-   "yt_views": 8,
-   "yt_avg_s": 38,
-   "yt_avg_pct": 5.2,
-   "checked": "2026-12-08T09:34+00:00"
+   "yt_views": 10,
+   "yt_avg_s": 47,
+   "yt_avg_pct": 6.2,
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4791,12 +4791,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 2,
    "length_s": 556,
-   "yt_views": 0,
+   "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T09:34+00:00"
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4846,7 +4846,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.6,
-   "checked": "2026-12-08T09:34+00:00"
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5185,7 +5185,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T09:34+00:00"
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5232,7 +5232,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T09:34+00:00"
+   "checked": "2026-12-11T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5867,7 +5867,17 @@
   "youtube": "BzOtHdwz7_8",
   "fb_reel": "1884941243019294",
   "fb_story": "2360603334716003",
-  "yt_short": "qTg1Ba-ImM0"
+  "yt_short": "qTg1Ba-ImM0",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 0,
+   "length_s": 889,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-11T11:33+00:00"
+  }
  },
  {
   "date": "2026-12-11T01:53+00:00",
@@ -5929,5 +5939,39 @@
   "fb_reel": "2268911260708258",
   "fb_story": "2734559216971964",
   "yt_short": "cSvtfcuWDvI"
+ },
+ {
+  "date": "2026-12-11T14:49+00:00",
+  "lang": "bn",
+  "slot": "2026-12-11@19",
+  "pending_comments": [
+   {
+    "id": "1134459166082879",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2204842600113935"
+   }
+  ],
+  "category": "jagannath",
+  "idea": "the old carpenter and the closed door - why the deities are unfinished",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "জগন্নাথের কথা পর্ব ৪: জগন্নাথের অসম্পূর্ণ বিগ্রহের গোপন রহস্য! 🕉️✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "একুশ দিন"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "বাহ্যিক গঠনের চেয়ে ঈশ্বরের কাছে মনের খাঁটি ভক্তিই সবচেয়ে বড় সত্য।",
+  "title_b": "বন্ধ দরজার পেছনে কী ঘটেছিল? শ্রীজগন্নাথের রূপের রহস্য! 🚪🕉️",
+  "question_post": null,
+  "facebook": "2204842600113935",
+  "youtube": "nIkoN6C9f5M",
+  "fb_reel": "1134459166082879",
+  "fb_story": "1170254625808155"
  }
 ]

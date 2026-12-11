@@ -5089,6 +5089,13 @@
    "views_before": 0,
    "at": "2026-12-04T03:53+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-11",
+   "old": "শিখি মজায় পর্ব ৬: মেঘের দেশে জাদুকরী পাঁচ বর্ণ! | Bengali Consonants ত থ দ ধ ন | Bangla Car",
+   "new": "শিখি মজায় পর্ব ৬: ত থ দ ধ ন বর্ণ শেখার জাদুকরী গল্প",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -5766,7 +5773,23 @@
   "youtube": "nEiPyT--4qs",
   "fb_reel": "1679527150278444",
   "fb_story": "2207319956833138",
-  "yt_short": "xlqIOTUCQ0o"
+  "yt_short": "xlqIOTUCQ0o",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 1,
+   "length_s": 888,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-10T22:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 1,
+   "at": "2026-12-10T22:33+00:00",
+   "thumb": true
+  }
  },
  {
   "date": "2026-12-10T01:31+00:00",
@@ -5798,7 +5821,17 @@
   "fb_story": "1949031156476368",
   "fb_reel2": "2441437653332360",
   "coloring": "122142263018735948",
-  "yt_short": "WZrGtD7jnLw"
+  "yt_short": "WZrGtD7jnLw",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 1,
+   "length_s": 747,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-10T22:33+00:00"
+  }
  },
  {
   "date": "2026-12-10T13:24+00:00",
@@ -5829,5 +5862,48 @@
   "fb_reel": "1884941243019294",
   "fb_story": "2360603334716003",
   "yt_short": "qTg1Ba-ImM0"
+ },
+ {
+  "date": "2026-12-11T01:53+00:00",
+  "lang": "bn",
+  "slot": "2026-12-11@7",
+  "pending_comments": [
+   {
+    "id": "1761024445645396",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1486104513481586"
+   },
+   {
+    "id": "3664282320405872",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1486104513481586"
+   }
+  ],
+  "category": "itihas",
+  "idea": "A forgotten underground kingdom beneath medieval Bengal where a peasant stumbles upon the lost treasury of a vanished dynasty, only to realize the gold is curse (told as a itihas story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "পাতালপুরীর অভিশপ্ত সোনা | Ancient Bengal Mystery! 🪙",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "লোভ মানুষকে পাথর করে, আর ভালোবাসা ও ভাগ করে নেওয়া জীবনকে সোনা করে তোলে।",
+  "title_b": "মাটির তলার রহস্যময় রাজকোষ ও অভিশাপ! 😱",
+  "question_post": null,
+  "facebook": "1486104513481586",
+  "youtube": "76ev0M2Ylw8",
+  "fb_reel": "1761024445645396",
+  "fb_story": "2469580560238834",
+  "fb_reel2": "3664282320405872",
+  "coloring": "122142375368735948",
+  "yt_short": "klBycHTe9HE",
+  "riddle_post": "122142375638735948",
+  "riddle": {
+   "q": "কোন জিনিস যতই টানবে, ততই ছোট হয়ে যাবে?",
+   "a": "সিগারেট বা মোমবাতি / পেন্সিল!"
+  }
  }
 ]

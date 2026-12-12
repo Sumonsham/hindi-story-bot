@@ -3339,7 +3339,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3386,7 +3386,7 @@
    "yt_views": 3,
    "yt_avg_s": 1,
    "yt_avg_pct": 0.3,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3795,7 +3795,7 @@
    "yt_views": 2,
    "yt_avg_s": 7,
    "yt_avg_pct": 0.8,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3840,7 +3840,7 @@
    "yt_views": 7,
    "yt_avg_s": 159,
    "yt_avg_pct": 18.1,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4234,12 +4234,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 24,
+   "views": 26,
    "length_s": 1204,
-   "yt_views": 21,
-   "yt_avg_s": 65,
-   "yt_avg_pct": 5.5,
-   "checked": "2026-12-08T22:36+00:00"
+   "yt_views": 26,
+   "yt_avg_s": 177,
+   "yt_avg_pct": 14.8,
+   "yt_drop_at": 5,
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4526,7 +4527,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4890,7 +4891,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4941,7 +4942,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5288,7 +5289,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5548,7 +5549,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5601,7 +5602,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-08T22:36+00:00"
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5644,10 +5645,10 @@
    "comments": 1,
    "views": 1,
    "length_s": 489,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-09T01:36+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 12,
+   "yt_avg_pct": 2.5,
+   "checked": "2026-12-12T04:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5933,6 +5934,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-11T22:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 1
   }
  },
  {
@@ -5960,7 +5965,17 @@
   "youtube": "KBNv5Sgx8xc",
   "fb_reel": "2268911260708258",
   "fb_story": "2734559216971964",
-  "yt_short": "cSvtfcuWDvI"
+  "yt_short": "cSvtfcuWDvI",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 772,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-12T04:33+00:00"
+  }
  },
  {
   "date": "2026-12-11T14:49+00:00",

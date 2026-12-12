@@ -149,7 +149,7 @@
  },
  "arjuna": {
   "motif": "soft eerie music box melody",
-  "stories": 2
+  "stories": 3
  },
  "yudhishthira": {
   "motif": "glass wind chimes",
@@ -157,7 +157,7 @@
  },
  "bhima": {
   "motif": "low cello drone",
-  "stories": 1
+  "stories": 2
  },
  "dronacharya": {
   "motif": "glass wind chimes",
@@ -397,6 +397,30 @@
  },
  "bhut-tu": {
   "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "karna": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "guard": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "duryodhana": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "kripacharya": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "adhiratha": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "kunti": {
+  "motif": "distant temple bell",
   "stories": 1
  }
 }

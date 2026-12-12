@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-12@7"
+   "last_used": "2026-12-12@13"
   },
   {
    "id": "1fe1ab7b70",
@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-12@7"
+   "last_used": "2026-12-12@13"
   },
   {
    "id": "39e19ec446",
@@ -38,9 +38,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-12@7"
+   "last_used": "2026-12-12@13"
   }
  ],
  "days": {
@@ -77,6 +77,11 @@
  },
  "uses": {
   "2026-12-12@7": [
+   "c9d8fcb9e0",
+   "1fe1ab7b70",
+   "39e19ec446"
+  ],
+  "2026-12-12@13": [
    "c9d8fcb9e0",
    "1fe1ab7b70",
    "39e19ec446"

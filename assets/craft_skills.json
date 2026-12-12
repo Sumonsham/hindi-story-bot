@@ -1,5 +1,48 @@
 {
- "skills": [],
+ "skills": [
+  {
+   "id": "c9d8fcb9e0",
+   "kind": "structure",
+   "name": "Escalating Recurring Comedic Misfortune",
+   "how": "Introduce an absurd minor mishap or physical blunder during an early, low-stakes scene. Reintroduce this exact blunder at pivotal narrative turning points, amplifying its chaotic consequences and scale with each iteration to reward the audience's pattern recognition.",
+   "check": "Verify that a specific comedic mishap occurs at least three times across the narrative, escalating in visual chaos or consequence each time.",
+   "source": "wikipedia",
+   "source_title": "Running gag",
+   "url": "https://en.wikipedia.org/wiki/Running_gag",
+   "day": "2026-12-12",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-12@7"
+  },
+  {
+   "id": "1fe1ab7b70",
+   "kind": "twist",
+   "name": "Subverting the Anticipated Comic Pattern",
+   "how": "Establish a predictable comic routine by repeating a distinct auditory or physical setup twice so young viewers learn to anticipate the outcome. On the third repetition, abruptly break the established chain of events by delivering an unexpected, completely opposite reaction or wholesome resolution.",
+   "check": "The editor can spot two identical comedic setups followed by a third repetition where the anticipated punchline is cleanly replaced by a surprise outcome.",
+   "source": "wikipedia",
+   "source_title": "Running gag",
+   "url": "https://en.wikipedia.org/wiki/Running_gag",
+   "day": "2026-12-12",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-12@7"
+  },
+  {
+   "id": "39e19ec446",
+   "kind": "dialogue",
+   "name": "Echoing Outrageous Caricatured Boasts",
+   "how": "Assign an antagonistic or pompous character an impossibly exaggerated threat or impossible demand that they blurt out whenever flustered. Repeat this line across different emotional beats so its sheer physical impossibility defuses fear and cements the speaker's comic incompetence.",
+   "check": "Look for a recurring verbal demand whose surreal, impossible imagery makes it clearly recognizable as harmless bluster rather than genuine menace.",
+   "source": "wikipedia",
+   "source_title": "Running gag",
+   "url": "https://en.wikipedia.org/wiki/Running_gag",
+   "day": "2026-12-12",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-12@7"
+  }
+ ],
  "days": {
   "2026-12-07": {
    "sources": [],
@@ -24,14 +67,28 @@
   "2026-12-11": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-12": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
- "uses": {},
+ "uses": {
+  "2026-12-12@7": [
+   "c9d8fcb9e0",
+   "1fe1ab7b70",
+   "39e19ec446"
+  ]
+ },
  "credited": [],
  "studied": [
   "wiki:Children's literature",
   "writer:Sukumar Ray (Abol Tabol, Ha-Ja-Ba-Ra-La)",
   "writer:the Brothers Grimm",
-  "wiki:Slapstick"
+  "wiki:Slapstick",
+  "wiki:Running gag",
+  "writer:Jnanadanandini Devi"
  ]
 }

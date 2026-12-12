@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 19
+  "stories": 20
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 9
+  "stories": 10
  },
  "mithu": {
   "motif": "low cello drone",
@@ -169,7 +169,7 @@
  },
  "ratan": {
   "motif": "distant temple bell",
-  "stories": 1
+  "stories": 2
  },
  "bhola": {
   "motif": "distant temple bell",
@@ -392,6 +392,10 @@
   "stories": 1
  },
  "lord jagannath": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "bhut-tu": {
   "motif": "single piano note reverb",
   "stories": 1
  }

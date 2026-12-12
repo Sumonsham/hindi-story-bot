@@ -38,9 +38,50 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 11,
+   "used": 12,
    "score": 0.0,
-   "last_used": "2026-12-11@19"
+   "last_used": "2026-12-12@7"
+  },
+  {
+   "id": "f7f8c765db",
+   "kind": "lighting",
+   "name": "High Contrast Profile Backlighting",
+   "how": "Place a strong light source directly behind the subject while turning off all front key and fill lights. Position the character in a sharp side profile so their silhouette stands out as a solid dark shape against a luminous background.",
+   "check": "The character's internal facial and body details are completely shadowed while their side profile is clearly defined against a bright background.",
+   "source": "wikipedia",
+   "source_title": "Silhouette",
+   "url": "https://en.wikipedia.org/wiki/Silhouette",
+   "day": "2026-12-12",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-12@7"
+  },
+  {
+   "id": "3c8319ee31",
+   "kind": "composition",
+   "name": "Full Profile Contour Framing",
+   "how": "Frame character poses and actions from a strict ninety-degree side angle rather than head-on. Rely on outer jawlines, facial features, and costume contours to convey character identity and emotion cleanly.",
+   "check": "The camera captures the subject strictly from the side, making their posture and facial shape fully readable through outer outline alone.",
+   "source": "wikipedia",
+   "source_title": "Silhouette",
+   "url": "https://en.wikipedia.org/wiki/Silhouette",
+   "day": "2026-12-12",
+   "used": 0,
+   "score": 0.0
+  },
+  {
+   "id": "9622b2bd7a",
+   "kind": "colour",
+   "name": "Subtle Golden Rim Accentuation",
+   "how": "Trace a thin, bright gold or warm rim light line along the outer edge of a dark silhouette while leaving the core body completely unlit. This separates overlapping dark shapes without revealing internal surface textures.",
+   "check": "A fine, luminous warm accent line borders the edge of a dark character silhouette without illuminating its interior surface.",
+   "source": "wikipedia",
+   "source_title": "Silhouette",
+   "url": "https://en.wikipedia.org/wiki/Silhouette",
+   "day": "2026-12-12",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-12@7"
   }
  ],
  "days": {
@@ -67,6 +108,12 @@
   "2026-12-11": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-12": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -124,12 +171,19 @@
    "5b5d2f040a",
    "ada1f6bd1c",
    "b9ecc42a1c"
+  ],
+  "2026-12-12@7": [
+   "f7f8c765db",
+   "9622b2bd7a",
+   "b9ecc42a1c"
   ]
  },
  "studied": [
   "wiki:J-horror",
   "writer:Pixar's colour scripts",
   "writer:Studio Ghibli (Hayao Miyazaki)",
-  "wiki:Rule of thirds"
+  "wiki:Rule of thirds",
+  "wiki:Silhouette",
+  "writer:Roger Deakins"
  ]
 }

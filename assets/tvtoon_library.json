@@ -6841,6 +6841,50 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_bhut_tu_dff48": {
+   "spec": {
+    "name_bn": "Bhut-tu",
+    "category": "animal",
+    "cast": "story_lib",
+    "age": 8,
+    "animal": {
+     "species": "monkey",
+     "size": 0.75
+    },
+    "colours": {
+     "body": "#c62828"
+    },
+    "accessories": [
+     "cap"
+    ],
+    "gender": "male",
+    "look": "small, cute, shy ghost, light bluish translucent glowing body, big cute round eyes, wearing a knitted red woolen monkey cap covering his ears",
+    "sample": false
+   },
+   "names": [
+    "Bhut-tu"
+   ],
+   "kind": "animal",
+   "bot": "kids",
+   "species": "monkey",
+   "brief": {
+    "look": "small, cute, shy ghost, light bluish translucent glowing body, big cute round eyes, wearing a knitted red woolen monkey cap covering his ears",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "animal"
+   },
+   "story": "ভূতুড়ে আয়নার গোপন রহস্য! 👻| Magic Mirror Mystery | EP 144 🤣",
+   "key": "",
+   "made": "2026-12-11T22:40+00:00",
+   "check": {
+    "front_side_pixels": [
+     12241,
+     12241
+    ],
+    "unlike_others": 99
+   }
   }
  }
 }

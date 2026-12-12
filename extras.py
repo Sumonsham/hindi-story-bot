@@ -1610,9 +1610,11 @@ def helper_models(key):
 
 
 def tts_keys():
-    # ONE free key only (Google's free limit is meant per person / project - using extra keys to get round it
-    # breaks Google's rules and can get the accounts blocked)
-    keys = [k for k in (env("GEMINI_TTS_KEY"),) if k]
+    """(owner, 12 Dec 2026: "2nd key laganor bebostha korun") GEMINI_TTS_KEY + optional GEMINI_TTS_KEY_2..6; a key
+    whose daily limit is used up is skipped (DAY_OUT) and the next key speaks - the same as the horror bot."""
+    keys = list(dict.fromkeys(k for k in (env("GEMINI_TTS_KEY"), env("GEMINI_TTS_KEY_2"), env("GEMINI_TTS_KEY_3"),
+                                          env("GEMINI_TTS_KEY_4"), env("GEMINI_TTS_KEY_5"),
+                                          env("GEMINI_TTS_KEY_6")) if k))
     if env("TTS_PAID") == "1" and env("GEMINI_API_KEY"):
         keys.append(env("GEMINI_API_KEY"))          # your paid key, only if you switched it on
     return keys
@@ -4219,7 +4221,8 @@ def tts_budget_left(path):
     India time): how many requests are still free today, from what this bot used (assets/tts_usage.json)."""
     d = _jl(path, {})
     used = int(d.get("used", 0)) if d.get("day") == _pacific_day() else 0
-    return max(0, int(env("TTS_DAY_BUDGET") or 36) - used)
+    per_key = int(env("TTS_DAY_BUDGET") or 36)                   # (12 Dec 2026) the budget is PER KEY now
+    return max(0, per_key * max(1, len(tts_keys())) - used)
 
 
 def tts_budget_use(path):

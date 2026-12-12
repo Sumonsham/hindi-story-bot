@@ -1066,16 +1066,66 @@ TEXT_DAY_OUT = set()          # writing models whose free DAILY limit is used up
 _post = requests.post
 
 
+KEY_DAY_OUT = set()           # (key tail, model): that key's free DAILY limit for that model is used up
+
+
+def _gem_text_keys():
+    """All configured Gemini text keys (GEMINI_API_KEY + GEMINI_API_KEY_2..4)."""
+    return list(dict.fromkeys(
+        k for k in (
+            env("GEMINI_API_KEY"), env("GEMINI_API_KEY_2"),
+            env("GEMINI_API_KEY_3"), env("GEMINI_API_KEY_4"),
+        ) if k
+    ))
+
+
+def _ktag(k):
+    return str(k or "")[-6:]
+
+
 def _post_watch(url, *a, **k):
-    """A writing model that answers 'daily limit reached' is skipped for the rest of the run."""
-    r = _post(url, *a, **k)
+    """Every Gemini writing request: (owner, 12 Dec 2026, cartoon: "2nd key laganor bebostha korun ... quota ses hole logic change") when
+    one key's free limit for a model is used up, the SAME request goes to the owner's other key at once - the story
+    keeps the strong model instead of falling to a weaker one. A model is skipped for the rest of the run only when
+    EVERY key has used it up (each refused request also counts, so no more wasted requests on it)."""
+    text_call = ":generateContent" in str(url) and "tts" not in str(url)
+    hdr = k.get("headers") if isinstance(k.get("headers"), dict) else None
+    if not (text_call and hdr and hdr.get("x-goog-api-key")):
+        return _post(url, *a, **k)
+    mdl = str(url).split("/models/")[1].split(":")[0]
+    keys = _gem_text_keys()
+    first = hdr["x-goog-api-key"]
+    order = [first] + [x for x in keys if x != first]
+    fresh = [x for x in order if (_ktag(x), mdl) not in KEY_DAY_OUT] or [first]
+    r = None
+    r429 = None
+    for i, key in enumerate(fresh[:4]):
+        kk = dict(k)
+        kk["headers"] = dict(hdr, **{"x-goog-api-key": key})
+        r = _post(url, *a, **kk)
+        if i and r.status_code in (400, 401, 403, 404):  # (6 Dec 2026) that other key cannot use this model: it is
+            KEY_DAY_OUT.add((_ktag(key), mdl))           # not asked again, and the caller gets the limit answer
+            log(f"  {mdl}: the other key is not allowed this model ({r.status_code}) - the next model is used")
+            r = r429 or r
+            continue
+        if r.status_code != 429:
+            if i:
+                log(f"  {mdl}: the other Gemini key wrote it")
+            return r
+        r429 = r
+        try:
+            daily = bool(re.search(r"PerDay|per_day|daily", r.text, re.I))
+        except Exception:
+            daily = False
+        if daily:
+            KEY_DAY_OUT.add((_ktag(key), mdl))
+        if i + 1 < len(fresh[:4]):
+            log(f"  {mdl}: {'today' if daily else 'this minute'}'s limit on key {i + 1} - the other key is asked")
+    r = r429 or r
     try:
-        if r.status_code == 429 and ":generateContent" in str(url) and "tts" not in str(url):
-            if re.search(r"PerDay|per_day|daily", r.text, re.I):
-                mdl = str(url).split("/models/")[1].split(":")[0]
-                if mdl not in TEXT_DAY_OUT:
-                    TEXT_DAY_OUT.add(mdl)
-                    log(f"  {mdl}: today's free limit is used up - the next model writes")
+        if all((_ktag(x), mdl) in KEY_DAY_OUT for x in keys) and mdl not in TEXT_DAY_OUT:
+            TEXT_DAY_OUT.add(mdl)
+            log(f"  {mdl}: today's free limit is used up on every key - the next model writes")
     except Exception:
         pass
     return r

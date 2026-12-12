@@ -150,9 +150,13 @@ jobs:
       - name: Make the video and post it
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}    # (12 Dec 2026) the second key: used when the first is out
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
           FREEMODEL_API_KEY: ${{ secrets.FREEMODEL_API_KEY }}
           TTS_PAID: ${{ secrets.TTS_PAID }}
           GEMINI_TTS_KEY: ${{ secrets.GEMINI_TTS_KEY }}    # v85: Gemini voices for the cartoons
+          GEMINI_TTS_KEY_2: ${{ secrets.GEMINI_TTS_KEY_2 }}    # (12 Dec 2026) the second voice key
+          GEMINI_TTS_KEY_3: ${{ secrets.GEMINI_TTS_KEY_3 }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}    # v85: Chirp 3 HD when Gemini's day is used up
           TTS_DAY_BUDGET: ${{ secrets.TTS_DAY_BUDGET }}
           CARTOON_CHIRP: ${{ vars.CARTOON_CHIRP }}         # 0 = not even Chirp when Gemini's day is used up (Gemini only)
@@ -295,6 +299,8 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}    # (12 Dec 2026) the second key: used when the first is out
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
           GH_DISPATCH_TOKEN: ${{ github.token }}
           WORKFLOW_FILE: daily-story.yml
           INPUT_MODE: ${{ github.event.inputs.mode }}

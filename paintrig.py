@@ -63,6 +63,29 @@ def _capsule(shape, pts, r):
     return m > 127
 
 
+def _flat_fill(rgb, hole, valid):
+    """fill a hole of a flat-coloured painting with the colour of the NEAREST painted pixel (not an ink line), so a
+    kurta stays one clean colour and its folds do not smear (cv2.inpaint smeared ink + background in)"""
+    import cv2
+    g = rgb.astype(np.float32).mean(-1)
+    src = valid & ~hole & (g > 70)
+    if not src.any():
+        return rgb
+    _, lab = cv2.distanceTransformWithLabels((~src).astype(np.uint8), cv2.DIST_L2, 5,
+                                             labelType=cv2.DIST_LABEL_PIXEL)
+    ys, xs = np.nonzero(src)
+    table = np.zeros((lab.max() + 1, 3), np.uint8)
+    # labels number the zero pixels (the sources) in scan order
+    order = np.zeros_like(lab)
+    order_lab = lab[ys, xs]
+    table[order_lab] = rgb[ys, xs]
+    out = rgb.copy()
+    out[hole] = table[lab[hole]]
+    sm = cv2.GaussianBlur(out, (0, 0), 1.6)
+    out[hole] = sm[hole]
+    return out
+
+
 # ===================================================================== building a rig from one painting
 def keypoints(rgba):
     """33 body points of the painted person (MediaPipe Pose via act25d's models); None when no person is found"""
@@ -155,6 +178,8 @@ class Rig:
         arm_r = {k: 0.62 * max(width_at(J[k + "_el"], 0.022 * self.height), width_at(J[k + "_wr"], 0.02 * self.height),
                                0.03 * self.height) for k in "ab"}
         arm_r = {k: min(v, 0.065 * self.height) for k, v in arm_r.items()}
+        if view == "side":     # a 3/4 view: the arm lies on the body's silhouette, its width cannot be measured
+            arm_r = {k: 0.042 * self.height for k in arm_r}
         self.arm_r = arm_r
         yy, xx = np.mgrid[0:H, 0:W]
         rgb = rgba[..., :3].copy()
@@ -171,6 +196,9 @@ class Rig:
         hip_y = float(min(J["l_hip"][1], J["m_hip"][1]))
         self.hip_y = hip_y
         hem = hip_y + 0.06 * self.height
+        # the body (with the dhoti / long coat) goes down to the knees; the lower legs + feet are their own parts
+        # (a dhoti cut in two at the hips broke apart in the walk - 14 Dec 2026)
+        self.knee_y = cut_y = float(min(J["l_kn"][1], J["m_kn"][1])) + 0.01 * self.height
         # ---- who owns each painted pixel: the nearest of arm a / arm b / the torso (a polygon inside the body)
         inset = {k: 0.55 * arm_r[k] for k in "ab"}
         sa = J["a_sh"] + np.array([inset["a"], 0.0])
@@ -195,7 +223,9 @@ class Rig:
         py = pix[:, 1]
         for i_, k in ((1, "a"), (2, "b")):
             o = d["b" if k == "a" else "a"]
-            own = (d[k] < dp + 0.15 * arm_r[k]) & (d[k] < o) & (d[k] < 2.4 * arm_r[k]) & (py > neck_y - 0.02 * self.height)
+            reach = 1.15 if view == "side" else 2.4
+            own = (d[k] < dp + 0.15 * arm_r[k]) & (d[k] < o) & (d[k] < reach * arm_r[k]) & \
+                (py > neck_y - 0.02 * self.height)
             lab[own] = i_
         arm_masks = {}
         for i_, k in ((1, "a"), (2, "b")):
@@ -228,19 +258,18 @@ class Rig:
         arms_ext = ext["a"] | ext["b"]
         # ---- the body (+ head): the rest above the hem; where an arm lay ON the torso, the torso is filled in
         rest = alpha & ~arms_ext
-        torso_zone = rest & (yy > neck_y - 0.01 * self.height) & (yy < hem)
+        torso_zone = rest & (yy > neck_y - 0.01 * self.height) & (yy < cut_y)
         hull = np.zeros((H, W), np.uint8)
         pts_ = np.stack(np.nonzero(torso_zone)[::-1], -1).astype(np.int32)
         if len(pts_) > 10:
             cv2.fillConvexPoly(hull, cv2.convexHull(pts_), 255)
-        covered = arms_ext & (hull > 0) & (yy < hem)
-        body_m = (rest & (yy < hem + 0.02 * self.height)) | covered
+        covered = arms_ext & (hull > 0) & (yy < cut_y)
+        body_m = (rest & (yy < cut_y + 0.03 * self.height)) | covered
         body_m = cv2.morphologyEx(body_m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)) > 0
         hole = (covered | (cv2.dilate(covered.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0) & body_m)
         rgb_body = rgb
         if hole.any():
-            filled = cv2.inpaint(np.ascontiguousarray(rgb[..., ::-1]), hole.astype(np.uint8) * 255, 7,
-                                 cv2.INPAINT_TELEA)[..., ::-1]
+            filled = _flat_fill(rgb, hole, alpha & ~arms_ext)
             rgb_body = np.where(hole[..., None], filled, rgb).copy()
             # the torso's own outline where the arm hid it
             er = cv2.erode(body_m.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
@@ -250,17 +279,12 @@ class Rig:
             rgb_body[edge] = line.astype(np.uint8)
         # ---- the legs: below the hips, split down the middle; the part under the kurta is filled from below
         mid = float(J["pelvis"][0])
-        legs_all = alpha & ~arms_ext & (yy > hip_y - 0.03 * self.height)
+        legs_all = alpha & ~arms_ext & (yy > cut_y - 0.05 * self.height)
         leg_masks = {}
         ov = (0.03 if view == "side" else 0.012) * self.height
         leg_masks["l"] = legs_all & (xx <= mid + ov)
         leg_masks["m"] = legs_all & (xx >= mid - ov)
-        under = legs_all & (yy < hem + 0.02 * self.height)
         leg_rgb = rgb
-        if under.any():
-            leg_rgb = np.where(under[..., None], cv2.inpaint(np.ascontiguousarray(rgb[..., ::-1]),
-                                                             under.astype(np.uint8) * 255, 9,
-                                                             cv2.INPAINT_TELEA)[..., ::-1], rgb).copy()
         self.rgb = rgb
         self.layers = []
         if view == "side":
@@ -279,9 +303,26 @@ class Rig:
                 a_ = np.where(covered, 255.0, a_)
             tex = np.dstack([img, np.clip(a_, 0, 255)]).astype(np.uint8)
             self.layers.append(self._mesh(nm, kind, side, tex, m))
+        # the model sheet's arms are spread (A-pose, for a clean cut); a pose angle of 0 = the arm HANGING relaxed a
+        # little away from the body, so the sheet's own spread is taken out here
+        self.rest_off = {}
+        for k, out_ in (("a", -1.0), ("b", 1.0)):
+            S_, E_ = J[k + "_sh"], J[k + "_el"]
+            hang = math.atan2(1.0, out_ * math.tan(math.radians(9)))      # straight down, 9 deg outward
+            self.rest_off[k + "_upper"] = (hang - math.atan2(E_[1] - S_[1], E_[0] - S_[0]))
+            self.rest_off[k + "_upper"] = (self.rest_off[k + "_upper"] + math.pi) % (2 * math.pi) - math.pi
+            fw, up = J[k + "_wr"] - E_, E_ - S_
+            bend = math.atan2(fw[1], fw[0]) - math.atan2(up[1], up[0])
+            bend = (bend + math.pi) % (2 * math.pi) - math.pi
+            self.rest_off[k + "_fore"] = -bend + out_ * -0.08           # a relaxed small bend forward
         self.face = _face_points(rgba, kp)
         self.skin = self._skin_colour()
         self.line = self._line_colour()
+        self.sprites = {}
+        try:
+            self._face_sprites()
+        except Exception:
+            self.sprites = {}
 
     # ----------------------------------------------------------------- meshes + weights
     def _mesh(self, nm, kind, side, tex, mask):
@@ -331,16 +372,11 @@ class Rig:
             Wt[:, BI[side + "_upper"]] = up * (1 - ch)
             Wt[:, BI[side + "_fore"]] = f * (1 - ch)
         elif kind == "leg":
-            Hh, K = J[side + "_hip"], J[side + "_kn"]
-            Hh = np.array([Hh[0], self.hip_y], np.float32)
             y = V[:, 1]
-            u = (y - Hh[1]) / max(1.0, K[1] - Hh[1])
-            band = 0.22
-            f = _ss(1.0 - band, 1.0 + band, u)
-            top = 1.0 - _ss(-0.05, 0.12, u)                    # the very top follows the pelvis
-            Wt[:, BI["root"]] = top
-            Wt[:, BI[side + "_thigh"]] = (1 - f) * (1 - top)
-            Wt[:, BI[side + "_shin"]] = f * (1 - top)
+            ky = self.knee_y
+            shin = _ss(ky - 0.03 * h, ky + 0.06 * h, y)
+            Wt[:, BI[side + "_thigh"]] = 1 - shin
+            Wt[:, BI[side + "_shin"]] = shin
         else:   # body + head (+ jaw)
             y = V[:, 1]
             neck_y = float(J["neck"][1])
@@ -352,6 +388,12 @@ class Rig:
             Wt[:, BI["root"]] = root
             Wt[:, BI["chest"]] = chest
             Wt[:, BI["head"]] = head
+            mid = float(J["pelvis"][0])
+            v = 0.95 * _ss(self.hip_y - 0.02 * h, self.knee_y, y)
+            side_m = _ss(mid - 0.05 * h, mid + 0.05 * h, V[:, 0])
+            Wt[:, BI["root"]] = root * (1 - v)
+            Wt[:, BI["l_thigh"]] = root * v * (1 - side_m)
+            Wt[:, BI["m_thigh"]] = root * v * side_m
             # the jaw: below the mouth line inside the face
             m = getattr(self, "face", None)
             mouth = None
@@ -392,6 +434,83 @@ class Rig:
         dark = self.rgb[(g < 60)]
         return np.median(dark, 0).astype(np.float32) if len(dark) > 30 else np.array([40, 28, 24], np.float32)
 
+    # ----------------------------------------------------------------- the face: eyelids + mouth shapes
+    def _sprite(self, name, img, bone="head"):
+        import cv2
+        m = img[..., 3] > 8
+        if m.sum() < 10:
+            return
+        L = self._mesh(name, "sprite", None, img, m)
+        Wt = np.zeros_like(L["W"])
+        Wt[:, BI[bone]] = 1.0
+        L["W"] = Wt
+        self.sprites[name] = L
+
+    def _face_sprites(self):
+        import cv2
+        H, W = self.rgb.shape[:2]
+        e = np.array(self.face["eyes"], np.float32)
+        d = float(np.linalg.norm(e[0] - e[1]))
+        if d < 8:
+            return
+        skin = tuple(int(v) for v in self.skin)
+        line = tuple(int(v) for v in self.line)
+        # eyelids: the painted eye is covered from the top by a skin-coloured lid with a lash line on its edge
+        rx, ry = 0.25 * d, 0.2 * d
+        for name, frac in (("lid_half", 0.55), ("lid_closed", 1.0)):
+            img = np.zeros((H, W, 4), np.uint8)
+            for (ex, ey) in e:
+                cx, cy = int(ex), int(ey)
+                top = int(cy - ry * 1.15)
+                bot = int(cy - ry + 2 * ry * frac)
+                m = np.zeros((H, W), np.uint8)
+                cv2.ellipse(m, (cx, cy), (int(rx * 1.12), int(ry * 1.2)), 0, 0, 360, 255, -1, cv2.LINE_AA)
+                m[:max(0, top)] = 0
+                m[bot + 1:] = 0
+                img[m > 0, :3] = skin
+                img[..., 3] = np.maximum(img[..., 3], m)
+                # the lash line along the lid's edge (a curve)
+                th = max(2, int(0.035 * d))
+                if frac >= 1.0:
+                    cv2.ellipse(img, (cx, bot - int(0.25 * ry)), (int(rx * 1.0), int(0.3 * ry)), 0, 10, 170,
+                                (*line, 255), th, cv2.LINE_AA)
+                else:
+                    cv2.ellipse(img, (cx, bot - int(0.15 * ry)), (int(rx * 0.95), int(0.18 * ry)), 0, 0, 180,
+                                (*line, 255), th, cv2.LINE_AA)
+            self._sprite(name, img)
+        # mouth shapes, drawn in the character's own line colour; the top of the mouth sits on the mouth line
+        mth = np.array(self.face["mouth"], np.float32)
+        mc = mth.mean(0)
+        mw = max(float(np.linalg.norm(mth[0] - mth[1])), 0.32 * d)
+        inside, tongue, teeth = (70, 24, 26), (205, 100, 100), (250, 248, 240)
+        th = max(2, int(0.045 * mw))
+        shapes = {"small": (0.42, 0.16, "e"), "A": (0.62, 0.38, "e"), "E": (0.78, 0.2, "e"), "O": (0.36, 0.36, "e"),
+                  "laugh": (0.9, 0.5, "d"), "wide": (0.85, 0.3, "d")}
+        for name, (w_, h_, kind) in shapes.items():
+            img = np.zeros((H, W, 4), np.uint8)
+            ax, ay = int(w_ * mw / 2), int(h_ * mw / 2)
+            cx, cy = int(mc[0]), int(mc[1] + ay * 0.55)
+            m = np.zeros((H, W), np.uint8)
+            if kind == "d":     # a 'D' laugh: flat top, round bottom
+                cv2.ellipse(m, (cx, cy - ay // 2), (ax, int(ay * 1.4)), 0, 0, 180, 255, -1, cv2.LINE_AA)
+            else:
+                cv2.ellipse(m, (cx, cy), (ax, ay), 0, 0, 360, 255, -1, cv2.LINE_AA)
+            img[m > 0, :3] = inside
+            img[..., 3] = m
+            ys, xs = np.nonzero(m)
+            if len(ys):
+                y0, y1 = ys.min(), ys.max()
+                tm = m.copy()
+                tm[: int(y0 + 0.62 * (y1 - y0))] = 0
+                img[tm > 0, :3] = tongue
+                if h_ >= 0.2:
+                    tt = m.copy()
+                    tt[int(y0 + 0.2 * (y1 - y0)):] = 0
+                    img[tt > 0, :3] = teeth
+            cnt, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+            cv2.drawContours(img, cnt, -1, (*line, 255), th, cv2.LINE_AA)
+            self._sprite("mouth_" + name, img, "jaw" if kind == "e" else "head")
+
     # ----------------------------------------------------------------- poses
     def joints_rest(self):
         J = self.J
@@ -414,9 +533,10 @@ def pose_matrices(rig, pose):
     angles in radians per bone (+ 'jaw_open' 0..1 handled as a drop), root: 'x','y' offset, 'sq' squash"""
     piv = rig.joints_rest()
     M = {}
+    off = getattr(rig, "rest_off", {}) if not pose.get("_raw") else {}
     for b in BONES:
         p = piv[b]
-        a = float(pose.get(b, 0.0))
+        a = float(pose.get(b, 0.0)) + off.get(b, 0.0)
         if b == "root":
             sq = float(pose.get("sq", 0.0))
             foot = np.array([p[0], rig.bottom])
@@ -427,6 +547,10 @@ def pose_matrices(rig, pose):
         elif b == "chest":
             br = float(pose.get("breath", 0.0))
             L = _aff(p[0], p[1]) @ _aff(a=a, sx=1 + 0.006 * br, sy=1 + 0.012 * br) @ _aff(-p[0], -p[1])
+        elif b == "head":
+            nod = float(pose.get("head_nod", 0.0))
+            L = _aff(p[0], p[1]) @ _aff(a=a) @ _aff(0, nod * 0.09 * rig.height, 0, 1.0, 1.0 - 0.2 * nod) @ \
+                _aff(-p[0], -p[1])
         else:
             L = _aff(p[0], p[1]) @ _aff(a=a) @ _aff(-p[0], -p[1])
         par = PARENT[b]
@@ -517,7 +641,7 @@ class Renderer:
         self.fbo.use()
         self.fbo.clear(rgb[0] / 255, rgb[1] / 255, rgb[2] / 255, 1.0)
 
-    def picture(self, key, rgba, view, w=None, h=None, op=1.0):
+    def picture(self, key, rgba, view, w=None, h=None, op=1.0, dynamic=False):
         """a whole picture (background, prop, mouth sprite) drawn with the view matrix (picture px -> frame px)"""
         h_, w_ = rgba.shape[:2]
         w, h = w or w_, h or h_
@@ -527,13 +651,17 @@ class Renderer:
         if vao is None:
             vao = self.ctx.vertex_array(self.bprog, [(self.ctx.buffer(quad.tobytes()), "2f 2f", "pos", "uv")])
             self._cache[k] = vao
-        self._tex(("t", key), rgba).use(0)
+        tx = self._tex(("t", key), rgba)
+        if dynamic:
+            tx.write(np.ascontiguousarray(rgba).tobytes())
+            tx.build_mipmaps()
+        tx.use(0)
         self.bprog["view"].write(np.asarray(view, "f4").T.tobytes())
         self.bprog["size"].value = (self.W, self.H)
         self.bprog["op"].value = float(op)
         vao.render(mode=self.ctx.TRIANGLE_STRIP if hasattr(self.ctx, "TRIANGLE_STRIP") else 5)
 
-    def rig(self, rig, M, view, op=1.0, tint=(0, 0, 0, 0), order=None, skip=()):
+    def rig(self, rig, M, view, op=1.0, tint=(0, 0, 0, 0), order=None, skip=(), sprites=()):
         mats = np.zeros((12, 3, 3), "f4")
         for b in BONES:
             mats[BI[b]] = M[b]
@@ -543,10 +671,22 @@ class Renderer:
         self.prog["op"].value = float(op)
         self.prog["tint"].value = tuple(tint)
         layers = rig.layers if order is None else [L for n in order for L in rig.layers if L["name"] == n]
-        for L in layers:
+        for L in layers + [rig.sprites[n] for n in sprites if n in rig.sprites]:
             if L["name"] in skip:
                 continue
+            if L["name"] == "body":
+                pass
             self._tex(("rig", id(rig), L["name"]), L["tex"]).use(0)
+            if False and L["kind"] == "arm":             # (off: it fell on the sky too) a soft shadow of the arm on the body (it reads as in front)
+                off = np.asarray(view, np.float64) @ np.array([[1, 0, 0.006 * rig.height], [0, 1, 0.008 * rig.height],
+                                                               [0, 0, 1]])
+                self.prog["view"].write(np.asarray(off, "f4").T.tobytes())
+                self.prog["tint"].value = (0.15, 0.08, 0.05, 1.0)
+                self.prog["op"].value = 0.28 * float(op)
+                self._layer_vao(rig, L).render()
+                self.prog["view"].write(np.asarray(view, "f4").T.tobytes())
+                self.prog["tint"].value = tuple(tint)
+                self.prog["op"].value = float(op)
             self._layer_vao(rig, L).render()
 
     def read(self):

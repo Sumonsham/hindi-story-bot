@@ -6000,6 +6000,9 @@ def write_story(history, lang, L, FONT):
 
 
 def main():
+    if env("MODE") == "rig_demo":                    # (14 Dec 2026) the painted puppet rig acting a scene (nothing posted)
+        import rig_demo
+        return rig_demo.main()
     if env("MODE") == "rig_art":                     # (14 Dec 2026) the puppet rig's model sheets (nothing posted)
         import rig_art
         return rig_art.main()

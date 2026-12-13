@@ -6722,9 +6722,33 @@ def main():
             log("  quiz skipped:", str(e)[:150])
 
     own = [t if t.startswith("#") else "#" + t.replace(" ", "") for t in story.get("hashtags", [])[:15]]
-    seeds = ([category, "bangla cartoon golpo", "গোপাল ভাঁড়" if category == "gopal" else "রূপকথার গল্প"] if lang == "bn"
+    seeds = ([category, "bangla cartoon golpo", "গোপাল ভাঁড়" if category == "gopal" else "বাংলা কার্টুন"] if lang == "bn"
              else [category, "hindi cartoon kahani", "moral stories hindi"])
     trend_tags, seo_words = extras.seo_pack("cartoon", lang, os.path.join(HERE, "assets"), seeds) if not MOCK else ([], [])
+    # (13 Dec 2026) the monetisation gate refused the 12 Dec video: 'gopal bhar new episode', 'thakurmar jhuli' were
+    # in the tags of a Bhagavad Gita story = misleading metadata. A word that NAMES a series / hero / book is kept only
+    # when this story really is about it.
+    _story_txt = " ".join([title, str(category), str(story.get("description", "")), str(story.get("summary", "")),
+                           " ".join(str(c.get("name", "")) for c in story.get("characters", []) if isinstance(c, dict))]
+                          ).lower()
+    _named = {"gopal": ["gopal", "গোপাল"], "thakurmar": ["thakurmar", "ঠাকুরমা"], "birbal": ["birbal", "বীরবল"],
+              "tenali": ["tenali", "তেনালি"], "betal": ["betal", "বেতাল"], "panchatantra": ["panchatantra", "পঞ্চতন্ত্র"],
+              "jataka": ["jataka", "জাতক"], "sheikh": ["sheikh", "শেখচিল্লি"], "mulla": ["mulla", "মোল্লা"],
+              "alibaba": ["alibaba", "আলিবাবা"], "aesop": ["aesop", "ঈশপ"], "ramayan": ["ramayan", "রামায়ণ", "রাম"],
+              "mahabharat": ["mahabharat", "মহাভারত"], "krishna": ["krishna", "কৃষ্ণ"], "bhoot": ["bhoot", "ভূত"]}
+
+    def _relevant(t):
+        tl = str(t).lower()
+        for k_, forms in _named.items():
+            if any(f_.lower() in tl for f_ in forms) and not any(f_.lower() in _story_txt for f_ in forms) \
+                    and k_ not in str(category).lower():
+                return False
+        return True
+    dropped_ = [t for t in list(trend_tags) + list(seo_words) if not _relevant(t)]
+    trend_tags = [t for t in trend_tags if _relevant(t)]
+    seo_words = [t for t in seo_words if _relevant(t)]
+    if dropped_:
+        log("  tags not about this story left out: " + ", ".join(dict.fromkeys(dropped_))[:200])
     tags = []                                        # Facebook shows the first 5: 2 of this story + 3 trending tags
     for t in own[:2] + trend_tags[:3] + own[2:] + trend_tags[3:]:
         if t.lower() not in {x.lower() for x in tags}:
@@ -6759,6 +6783,10 @@ def main():
         log("  safety check skipped:", str(e)[:120])
 
     results = {}
+    try:                                             # (13 Dec 2026) a picture sheet of every video kept in the repo
+        _qa_sheet(video, os.path.join(HERE, "assets", "qa", "cartoon_" + (str(SLOT or "now@x").split("@")[-1]) + ".jpg"))
+    except Exception as e:
+        log("  QA picture sheet skipped:", str(e)[:100])
     if env("QC_GATE") != "0":                        # (2 Dec 2026) the quality gate: a broken video is never posted
         import episode_ledger as _EL
         _ok, _rep = _EL.quality_gate(video, size=None, log=log)
@@ -8477,6 +8505,32 @@ def _GR_daily(history, yh_):
         log("  growth desk skipped:", str(e)[:100])
         return None
 
+
+
+def _qa_sheet(video, out):
+    """(13 Dec 2026) the first 3 seconds (4 frames - where the viewers decide) + 12 frames across the video, on one
+    small JPEG in assets/qa/ (committed with the run), so the owner and Claude can SEE every finished cartoon"""
+    from PIL import Image as _I
+    d = duration(video) or 0
+    if d < 5:
+        return
+    times = [0.2, 0.8, 1.6, 2.8] + [d * (k + 0.5) / 12 for k in range(12)]
+    tiles = []
+    for k, t in enumerate(times):
+        f = os.path.join(WORK, f"qa_{k:02d}.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", video, "-frames:v", "1",
+                        "-vf", "scale=400:-2", f], check=False)
+        if os.path.exists(f):
+            tiles.append(_I.open(f).convert("RGB"))
+    if not tiles:
+        return
+    w, h = tiles[0].size
+    sheet = _I.new("RGB", (w * 4, h * ((len(tiles) + 3) // 4)), (0, 0, 0))
+    for k, im in enumerate(tiles):
+        sheet.paste(im.resize((w, h)), ((k % 4) * w, (k // 4) * h))
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    sheet.save(out, quality=72)
+    log(f"  QA picture sheet: {os.path.relpath(out, HERE)} (top row = the first 3 seconds)")
 
 if __name__ == "__main__":
     import traceback as _tb

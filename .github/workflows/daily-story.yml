@@ -147,6 +147,12 @@ jobs:
           path: ~/.cache/sks_depth
           key: midas-small-v21
 
+      - name: Cache the face / pose models (painted 2D cartoon acting)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sks_act
+          key: sks-act-v1
+
       - name: Make the video and post it
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -178,7 +184,11 @@ jobs:
           EVENT: ${{ github.event_name }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '30 4 * * 0' && 'compilation') || '' }}
           JOB_LIMIT_MINUTES: "312"   # (10 Dec 2026) the job stops at 320 min (timeout-minutes) - not 350
-          ANIM_MODE: ${{ vars.TVTOON_OFF == '1' && vars.ANIM_MODE || 'tvtoon' }}   # the new TV cartoon (repo variable TVTOON_OFF = 1: the old way)
+          ANIM_MODE: ${{ vars.ANIM_MODE || 'painted' }}   # (owner, 13 Dec 2026: '2d new cartoon ... story wise daily') the painted 2D cartoon; repo variable ANIM_MODE=tvtoon = the drawn puppets
+          CARTOON_STYLE: ${{ vars.CARTOON_STYLE || '2d' }}
+          C25D_ACT: ${{ vars.C25D_ACT || '1' }}
+          C25D_LOCK: ${{ vars.C25D_LOCK || '1' }}
+          C25D_KIDS: '1'
           TVTOON_LOOK: ${{ vars.TVTOON_LOOK }}             # empty = bright kids' film look; flat = the plain TV cartoon
           TVTOON_PORTRAIT: ${{ vars.TVTOON_PORTRAIT }}     # 0 = no separate 9:16 cartoon render (faster)
           MORNING_HOUR: ${{ vars.MORNING_HOUR }}           # the morning video's hour (empty = 7)

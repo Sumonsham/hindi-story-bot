@@ -870,9 +870,11 @@ SOUND_TAGS = ["wind", "rain", "thunder", "crickets", "birds", "water", "footstep
 MOODS = ["happy", "calm", "funny", "adventure", "sad"]
 EMOTIONS = ["normal", "happy", "excited", "laughing", "sad", "crying", "scared", "angry", "whisper", "calm", "proud"]
 
-ART_STYLE = ("high quality 2D cartoon animation still for all ages (family animated film), Indian storybook world, bright cheerful colors, "
-             "soft lighting, clean outlines, cute expressive characters with big eyes, Pixar-like charm, "
-             "no text, no letters, no watermark")
+ART_STYLE = ("high quality 2D hand-drawn animated feature-film still for all ages (a modern Indian animated film), "
+             "Bengali storybook world, clean confident line art, richly painted detailed background with soft warm "
+             "light and depth, appealing expressive characters with natural proportions and clear faces, the SAME "
+             "character design in every picture, bright cheerful colours, full bodies with hands and feet visible, "
+             "no text, no letters, no watermark, no distorted faces, no extra fingers")
 if STYLE_3D:
     # (13 Nov 2026) a bright, polished 3D animated-film look: rounded friendly characters, clean faces with big eyes,
     # soft global light - the faces stay simple and clean, so they never look strange or 'uncanny'
@@ -4520,6 +4522,28 @@ def build_video(scene_parts, lang, out):
             except Exception as e:
                 log(f"  cartoon scene failed ({str(e)[:200]}) - pictures instead")
                 d = None
+        if d is None and sp.get("c25") and env("SIMPLE_MOTION") != "1":
+            try:                                 # (13 Dec 2026) the PAINTED 2D cartoon: the story's own painted shot
+                import cartoon25d                # comes alive (depth, breathing, blinking, mouth, camera, leaves,
+                os.environ.setdefault("C25D_KIDS", "1")   # water, birds only under open sky) - the horror's engine
+                os.environ.setdefault("C25D_FEAR", "0")
+                os.environ.setdefault("C25D_DIP", "0")
+                c25 = dict(sp["c25"])
+                c25["actions"] = [str(ln.get("action") or ln.get("en") or "") for ln in spoken]
+                c25["speakers"] = [str(ln.get("speaker") or "") for ln in spoken]
+                if os.path.exists(os.path.join(WORK, "cast.jpg")):
+                    c25["cast_sheet"] = os.path.join(WORK, "cast.jpg")
+                    c25["cast_names"] = [str(v_.get("name", k_)) for k_, v_ in getattr(voices.cast, "chars", {}).items()]
+
+                def _cut25(pic, w_, h_):
+                    from rembg import remove
+                    return _np().array(remove(pic, only_mask=True).convert("L").resize((w_, h_)))
+                talk5 = [tl[:5] for tl in talk]
+                d = cartoon25d.render_scene(segments, a, c, i, sp.get("mood", "happy"), talk=talk5, meta=c25,
+                                            W=W, H=H, FPS=FPS, SR=SR, cutout_fn=_cut25, log=log)
+            except Exception as e:
+                log(f"  painted cartoon scene {i + 1} failed ({str(e)[:160]}) - the old picture motion")
+                d = None
         if d is None:
             d = scene_clip(segments, a, c, i, sp.get("mood", "creepy"), talk, walks)
         segs += [(t + s, du, nar, tx) for s, du, nar, tx in subs]
@@ -6139,7 +6163,7 @@ def main():
     seed = random.randint(1, 1_000_000)
     scenes = story["scenes"][:24]          # never cut the story short
 
-    pup = puppet_ready(category)
+    pup = puppet_ready(category) if env("ANIM_MODE") != "painted" else None   # (13 Dec 2026) painted: no puppets
     rig = RigMap(story, pup) if pup else None
     pups = [puppet_scene(s, rig) if rig else None for s in scenes]
     for p in pups:
@@ -6521,6 +6545,9 @@ def main():
                       "ambience": s.get("ambience", []), "mood": s.get("mood", "happy"), "voices": voices})
         if tv_ep:
             parts[-1]["tvtoon"] = si_
+        elif env("ANIM_MODE") == "painted":
+            parts[-1]["c25"] = {"place": f"{s.get('place', '')} {story.get('setting', '')}",
+                                "ambience": s.get("ambience", []), "ghost_names": []}
     end_lines = []
     moral = str(story.get("moral", "")).strip()
     if moral:

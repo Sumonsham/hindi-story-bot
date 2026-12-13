@@ -1,5 +1,5 @@
 {
- "day": "2026-12-13",
+ "day": "2026-12-14",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -124,6 +124,10 @@
   "2026-12-13": {
    "yt": 11,
    "fb": 201
+  },
+  "2026-12-14": {
+   "yt": 11,
+   "fb": 201
   }
  },
  "openings": {},
@@ -132,10 +136,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 11 subscriber (+0 আজ, +4 এই সপ্তাহে)",
-   "📘 Facebook: 201 follower (+0 আজ, +22 এই সপ্তাহে)",
+   "▶️ YouTube: 11 subscriber (+0 আজ, +2 এই সপ্তাহে)",
+   "📘 Facebook: 201 follower (+0 আজ, +15 এই সপ্তাহে)",
    "📺 গড়ে ভিডিওর 1% দেখা হচ্ছে",
-   "🏆 সেরা: দেবদেবীর জন্মকথা পর্ব ৩: অলৌকিক ক্ষীরসমুদ্রের রহস্ (👁 134)"
+   "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
+   "🏆 সেরা: দেবদেবীর জন্মকথা পর্ব ৩: অলৌকিক ক্ষীরসমুদ্রের রহস্ (👁 135)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -143,37 +148,37 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "rows": 20,
   "rules": [
-   "Shorten video length to 4-6 minutes until average view duration crosses 40%.",
-   "Remove 'পর্ব X' or series episode tags from the title to prevent new viewers from feeling behind.",
-   "Hook viewers in the first 5 seconds using direct dialogue instead of sound effects, preventing the 3% drop-off.",
-   "Stop publishing at 07:00 morning slot; schedule all primary releases around the 19:00 evening slot.",
-   "Stop repeating the words 'অলৌকিক' and 'রহস্য' in consecutive titles to ensure title distinctiveness."
+   "Keep video duration strictly between 3 to 6 minutes until average retention exceeds 40%.",
+   "Hook viewers in the first 5 seconds with dialogue or action, cutting out long instrumental intro sounds.",
+   "Remove repetitive template words like 'অলৌকিক', 'রহস্য', and episode numbers from the title front.",
+   "Focus thumbnail text on one single emotional question or curiosity-driven visual element.",
+   "Schedule releases strictly to 1 consistent video per day instead of flooding multiple zero-view videos."
   ],
   "more": [
    "devdevi",
    "keno",
-   "gopal",
-   "bhootmoja"
+   "bhootmoja",
+   "gopal"
   ],
   "fewer": [
-   "jagannath",
-   "gram",
-   "animal",
-   "hanuman"
+   "bedtime",
+   "itihas",
+   "poribar",
+   "gram"
   ],
   "diagnosis_bn": [
-   "বেশিরভাগ ভিডিওতেই ভিউ প্রায় শূন্য (২০টি ভিডিওর মধ্যে ১২টিতে মোট ভিউ ০ বা ১), অর্থাৎ দর্শকদের কাছে ভিডিও পৌঁছাচ্ছেই না বা থাম্বনেল দেখে কেউ ক্লিক করছে না।",
-   "একমাত্র 'devdevi' ভিডিওটিতে কিছু ভিউ (১১৩ ইউটিউব ভিউ) এলেও দর্শকরা মাত্র ৩% সময়েই (৮০ সেকেন্ডে, ৯.৬%) ভিডিও ছেড়ে চলে গেছে, যা মারাত্মক ড্রপ-অফ নির্দেশ করে।",
-   "সকাল ৭টার স্লটের ভিডিওগুলোতে ইউটিউবে ভিউ প্রায় ০ (যেমন রামধনু ভিডিওটিতে মোট ৩০ ভিউ হলেও ইউটিউবে ০), অথচ সন্ধ্যে ৭টার স্লট সামান্য সাড়া ফেলেছে।",
-   "গল্পের দৈর্ঘ্য গড়ে ১২-১৫ মিনিট হলেও দর্শকরা গড়ে ১ মিনিটের বেশি দেখছে না (যেমন মহাভারতে ১৭ সেকেন্ড, গীতার জ্ঞানে ৮ সেকেন্ড), ফলে লম্বা ভিডিওর অ্যালগরিদম সুবিধা নষ্ট হচ্ছে।",
-   "টাইটেলগুলোতে বারবার 'অলৌকিক', 'রহস্য' এবং পর্ব নম্বর ব্যবহার করায় সবগুলো একই রকম লাগছে এবং সিরিজ পর্ব নতুন দর্শককে ক্লিক করতে বাধা দিচ্ছে।"
+   "১৮টি ভিডিওর মধ্যে ১২টিতে ইউটিউবে ভিউ শূন্য, চ্যানেলটি অ্যালগরিদমে পৌঁছাতেই পারছে না।",
+   "দেবদেবীর গল্পে সর্বোচ্চ ১৩৪টি ইউটিউব ভিউ এলেও গড় ওয়াচটাইম মাত্র ১০.৩% (৮৬ সেকেন্ড), অর্থাৎ দর্শকরা পুরো দেখছে না।",
+   "কেনো (keno) ভিডিওতে ৩০ ভিউ হলেও ড্রপ-রেট শুরুতেই ৩% এবং গড় স্থায়িত্ব মাত্র ২২ সেকেন্ড।",
+   "ফেসবুকে ভূত-মজার ভিডিওটিতে ৭৫টি ভিউ এসেছে, অথচ ইউটিউবে সেটি শূন্য ভিউ পেয়েছে।",
+   "১০৫ মিনিটের ঘুমপাড়ানি ভিডিওতে ভিউ ০, অতিরিক্ত লম্বা ভিডিও নতুন চ্যানেলে কেউ ক্লিক করছে না।"
   ],
   "policy_bn": [
-   "একই ধরণের থাম্বনেল, টাইটেল কাঠামো এবং ঘন ঘন আপলোড ইউটিউবের 'Repetitive / Mass-produced content' নীতিতে পড়তে পারে।",
-   "বাচ্চাদের গল্পে টাইটেলে অতিরিক্ত অতিরঞ্জিত শব্দ বা মিসলিডিং উপাদান থাকলে মেটা ও ইউটিউবের পলিসি ভায়োলেশন হতে পারে।"
+   "দিনে একাধিক একই ধরণের কাঠামোর ভিডিও দিলে ইউটিউব 'repetitive content' হিসেবে মনিটাইজেশন বাতিল করতে পারে।",
+   "টাইটেলে বারবার 'অলৌকিক/রহস্য/পর্ব' টেমপ্লেট ব্যবহার স্প্যাম মেটাডাটা হিসেবে গণ্য হতে পারে।"
   ],
   "data_enough": true
  }

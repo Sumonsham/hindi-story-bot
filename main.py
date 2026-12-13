@@ -6000,6 +6000,9 @@ def write_story(history, lang, L, FONT):
 
 
 def main():
+    if env("MODE") == "painted_demo":                # (14 Dec 2026) the owner's demo of the painted 2D cartoon
+        import painted_demo
+        return painted_demo.main()
     global FONT
     pass
     shutil.rmtree(WORK, ignore_errors=True)

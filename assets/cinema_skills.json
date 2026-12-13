@@ -38,9 +38,9 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 14,
+   "used": 15,
    "score": 0.0,
-   "last_used": "2026-12-12@19"
+   "last_used": "2026-12-13@13"
   },
   {
    "id": "f7f8c765db",
@@ -52,9 +52,9 @@
    "source_title": "Silhouette",
    "url": "https://en.wikipedia.org/wiki/Silhouette",
    "day": "2026-12-12",
-   "used": 3,
+   "used": 4,
    "score": 0.0,
-   "last_used": "2026-12-12@19"
+   "last_used": "2026-12-13@13"
   },
   {
    "id": "3c8319ee31",
@@ -80,9 +80,9 @@
    "source_title": "Silhouette",
    "url": "https://en.wikipedia.org/wiki/Silhouette",
    "day": "2026-12-12",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-12@7"
+   "last_used": "2026-12-13@13"
   }
  ],
  "days": {
@@ -115,6 +115,10 @@
     "wikipedia"
    ],
    "new": 3
+  },
+  "2026-12-13": {
+   "sources": [],
+   "new": 0
   }
  },
  "uses": {
@@ -186,6 +190,11 @@
   "2026-12-12@19": [
    "f7f8c765db",
    "3c8319ee31",
+   "b9ecc42a1c"
+  ],
+  "2026-12-13@13": [
+   "f7f8c765db",
+   "9622b2bd7a",
    "b9ecc42a1c"
   ]
  },

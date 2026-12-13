@@ -1,12 +1,12 @@
 {
- "day": "2026-12-06",
+ "day": "2026-12-13",
  "rules": {
-  "writer": "Ensure all pitch room stories completely avoid any real human or institutional names to strictly maintain verification standards.",
-  "editor": "Enforce subtitle checks on every clip to guarantee zero rapid lines and maintain precise spelling accuracy.",
-  "art": "Promptly redraw all AI inspector flagged frames and hands to ensure 100% visual safety compliance.",
-  "sound": "Include signature musical themes for all returning characters in every newly produced episode.",
-  "voice": "Maintain strict emotional alignment across all dialogue lines and adapt team sizes when daily request quotas run low.",
-  "thumbnail": "Remove all prohibited engagement bait phrases and restricted tags to fully comply with policy guidelines."
+  "writer": "Incorporate at least three plot choices and ensure historical or situational accuracy across all episode drafts.",
+  "editor": "Check all subtitles for spelling and pacing to maintain zero rapid-line errors per video.",
+  "art": "Re-draw or fix all flagged clips with float or hand_face issues through the AI inspector before final rendering.",
+  "sound": "Ensure returning character themes match the required count for every episode's musical score.",
+  "voice": "Maintain proper emotional alignment and dialogue delivery styles for all speaking characters in every scene.",
+  "thumbnail": "Remove any repetitive promotional text and maintain a clean, policy-compliant title and thumbnail format."
  },
- "summary_bn": "এই সপ্তাহের বৈঠকে সমস্ত বিভাগের কাজের মান সন্তোষজনক ছিল এবং দর্শকের গড় রেটিং যথেষ্ট ভালো পাওয়া গেছে। এআই পরিদর্শক এবং নীতি-অফিসারদের নির্দেশিকা মেনে পরবর্তী সপ্তাহের জন্য সুনির্দিষ্ট উন্নতিমূলক নিয়ম স্থির করা হয়েছে।"
+ "summary_bn": "এই সপ্তাহে আমাদের অ্যানিমেশন প্রোডাকশন হাউসে বিভিন্ন স্টোরিবোর্ড, ভয়েস ওভার এবং এআই ক্লিপ অত্যন্ত সফলভাবে রি-ড্র এবং রিভিউ করা হয়েছে। দর্শকদের প্যানেল থেকে ভালো রেটিং পাওয়া গেছে এবং সমস্ত নীতি-নিয়ম মেনে ভিডিওর কাজ এগিয়ে চলেছে।"
 }

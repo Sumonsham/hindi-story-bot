@@ -21,6 +21,17 @@ FRONT = ("Standing straight and facing the camera, both arms hanging relaxed and
          "there is a clear gap of background between each arm and the torso, open relaxed hands with the palms "
          "towards the legs, legs slightly apart with a clear gap between the feet, mouth closed with a gentle smile, "
          "eyes open looking at the camera.")
+# (owner, 14 Dec 2026: "haat, paa faak kore baniye cutout korun") - the limbs SPREAD so every part cuts out whole
+FRONT_A = ("Standing straight and facing the camera in a clear A-POSE: both arms stretched out diagonally DOWN and AWAY "
+           "from the body at about 40 degrees, the elbows almost straight, the hands far from the hips with open palms "
+           "facing forward and the fingers slightly apart, a wide gap of background between each arm and the torso "
+           "from the armpit to the hand; the legs spread apart with the feet wider than the shoulders and a clear gap "
+           "of background between the legs; nothing held in the hands; the scarf / cloth stays on the shoulders and "
+           "chest only; mouth closed with a gentle smile, eyes open looking at the camera.")
+SIDE_A = ("Seen from a three-quarter side view facing to the RIGHT, standing upright, BOTH arms held a little away "
+          "from the body (the near arm slightly forward, a clear gap of background between the arm and the body), "
+          "open hands, the legs apart in a small step with a clear gap between them, nothing held in the hands, mouth "
+          "closed, looking ahead to the right.")
 SIDE = ("Seen exactly from the side, a true profile facing to the RIGHT, standing upright, the near arm hanging "
         "straight down beside the body, legs slightly apart in a relaxed standing pose, mouth closed, looking ahead.")
 STYLE = ("high quality 2D hand-drawn animated feature-film character (a modern Indian animated film), clean confident "
@@ -57,6 +68,8 @@ def main():
         os.makedirs(d, exist_ok=True)
         _one(SHEET.format(style=STYLE, look=c["look"], pose=FRONT), os.path.join(d, "front.png"), ref, seed=700 + i)
         _one(SHEET.format(style=STYLE, look=c["look"], pose=SIDE), os.path.join(d, "side.png"), ref, seed=800 + i)
+        _one(SHEET.format(style=STYLE, look=c["look"], pose=FRONT_A), os.path.join(d, "front_a.png"), ref, seed=710 + i)
+        _one(SHEET.format(style=STYLE, look=c["look"], pose=SIDE_A), os.path.join(d, "side_a.png"), ref, seed=810 + i)
     sets = os.path.join(OUT, "sets")
     os.makedirs(sets, exist_ok=True)
     for i, (name, sc) in enumerate(zip(("court", "village"), D.SCENES)):

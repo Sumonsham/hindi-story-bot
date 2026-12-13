@@ -6000,6 +6000,9 @@ def write_story(history, lang, L, FONT):
 
 
 def main():
+    if env("MODE") == "tvtoon_demo":                 # (14 Dec 2026) the upgraded vector cartoon (nothing posted)
+        import tvtoon_demo
+        return tvtoon_demo.main()
     if env("MODE") == "rig_demo":                    # (14 Dec 2026) the painted puppet rig acting a scene (nothing posted)
         import rig_demo
         return rig_demo.main()
@@ -8453,9 +8456,14 @@ def paint_set(tv_ep, i, s, story, painted, seed):
     path = os.path.join(WORK, f"tv_paint_{len(painted):02d}.jpg")
     log(f"  painted set {len(painted) + 1} (scene {i + 1}): {str(s.get('place', ''))[:70]}")
     ok_path = None
-    for model, w_, h_ in ((CF_MODEL, 1344, 576), (CF_BACKUP, PIC_W, PIC_H)):
+    crowded = None
+    tries_ = [(CF_MODEL, 1344, 576, pr, 0), (CF_MODEL, 1344, 576, (PB.NO_PEOPLE + pr)[:2000], 1),
+              (CF_BACKUP, PIC_W, PIC_H, (PB.NO_PEOPLE + pr)[:2000], 2)]
+    for model, w_, h_, pr_, k_try in tries_:
+        if k_try == 1 and crowded is None:
+            continue                                  # (the second try is only for a painting with people in it)
         try:
-            data = cf_request(model, pr, None, w=w_, h=h_, seed=seed + 900 + len(painted))
+            data = cf_request(model, pr_, None, w=w_, h=h_, seed=seed + 900 + len(painted) + 37 * k_try)
             with open(path + ".raw", "wb") as f_:
                 f_.write(data)
             im = Image.open(path + ".raw").convert("RGB")
@@ -8463,6 +8471,14 @@ def paint_set(tv_ep, i, s, story, painted, seed):
             if not good:
                 log(f"    painting not usable ({why})")
                 continue
+            # (owner, 14 Dec 2026) a painted person in the set stood behind our characters like a big shadow: a
+            # set with people in it is painted once more (PAINT_PEOPLE_CHECK=0 = no check)
+            if env("PAINT_PEOPLE_CHECK") != "0" and k_try < 2:
+                n_ = PB.people(im)
+                if n_:
+                    log(f"    painting has {n_} painted person(s) in it - painting it again, empty")
+                    crowded = im
+                    continue
             im.save(path, quality=92)
             ok_path = path
             break
@@ -8470,6 +8486,9 @@ def paint_set(tv_ep, i, s, story, painted, seed):
             log(f"    painting failed ({model.split('/')[-1]}): {str(e)[:140]}")
             if CF_QUOTA_OUT:
                 break
+    if not ok_path and crowded is not None:          # every try had people: the first one is still better than none
+        crowded.save(path, quality=92)
+        ok_path = path
     painted[k] = ok_path
     if ok_path:
         world["_bg_image"] = ok_path

@@ -185,7 +185,7 @@ jobs:
           EVENT: ${{ github.event_name }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '30 4 * * 0' && 'compilation') || '' }}
           JOB_LIMIT_MINUTES: "312"   # (10 Dec 2026) the job stops at 320 min (timeout-minutes) - not 350
-          ANIM_MODE: ${{ vars.ANIM_MODE || 'painted' }}   # (owner, 13 Dec 2026: '2d new cartoon ... story wise daily') the painted 2D cartoon; repo variable ANIM_MODE=tvtoon = the drawn puppets
+          ANIM_MODE: ${{ vars.ANIM_MODE || 'tvtoon' }}   # (owner, 14 Dec 2026: 'victor character rakhte bollam') the vector puppets again; repo variable ANIM_MODE=painted = the painted 2D cartoon
           CARTOON_STYLE: ${{ vars.CARTOON_STYLE || '2d' }}
           C25D_ACT: ${{ vars.C25D_ACT || '1' }}
           C25D_LOCK: ${{ vars.C25D_LOCK || '1' }}

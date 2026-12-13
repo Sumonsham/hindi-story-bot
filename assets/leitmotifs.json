@@ -422,5 +422,17 @@
  "kunti": {
   "motif": "distant temple bell",
   "stories": 1
+ },
+ "baban": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "saraswati": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "mayasur": {
+  "motif": "gentle santoor melody",
+  "stories": 1
  }
 }

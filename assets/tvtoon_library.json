@@ -7014,6 +7014,174 @@
     ],
     "unlike_others": 99
    }
+  },
+  "lib_k_baban_f65ef": {
+   "spec": {
+    "name_bn": "Baban",
+    "name_en": "lib_k_baban_f65ef",
+    "category": "boy",
+    "sample": false,
+    "age": 9,
+    "personality": "a naughty, curious boy who loves football and mangoes; brave in daylight, scared at night",
+    "voice": "boy",
+    "height": 0.648,
+    "heads": 3.3,
+    "head": {
+     "shape": "long",
+     "w": 0.986,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.109,
+     "eye_spacing": 0.42,
+     "iris": "#3a2412",
+     "nose": "long",
+     "nose_size": 1.04,
+     "mouth_w": 0.95,
+     "brow_thick": 1.0,
+     "eye_y": 0.46,
+     "child": 1,
+     "mouth_y": 0.18
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.38,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "sandal",
+     "foot": 1.1
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#2a1a10",
+     "tshirt": "#f2f0e8",
+     "stripe": "#f4f1de",
+     "shorts": "#2f3e5c",
+     "shoe": "#333344",
+     "lip": "#9a5040"
+    },
+    "accessories": [
+     "glasses_round"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Baban"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A gentle ten-year-old Bengali boy with curious bright eyes, unruly dark hair, round spectacles, wearing a woolen maroon sweater over a white kurta and a soft yellow muffler.",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "স্তব্ধ বীণার সুর | মা সরস্বতী ও অক্ষরের আলো 🌺",
+   "key": "",
+   "made": "2026-12-13T11:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     42431,
+     24761
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_mayasur_8e51d": {
+   "spec": {
+    "name_bn": "Mayasur",
+    "name_en": "lib_k_mayasur_8e51d",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.958,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.967,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.078,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 1.02,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#120e0c",
+     "kurta": "#2e6a3a",
+     "dhoti": "#8a4a2a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Mayasur"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A shadowy, stylized digital phantom composed of swirling ink-black mist and flickering electric-blue grid lines, wearing jagged digital robes, with glowing neon eyes and dramatic cartoonish scowls.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "স্তব্ধ বীণার সুর | মা সরস্বতী ও অক্ষরের আলো 🌺",
+   "key": "",
+   "made": "2026-12-13T11:48+00:00",
+   "check": {
+    "front_side_pixels": [
+     89347,
+     54042
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

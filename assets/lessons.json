@@ -1,25 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-11T09:00+00:00",
+  "made": "2026-12-13T11:34+00:00",
   "lessons": [
-   "Mythological and divine relationship stories (e.g., Mahadev & Sati, Devi Lakshmi birth) outperform other themes significantly in early viewership and retention.",
-   "Target 3-5 minute tight chapter pacing to prevent mid-video drop-offs, especially noted around chapter 4 in higher-view content.",
-   "Educational 'Keno' (Why) series formats with everyday curiosity hooks maintain strong mid-tier watch percentages (around 27.5%).",
-   "Avoid overly long compilation videos or zero-slot uploads as they yield negligible views and zero retention.",
-   "Keep character-driven narrative arcs focused on immediate wonder, mystery, or emotional sacrifice in the first 30 seconds."
+   "Focus on popular mythological and magical characters like Mahadev, Sati, and Goddess Lakshmi since they drove the highest views (223 and 135 views respectively).",
+   "Keep educational and science-based explainers focused on simple, highly visual phenomena like rainbows to maintain viewer retention.",
+   "Ensure video openings start with immediate conflict rather than lengthy introductions, as low watch percentages across most videos indicate early drop-offs.",
+   "Incorporate mystery and spooky elements in daily life settings, as demonstrated by the strong performance of the magic mirror school story (75 views).",
+   "Maintain concise storytelling formats to prevent audience fatigue, avoiding overly long compilation videos that register zero interaction."
   ],
   "titles": [
-   "Titles featuring direct questions or high-stakes emotional curiosity ('কীভাবে বর পেলেন সতী?') drive higher initial clicks.",
-   "Using bright emojis combined with dramatic mythological or mystery keywords creates strong visual hooks on both YouTube and Facebook feeds.",
-   "Swapping underperforming original titles to cleaner, curiosity-driven alternatives ('title_b') is essential for reviving stagnant slots."
+   "Titles that pose direct questions or use high-stakes emotional words (e.g., 'রহস্য', 'অলৌকিক') successfully capture viewer interest.",
+   "Swapping underperforming titles for action-driven alternatives featuring specific character names (like 'সতী' or 'লক্ষ্মী') boosts discoverability.",
+   "Adding relevant emojis and formatting hooks directly into the title text increases visual standout in the Bengali cartoon feed."
   ],
   "requests": [
-   "Interactive quizzes where viewers choose options (ক / খ / গ)",
-   "Scenarios involving superpowers and choosing who to help",
-   "Simple science experiments done at home like making a rainbow with water and light",
-   "Expressing personal opinions on divine or moral strengths of characters",
-   "Favorite letter or alphabet picking games for learning segments",
-   "Writing devotional phrases like 'Jai Shri Ram' in the comments"
+   "Stories featuring Bengali letters and alphabet learning activities like 'প, ফ, ব, ভ, ম'",
+   "Mythological tales involving Lord Rama and devotion-based storytelling",
+   "Mysterious treasure hunts and underground ancient secrets like underground kingdoms ('পাতালপুরী')",
+   "Witty and clever problem-solving tales featuring Gopal Bhar with floating mangoes",
+   "Spiritual devotion and temple darshan stories centered around Sri Jagannath",
+   "Winter-themed seasonal treats, traditional pitha recipes, and cozy village folktales"
   ]
  }
 }

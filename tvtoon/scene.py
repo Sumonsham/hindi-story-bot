@@ -179,6 +179,11 @@ class Scene:
                     from tvtoon import livebg as _LB
                     if _LB.on():
                         self._live = _LB.build(_arr[:, :, :3], (float(BG.GROUND) - self._bg_y0) / float(_bh))
+                        if self._live and self._live.get("water") and not self._water_named():
+                            # (14 Dec 2026, the owner's 2 PM horror frames: white rings floating in the air and
+                            # wavy walls - the blue-grey night painting was read as water) the painting's water
+                            # moves only when the story's place really has water and is outdoors
+                            self._live["water"] = None
                 except Exception:
                     self._live = None
                 # Convert RGBA to Cairo ARGB32 (BGRA on little-endian)
@@ -206,6 +211,42 @@ class Scene:
         except Exception:
             self.trees = []
 
+    def _indoor(self):
+        """(14 Dec 2026) the place is inside (a room, a hall, a corridor ...) by its kind / words / painting"""
+        if "_indoor_v" not in self.__dict__:
+            v = False
+            try:
+                from tvtoon import ambient as _AM
+                w_ = self.spec.get("world") or {}
+                kind = str(w_.get("kind") or "").lower()
+                loc = self.spec.get("location")
+                txt = " ".join(str(x) for x in (w_.get("text"), w_.get("place"), self.spec.get("place"), loc)).lower()
+                outdoor = any(o in txt for o in ("courtyard", "উঠোন", "আঙিনা", "veranda", "বারান্দা", "garden", "field",
+                                                  "মাঠ", "road", "রাস্তা", "street", "ghat", "ঘাট", "river", "নদী",
+                                                  "forest", "জঙ্গল", "বন", "village path", "mela", "মেলা", "fair"))
+                v = (loc in ("ghar", "zamindar_bari", "train_inside", "bus_inside", "tram_inside") or
+                     kind in _AM.INDOOR_KINDS or any(k_ in kind for k_ in ("room", "hall", "inside")) or
+                     (any(wd in txt for wd in _AM.INDOOR_WORDS + ("ঘরে", "ঘরের", "দালান", "বাড়ির ভেতর", "corridor",
+                                                                  "বারান্দার ভেতর", "attic", "চিলেকোঠা", "সিঁড়ি",
+                                                                  "staircase", "basement"))
+                      and not outdoor))
+                if not v and self.bg_surface is not None and "_open_sky" in self.__dict__:
+                    v = not self._open_sky and not outdoor      # (the painting shows no sky at all)
+            except Exception:
+                v = False
+            self._indoor_v = v
+        return self._indoor_v
+
+    def _water_named(self):
+        """the story's place has a pond / river / lake ... and is outdoors"""
+        import json as _j
+        txt = _j.dumps([self.spec.get("place"), (self.spec.get("world") or {}).get("place"),
+                        (self.spec.get("world") or {}).get("text"), self.spec.get("location")], ensure_ascii=False).lower()
+        named = any(k in txt for k in ("pond", "river", "lake", "sea", "canal", "ghat", "water", "stream", "পুকুর",
+                                       "নদী", "দীঘি", "দিঘি", "ঝিল", "খাল", "বিল", "সাগর", "সমুদ্র", "ঘাট", "জলা",
+                                       "तालाब", "नदी", "झील", "घाट"))
+        return named and not self._indoor()
+
     def _ambient(self):
         """(6 Dec 2026) birds, pond rings, butterflies - made once per scene (ambient.py)"""
         a = getattr(self, "_amb", None)
@@ -221,7 +262,7 @@ class Scene:
             hr = self.world.hour(0.0) if self.world is not None else float(self.spec.get("hour", 12.0))
             wat = None
             lv = getattr(self, "_live", None) or {}
-            if lv.get("water"):
+            if lv.get("water") and self._water_named():
                 wat = (lv["water"][1], lv["water"][0].get_width(), lv["water"][0].get_height())
             seed = sum(ord(ch) for ch in str(self.spec.get("title", "")) + str(self.spec.get("location", ""))) + 7
             self._amb = _AM.Ambient(seed, hr, self.look() == "horror", wat, self._base_wind,
@@ -1186,6 +1227,8 @@ class Scene:
                                                                                                     dict) else "",
                                             self.spec.get("place", "")], ensure_ascii=False)).lower()
             self._rain_on = any(k in txt for k in ("rain", "storm", "বৃষ্টি", "বর্ষা", "ঝড়", "बारिश", "drizzle"))
+            if self._rain_on and os.environ.get("TVTOON_RAIN_INDOOR") != "1" and self._indoor():
+                self._rain_on = False                  # (14 Dec 2026) no rain falling inside a room / a hall
         return self._rain_on
 
     def _rain(self, img, t):

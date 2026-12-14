@@ -69,6 +69,23 @@ def proportions(spec):
     hb = H / spec["heads"]                          # (the body's widths keep the drawn build)
     hh = hb / real_k(spec)                          # 29 Nov 2026: nearer real-life proportions (a smaller head)
     b = spec["body"]
+    if STYLE_V4 and float(spec.get("heads") or 5) >= 4.2 and not spec.get("animal") and not spec.get("ghost_form") \
+            and os.getenv("TVTOON_REAL_BODY", "1") != "0":
+        # (14 Dec 2026, the owner's 2 PM horror frames: a 34-year-old mason drawn as a short sack - legs 0.42, waist wider
+        # than the chest, belly 0.2) a grown-up's body is a grown-up's: long legs, a waist narrower than the chest,
+        # hips in proportion; a big belly only when the character is described as fat
+        b = dict(b)
+        fat = any(w in str(spec.get("look", "")) + str(spec.get("category", "")) + str(spec.get("desc", ""))
+                  for w in ("fat", "plump", "pot-bell", "মোটা", "ভুঁড়ি", "मोटा"))
+        fem = spec.get("gender") == "female" or any(w in str(spec.get("category", "")) for w in ("female", "girl", "woman"))
+        sh_ = float(b.get("shoulder", 0.7))
+        b["leg"] = max(float(b.get("leg", 0.46)), 0.47)
+        if not fat:
+            b["belly"] = min(float(b.get("belly", 0.0)), 0.04)
+            b["waist"] = min(float(b.get("waist", 0.6)), sh_ * (0.86 if fem else 0.84))
+            b["chest"] = min(float(b.get("chest", sh_ * 0.95)), sh_ * (1.0 if fem else 0.98))
+            b["hip"] = min(float(b.get("hip", 0.6)), sh_ * (1.08 if fem else 0.88))
+            b["arm_r"] = min(float(b.get("arm_r", 0.1)), 0.095)
     neck = H * b.get("neck", 0.035)
     leg = H * b.get("leg", 0.46)
     pelvis_up = H * 0.06

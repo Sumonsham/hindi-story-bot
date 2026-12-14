@@ -6861,6 +6861,31 @@ def main():
                  not p_.startswith(("the picture freezes", "the sound drops"))]   # (those two: a warning only here)
         if _hard:                                    # (the self-healing step makes the video once more)
             raise RuntimeError("quality gate failed: " + "; ".join(_hard)[:300])
+    if not MOCK and env("VIDEO_REVIEW") != "0":       # (owner, 14 Dec 2026: "Nijey video dekhe tar por analysis
+        try:                                          # kore post korun") the director's last look at the whole film
+            import video_review as _VR
+            _pt, _sg = TIMELINE[0], TIMELINE[1]
+
+            def _moment(t_):
+                k_ = max([i_ for i_, st_ in enumerate(_pt or [0]) if st_ <= t_] or [0])
+                sc_ = scenes[min(k_, len(scenes) - 1)] if scenes else {}
+                ln_ = ""
+                for s_ in _sg or []:
+                    if s_[0] <= t_:
+                        ln_ = s_[3]
+                return sc_.get("place", ""), ln_
+            vrep_ = _VR.review(video, story, _moment, WORK, "children's cartoon", log=log)
+            if vrep_:
+                (extras.telegram if hasattr(extras, "telegram") else extras.note)(f"🎬 পোস্টের আগে পুরো কার্টুন দেখা হলো: {vrep_['score']:.0f}/10 - {vrep_['summary_bn']}")
+                if not vrep_["pass"]:
+                    raise RuntimeError(f"director's last look failed ({vrep_['score']:.0f}/10, "
+                                       f"{vrep_['severe_share']:.0%} frames not fitting the story) - not posted")
+            else:
+                log("  director's last look skipped (no answer) - the other gates still decide")
+        except RuntimeError:
+            raise
+        except Exception as e:
+            log("  director's last look skipped:", str(e)[:120])
     ok_m, mrep_ = True, {}
     try:                                             # (5 Dec 2026) the MONETISATION GATE: every rule, or no release
         import monetize_gate as MG

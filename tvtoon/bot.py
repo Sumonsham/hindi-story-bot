@@ -215,13 +215,31 @@ def render_part(spec, audio, out, W, H, fps, sr, work_dir, log=print):
         try:
             from tvtoon import inspect_ai as IA
             who = ", ".join(str(c.get("name_bn") or c.get("id")) for c in spec.get("cast") or [])
-            rep = IA.inspect(out, f"Place: {spec.get('location')}. People: {who}.", log=log)
+            try:                                   # (owner, 14 Dec 2026: "nijey video dekhe tar por analysis kore post
+                from tvtoon import characters as _CHi   # korun") the inspector knows the STORY of this part
+                who = "; ".join(f"{c.get('name_bn') or c.get('id')} ({(_CHi.get(c.get('id')) or {}).get('category', '')})"
+                                for c in spec.get("cast") or [])
+            except Exception:
+                pass
+            w_ = spec.get("world") or {}
+            said_ = " / ".join(str(b.get("say") or "")[:90] for b in (spec.get("beats") or []) if b.get("say"))[:700]
+            rep = IA.inspect(out, f"Place of this scene: {w_.get('place') or spec.get('place') or spec.get('location')}. "
+                                  f"Time: hour {spec.get('hour', w_.get('hour', ''))}. Look: {spec.get('look', '')} "
+                                  f"({'a horror story - it must feel dark and frightening' if spec.get('look') == 'horror' else 'a cartoon'}). "
+                                  f"People: {who}. What is said in it: {said_}", log=log)
             if rep is not None:
                 INSPECTED.append({"part": os.path.basename(out), "issues": rep["issues"], "redone": bool(rep["severe"])})
             if rep and rep["severe"]:
                 log(f"  inspector: {os.path.basename(out)} - " + "; ".join(f"{i['kind']} at {i.get('second')}s"
                                                                           for i in rep["issues"][:3]) + " - drawn again safely")
-                d = _render_part(dict(spec, safe=True), audio, out, W, H, fps, sr, work_dir, log)
+                sp2 = dict(spec, safe=True)
+                if rep.get("bg_bad") and (sp2.get("bg_image") or (sp2.get("world") or {}).get("_bg_image")):
+                    # (14 Dec 2026) a painted set with people in it / the wrong place / a table top under the feet:
+                    # the part is drawn on our own drawn place instead of that painting
+                    sp2.pop("bg_image", None)
+                    sp2["world"] = {k: v for k, v in (sp2.get("world") or {}).items() if k != "_bg_image"}
+                    log("  inspector: the painted background did not fit - our own drawn place is used")
+                d = _render_part(sp2, audio, out, W, H, fps, sr, work_dir, log)
                 try:
                     import studio_house as _SH
                     _SH.house_log(os.path.join(os.getcwd(), "assets"), "AI পরিদর্শক",

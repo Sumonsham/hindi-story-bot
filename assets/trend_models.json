@@ -1,0 +1,244 @@
+{
+ "slots": {
+  "2026-12-15@7": {
+   "why_watched": "Audiences are drawn to the sweet, relatable nostalgia of young romance blended with lively neighborhood humor and family-friendly comedic misunderstandings.",
+   "genre": "romantic comedy / youth family drama",
+   "premise_type": "an awkward young protagonist navigating the comedic hurdles and social anxieties of expressing feelings to a first crush",
+   "structure": [
+    "Introduction of the shy lead daydreaming or encountering their crush in a familiar everyday setting",
+    "A well-meaning friend gives flawed advice or creates a clumsy scheme to arrange a meeting",
+    "An awkward interaction occurs, leading to an embarrassing misunderstanding",
+    "Comedic interference from an overprotective relative or nosy neighborhood gossip",
+    "A climactic moment of vulnerability where intentions are partially clarified",
+    "A lighthearted resolution with a sweet romantic spark and an unresolved comedic punchline"
+   ],
+   "characters": [
+    {
+     "role": "shy romantic hero",
+     "age": "young",
+     "gender": "male",
+     "look": "lean build, expressive large eyes, slightly messy modern hair",
+     "clothes": "casual colorful polo t-shirt and rolled-up jeans with sneakers",
+     "manner": "fidgety, easily flustered around his crush, fast and nervous speech"
+    },
+    {
+     "role": "charming love interest",
+     "age": "young",
+     "gender": "female",
+     "look": "graceful, warm smile, neat long braided or open black hair",
+     "clothes": "bright traditional salwar kameez with light dupatta",
+     "manner": "gentle, observant, slightly playful with an amused smile at awkwardness"
+    },
+    {
+     "role": "mischievous comedic friend",
+     "age": "young",
+     "gender": "male",
+     "look": "stocky or short, animated facial expressions, quirky hairstyle",
+     "clothes": "printed casual shirt unbuttoned over a vest, sandals",
+     "manner": "loud, overconfident, prone to exaggerating and giving terrible romantic advice"
+    }
+   ],
+   "places": [
+    "Residential alleyway with brick houses and hanging laundry during a sunny afternoon",
+    "Bustling roadside tea stall (tong) under a banyan tree at sunset",
+    "Rooftop terrace overlooking city skylines during gentle dusk"
+   ],
+   "hook": "A sudden awkward eye-contact moment punctuated by a dramatic freeze-frame, sound effect, and the lead dropping their belongings in panic.",
+   "humour": "Embarrassing romantic slips of the tongue, over-the-top reaction takes, and meddling friends ruining intimate moments.",
+   "emotion": "Warm nostalgia and sweet romantic anticipation, peaking when the two leads share an honest, shy conversation.",
+   "pacing": "Brisk narrative flow driven by quick dialogue exchanges interspersed with paused comedic reaction beats.",
+   "dialogue": "Conversational contemporary Bengali colloquial banter, playful teasing, and bashful stammering with no formal narration.",
+   "animation": {
+    "style": "Clean 2D vector animation with vibrant, saturated colors and expressive cartoon outlines",
+    "shots": "Alternating mid-shots for banter, sudden close-ups for comedic shock, and wide two-shots for romantic beats",
+    "camera": "Mostly static framing with swift pans and occasional comedic zoom-ins on facial reactions",
+    "acting": "Exaggerated cartoon pantomime for embarrassment contrasted with subtle, soft blushes for romance",
+    "backgrounds": "Stylized modern Bengali town settings with layered street details and painted sky gradients",
+    "effects": "Subtle blushing glows, sweat-drop comedy popups, and soft lens flare during romantic focus"
+   },
+   "title_pattern": "[Nostalgic Theme in English] | [Bangla Translation] | Episode [Number] | [Star Character Names] | [Studio Brand]",
+   "their_plot": "A bashful young man attempts to confess his unspoken feelings to his longtime neighborhood crush with the help of his boastful friend. His repeated clumsy efforts spark gossip and hilarious near-misses with watchful elders in the locality. Eventually, a genuine moment between the pair reveals mutual affection despite the comedic chaos surrounding them.",
+   "do_not_copy": [
+    "Niloy Alamgir",
+    "Heme",
+    "Preeti",
+    "Shahed",
+    "NAF",
+    "Prothom Premer Golpo exact phrase",
+    "Specific celebrity caricature voice impersonations"
+   ],
+   "_src": {
+    "id": "1z0jY09cmoA",
+    "title": "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 15 | Niloy Alamgir | Heme | Preeti | Shahed |NAF",
+    "views": 5538896,
+    "how": "read"
+   }
+  },
+  "2026-12-15@13": {
+   "why_watched": "Audiences enjoy nostalgic rural school memories and humorous childhood excuses paired with visually stimulating split-screen ASMR video clips.",
+   "genre": "village school comedy",
+   "premise_type": "a mischievous student uses an upcoming local festival or craze as an excuse to dodge classes and disrupt the teacher",
+   "structure": [
+    "Child stubbornly refuses to attend school using an upcoming festive craze as an excuse",
+    "Guardian compromises by buying a requested toy or treat on the way",
+    "Child arrives late to class and offers a preposterous excuse to the strict teacher",
+    "Teacher interrogates the child about unfinished schoolwork",
+    "Child gives a ridiculous explanation blaming obsessive dreams about the festive hobby",
+    "A real-life instance of the distraction appears in the sky outside class",
+    "All students abandon the lesson in wild excitement, leaving the teacher screaming in frustration"
+   ],
+   "characters": [
+    {
+     "role": "mischievous student",
+     "age": "child",
+     "gender": "male",
+     "look": "skinny, exaggerated painted comic facial marks, wide expressive eyes",
+     "clothes": "ill-fitting school shirt and shorts with a cloth school bag",
+     "manner": "whiny, hyperactive, stubborn, and quick to make excuses"
+    },
+    {
+     "role": "indulgent father",
+     "age": "adult",
+     "gender": "male",
+     "look": "lean village man with tousled hair and thin mustache",
+     "clothes": "checked shirt and wrapped traditional lungi",
+     "manner": "impatient, easily worn down by whining, resigned"
+    },
+    {
+     "role": "village schoolmaster",
+     "age": "young",
+     "gender": "male",
+     "look": "stern demeanor, intense gaze, authoritative posture",
+     "clothes": "tucked-in light shirt and dark trousers",
+     "manner": "strict, easily outraged, demands discipline, shouts in disbelief"
+    },
+    {
+     "role": "classmates",
+     "age": "child",
+     "gender": "male",
+     "look": "group of cheerful village boys sitting on ground mats",
+     "clothes": "everyday shirts and shorts",
+     "manner": "chorus-like replies, instantly distracted and ready to cause mischief"
+    }
+   ],
+   "places": [
+    "dusty village lane outside mud and brick houses, sunny daylight",
+    "rustic village shop counter window, bright daytime",
+    "open-air rural school area under tall palm trees with a portable chalkboard, clear daytime"
+   ],
+   "hook": "A boy with comedic painted face theatrically weeps to his father that he cannot attend school because festival excitement has taken over.",
+   "humour": "Absurd school-skipping justifications, exaggerated high-pitched voice dubbing, funny facial contortions, and the collective mutiny of kids chasing a runaway kite.",
+   "emotion": "Playful nostalgia and comic irritation peaking when the teacher loses total control of the classroom.",
+   "pacing": "Rapid-fire exchanges with scenes shifting every few seconds, punctuated by fast comic one-liners.",
+   "dialogue": "Colloquial Bengali spoken in pitched, cartoonish caricatured voices with rapid back-and-forth arguing and no external narrator.",
+   "animation": {
+    "style": "split-screen format combining live-action comedic character sketches with viral satisfying craft footage",
+    "shots": "alternating medium two-shots of confrontations and expressive close-ups of funny reactions",
+    "camera": "mostly static straight-on framing with quick cuts between spoken lines",
+    "acting": "over-the-top theatrical gestures, dramatic limb flailing, and cartoon-like face pulling",
+    "backgrounds": "natural open rural Bengali farm fields, tree lines, and unpaved village grounds",
+    "effects": "exaggerated slapstick audio effects, high-pitch voice modulations, and colorful banner overlays"
+   },
+   "title_pattern": "[Festive/Playful Topic] [Comedic Conflict/Excuse]! 😂 [Absurd Quote] [Genre Hashtags]",
+   "their_plot": "A stubborn boy forces his father to buy him a kite spool before agreeing to go to his village school. When confronted by his teacher for being late and unprepared, the boy claims his dreams were overrun by flying kites. The moment a drifting cut kite appears overhead, the entire class flees to catch it, driving the master into a yelling fit.",
+   "do_not_copy": [
+    "Makar Sankranti kite obsession plotline",
+    "Durjoy bd7 branding",
+    "latai purchase dialogue at village shop",
+    "specific black charcoal face makeup on schoolboy"
+   ],
+   "_src": {
+    "id": "lqCnvcnhZZM",
+    "title": "🪁 মকর সংক্রান্তির ঘুড়ির নেশায় স্কুলে দেরি! 😂 স্বপ্নেও শুধু ঘুড়ি দেখে Bangla Funny Cartoon #bangla",
+    "views": 3839256,
+    "how": "watched"
+   }
+  },
+  "2026-12-15@19": {
+   "why_watched": "It combines slapstick rural comedy with a relatable, humorous situation of an innocent bystander trying to help someone and getting repeatedly punished for it.",
+   "genre": "funny rural comedy",
+   "premise_type": "accidental altruism leading to unintended consequences and punishment",
+   "structure": [
+    "setup: a man is walking down a village path and gets arrested by police",
+    "problem: he is taken to the police station and seated next to a shivering, cold homeless man",
+    "twist 1: feeling pity, he gives his own shawl to the shivering man",
+    "escalation: police drag the man who has a shawl into a cell and beat him up",
+    "resolution / aftermath: the man gets his shawl back, gives it away again, and suffers the same fate repeatedly"
+   ],
+   "characters": [
+    {
+     "role": "innocent helpful villager",
+     "age": "adult",
+     "gender": "male",
+     "look": "exaggerated facial expressions, prominent teeth, black messy hair",
+     "clothes": "white shirt, blue checkered lungi, sandals, brown shawl",
+     "manner": "nervous, overly eager, expressive, easily frightened"
+    },
+    {
+     "role": "police officer",
+     "age": "adult",
+     "gender": "male",
+     "look": "stern, mustached",
+     "clothes": "khaki police uniform with cap",
+     "manner": "authoritative, aggressive, rough"
+    },
+    {
+     "role": "cold homeless man",
+     "age": "adult",
+     "gender": "male",
+     "look": "skinny, ragged, unkempt hair",
+     "clothes": "tattered loincloth and dirty rags",
+     "manner": "trembling, pathetic, bewildered"
+    }
+   ],
+   "places": [
+    "rural village dusty path during daytime",
+    "outside a rustic village police station veranda during daytime"
+   ],
+   "hook": "A smiling villager casually walking down a path is suddenly grabbed and hauled away by two angry police officers, sparking immediate curiosity.",
+   "humour": "slapstick violence, repeated misunderstandings, exaggerated facial reactions, and absurd cartoon sound effects",
+   "emotion": "amusement and frantic panic, peaking when the protagonist repeatedly falls into the same trap trying to be kind",
+   "pacing": "fast-paced, short scenes lasting a few seconds each, quick comedic cuts and sound punchlines",
+   "dialogue": "colloquial Bengali rural dialect with high-pitched, exaggerated vocal delivery and emotional outbursts",
+   "animation": {
+    "style": "2D digital cartoon with bright, saturated colours and clear outlines",
+    "shots": "frequent cuts between medium shots, close-ups on panicked faces, and wide action shots",
+    "camera": "static frames with fast character blocking and sudden visual gags",
+    "acting": "exaggerated squash-and-stretch animation, bulging eyes, heavy sweating, and theatrical body gestures",
+    "backgrounds": "hand-painted rustic village huts, palm trees, tiled roofs, and simple dirt ground",
+    "effects": "dust puffs on cell door slams, sweat drops flying off faces, comic beat cards (A Few Moments Later)"
+   },
+   "title_pattern": "[Character Action/Problem]! [Emoji] | [Genre in Bengali] | [Channel Name] #shorts",
+   "their_plot": "A villager is wrongfully detained by police and placed next to a freezing man. He gives his shawl to the cold man, which causes police to drag the shawl-wearer inside to beat him. The cycle repeats every time he tries to help.",
+   "do_not_copy": [
+    "DuoStick channel branding",
+    "exact character designs and names",
+    "specific dialogue lines and catchphrases",
+    "the exact shawl-in-prison plot"
+   ],
+   "_src": {
+    "id": "GD-j0m701U0",
+    "title": "চাদর দিতে গিয়ে বোম্বলের মহাবিপদ! 😂 | বাংলা ফানি কার্টুন | DuoStick #shorts",
+    "views": 1366051,
+    "how": "watched"
+   }
+  }
+ },
+ "used": {
+  "1z0jY09cmoA": {
+   "day": "2026-12-15",
+   "title": "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 15 | Niloy Alamgir | Heme | Preeti | Shahed |NAF",
+   "views": 5538896
+  },
+  "lqCnvcnhZZM": {
+   "day": "2026-12-15",
+   "title": "🪁 মকর সংক্রান্তির ঘুড়ির নেশায় স্কুলে দেরি! 😂 স্বপ্নেও শুধু ঘুড়ি দেখে Bangla Funny Cartoon #bangla",
+   "views": 3839256
+  },
+  "GD-j0m701U0": {
+   "day": "2026-12-15",
+   "title": "চাদর দিতে গিয়ে বোম্বলের মহাবিপদ! 😂 | বাংলা ফানি কার্টুন | DuoStick #shorts",
+   "views": 1366051
+  }
+ }
+}

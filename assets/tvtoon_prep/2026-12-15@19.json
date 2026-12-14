@@ -1,0 +1,124 @@
+{
+ "agent": "Story Scout",
+ "title": "হনুমানের কথা পর্ব ৪: ঋষির অভিশাপ ও শক্তির গোপন রহস্য! 🕉️✨",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Bal Hanuman",
+   "actor": "hanuman_v1ae0e0",
+   "in_library": true
+  },
+  {
+   "name": "Rishi Angira",
+   "actor": "lib_k_rishi_angira_e943d",
+   "in_library": true
+  },
+  {
+   "name": "Sadhu",
+   "actor": "lib_k_sadhu_3dccd",
+   "in_library": true
+  }
+ ],
+ "new": [],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Sacred Tapovana Yajna Arena under foggy winter morning light",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 2,
+   "place": "Sacred Yajna Arena near water vessel",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 3,
+   "place": "Rocky forest floor near yajna venue",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 4,
+   "place": "Hermit Hut entrance under sacred tree",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 5,
+   "place": "Open forest clearing under vast sky",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 6,
+   "place": "Forest path under ancient fig trees",
+   "drawn_as": "bansh_bon"
+  },
+  {
+   "scene": 7,
+   "place": "Mystic Island entrance with dense glowing blue fog",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 8,
+   "place": "Giant Iron Gate inside island cliff face",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 9,
+   "place": "Muddy path right in front of iron gate",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 10,
+   "place": "Iron Gate entrance with magical light",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 11,
+   "place": "Foggy Cliff edge over deep bottomless canyon",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 12,
+   "place": "Cliff Edge facing front camera",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 13,
+   "place": "Bridge of Light spanning across canyon fog",
+   "drawn_as": "village_road"
+  },
+  {
+   "scene": 14,
+   "place": "Sacred Altar bathed in divine white light",
+   "drawn_as": "village_courtyard"
+  },
+  {
+   "scene": 15,
+   "place": "Mountain Peak with glowing sky",
+   "drawn_as": "sky"
+  },
+  {
+   "scene": 16,
+   "place": "Anjana Mountain peak in winter sunlight",
+   "drawn_as": "mountain"
+  }
+ ],
+ "missing_elements": [
+  "Hermit Hut entrance under sacred tree",
+  "Mystic Island entrance with dense glowing blue fog",
+  "Giant Iron Gate inside island cliff face",
+  "Iron Gate entrance with magical light"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [],
+ "minutes": 0.0,
+ "made": "2026-12-14T12:49+00:00"
+}

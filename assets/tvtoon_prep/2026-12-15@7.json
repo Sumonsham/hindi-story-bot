@@ -1,0 +1,158 @@
+{
+ "agent": "Story Scout",
+ "title": "ভুতুর কাণ্ড: কুয়াশা স্টেশন ও কাঠের ট্রাঙ্ক! 🚂👻",
+ "bot": "kids",
+ "characters": [
+  {
+   "name": "Bhutu",
+   "actor": "bhutu",
+   "in_library": true
+  },
+  {
+   "name": "Tublu",
+   "actor": "tublu_v49b575",
+   "in_library": true
+  },
+  {
+   "name": "Mini",
+   "actor": "mini_v205365",
+   "in_library": true
+  },
+  {
+   "name": "Ratan",
+   "actor": "NEW"
+  },
+  {
+   "name": "Sumon",
+   "actor": "saheb_v4d8775",
+   "in_library": true
+  },
+  {
+   "name": "Sayan",
+   "actor": "sayan_kid_v51e0d3",
+   "in_library": true
+  },
+  {
+   "name": "Khuki",
+   "actor": "lib_k_khuki_c6433",
+   "in_library": true
+  },
+  {
+   "name": "Trunk",
+   "actor": "lib_k_trunk_b9462",
+   "in_library": true
+  }
+ ],
+ "new": [
+  {
+   "name": "Ratan",
+   "name_local": "Ratan",
+   "gender": "male",
+   "age": "child",
+   "kind": "animal",
+   "species": "mouse",
+   "look": "A slender 10-year-old Bengali boy with neatly parted dark hair, wearing a warm green knitted woolen sweater over a beige shirt and brown trousers.",
+   "doing": [
+    "sitting clutching the edge of the wooden seat while looking back over his shoulder in fear wide-eyed terror, shivering and pale",
+    "standing pointing with trembling hands toward the bouncing antique trunk shocked and panicked",
+    "steps back",
+    "standing staring in utter astonishment with open mouth jaw dropped, startled",
+    "sitting raising both hands defensively as he recoils back onto the seat alarmed, baffled and curious",
+    "falls"
+   ],
+   "story": "ভুতুর কাণ্ড: কুয়াশা স্টেশন ও কাঠের ট্রাঙ্ক! 🚂👻"
+  }
+ ],
+ "elements": [
+  {
+   "scene": 1,
+   "place": "Inside the dimly lit train compartment at midnight with rattle of wheels",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 2,
+   "place": "Inside the train carriage beside the glowing trunk",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 3,
+   "place": "Beside the frosted train window looking out onto the deserted foggy station",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 4,
+   "place": "Inside the train carriage doorway and central aisle",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 5,
+   "place": "Center of the train carriage floor",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  },
+  {
+   "scene": 6,
+   "place": "Inside the train carriage amidst rising blue mist",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 7,
+   "place": "Inside the train carriage around the trunk",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 8,
+   "place": "Inside the train carriage by the compartment door",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 9,
+   "place": "Outside on the fog-drenched platform viewed through the carriage door",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 10,
+   "place": "Train carriage steps and broken platform edge",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 11,
+   "place": "Foggy platform beside the antique station bench",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 12,
+   "place": "Edge of the platform beside the train steps",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 13,
+   "place": "Inside the train carriage around the trunk and the platform",
+   "drawn_as": "train_inside"
+  },
+  {
+   "scene": 14,
+   "place": "Platform bathed in the first golden rays of winter dawn",
+   "drawn_as": "station"
+  },
+  {
+   "scene": 15,
+   "place": "Inside the brightly sunlit wooden train carriage in motion",
+   "drawn_as": "ghar",
+   "room": "bedroom",
+   "nearest": true
+  }
+ ],
+ "missing_elements": [
+  "Center of the train carriage floor",
+  "Inside the brightly sunlit wooden train carriage in motion"
+ ],
+ "problems": [],
+ "built": [],
+ "failed": [
+  "Ratan"
+ ],
+ "minutes": 0.0,
+ "made": "2026-12-14T12:49+00:00"
+}

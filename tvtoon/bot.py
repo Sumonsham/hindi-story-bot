@@ -210,6 +210,8 @@ INSPECTED = []        # (30 Nov 2026) what the AI inspector saw in this run's pa
 def render_part(spec, audio, out, W, H, fps, sr, work_dir, log=print):
     """render the cartoon scene and encode it exactly like main.py's clips (the bot's own scene sound). Then the AI
     inspector watches it (landscape parts only); a part with a severe fault is drawn once more the SAFE way."""
+    if os.environ.get("TVTOON_SAFE_FRAMES") == "1" and not spec.get("safe"):
+        spec = dict(spec, safe=True)              # (video_review lessons: people were cut off in the last film)
     d = _render_part(spec, audio, out, W, H, fps, sr, work_dir, log)
     if W > H and not spec.get("safe") and os.environ.get("TVTOON_INSPECT") != "0":
         try:

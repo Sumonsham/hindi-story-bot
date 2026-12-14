@@ -6109,6 +6109,11 @@ def main():
     except Exception:
         pass
     extras.plan_publish(SLOT)
+    try:                                             # (owner, 14 Dec 2026) the last film's faults are cured now
+        import video_review as _VRn
+        _VRn.apply_next("children's cartoon", log)
+    except Exception as e:
+        log("  lessons from the last film skipped:", str(e)[:100])
     if env("MODE") == "compilation":
         return make_compilation(history)
     # automatic runs (GitHub's clock or the cron-job.org clock) must not post twice for one time slot
@@ -6877,7 +6882,7 @@ def main():
             vrep_ = _VR.review(video, story, _moment, WORK, "children's cartoon", log=log)
             if vrep_:
                 (extras.telegram if hasattr(extras, "telegram") else extras.note)(f"🎬 পোস্টের আগে পুরো কার্টুন দেখা হলো: {vrep_['score']:.0f}/10 - {vrep_['summary_bn']}")
-                if not vrep_["pass"]:
+                if not vrep_["pass"]:                 # (only a truly broken film - the rest = next video's lessons)
                     raise RuntimeError(f"director's last look failed ({vrep_['score']:.0f}/10, "
                                        f"{vrep_['severe_share']:.0%} frames not fitting the story) - not posted")
             else:
@@ -8541,7 +8546,7 @@ def paint_set(tv_ep, i, s, story, painted, seed):
         pr = (pr + cn_.replace("CINEMATOGRAPHY:", "LIGHT, COLOUR AND COMPOSITION (keep it bright and "
                                                   "friendly for children):"))[:1900]
     # (14 Dec 2026) the set is ALWAYS asked empty, before anything else (a painted figure stood behind our characters)
-    pr = ("An EMPTY place with nobody in it, no figure and no silhouette. " + pr)[:2000]
+    pr = ("An EMPTY place with nobody in it, no figure and no silhouette. " + pr + (env("SET_PROMPT_NOTE") or ""))[:2000]
     path = os.path.join(WORK, f"tv_paint_{len(painted):02d}.jpg")
     log(f"  painted set {len(painted) + 1} (scene {i + 1}): {str(s.get('place', ''))[:70]}")
     ok_path = None

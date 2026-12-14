@@ -76,6 +76,7 @@ def inspect(path, info="", log=print):
         iss = [i for i in (j.get("issues") or []) if isinstance(i, dict) and i.get("kind")]
         severe = any(int(i.get("how_bad") or 1) >= 2 and i["kind"] in ("frame", "hand_face", "float", "broken", "scale",
                                                                        "weather") for i in iss)
-        bg_bad = any(int(i.get("how_bad") or 1) >= 2 and i["kind"] in ("background", "story", "scale") for i in iss)
+        lim_ = 1 if os.environ.get("INSPECT_BG_STRICT") == "1" else 2      # (video_review lessons: stricter)
+        bg_bad = any(int(i.get("how_bad") or 1) >= lim_ and i["kind"] in ("background", "story", "scale") for i in iss)
         return {"ok": not iss, "severe": severe or bg_bad, "bg_bad": bg_bad, "issues": iss[:8]}
     return None

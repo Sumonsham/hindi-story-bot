@@ -9,8 +9,11 @@ it answers: does the picture show THIS story's moment (place, time, people, mood
 empty or broken picture, a wrong-looking person, no fear in a horror moment) and gives the film a score out of 10.
 
   * every fault is logged, written to work/video_review.json and sent to the owner on Telegram in Bengali;
-  * a film that clearly does NOT tell the story (score < VIDEO_REVIEW_MIN, default 3, or >= 40 % of the frames with
-    a severe fault) is NOT posted - the run stops like the quality gate (the self-healing run makes it once more);
+  * the owner's rule (14 Dec 2026: "Vul kichu thakle next post e seta thik kore next video banaben"): the film is
+    POSTED; its faults become LESSONS (assets/video_lessons.json) that the NEXT video run applies before it draws
+    anything (apply_next): painted people behind the cast -> stricter background check, rain / rings -> weather and
+    water effects off, people cut off -> safe framing, a wrong place -> the faults go into the next set prompts, a
+    bright horror -> no lift of the darks. Only a truly broken film (score <= VIDEO_REVIEW_MIN, default 1) is held;
   * no key / no answer = the review is skipped and said so (never a fake pass). VIDEO_REVIEW=0 turns it off."""
 import base64
 import json
@@ -109,8 +112,8 @@ def review(video, story, moments, work, kind="horror", log=print, n=16):
         score = float(j.get("score") or 0)
         rep = {"score": score, "frames": fr, "severe_share": round(len(severe) / max(1, len(fr)), 2),
                "summary_bn": str(j.get("summary_bn") or "")[:600], "model": m.strip()}
-        lim = float(os.environ.get("VIDEO_REVIEW_MIN") or 3)
-        rep["pass"] = not (score and score < lim) and rep["severe_share"] < 0.4
+        lim = float(os.environ.get("VIDEO_REVIEW_MIN") or 1)
+        rep["pass"] = not (score and score <= lim)
         try:
             with open(os.path.join(work, "video_review.json"), "w", encoding="utf-8") as f_:
                 json.dump(rep, f_, ensure_ascii=False, indent=1)
@@ -121,8 +124,10 @@ def review(video, story, moments, work, kind="horror", log=print, n=16):
             for x in f.get("faults") or []:
                 if isinstance(x, dict) and x.get("kind"):
                     faults[x["kind"]] = faults.get(x["kind"], 0) + 1
+        rep["faults"] = faults
         log(f"  director's last look: {score:.0f}/10, frames not fitting the story {rep['severe_share']:.0%}, "
-            f"faults {faults} -> {'post' if rep['pass'] else 'NOT posted'}")
+            f"faults {faults} -> {'post (lessons for the next video)' if rep['pass'] else 'NOT posted'}")
+        save_lessons(rep, kind)
         return rep
     log("  director's last look: no answer - skipped (not a pass)")
     return None
@@ -147,3 +152,61 @@ def moments_from(scene_parts, part_times, subs_by_part=None):
             line = lines[0].get("text", "")
         return sp.get("place", ""), line
     return f
+
+
+# ------------------------------------------------------------------------------- lessons for the next video
+LESSONS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "video_lessons.json")
+
+
+def save_lessons(rep, kind):
+    try:
+        import datetime as _dt
+        db = json.load(open(LESSONS, encoding="utf-8")) if os.path.exists(LESSONS) else []
+        notes = [str(x.get("what", ""))[:120] for f in rep.get("frames") or [] for x in (f.get("faults") or [])
+                 if isinstance(x, dict) and int(x.get("how_bad") or 1) >= 2][:8]
+        db.append({"at": _dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": kind, "score": rep.get("score"),
+                   "faults": rep.get("faults") or {}, "notes": notes})
+        with open(LESSONS, "w", encoding="utf-8") as f:
+            json.dump(db[-12:], f, ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+
+
+def apply_next(kind="horror", log=print):
+    """before the next video is drawn: switch on the cures for the faults the last films showed (an owner's repo
+    variable always wins - only switches that are not set are changed). -> the set-prompt note"""
+    if not on() or os.environ.get("VIDEO_LESSONS") == "0":
+        return ""
+    try:
+        db = [d for d in json.load(open(LESSONS, encoding="utf-8")) if d.get("kind") == kind][-2:]
+    except Exception:
+        return ""
+    if not db:
+        return ""
+    tot = {}
+    for d in db:
+        for k, v in (d.get("faults") or {}).items():
+            tot[k] = tot.get(k, 0) + int(v)
+    done = []
+
+    def put(k, v):
+        if os.environ.get(k) in (None, ""):
+            os.environ[k] = v
+            done.append(f"{k}={v}")
+    if tot.get("background", 0) >= 2 or tot.get("story", 0) >= 3:
+        put("INSPECT_BG_STRICT", "1")
+    if tot.get("weather", 0) >= 2:
+        put("TVTOON_RAIN", "0")
+        put("TVTOON_AMBIENT", "0")
+    if tot.get("frame", 0) >= 3 or tot.get("scale", 0) >= 3:
+        put("TVTOON_SAFE_FRAMES", "1")
+    if kind == "horror" and tot.get("mood", 0) >= 2:
+        put("TVTOON_LIFT", "1.0")
+    notes = [n for d in db for n in d.get("notes") or []][:6]
+    note = ""
+    if tot.get("story", 0) + tot.get("background", 0) + tot.get("scale", 0) >= 2 and notes:
+        note = (" AVOID what went wrong in the last film's pictures: " + "; ".join(notes) + ".")[:500]
+    log(f"  lessons from the last film(s) {tot}: " + (", ".join(done) if done else "nothing to switch")
+        + (" + set-prompt note" if note else ""))
+    os.environ.setdefault("SET_PROMPT_NOTE", note)
+    return note

@@ -10,9 +10,9 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 11,
+   "used": 12,
    "score": 0.0,
-   "last_used": "2026-12-11@19"
+   "last_used": "2026-12-14@13"
   },
   {
    "id": "5b5d2f040a",
@@ -24,9 +24,9 @@
    "source_title": "Japanese horror",
    "url": "https://en.wikipedia.org/wiki/Japanese_horror",
    "day": "2026-12-08",
-   "used": 11,
+   "used": 12,
    "score": 0.0,
-   "last_used": "2026-12-11@19"
+   "last_used": "2026-12-14@13"
   },
   {
    "id": "b9ecc42a1c",
@@ -107,8 +107,9 @@
    "source_title": "Foley (filmmaking)",
    "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
    "day": "2026-12-14",
-   "used": 0,
-   "score": 0.0
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-14@13"
   },
   {
    "id": "af8e2651ce",
@@ -252,6 +253,11 @@
    "f7f8c765db",
    "9622b2bd7a",
    "af8e2651ce"
+  ],
+  "2026-12-14@13": [
+   "5b5d2f040a",
+   "ada1f6bd1c",
+   "b2116f7f05"
   ]
  },
  "studied": [

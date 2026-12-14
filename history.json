@@ -3665,7 +3665,7 @@
    "yt_views": 3,
    "yt_avg_s": 18,
    "yt_avg_pct": 2,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -3710,7 +3710,7 @@
    "yt_views": 6,
    "yt_avg_s": 173,
    "yt_avg_pct": 24.4,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4134,10 +4134,10 @@
    "comments": 1,
    "views": 14,
    "length_s": 935,
-   "yt_views": 13,
+   "yt_views": 14,
    "yt_avg_s": 101,
    "yt_avg_pct": 10.8,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4429,7 +4429,7 @@
    "yt_views": 1,
    "yt_avg_s": 9,
    "yt_avg_pct": 1.0,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4746,11 +4746,11 @@
    "comments": 1,
    "views": 223,
    "length_s": 832,
-   "yt_views": 221,
-   "yt_avg_s": 46,
+   "yt_views": 223,
+   "yt_avg_s": 45,
    "yt_avg_pct": 5.5,
    "yt_drop_at": 4,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5458,7 +5458,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   }
  },
  {
@@ -5502,10 +5502,10 @@
    "comments": 1,
    "views": 1,
    "length_s": 517,
-   "yt_views": 0,
+   "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-11T01:59+00:00"
+   "checked": "2026-12-14T02:48+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6208,16 +6208,7 @@
   "date": "2026-12-14T02:45+00:00",
   "lang": "bn",
   "slot": "2026-12-14@7",
-  "pending_comments": [
-   {
-    "id": "1677598347144505",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=982471401409666"
-   },
-   {
-    "id": "3229933410544529",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=982471401409666"
-   }
-  ],
+  "pending_comments": [],
   "category": "learn",
   "idea": "the last consonants (Bengali: য র ল শ ষ স হ / Hindi: य र ल व श ष स ह)",
   "episode": 8,
@@ -6244,5 +6235,33 @@
   "fb_reel2": "3229933410544529",
   "coloring": "122142707636735948",
   "yt_short": "H6Doewc6pak"
+ },
+ {
+  "date": "2026-12-14T07:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-14@13",
+  "pending_comments": [],
+  "category": "gopal",
+  "idea": "A clever village boy tricks a greedy royal minister into paying for a fake winter fog harvest in the royal courtyard. (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশার খাঁচায় সোনার ধুলো! ❄️🍯 | গোপাল ভাঁড়ের সেরা বুদ্ধি",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "সোনার ধুলো"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অন্যায় আর লোভের পরিণতি কখনো ভালো হয় না, বুদ্ধির বলেই প্রকৃত পরোপকার সম্ভব।",
+  "title_b": "শীতের কুয়াশায় সোনাদানা? ❄️👑 | Gopal Bhar New Golpo",
+  "question_post": null,
+  "facebook_error": "Facebook upload failed 3 times",
+  "youtube": "eCMYBg42MVI",
+  "yt_short": "gS23cvxcz-s"
  }
 ]

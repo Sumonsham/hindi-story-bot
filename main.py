@@ -5948,6 +5948,21 @@ def write_story(history, lang, L, FONT):
                 extra += CS.web_seed(cpath_, "cartoon", key_, gemini_models(key_)[:3], sk_, log=log)
         except Exception as e:
             log("  craft school skipped:", str(e)[:100])
+    TREND_BP, TS_ = None, None
+    if part < 2 and not CREATOR.get("story") and env("TREND_STUDIO") != "0" and not MOCK:
+        # (owner, 14 Dec 2026: "Youtube, facebook theke trending story bar kore sei onusare video banaben") the
+        # episode is modelled on a much-watched Bengali cartoon of this week, studied by watching it (trend_studio.py)
+        try:
+            import trend_studio as TS_
+            key_ = env("GEMINI_API_KEY")
+            if TS_.on() and key_:
+                sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
+                TREND_BP = TS_.pick(os.path.join(HERE, "assets"), sk_, key_, gemini_models(key_)[:3], log)
+                fixed_ = category in MYTH or category in globals().get("EPIC", ()) or \
+                    category in globals().get("PUPPET_SERIES", ())
+                extra += TS_.rule(TREND_BP, myth=fixed_)
+        except Exception as e:
+            log("  trend studio skipped:", str(e)[:120])
     if tr and category not in MYTH and category != "gopal" and part < 2:
             extra += ("\nTRENDING THIS WEEK (Indian families are watching these - if one fits today's kind of story, "
                       "build on it): " + " | ".join(tr) + "\n")
@@ -5973,6 +5988,19 @@ def write_story(history, lang, L, FONT):
                   "narrator, sounds and fun small moments - never new main events or a different ending. Keep it "
                   "child-friendly. If something is unclear or missing, fill it in the creator's own spirit.\n")
     story = team_story(lang, theme, history, extra_rules=extra, part=part, prev=prev, total=total)   # v118: the team
+    if TREND_BP and TS_ is not None:                 # the originality guard: the trend's KIND, never its plot
+        try:
+            key_ = env("GEMINI_API_KEY")
+            bad_, why_ = TS_.too_close(story, TREND_BP, key_, gemini_models(key_)[:3], log)
+            if bad_:
+                log("  trend studio: the story came too close to the trending video (" + why_ + ") - written again")
+                story = team_story(lang, theme, history, extra_rules=extra + (
+                    "\nORIGINALITY - THE LAST DRAFT COPIED THE TRENDING VIDEO (" + why_ + "). Keep the same KIND of "
+                    "story and characters, but invent a completely NEW chain of events, new names, new lines and a new "
+                    "title.\n"), part=part, prev=prev, total=total)
+            story["_trend"] = {"src": TREND_BP.get("_src"), "animation": TS_.anim_note(TREND_BP)}
+        except Exception as e:
+            log("  trend originality check skipped:", str(e)[:120])
     if not TEAM.get("ok"):                           # (the team's editor already read it all - no patching after)
         try:                                         # v100: every line follows the one before (no jumps)
             extras.line_flow_fix(story, L["name"], kind="cartoon", inserts=category not in PUPPET_SERIES)
@@ -6917,6 +6945,7 @@ def main():
 
     history.append({"date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "lang": lang, "slot": SLOT,
                     "pending_comments": list(extras.PENDING),
+                    "pub_off": extras.PUBLISH.get("off", 0),
                     "category": category, "idea": theme[1], "episode": episode, "part": part, "continues": continues,
                     "series_id": series_id, "title": title, "festival": festival, "vote": vote_saved,
                     "viewer_names": vnames, "quiz": quiz_saved, "hook_style": STATE.get("hook_style"),

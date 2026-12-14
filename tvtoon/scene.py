@@ -60,6 +60,8 @@ def audio_len(path):
     return float(out or 0)
 
 
+REF_STYLE = os.getenv("TVTOON_REF_STYLE", "1") != "0"     # (owner's reference cartoon, 14 Dec 2026)
+
 class Scene:
     def __init__(self, spec):
         from tvtoon import life as LF                      # the place's own people (life.py)
@@ -839,15 +841,19 @@ class Scene:
                 z *= 1.0 + 0.07 * G.ease(u)
             return cx, cy, z
         # medium: from the knees / waist up - with room above the head (a turban / crown was cut by the frame top)
-        z = self.H / (h * 0.90) if not portrait else self.W / 620.0
+        ref_ = REF_STYLE and not portrait
+        # (owner, 14 Dec 2026, his reference cartoon "ভূত বন্ধু": every talk is shown from the hips up, the person
+        # big in the picture - head near the top, the frame's bottom at the hips; TVTOON_REF_STYLE=0 = knees up)
+        z = (self.H / (h * 0.62) if ref_ else self.H / (h * 0.90)) if not portrait else self.W / 620.0
+        mcy = gy - h * (0.75 if ref_ else 0.65)
         vw = self.W / z
         ff_ = os.getenv("TVTOON_FRAME_FIX", "1") != "0" and not portrait
-        cx_ = sx + look * vw * 0.12 + self._edge_shift(shot, look * vw * 0.12, vw, who, t,
-                                                        top=(gy - h * 0.65 - self.H / z / 2) if ff_ else None)
+        cx_ = sx + look * vw * (0.08 if ref_ else 0.12) + self._edge_shift(shot, look * vw * (0.08 if ref_ else 0.12), vw, who, t,
+                                                        top=(mcy - self.H / z / 2) if ff_ else None)
         bl_ = self._edge_blocker_of(shot, vw, who)
         if bl_ and not shot.get("_from_edge"):            # someone stands half in the frame: take both in a two-shot
             return self.framing(dict(shot, type="two", to=bl_, _from_edge=True), t)
-        return cx_, gy - h * 0.65, z
+        return cx_, mcy, z
 
     def _edge_shift(self, shot, off, vw, who, t, top=None):
         """the edge correction of a shot, measured ONCE at its first frame (so the camera never jumps inside it)"""

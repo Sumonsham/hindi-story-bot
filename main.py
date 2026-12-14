@@ -1924,7 +1924,7 @@ Story rules:
   (door, footsteps, birds, splash, laughing, a bell, wind, an elephant trumpeting, a cuckoo, clapping),
   put that real sound in the line's "sfx" with the right timing. 0-2 sfx per line, only real story events.
 - Give every line an emotion so the voice acts it.
-{extras.STORY_CRAFT}{extras.HOOK_RULES}{extras.WRITING_RULES.get(lang, "")}{extras.VOICE_ACTING}
+{extras.STORY_CRAFT}{extras.HOOK_RULES}{extras.WRITING_RULES.get(lang, "")}{extras.VOICE_ACTING}{ANIMATION_DETAIL}
 Return ONLY JSON with exactly these keys:
 {{
  "title": "catchy {L['name']} title (max 60 characters) with 1 emoji",
@@ -1946,8 +1946,8 @@ Return ONLY JSON with exactly these keys:
     "characters": ["names VISIBLE in the picture"],
     "action": "ENGLISH: what happens in this scene",
     "place": "ENGLISH: where in the setting + light",
-    "nature": {{"time": "morning / noon / afternoon / evening / night", "weather": "sunny / cloudy / rain / storm / fog / clear night", "wind": "calm / breeze / strong / storm", "water": "pond / river / sea / well / none - and how it moves", "trees": "which trees or plants are there (banyan, palms, bamboo, mango, paddy) and how they move", "moving": ["1-3 ENGLISH things that move by themselves in this place, e.g. 'smoke from the kitchen', 'a flag', 'clothes on a line', 'a boat rocking', 'birds flying'"]}},
-    "blocking": "ENGLISH, for the animators: where each character starts, where they move during the scene (enters from the left, walks to the pond, sits under the tree) and who faces whom",
+    "nature": {{"time": "morning / noon / afternoon / evening / night", "weather": "sunny / cloudy / rain / storm / fog / clear night", "wind": "calm / breeze / strong / storm", "sky": "ENGLISH: what the sky does - 'the sun comes out', 'the moon rises', 'clouds race past', 'lightning flashes' or 'none (indoors)'", "water": "pond / river / sea / well / none - and how it moves", "trees": "which trees or plants are there (banyan, palms, bamboo, mango, paddy) and how they move", "moving": ["1-3 ENGLISH things that move by themselves in this place, e.g. 'smoke from the kitchen', 'a flag', 'clothes on a line', 'a boat rocking', 'birds flying'"]}},
+    "blocking": "ENGLISH, for the animators: where each character starts, where they move during the scene (enters from the left, walks to the pond, sits under the tree, gets into the car and it drives off) and who faces whom",
     "mood": "one of {MOODS}",
     "ambience": ["1-2 ENGLISH background sounds that fit this place, e.g. 'birds chirping in forest', 'village morning roosters', 'river stream', 'gentle wind in trees', 'busy village market'"],
     "lines": [{{"speaker": "narrator or a character name", "text": "{L['name']} text",
@@ -8216,6 +8216,12 @@ def grow(video, story, title, lang, L, category, tags, results, history, page):
     # question + 3 hashtags); the full story's link goes into the Reel's first comment
     reel_desc = short_desc if env("REEL_LINK_IN_CAPTION") == "1" else \
         "\n\n".join(x for x in (title, tl_ if tl_ and tl_ not in title else "", " ".join(tags[:3])) if x)
+    if env("REEL_LINK_IN_CAPTION") != "1":
+        try:                                 # (owner's Reel Script Master Prompt, 14 Dec 2026): hook -> value ->
+            import reel_script               # payoff -> one CTA (none at all for a made-for-kids video)
+            reel_desc = reel_script.caption(story, title, tags, "cartoon", bool(made_for_kids()), log) or reel_desc
+        except Exception as e:
+            log("reel script caption skipped:", e)
 
     def link_comment(rid):                           # (a scheduled Reel cannot take a comment yet: the next run
         if rid and env("REEL_LINK_IN_CAPTION") != "1":   # posts it once the Reel is live)
@@ -8463,6 +8469,17 @@ def mock_story(lang):
                 {"speaker": "Dadi", "text": "बच्चों, लालच बुरी बला है।", "emotion": "calm", "sfx": [], "shot": "elephant smiling"}]},
         ],
         "moral": "लालच बुरी बला है।"}
+
+
+# (owner, 14 Dec 2026 23:50: "golpo sei vabe likhben jeno sob banar jonno detailing thake") the story is written so
+# the cartoon can be ANIMATED from its words: tvtoon acts every movement and every sky / weather event it names
+ANIMATION_DETAIL = ("" if env("ANIM_DETAIL") == "0" else """
+ANIMATION-READY WRITING (the cartoon is animated FROM your words): say plainly what the PLACE does when it matters -
+the wind rises, rain starts, lightning flashes, the moon rises, dust blows on the road, a kite or the washing flies
+in the wind - and every MOVEMENT a character makes - walks in, turns round to look, runs, walks away down the road,
+gets into a car / rickshaw and it drives off, sits, stands up, climbs a tree. One clear picture per sentence, in the
+order it happens. Fill each scene's "nature" and "blocking" for the animators.
+""")
 
 
 def nature_words(s):

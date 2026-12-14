@@ -8450,9 +8450,12 @@ def paint_set(tv_ep, i, s, story, painted, seed):
                    sc_tv.get("location", ""), room, (s.get("action", "") + nature_words(s)).strip())
     if CINEMA_NOTE[0] is None:
         set_cinema()
-    if CINEMA_NOTE[0]:
-        pr = (pr + CINEMA_NOTE[0].replace("CINEMATOGRAPHY:", "LIGHT, COLOUR AND COMPOSITION (keep it bright and "
-                                                              "friendly for children):"))[:2000]
+    cn_ = PB.set_cinema(CINEMA_NOTE[0]) if CINEMA_NOTE[0] else ""
+    if cn_ and len(cn_) > 40:
+        pr = (pr + cn_.replace("CINEMATOGRAPHY:", "LIGHT, COLOUR AND COMPOSITION (keep it bright and "
+                                                  "friendly for children):"))[:1900]
+    # (14 Dec 2026) the set is ALWAYS asked empty, before anything else (a painted figure stood behind our characters)
+    pr = ("An EMPTY place with nobody in it, no figure and no silhouette. " + pr)[:2000]
     path = os.path.join(WORK, f"tv_paint_{len(painted):02d}.jpg")
     log(f"  painted set {len(painted) + 1} (scene {i + 1}): {str(s.get('place', ''))[:70]}")
     ok_path = None

@@ -84,7 +84,7 @@ def _cast():
 def specs():
     st = _sets()
     haru, nitai, bhola = _cast()
-    day = {"location": "pukur_ghat", "fps": 24, "aspect": "16:9", "size": [1280, 720], "subtitles": True,
+    day = {"location": "pukur_ghat", "fps": 24, "aspect": "16:9", "size": [1280, 720], "subtitles": True, "look": "kids",
            "bg_image": st["village_day"], "cast": [{"id": haru, "x": 600}, {"id": nitai, "x": 1700}],
            "beats": [{"pause": 0.8, "shot": "wide"},
                      {"who": haru, "walk_to": 1250},

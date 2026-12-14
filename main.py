@@ -7556,11 +7556,14 @@ def making_of_short(history, lang):
     value original, made-by-us content) and makes people curious about the characters. MAKING_OF=0 turns it off."""
     now = dt.datetime.now(extras.IST)
     ep = TVEP[0]
-    if env("MAKING_OF") == "0" or lang != "bn" or ep is None or now.weekday() != int(env("MAKING_OF_DAY") or 6):
+    # (owner, 14 Dec 2026 - Meta's Creator assistant: a behind-the-scenes Reel of how the characters are made works)
+    # twice a week now: Wednesday + Sunday (MAKING_OF_DAYS="2,6"; MAKING_OF_DAY=n = only that day, as before)
+    days_ = [int(x) for x in str(env("MAKING_OF_DAY") or env("MAKING_OF_DAYS") or "2,6").split(",") if x.strip().isdigit()]
+    if env("MAKING_OF") == "0" or lang != "bn" or ep is None or now.weekday() not in days_:
         return False
     st = extras._jl(KIDS_FILE, {})
     st = st if isinstance(st, dict) else {}
-    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}"
+    wk = f"{now.isocalendar()[0]}-{now.isocalendar()[1]}" + (f"-{now.weekday()}" if len(days_) > 1 else "")
     if st.get("making_of_week") == wk:
         return False
     import cairo
@@ -8342,6 +8345,35 @@ def grow(video, story, title, lang, L, category, tags, results, history, page):
             log("Posted today's riddle:", out["riddle_post"])
         except Exception as e:
             log("  riddle post skipped:", str(e)[:160])
+    # (owner, 14 Dec 2026 - Meta's Creator assistant: "turn the story's moral into a photo post with a 'What would you
+    # do?' question") one picture a day from the day's OTHER video (the riddle has its own): the story's real choice as
+    # an open question - no "comment / like / share / tag" asks (Facebook's engagement-bait rule). MORAL_Q=0 off.
+    moral_today = any(h.get("moral_q_post") and dt.datetime.fromisoformat(h["date"]).astimezone(extras.IST).date() == today
+                      for h in history[-5:] if h.get("date"))
+    if results.get("facebook") and not out.get("riddle_post") and not moral_today and env("MORAL_Q") != "0" \
+            and str(story.get("moral", "")).strip():
+        try:
+            BN_ = lang == "bn"
+            got = _gem_kids(
+                "A children's cartoon story. Title: " + str(story.get("title", ""))[:120] + ". Summary: "
+                + str(story.get("summary", ""))[:500] + ". Its lesson: " + str(story.get("moral", ""))[:200]
+                + f". Write in {'Bengali (Kolkata, simple)' if BN_ else 'Hindi (simple)'} ONE short 'what would you do?' "
+                "question for children and parents, built on the REAL choice the hero faced in this story (max 16 "
+                "words, ends with '?'). No asking to comment, like, share, tag or vote; no emoji; nothing scary. "
+                "Answer ONLY JSON: {\"q\": \"..\"}")
+            q_ = str((got or {}).get("q") or "").strip()
+            if q_ and len(q_) <= 140 and not re.search(r"(কমেন্ট|কমেন্টে|লাইক|শেয়ার|ট্যাগ|comment|like|share|tag|कमेंट|लाइक|शेयर)", q_, re.I):
+                frame = os.path.join(WORK, "moral_q_frame.jpg")
+                run(["ffmpeg", "-y", "-ss", "70", "-i", video, "-frames:v", "1", frame])
+                card = extras.riddle_card(frame, FONT, "তুমি হলে কী করতে?" if BN_ else "तुम होते तो क्या करते?", q_,
+                                          os.path.join(WORK, "moral_q.jpg"))
+                msg = ("🤔 " + q_ + "\n\n🌟 " + ("গল্পের শিক্ষা: " if BN_ else "कहानी की सीख: ")
+                       + str(story.get("moral", "")).strip()[:160]
+                       + f"\n\n🎬 {story.get('title', '')}\nhttps://www.facebook.com/{results['facebook']}")
+                out["moral_q_post"] = extras.fb_photo(card, msg)
+                log("Posted today's 'what would you do?' picture:", out["moral_q_post"])
+        except Exception as e:
+            log("  moral question post skipped:", str(e)[:160])
     return out
 
 

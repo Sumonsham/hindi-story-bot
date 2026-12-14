@@ -253,7 +253,7 @@
  },
  "mahadev": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "sarala": {
   "motif": "distant temple bell",
@@ -441,6 +441,38 @@
  },
  "shola": {
   "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "khokon": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "tumpa": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "vishnu": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "kartikeya": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "ganesha": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "guardian_nilachal": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "guardian_kalighat": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "guardian_guha": {
+  "motif": "eerie flute melody",
   "stories": 1
  }
 }

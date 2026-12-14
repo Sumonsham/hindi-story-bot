@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 7,
+   "used": 8,
    "score": 2.0,
-   "last_used": "2026-12-14@13"
+   "last_used": "2026-12-14@19"
   },
   {
    "id": "1fe1ab7b70",
@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 7,
+   "used": 8,
    "score": 2.0,
-   "last_used": "2026-12-14@13"
+   "last_used": "2026-12-14@19"
   },
   {
    "id": "39e19ec446",
@@ -66,9 +66,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-14@7"
+   "last_used": "2026-12-14@19"
   },
   {
    "id": "b421253e40",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 2,
+   "used": 3,
    "score": 0.0,
-   "last_used": "2026-12-14@13"
+   "last_used": "2026-12-14@19"
   }
  ],
  "days": {
@@ -164,6 +164,12 @@
    "b421253e40",
    "1fe1ab7b70",
    "91fefaadeb"
+  ],
+  "2026-12-14@19": [
+   "c9d8fcb9e0",
+   "b421253e40",
+   "1fe1ab7b70",
+   "4d50c305b2"
   ]
  },
  "credited": [

@@ -6164,7 +6164,17 @@
   "fb_story": "1297358429272011",
   "fb_reel2": "1182164274268506",
   "coloring": "122142626870735948",
-  "yt_short": "Kg1SgRuMKjE"
+  "yt_short": "Kg1SgRuMKjE",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 1,
+   "length_s": 1194,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-14T07:33+00:00"
+  }
  },
  {
   "date": "2026-12-13T15:43+00:00",
@@ -6263,5 +6273,47 @@
   "facebook_error": "Facebook upload failed 3 times",
   "youtube": "eCMYBg42MVI",
   "yt_short": "gS23cvxcz-s"
+ },
+ {
+  "date": "2026-12-14T11:20+00:00",
+  "lang": "bn",
+  "slot": "2026-12-14@19",
+  "pending_comments": [
+   {
+    "id": "2140774613229184",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=29749065871445492"
+   },
+   {
+    "id": "29749065871445492",
+    "text": "একান্ন শক্তিপীঠের মধ্যে আপনি কোন পীঠ দর্শন করেছেন? কমেন্টে জানান! 🕉️\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2140774613229184",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/29749065871445492"
+   }
+  ],
+  "category": "mahadev",
+  "idea": "the Shakti Peethas",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "মহাদেবের কথা পর্ব ৪: মহাদেবের একান্ন শক্তিপীঠের অলৌকিক জন্ম ও দুই ভাইয়ের মহাপরীক্ষা! 🕉️✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "একান্নটি"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "নির্মল ভক্তি ও সরল হৃদয়ের কাছে ঈশ্বর স্বয়ং ধরা দেন, কোনো বাহ্যিক অংকার সেখানে টিকে থাকে না।",
+  "title_b": "একান্ন শক্তিপীঠের গোপন রহস্য ও গণেশ-কার্তিকেয়ের যাত্রা! 🕉️",
+  "question_post": null,
+  "facebook": "29749065871445492",
+  "youtube": "UAbdzEFbrCY",
+  "fb_reel": "2140774613229184",
+  "fb_story": "2347929249322896"
  }
 ]

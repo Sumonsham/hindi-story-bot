@@ -346,5 +346,6 @@ jobs:
             work/final.mp4
             work/thumbnail.jpg
             work/story.json
+            work/output/
           retention-days: 3
           if-no-files-found: ignore

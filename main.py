@@ -6546,6 +6546,51 @@ def main():
                             fallback_font=FONT, design=dsg_b)
     except Exception as e:
         log("  second thumbnail skipped:", str(e)[:100])
+    try:                                             # (owner, 15 Dec 2026: the "STORY-WISE CARTOON THUMBNAIL
+        import platform_thumbs as PT                 # GENERATION ENGINE") Facebook Story + Reels cover, each its own
+        if PT.on() and not DRY_RUN:                  # picture: the story's place painted EMPTY + OUR vector cast
+            try:
+                import prodreport as PR
+                if PR.budget() - PR.used_today() <= PR.budget() * 0.25 and not MOCK:
+                    os.environ["PLATFORM_THUMBS_PICS"] = "0"
+            except Exception:
+                pass
+
+            def _pt_pic(prompt, out, w, h, seed_, name):
+                bg_ = None
+                if not MOCK and env("THUMB_CF_BG") != "0":
+                    try:
+                        bg_ = out + ".bg.jpg"
+                        lay_ = ("a tall vertical view with depth, sky and open space at the top" if name == "facebook_story"
+                                else "a simple soft background, the middle kept open")
+                        save_picture(cf_request(CF_MODEL, thumb_bg_prompt(bp_, ti, cast, dict(dsg or {}, subject="center"),
+                                                                          lay_).replace("Wide 16:9", "Tall 9:16 vertical"),
+                                                None, w, h, seed=seed + seed_), bg_)
+                    except Exception as e_:
+                        log(f"  {name}: painted background skipped - {str(e_)[:100]}")
+                        bg_ = None
+                if not tv_ep:
+                    return False
+                tvk.poster(tv_ep, hero or (list((tv_ep.get("cast") or {}).keys()) or [""])[0],
+                           second if name == "facebook_story" else None, out, w, h,
+                           (bp_ or {}).get("scene", {}).get("what", "") if bp_ else "", subject="center",
+                           prefer=best_scene_, bg_image=bg_)
+                return os.path.exists(out)
+            res_ = PT.run(story, title, "cartoon", WORK,
+                          SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{slot_hour}", _pt_pic,
+                          youtube_path=thumb if os.path.exists(thumb) else None, design=dsg, log=log,
+                          kids=bool(made_for_kids()))
+            if res_.get("facebook_story") and not own_thumb.get("p"):
+                Image.open(res_["facebook_story"]).convert("RGB").save(os.path.join(WORK, "thumbnail_portrait.jpg"),
+                                                                      quality=94)
+                log("  Facebook film thumbnail = the Facebook Story cover (its own tall picture)")
+            if res_.get("reels_cover"):
+                shutil.copy(res_["reels_cover"], os.path.join(WORK, "reels_cover.png"))
+                if not MOCK and env("PLATFORM_THUMBS_TG") != "0":
+                    extras.tg_send(env("TELEGRAM_CHAT_ID"), "🎬 আজকের কার্টুনের Reels কভার (1080×1920) - চাইলে "
+                                   "Reel-এর কভার হিসেবে দিতে পারেন।", photo=res_["reels_cover"])
+    except Exception as e:
+        log("  platform thumbnails skipped:", str(e)[:150])
 
     clean_title = re.sub(r"[^\w\sऀ-ॿঀ-৿,।!?-]", "", title).strip()
     page = env(f"PAGE_NAME_{lang.upper()}") or env("PAGE_NAME") or L["page_default"]

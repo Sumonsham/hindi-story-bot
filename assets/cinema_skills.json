@@ -52,9 +52,9 @@
    "source_title": "Silhouette",
    "url": "https://en.wikipedia.org/wiki/Silhouette",
    "day": "2026-12-12",
-   "used": 5,
+   "used": 6,
    "score": 0.0,
-   "last_used": "2026-12-13@19"
+   "last_used": "2026-12-14@7"
   },
   {
    "id": "3c8319ee31",
@@ -80,9 +80,49 @@
    "source_title": "Silhouette",
    "url": "https://en.wikipedia.org/wiki/Silhouette",
    "day": "2026-12-12",
-   "used": 2,
+   "used": 3,
    "score": 0.0,
-   "last_used": "2026-12-13@13"
+   "last_used": "2026-12-14@7"
+  },
+  {
+   "id": "bef5dabc01",
+   "kind": "sound",
+   "name": "Spatial Acoustic Reverb Calibration",
+   "how": "Adjust the reverberation tail and diffusion on character footsteps and handling noises to match the visual scale of the drawn background. Apply brief, dry reflections in small enclosed rooms, and extend wet decay times when framing characters in expansive outdoor clearings, hollow caves, or high-ceilinged halls.",
+   "check": "Incidental character impacts sound acoustically dry and tight in small spaces but noticeably carry elongated echo tails in expansive environments.",
+   "source": "wikipedia",
+   "source_title": "Foley (filmmaking)",
+   "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
+   "day": "2026-12-14",
+   "used": 0,
+   "score": 0.0
+  },
+  {
+   "id": "b2116f7f05",
+   "kind": "sound",
+   "name": "Surface Material Contact Layering",
+   "how": "Assign distinct tactile contact sounds for every specific drawn texture a character steps or lands upon, such as dry foliage, wet mud, or hollow timber. Align the sharp transient attack of each sound effect precisely to the exact animation frame where contact occurs to convey believable mass.",
+   "check": "Footstep audio audibly alters its acoustic timbre whenever an animated character walks across different painted ground textures.",
+   "source": "wikipedia",
+   "source_title": "Foley (filmmaking)",
+   "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
+   "day": "2026-12-14",
+   "used": 0,
+   "score": 0.0
+  },
+  {
+   "id": "af8e2651ce",
+   "kind": "sound",
+   "name": "Incidental Movement Friction Accenting",
+   "how": "Underlay subtle fabric rustles and sliding friction synchronized directly with secondary character movements, such as arm reaches, head turns, or clothing shifts. Mix these textures low beneath the vocal track to give weight to flat animated characters without masking spoken dialogue.",
+   "check": "Soft fabric or joint swishes trigger consistently with character micro-gestures during quiet pauses between dialogue lines.",
+   "source": "wikipedia",
+   "source_title": "Foley (filmmaking)",
+   "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
+   "day": "2026-12-14",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-14@7"
   }
  ],
  "days": {
@@ -119,6 +159,12 @@
   "2026-12-13": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-14": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -201,6 +247,11 @@
    "f7f8c765db",
    "3c8319ee31",
    "b9ecc42a1c"
+  ],
+  "2026-12-14@7": [
+   "f7f8c765db",
+   "9622b2bd7a",
+   "af8e2651ce"
   ]
  },
  "studied": [
@@ -209,6 +260,8 @@
   "writer:Studio Ghibli (Hayao Miyazaki)",
   "wiki:Rule of thirds",
   "wiki:Silhouette",
-  "writer:Roger Deakins"
+  "writer:Roger Deakins",
+  "writer:Mike Flanagan (The Haunting of Hill House)",
+  "wiki:Foley (filmmaking)"
  ]
 }

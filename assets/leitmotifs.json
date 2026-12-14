@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 23
+  "stories": 24
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -57,15 +57,15 @@
  },
  "lumi didi": {
   "motif": "low cello drone",
-  "stories": 3
+  "stories": 4
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 10
+  "stories": 11
  },
  "mithu": {
   "motif": "low cello drone",
-  "stories": 2
+  "stories": 3
  },
  "senapati": {
   "motif": "glass wind chimes",
@@ -313,7 +313,7 @@
  },
  "chhanda": {
   "motif": "eerie flute melody",
-  "stories": 2
+  "stories": 3
  },
  "gopal me": {
   "motif": "bansuri flute soft",
@@ -433,6 +433,14 @@
  },
  "mayasur": {
   "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "squirrel ya": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "shola": {
+  "motif": "bansuri flute soft",
   "stories": 1
  }
 }

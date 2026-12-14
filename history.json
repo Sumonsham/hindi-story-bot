@@ -5803,12 +5803,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 1,
+   "views": 2,
    "length_s": 888,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-10T22:33+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 30,
+   "yt_avg_pct": 3.4,
+   "checked": "2026-12-13T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5854,10 +5854,10 @@
    "comments": 1,
    "views": 1,
    "length_s": 747,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-10T22:33+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 2,
+   "yt_avg_pct": 0.3,
+   "checked": "2026-12-13T22:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6118,7 +6118,21 @@
   "youtube": "zGt6mznPjrw",
   "fb_reel": "1877624946604461",
   "fb_story": "1493996566020426",
-  "yt_short": "CdoL_ceA6Gk"
+  "yt_short": "CdoL_ceA6Gk",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 3,
+   "length_s": 1100,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-13T22:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 3
+  }
  },
  {
   "date": "2026-12-13T08:12+00:00",
@@ -6189,5 +6203,46 @@
   "title": "🌙 ঘুমপাড়ানি গল্প | 105 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
   "facebook": "4965920427067440",
   "youtube": "tp6u0tD1UcU"
+ },
+ {
+  "date": "2026-12-14T02:45+00:00",
+  "lang": "bn",
+  "slot": "2026-12-14@7",
+  "pending_comments": [
+   {
+    "id": "1677598347144505",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=982471401409666"
+   },
+   {
+    "id": "3229933410544529",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=982471401409666"
+   }
+  ],
+  "category": "learn",
+  "idea": "the last consonants (Bengali: য র ল শ ষ স হ / Hindi: य र ल व श ष स ह)",
+  "episode": 8,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শিখি মজায় পর্ব ৮: অক্ষরাপুরীর জাদুকরী সাত বর্ণ 🐿️✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "কাঠবিড়ালির প্রাণখোলা হাসিতে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "বন্ধুত্ব আর প্রাণখোলা হাসির আলোয় সব অন্ধকার দূর হয় আর কঠিন পড়াও সহজ হয়ে যায়।",
+  "title_b": "হারিয়ে যাওয়া লেজ ও জাদুকরী সাত অক্ষরের দেশে! 🌿✨",
+  "question_post": null,
+  "facebook": "982471401409666",
+  "youtube": "pVAsSqNBUF8",
+  "fb_reel": "1677598347144505",
+  "fb_story": "1882318032800328",
+  "fb_reel2": "3229933410544529",
+  "coloring": "122142707636735948",
+  "yt_short": "H6Doewc6pak"
  }
 ]

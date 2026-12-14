@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 5,
-   "score": 1.0,
-   "last_used": "2026-12-13@19"
+   "used": 6,
+   "score": 2.0,
+   "last_used": "2026-12-14@7"
   },
   {
    "id": "1fe1ab7b70",
@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 5,
-   "score": 1.0,
-   "last_used": "2026-12-13@19"
+   "used": 6,
+   "score": 2.0,
+   "last_used": "2026-12-14@7"
   },
   {
    "id": "39e19ec446",
@@ -39,8 +39,49 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 5,
-   "score": 1.0,
+   "score": 2.0,
    "last_used": "2026-12-13@19"
+  },
+  {
+   "id": "91fefaadeb",
+   "kind": "delivery",
+   "name": "Participatory Fourth-Wall Call-and-Response",
+   "how": "Have the narrator or main character pause the action to speak directly to the young viewer, prompting them with interactive questions, physical gestures, or warning chants. Insert brief timing beats where the character leans toward the camera, conspiratorially inviting the child to repeat a magic word or check behind the scenery. This dissolves the barrier between teller and listener, turning animated storytelling into a living, vocal game.",
+   "check": "The script contains explicit second-person dialogue prompts addressed to the audience accompanied by visual or timing pauses for viewer reaction.",
+   "source": "wikipedia",
+   "source_title": "Oral literature",
+   "url": "https://en.wikipedia.org/wiki/Oral_literature",
+   "day": "2026-12-14",
+   "used": 0,
+   "score": 0.0
+  },
+  {
+   "id": "4d50c305b2",
+   "kind": "dialogue",
+   "name": "Formulaic Rhyming Mnemonic Refrain",
+   "how": "Invent a rhythmic, two-line rhyming chant that characters recite whenever they initiate a key routine, cast a trick, or confront trouble. Repeat the exact meter and musicality throughout the episode, changing only one or two descriptive words each cycle to reflect the rising tension or mounting comedic mess. This repetitive auditory hook allows young listeners to anticipate key plot beats and chant along with the characters.",
+   "check": "A distinct metric couplet or verbal refrain recurs across multiple scenes with small vocabulary modifications matching the scene's emotional stakes.",
+   "source": "wikipedia",
+   "source_title": "Oral literature",
+   "url": "https://en.wikipedia.org/wiki/Oral_literature",
+   "day": "2026-12-14",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-14@7"
+  },
+  {
+   "id": "b421253e40",
+   "kind": "opening",
+   "name": "Intimate Communal Storycircle Hook",
+   "how": "Begin the cartoon with a lively gathering scene where an animated elder or mischievous peer corrals a group of restless young characters to reveal an alleged local secret. Use sensory details—such as flickering lantern shadows, huddling together, and whispered warnings—to establish an atmosphere of warm camaraderie. Once the eager circle demands the truth, trigger a visual transition from the gathering into the dramatic narrative world.",
+   "check": "The opening scene depicts an in-universe storyteller gathering listeners in a cozy or mysterious social circle before launching into the core plot.",
+   "source": "wikipedia",
+   "source_title": "Oral literature",
+   "url": "https://en.wikipedia.org/wiki/Oral_literature",
+   "day": "2026-12-14",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-14@7"
   }
  ],
  "days": {
@@ -77,6 +118,12 @@
   "2026-12-13": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-14": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -104,9 +151,16 @@
    "c9d8fcb9e0",
    "1fe1ab7b70",
    "39e19ec446"
+  ],
+  "2026-12-14@7": [
+   "c9d8fcb9e0",
+   "b421253e40",
+   "1fe1ab7b70",
+   "4d50c305b2"
   ]
  },
  "credited": [
+  "2026-12-12@19",
   "2026-12-12@7"
  ],
  "studied": [
@@ -115,6 +169,8 @@
   "writer:the Brothers Grimm",
   "wiki:Slapstick",
   "wiki:Running gag",
-  "writer:Jnanadanandini Devi"
+  "writer:Jnanadanandini Devi",
+  "writer:Abanindranath Tagore (Kheerer Putul, Buro Angla)",
+  "wiki:Folk tale"
  ]
 }

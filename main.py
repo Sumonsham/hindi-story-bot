@@ -8630,7 +8630,7 @@ def paint_set(tv_ep, i, s, story, painted, seed):
     place in one story keeps the same painting; a scene whose painting fails (or the free limit is over, or
     HYBRID_25D_BG=0) keeps our drawn place exactly as before. tvtoon/paintbg.py has the rules."""
     from tvtoon import paintbg as PB
-    if env("HYBRID_25D_BG") == "0" or MOCK or CF_QUOTA_OUT:
+    if env("HYBRID_25D_BG") != "1" or MOCK or CF_QUOTA_OUT:   # (owner, 15 Dec 2026 20:46: our own drawn places only)
         return None
     sc_tv = tv_ep["scenes"][min(i, len(tv_ep["scenes"]) - 1)]
     if sc_tv.get("location") in PAINT_SKIP or any(v.get("lane") == "tracks" or v.get("kind") == "train"

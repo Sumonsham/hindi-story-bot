@@ -8618,7 +8618,10 @@ def paint_set(tv_ep, i, s, story, painted, seed):
         pr = (pr + cn_.replace("CINEMATOGRAPHY:", "LIGHT, COLOUR AND COMPOSITION (keep it bright and "
                                                   "friendly for children):"))[:1900]
     # (14 Dec 2026) the set is ALWAYS asked empty, before anything else (a painted figure stood behind our characters)
-    pr = ("An EMPTY place with nobody in it, no figure and no silhouette. " + pr + (env("SET_PROMPT_NOTE") or ""))[:2000]
+    # (owner, 15 Dec 2026: "gari jaoar jonno rasta thakbe") a road where the scene's people drive / walk along
+    rd_ = PB.road_clause(json.dumps(s, ensure_ascii=False)[:6000], s.get("place", ""))
+    pr = ("An EMPTY place with nobody in it, no figure and no silhouette." + rd_ + " " + pr +
+          (env("SET_PROMPT_NOTE") or ""))[:2000]
     path = os.path.join(WORK, f"tv_paint_{len(painted):02d}.jpg")
     log(f"  painted set {len(painted) + 1} (scene {i + 1}): {str(s.get('place', ''))[:70]}")
     ok_path = None

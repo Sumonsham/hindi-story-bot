@@ -5,15 +5,42 @@
   "saved": "2026-12-16",
   "rule": "Only what the sources below say. Nothing invented: no new event, person, place, miracle or meaning. Where the sources call something a belief or local account, the narrator says so ('ভক্তরা বিশ্বাস করেন', 'লোকমুখে শোনা যায়'). Never 'সত্য ঘটনা'.",
   "sources": [
-    {"name": "Wikipedia (English): Bamakhepa", "url": "https://en.wikipedia.org/wiki/Bamakhepa"},
-    {"name": "উইকিপিডিয়া (বাংলা): বামাখ্যাপা", "url": "https://bn.wikipedia.org/wiki/বামাখ্যাপা"},
-    {"name": "Wikipedia (English): Tarapith", "url": "https://en.wikipedia.org/wiki/Tarapith"},
-    {"name": "Wikipedia (English): Nigamananda", "url": "https://en.wikipedia.org/wiki/Nigamananda"},
-    {"name": "Kali Mandir: Sri Bamakhepa of Tarapith", "url": "https://kalimandir.org/post/sri-bamakhepa-of-tarapith"},
-    {"name": "Green Message: Bamakhepa", "url": "https://greenmesg.org/saints/bamakhepa.php"},
-    {"name": "jenafamily.blogspot.com: Bamakhepa", "url": "https://jenafamily.blogspot.com/2014/11/bamakhepa.html"},
-    {"name": "মাধ্যম: কৌশিকী অমাবস্যা ও বামাক্ষ্যাপার সিদ্ধিলাভ", "url": "https://madhyom.in/kaushiki-amavasya-2026-pauranic-significance-tarapith-bamakhepa-story-special-puja-bhog/"},
-    {"name": "রং নিউজ: কৌশিকী অমাবস্যায় সিদ্ধ হন বামদেব", "url": "https://rongnews.rongmilanti.in/"}
+    {
+      "name": "Wikipedia (English): Bamakhepa",
+      "url": "https://en.wikipedia.org/wiki/Bamakhepa"
+    },
+    {
+      "name": "উইকিপিডিয়া (বাংলা): বামাখ্যাপা",
+      "url": "https://bn.wikipedia.org/wiki/বামাখ্যাপা"
+    },
+    {
+      "name": "Wikipedia (English): Tarapith",
+      "url": "https://en.wikipedia.org/wiki/Tarapith"
+    },
+    {
+      "name": "Wikipedia (English): Nigamananda",
+      "url": "https://en.wikipedia.org/wiki/Nigamananda"
+    },
+    {
+      "name": "Kali Mandir: Sri Bamakhepa of Tarapith",
+      "url": "https://kalimandir.org/post/sri-bamakhepa-of-tarapith"
+    },
+    {
+      "name": "Green Message: Bamakhepa",
+      "url": "https://greenmesg.org/saints/bamakhepa.php"
+    },
+    {
+      "name": "jenafamily.blogspot.com: Bamakhepa",
+      "url": "https://jenafamily.blogspot.com/2014/11/bamakhepa.html"
+    },
+    {
+      "name": "মাধ্যম: কৌশিকী অমাবস্যা ও বামাক্ষ্যাপার সিদ্ধিলাভ",
+      "url": "https://madhyom.in/kaushiki-amavasya-2026-pauranic-significance-tarapith-bamakhepa-story-special-puja-bhog/"
+    },
+    {
+      "name": "রং নিউজ: কৌশিকী অমাবস্যায় সিদ্ধ হন বামদেব",
+      "url": "https://rongnews.rongmilanti.in/"
+    }
   ],
   "left_out": [
     "Things the sources tell that are NOT shown on a family channel (left out, never changed): smoking hemp, living unclothed (he is drawn in his red-ochre waist cloth), the story of the young woman sent to tempt him, the rich dying man brought by Nagen Panda, and the hernia patient's wish to end his life.",
@@ -27,133 +54,373 @@
     "rajkumari": "Rajkumari Devi, Bama's mother: a Bengali village mother of the 1840s-1870s, a plain white-and-red-border saree, sindoor, a worried loving face, later grey-haired",
     "sarbananda": "Sarbananda Chattopadhyay, Bama's father: a poor Bengali Brahmin villager, white dhoti, a shawl, a sacred thread, a kind thin face, a short beard",
     "ramcharan": "Ramcharan, Bama's younger brother: a Bengali village Brahmin, white dhoti and a shawl, short hair",
-    "tara": "Ma Tara of Tarapith as Bama saw her: a goddess with a deep-blue body, four arms, long open black hair, a golden crown, a red saree with a gold border, gold ornaments, a sword and a blue lotus in her hands, a fierce yet motherly face, a soft divine glow"
+    "tara": "Ma Tara of Tarapith as Bama saw her: a goddess with a deep-blue body, four arms, long open black hair, a golden crown, a red saree with a gold border, gold ornaments, a sword and a blue lotus in her hands, a fierce yet motherly face with her tongue out (lolling) whenever she is silent, a soft divine glow"
   },
   "parts": [
-    {"n": 1, "title_bn": "আটলা গ্রামের বামা", "topic": "the birth of Bama in Atla village and his family",
-     "facts": ["Bamacharan Chattopadhyay was born on 22 February 1837 in Atla village (Rampurhat subdivision, Birbhum district, Bengal), near Tarapith.",
-               "He was born one year after Sri Ramakrishna and was his contemporary.",
-               "His father was Sarbananda Chattopadhyay and his mother Rajkumari Devi; he was named Bama.",
-               "He had a widowed elder sister and a younger brother, Ramcharan.",
-               "He went only to the simple village school.",
-               "His mother and his widowed elder sister told him the stories of the Ramayana and the Mahabharata, and he sang devotional songs."],
-     "people": ["bama_balak", "rajkumari", "sarbananda", "his widowed elder sister", "ramcharan (small)"],
-     "places": ["Atla village, Birbhum: paddy fields, thatched mud houses, the river"],
-     "src": [0, 4, 7]},
-    {"n": 2, "title_bn": "রাতের নদীর ঘাটে ছোট্ট বামার পুজো", "topic": "little Bama's secret worship by the river",
-     "facts": ["As a boy Bama secretly took the neighbours' clay images of gods and goddesses at night.",
-               "He worshipped them on the bank of the river.",
-               "The villagers blamed him and complained.",
-               "His parents could not stop him."],
-     "people": ["bama_balak", "rajkumari", "sarbananda", "villagers"],
-     "places": ["Atla village at night", "the river bank"],
-     "src": [4]},
-    {"n": 3, "title_bn": "বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো", "topic": "the father's death and the uncle's cows",
-     "facts": ["His father Sarbananda died while Bama was still very young; the family became poor.",
-               "His mother sent Bama and his brother Ramcharan to an uncle (a relative).",
-               "The uncle gave Bama the cows to tend, found him unfit for that work, and sent him back home."],
-     "people": ["bama_balak", "rajkumari", "ramcharan (boy)", "the uncle (a relative)"],
-     "places": ["Atla village", "the uncle's village home and its fields with cows"],
-     "src": [4]},
-    {"n": 4, "title_bn": "'মা তারা' বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে", "topic": "Bama lost in 'Ma Tara', kept at home, swims the Dwarka to Tarapith",
-     "facts": ["Whenever Bama said 'Ma Tara' he became unconscious of everything around him.",
-               "His mother, afraid, kept him shut up at home.",
-               "He got out, swam across the river Dwarka and walked to Tarapith.",
-               "He left home as a young boy (Bengali Wikipedia: 'ছোটবেলায় তিনি গৃহত্যাগ করেন')."],
-     "people": ["bama_balak (a teenager now)", "rajkumari"],
-     "places": ["the house in Atla", "the river Dwarka", "the road to Tarapith through the fields"],
-     "src": [1, 4]},
-    {"n": 5, "title_bn": "গুরু কৈলাসপতি বাবা", "topic": "Kailashpati Baba accepts Bama at Tarapith",
-     "facts": ["At Tarapith lived a sannyasi, Kailashpati Baba.",
-               "Kailashpati Baba accepted Bama as his disciple.",
-               "He guided Bama's yoga and tantric sadhana at Tarapith.",
-               "Bama also learnt under a second teacher, Vedagya Mokshadananda."],
-     "people": ["bamakhepa (young)", "kailashpati", "mokshadananda"],
-     "places": ["Tarapith: the Tara temple beside the cremation ground on the bank of the Dwarka", "Kailashpati Baba's hut"],
-     "src": [0, 1, 4, 5]},
-    {"n": 6, "title_bn": "মা এলেন ছেলেকে ফেরাতে", "topic": "the mother's search and the flower-picking job",
-     "facts": ["Bama's mother searched for him and found him at Kailashpati Baba's cottage.",
-               "She could not persuade him to come back home.",
-               "A relative of hers, Durga Charan Sarkar, an agent (naib) of the Maharaja of Natore, got Bama a job collecting flowers for the Tarapith temple.",
-               "Bama did not keep the job."],
-     "people": ["bamakhepa (young)", "rajkumari", "durga charan sarkar", "kailashpati"],
-     "places": ["Kailashpati Baba's cottage", "the Tarapith temple and its flower gardens"],
-     "src": [4]},
-    {"n": 7, "title_bn": "মহাশ্মশানের সাধক", "topic": "life in the cremation ground of Tarapith",
-     "facts": ["Bama made his home in the great cremation ground (mahashmashan) of Tarapith, beside the temple.",
-               "He lived there among snakes, dogs, cats and jackals.",
-               "He meditated in the cremation ground and worshipped Ma Tara in the temple.",
-               "People began to call him Khepa (the mad one) - Bamakhepa."],
-     "people": ["bamakhepa", "dogs, jackals, a cat"],
-     "places": ["the mahashmashan of Tarapith at night and by day: the shimul tree, the river Dwarka, the temple behind"],
-     "src": [0, 1, 4, 6]},
-    {"n": 8, "title_bn": "কৌশিকী অমাবস্যার রাতে মা তারার দর্শন", "topic": "Bama's siddhi on Kaushiki Amavasya",
-     "facts": ["On the night of Kaushiki Amavasya in the month of Bhadra (called Tara Nishi) Bama sat in sadhana on the panchamundi seat under a white shimul (silk-cotton) tree in the mahashmashan of Tarapith.",
-               "It is told that Ma Tara appeared to him in the cremation ground.",
-               "She first showed herself in her fierce form, then took him to her breast like a mother.",
-               "That night he attained siddhi.",
-               "Devotees tell that the shimul tree burned and dried up from the power of his sadhana (a belief).",
-               "Since then the night of Kaushiki Amavasya is kept at Tarapith."],
-     "people": ["bamakhepa", "tara"],
-     "places": ["the mahashmashan of Tarapith on a moonless night, the white shimul tree, the panchamundi seat"],
-     "belief": true,
-     "src": [0, 1, 6, 7, 8]},
-    {"n": 9, "title_bn": "তারাপীঠের প্রধান সাধক", "topic": "his gurus make him the spiritual head of Tarapith",
-     "facts": ["Under Kailashpati Baba and Mokshadananda he completed the great tantric sadhanas and stayed celibate all his life.",
-               "Kailashpati Baba and Mokshadananda made him the spiritual head of Tarapith and then left Tarapith.",
-               "He also worshipped the Mother at the Mouliksha temple.",
-               "Slowly he became the chief religious figure of Tarapith; devotees came to him for blessings, for cures of illness and in distress."],
-     "people": ["bamakhepa", "kailashpati", "mokshadananda", "devotees"],
-     "places": ["Tarapith temple", "the Mouliksha temple", "the cremation ground"],
-     "src": [0, 1, 4, 6]},
-    {"n": 10, "title_bn": "মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন", "topic": "the food offering, the angry priests and the dream of the Maharani of Natore",
-     "facts": ["Bama did not follow the temple's rules; one day the priests found him eating the food (bhog) meant for Ma Tara before it was offered to her.",
-               "The priests beat him and stopped giving him food.",
-               "Four days later Ma Tara appeared in a dream to the Maharani of Natore and told her to feed Bama first, because he was her son.",
-               "The Maharani ordered that Bama be fed before the goddess every day.",
-               "From then on he was fed first and nobody stopped him in the temple; the custom of feeding the saint first is told to this day."],
-     "people": ["bamakhepa", "the temple priests", "the Maharani of Natore", "tara (in the dream)"],
-     "places": ["the Tarapith temple and its kitchen", "the palace of Natore at night"],
-     "belief": true,
-     "src": [0, 1, 4, 6]},
-    {"n": 11, "title_bn": "মায়ের শেষযাত্রা - বন্যার নদী", "topic": "his mother's death and the flooded river",
-     "facts": ["Bama's mother Rajkumari Devi died at Atla.",
-               "Floodwater stopped her body from being taken to the Tarapith cremation ground.",
-               "Bama swam across the flooded river carrying his mother's body.",
-               "His brother Ramcharan performed the funeral rites.",
-               "Local accounts say rain fell on the town but not on the funeral gathering."],
-     "people": ["bamakhepa", "ramcharan", "villagers", "rajkumari (her body covered with a white cloth, shown with respect)"],
-     "places": ["Atla", "the flooded river Dwarka", "the Tarapith cremation ground"],
-     "belief": true,
-     "src": [4]},
-    {"n": 12, "title_bn": "ভক্তদের বাবা - যা লোকমুখে শোনা যায়", "topic": "the healings devotees tell of",
-     "facts": ["Devotees tell that a dying man who took consecrated food from Bama recovered.",
-               "Nanda Handi, who had leprosy, was healed after Bama told him to rub mud on his sores (as devotees tell).",
-               "Nimai of Balagram, ill with a hernia, was healed after Bama kicked him in the belly (as devotees tell).",
-               "A man dying of tuberculosis was shaken by the neck by Bama and walked home stronger (as devotees tell).",
-               "Two young men who mocked him saw a vision in which Bama and his dogs had become gods and they themselves had become bats."],
-     "people": ["bamakhepa", "Nanda Handi", "Nimai of Balagram", "a sick man", "two young men who mock him", "his dogs"],
-     "places": ["the cremation ground and the temple yard of Tarapith"],
-     "belief": true,
-     "src": [4]},
-    {"n": 13, "title_bn": "শিষ্য নলিনীকান্ত (নিগমানন্দ) ও তারাক্ষ্যাপা", "topic": "his disciples Nigamananda and Tarakhepa",
-     "facts": ["A young man, Nalinikanta, saw a sadhu in a dream giving him a bael leaf with a mantra written on it.",
-               "He asked many people to explain the mantra and at last came to Bamakhepa at Tarapith.",
-               "Bamakhepa initiated him and told him to chant the mantra for 21 days.",
-               "Under Bamakhepa's guidance Nalinikanta had the darshan of Ma Tara, who appeared to him in the form of his wife; later he saw her come out of his body and merge into him.",
-               "Bamakhepa told him to learn Advaita from a Vedantic guru; he later became the saint Nigamananda Paramahansa.",
-               "Tarakhepa was another disciple of Bamakhepa."],
-     "people": ["bamakhepa", "Nalinikanta (Nigamananda) - a young Bengali man", "Tarakhepa", "tara"],
-     "places": ["Tarapith", "the cremation ground"],
-     "src": [0, 3, 8]},
-    {"n": 14, "title_bn": "মহাপ্রয়াণ", "topic": "his last days and his passing",
-     "facts": ["In his last years, at about 74, he sat in meditation on Ma Tara on the panchamundi seat.",
-               "Bamakhepa passed away at Tarapith on 18 July 1911, aged 74.",
-               "His ashram stands on the bank of the Dwarka, close to the Tara temple.",
-               "Pilgrims still come to Tarapith, and his life was later told in TV serials (Sadhak Bamakhepa, 2007; Mahapeeth Tarapeeth, 2019)."],
-     "people": ["bamakhepa (old, grey in his hair and beard)", "devotees", "tara"],
-     "places": ["Tarapith: the panchamundi seat, the temple, the ashram on the Dwarka"],
-     "src": [0, 2, 8]}
+    {
+      "n": 1,
+      "title_bn": "আটলা গ্রামের বামা",
+      "topic": "the birth of Bama in Atla village and his family",
+      "facts": [
+        "Bamacharan Chattopadhyay was born on 22 February 1837 in Atla village (Rampurhat subdivision, Birbhum district, Bengal), near Tarapith.",
+        "He was born one year after Sri Ramakrishna and was his contemporary.",
+        "His father was Sarbananda Chattopadhyay and his mother Rajkumari Devi; he was named Bama.",
+        "He had a widowed elder sister and a younger brother, Ramcharan.",
+        "He went only to the simple village school.",
+        "His mother and his widowed elder sister told him the stories of the Ramayana and the Mahabharata, and he sang devotional songs."
+      ],
+      "people": [
+        "bama_balak",
+        "rajkumari",
+        "sarbananda",
+        "his widowed elder sister",
+        "ramcharan (small)"
+      ],
+      "places": [
+        "Atla village, Birbhum: paddy fields, thatched mud houses, the river"
+      ],
+      "src": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "n": 2,
+      "title_bn": "রাতের নদীর ঘাটে ছোট্ট বামার পুজো",
+      "topic": "little Bama's secret worship by the river",
+      "facts": [
+        "As a boy Bama secretly took the neighbours' clay images of gods and goddesses at night.",
+        "He worshipped them on the bank of the river.",
+        "The villagers blamed him and complained.",
+        "His parents could not stop him."
+      ],
+      "people": [
+        "bama_balak",
+        "rajkumari",
+        "sarbananda",
+        "villagers"
+      ],
+      "places": [
+        "Atla village at night",
+        "the river bank"
+      ],
+      "src": [
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "title_bn": "বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো",
+      "topic": "the father's death and the uncle's cows",
+      "facts": [
+        "His father Sarbananda died while Bama was still very young; the family became poor.",
+        "His mother sent Bama and his brother Ramcharan to an uncle (a relative).",
+        "The uncle gave Bama the cows to tend, found him unfit for that work, and sent him back home."
+      ],
+      "people": [
+        "bama_balak",
+        "rajkumari",
+        "ramcharan (boy)",
+        "the uncle (a relative)"
+      ],
+      "places": [
+        "Atla village",
+        "the uncle's village home and its fields with cows"
+      ],
+      "src": [
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "title_bn": "'মা তারা' বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে",
+      "topic": "Bama lost in 'Ma Tara', kept at home, swims the Dwarka to Tarapith",
+      "facts": [
+        "Whenever Bama said 'Ma Tara' he became unconscious of everything around him.",
+        "His mother, afraid, kept him shut up at home.",
+        "He got out, swam across the river Dwarka and walked to Tarapith.",
+        "He left home as a young boy (Bengali Wikipedia: 'ছোটবেলায় তিনি গৃহত্যাগ করেন')."
+      ],
+      "people": [
+        "bama_balak (a teenager now)",
+        "rajkumari"
+      ],
+      "places": [
+        "the house in Atla",
+        "the river Dwarka",
+        "the road to Tarapith through the fields"
+      ],
+      "src": [
+        1,
+        4
+      ]
+    },
+    {
+      "n": 5,
+      "title_bn": "গুরু কৈলাসপতি বাবা",
+      "topic": "Kailashpati Baba accepts Bama at Tarapith",
+      "facts": [
+        "At Tarapith lived a sannyasi, Kailashpati Baba.",
+        "Kailashpati Baba accepted Bama as his disciple.",
+        "He guided Bama's yoga and tantric sadhana at Tarapith.",
+        "Bama also learnt under a second teacher, Vedagya Mokshadananda."
+      ],
+      "people": [
+        "bamakhepa (young)",
+        "kailashpati",
+        "mokshadananda"
+      ],
+      "places": [
+        "Tarapith: the Tara temple beside the cremation ground on the bank of the Dwarka",
+        "Kailashpati Baba's hut"
+      ],
+      "src": [
+        0,
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "n": 6,
+      "title_bn": "মা এলেন ছেলেকে ফেরাতে",
+      "topic": "the mother's search and the flower-picking job",
+      "facts": [
+        "Bama's mother searched for him and found him at Kailashpati Baba's cottage.",
+        "She could not persuade him to come back home.",
+        "A relative of hers, Durga Charan Sarkar, an agent (naib) of the Maharaja of Natore, got Bama a job collecting flowers for the Tarapith temple.",
+        "Bama did not keep the job."
+      ],
+      "people": [
+        "bamakhepa (young)",
+        "rajkumari",
+        "durga charan sarkar",
+        "kailashpati"
+      ],
+      "places": [
+        "Kailashpati Baba's cottage",
+        "the Tarapith temple and its flower gardens"
+      ],
+      "src": [
+        4
+      ]
+    },
+    {
+      "n": 7,
+      "title_bn": "মহাশ্মশানের সাধক",
+      "topic": "life in the cremation ground of Tarapith",
+      "facts": [
+        "Bama made his home in the great cremation ground (mahashmashan) of Tarapith, beside the temple.",
+        "He lived there among snakes, dogs, cats and jackals.",
+        "He meditated in the cremation ground and worshipped Ma Tara in the temple.",
+        "People began to call him Khepa (the mad one) - Bamakhepa."
+      ],
+      "people": [
+        "bamakhepa",
+        "dogs, jackals, a cat"
+      ],
+      "places": [
+        "the mahashmashan of Tarapith at night and by day: the shimul tree, the river Dwarka, the temple behind"
+      ],
+      "src": [
+        0,
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "n": 8,
+      "title_bn": "কৌশিকী অমাবস্যার রাতে মা তারার দর্শন",
+      "topic": "Bama's siddhi on Kaushiki Amavasya",
+      "facts": [
+        "On the night of Kaushiki Amavasya in the month of Bhadra (called Tara Nishi) Bama sat in sadhana on the panchamundi seat under a white shimul (silk-cotton) tree in the mahashmashan of Tarapith.",
+        "It is told that Ma Tara appeared to him in the cremation ground.",
+        "She first showed herself in her fierce form, then took him to her breast like a mother.",
+        "That night he attained siddhi.",
+        "Devotees tell that the shimul tree burned and dried up from the power of his sadhana (a belief).",
+        "Since then the night of Kaushiki Amavasya is kept at Tarapith."
+      ],
+      "people": [
+        "bamakhepa",
+        "tara"
+      ],
+      "places": [
+        "the mahashmashan of Tarapith on a moonless night, the white shimul tree, the panchamundi seat"
+      ],
+      "belief": true,
+      "src": [
+        0,
+        1,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "n": 9,
+      "title_bn": "তারাপীঠের প্রধান সাধক",
+      "topic": "his gurus make him the spiritual head of Tarapith",
+      "facts": [
+        "Under Kailashpati Baba and Mokshadananda he completed the great tantric sadhanas and stayed celibate all his life.",
+        "Kailashpati Baba and Mokshadananda made him the spiritual head of Tarapith and then left Tarapith.",
+        "He also worshipped the Mother at the Mouliksha temple.",
+        "Slowly he became the chief religious figure of Tarapith; devotees came to him for blessings, for cures of illness and in distress."
+      ],
+      "people": [
+        "bamakhepa",
+        "kailashpati",
+        "mokshadananda",
+        "devotees"
+      ],
+      "places": [
+        "Tarapith temple",
+        "the Mouliksha temple",
+        "the cremation ground"
+      ],
+      "src": [
+        0,
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "n": 10,
+      "title_bn": "মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন",
+      "topic": "the food offering, the angry priests and the dream of the Maharani of Natore",
+      "facts": [
+        "Bama did not follow the temple's rules; one day the priests found him eating the food (bhog) meant for Ma Tara before it was offered to her.",
+        "The priests beat him and stopped giving him food.",
+        "Four days later Ma Tara appeared in a dream to the Maharani of Natore and told her to feed Bama first, because he was her son.",
+        "The Maharani ordered that Bama be fed before the goddess every day.",
+        "From then on he was fed first and nobody stopped him in the temple; the custom of feeding the saint first is told to this day."
+      ],
+      "people": [
+        "bamakhepa",
+        "the temple priests",
+        "the Maharani of Natore",
+        "tara (in the dream)"
+      ],
+      "places": [
+        "the Tarapith temple and its kitchen",
+        "the palace of Natore at night"
+      ],
+      "belief": true,
+      "src": [
+        0,
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "n": 11,
+      "title_bn": "মায়ের শেষযাত্রা - বন্যার নদী",
+      "topic": "his mother's death and the flooded river",
+      "facts": [
+        "Bama's mother Rajkumari Devi died at Atla.",
+        "Floodwater stopped her body from being taken to the Tarapith cremation ground.",
+        "Bama swam across the flooded river carrying his mother's body.",
+        "His brother Ramcharan performed the funeral rites.",
+        "Local accounts say rain fell on the town but not on the funeral gathering."
+      ],
+      "people": [
+        "bamakhepa",
+        "ramcharan",
+        "villagers",
+        "rajkumari (her body covered with a white cloth, shown with respect)"
+      ],
+      "places": [
+        "Atla",
+        "the flooded river Dwarka",
+        "the Tarapith cremation ground"
+      ],
+      "belief": true,
+      "src": [
+        4
+      ]
+    },
+    {
+      "n": 12,
+      "title_bn": "ভক্তদের বাবা - যা লোকমুখে শোনা যায়",
+      "topic": "the healings devotees tell of",
+      "facts": [
+        "Devotees tell that a dying man who took consecrated food from Bama recovered.",
+        "Nanda Handi, who had leprosy, was healed after Bama told him to rub mud on his sores (as devotees tell).",
+        "Nimai of Balagram, ill with a hernia, was healed after Bama kicked him in the belly (as devotees tell).",
+        "A man dying of tuberculosis was shaken by the neck by Bama and walked home stronger (as devotees tell).",
+        "Two young men who mocked him saw a vision in which Bama and his dogs had become gods and they themselves had become bats."
+      ],
+      "people": [
+        "bamakhepa",
+        "Nanda Handi",
+        "Nimai of Balagram",
+        "a sick man",
+        "two young men who mock him",
+        "his dogs"
+      ],
+      "places": [
+        "the cremation ground and the temple yard of Tarapith"
+      ],
+      "belief": true,
+      "src": [
+        4
+      ]
+    },
+    {
+      "n": 13,
+      "title_bn": "শিষ্য নলিনীকান্ত (নিগমানন্দ) ও তারাক্ষ্যাপা",
+      "topic": "his disciples Nigamananda and Tarakhepa",
+      "facts": [
+        "A young man, Nalinikanta, saw a sadhu in a dream giving him a bael leaf with a mantra written on it.",
+        "He asked many people to explain the mantra and at last came to Bamakhepa at Tarapith.",
+        "Bamakhepa initiated him and told him to chant the mantra for 21 days.",
+        "Under Bamakhepa's guidance Nalinikanta had the darshan of Ma Tara, who appeared to him in the form of his wife; later he saw her come out of his body and merge into him.",
+        "Bamakhepa told him to learn Advaita from a Vedantic guru; he later became the saint Nigamananda Paramahansa.",
+        "Tarakhepa was another disciple of Bamakhepa."
+      ],
+      "people": [
+        "bamakhepa",
+        "Nalinikanta (Nigamananda) - a young Bengali man",
+        "Tarakhepa",
+        "tara"
+      ],
+      "places": [
+        "Tarapith",
+        "the cremation ground"
+      ],
+      "src": [
+        0,
+        3,
+        8
+      ]
+    },
+    {
+      "n": 14,
+      "title_bn": "মহাপ্রয়াণ",
+      "topic": "his last days and his passing",
+      "facts": [
+        "In his last years, at about 74, he sat in meditation on Ma Tara on the panchamundi seat.",
+        "Bamakhepa passed away at Tarapith on 18 July 1911, aged 74.",
+        "His ashram stands on the bank of the Dwarka, close to the Tara temple.",
+        "Pilgrims still come to Tarapith, and his life was later told in TV serials (Sadhak Bamakhepa, 2007; Mahapeeth Tarapeeth, 2019)."
+      ],
+      "people": [
+        "bamakhepa (old, grey in his hair and beard)",
+        "devotees",
+        "tara"
+      ],
+      "places": [
+        "Tarapith: the panchamundi seat, the temple, the ashram on the Dwarka"
+      ],
+      "src": [
+        0,
+        2,
+        8
+      ]
+    }
   ],
   "full_story_bn": "১৮৩৭ সালের ২২ ফেব্রুয়ারি বীরভূম জেলার রামপুরহাট মহকুমার আটলা গ্রামে, তারাপীঠের কাছে, সর্বানন্দ চট্টোপাধ্যায় ও রাজকুমারী দেবীর ঘরে জন্ম নেন বামাচরণ - সবাই ডাকত বামা। শ্রীরামকৃষ্ণের জন্মের এক বছর পরে তাঁর জন্ম। ঘরে ছিলেন এক বিধবা দিদি আর ছোট ভাই রামচরণ। গ্রামের পাঠশালাতেই তাঁর পড়াশোনা; মা আর দিদির মুখে শুনতেন রামায়ণ-মহাভারতের কথা, গাইতেন ভক্তিগান। ছেলেবেলায় রাতে পাড়াপড়শির ঠাকুরের মূর্তি লুকিয়ে এনে নদীর পাড়ে পুজো করতেন; গ্রামের লোক নালিশ করত, বাবা-মা থামাতে পারতেন না। অল্প বয়সে বাবার মৃত্যু হয়, সংসারে অভাব আসে। মা দুই ছেলেকে এক আত্মীয়ের বাড়িতে পাঠান; সেখানে গরু চরানোর কাজে বামাকে অযোগ্য দেখে তিনি ফেরত পাঠিয়ে দেন। 'মা তারা' বললেই বামা চারপাশের সব ভুলে যেতেন; ভয়ে মা তাঁকে ঘরে আটকে রাখতেন। একদিন তিনি বেরিয়ে দ্বারকা নদী সাঁতরে পার হয়ে হেঁটে তারাপীঠে পৌঁছন। সেখানে সন্ন্যাসী কৈলাসপতি বাবা তাঁকে শিষ্য করে যোগ ও তন্ত্রসাধনার পথ দেখান; বেদজ্ঞ মোক্ষদানন্দও তাঁর গুরু। মা খুঁজতে খুঁজতে কৈলাসপতি বাবার কুটিরে ছেলেকে পান, কিন্তু ফেরাতে পারেননি। তাঁর আত্মীয় দুর্গাচরণ সরকার, নাটোরের মহারাজার নায়েব, বামাকে মন্দিরের ফুল তোলার কাজ দেন; সে কাজ তিনি রাখেননি। মন্দিরের পাশের মহাশ্মশানই হয় তাঁর ঘর - সাপ, কুকুর, বিড়াল, শেয়ালের মাঝে। লোকে বলত 'খ্যাপা' - বামাক্ষ্যাপা। ভাদ্র মাসের কৌশিকী অমাবস্যার রাতে মহাশ্মশানে শ্বেতশিমুল গাছের তলায় পঞ্চমুণ্ডির আসনে সাধনায় বসে তিনি সিদ্ধিলাভ করেন; কথিত আছে মা তারা প্রথমে ভয়ংকর রূপে দেখা দিয়ে পরে মায়ের মতো কোলে তুলে নেন, আর ভক্তরা বলেন সেই শিমুল গাছ জ্বলে শুকিয়ে যায়। দুই গুরু তাঁকে তারাপীঠের প্রধান সাধক করে বিদায় নেন; তিনি মৌলিক্ষা মন্দিরেও মায়ের আরাধনা করতেন, আর মানুষ আশীর্বাদ, রোগমুক্তি, বিপদে সাহায্যের জন্য তাঁর কাছে আসতে থাকে। মন্দিরের নিয়ম তিনি মানতেন না; একদিন মায়ের ভোগ নিবেদনের আগেই খেয়ে ফেলায় পুরোহিতরা তাঁকে মারধর করে খাবার বন্ধ করে দেন। চার দিন পরে মা তারা নাটোরের মহারানিকে স্বপ্নে বলেন, তাঁর ছেলেকে আগে খাওয়াতে হবে; মহারানির আদেশে সেই থেকে বামাক্ষ্যাপাকে আগে খাওয়ানো হত, কেউ তাঁকে আর বাধা দেয়নি। মায়ের মৃত্যুর পর বন্যায় শব তারাপীঠ শ্মশানে আনা যাচ্ছিল না; বামা মায়ের দেহ নিয়ে ভরা নদী সাঁতরে পার হন, ভাই রামচরণ শ্রাদ্ধকর্ম করেন - লোকমুখে শোনা যায়, শহরে বৃষ্টি হলেও শবযাত্রীদের ওপর এক ফোঁটা পড়েনি। ভক্তরা বলেন তাঁর হাতের প্রসাদে মরণাপন্ন মানুষ সেরে উঠেছে, কুষ্ঠরোগী নন্দ হাঁড়ি গায়ে মাটি ঘষে সুস্থ হয়েছেন, বালাগ্রামের নিমাই, এক যক্ষ্মারোগী সেরে উঠেছেন; যে দুই যুবক তাঁকে নিয়ে ঠাট্টা করেছিল, তারা দেখেছিল বামা আর তাঁর কুকুরেরা দেবতা, আর তারা নিজেরা বাদুড়। স্বপ্নে বেলপাতায় লেখা মন্ত্র পেয়ে যুবক নলিনীকান্ত তাঁর কাছে আসেন; বামাক্ষ্যাপা তাঁকে দীক্ষা দিয়ে ২১ দিন জপ করতে বলেন, তাঁর পথে নলিনীকান্ত মা তারার দর্শন পান, পরে তিনিই নিগমানন্দ পরমহংস। তারাক্ষ্যাপাও তাঁর শিষ্য। ১৯১১ সালের ১৮ জুলাই, ৭৪ বছর বয়সে, তারাপীঠে তিনি দেহ রাখেন। দ্বারকার পাড়ে মন্দিরের কাছেই তাঁর আশ্রম।"
 }

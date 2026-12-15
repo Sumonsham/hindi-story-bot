@@ -850,6 +850,11 @@ KENO_RULE = ("\nOUR SERIES 'সায়নের কেন?' (Hindi 'साय�
 
 EPIC["keno"] = KENO                   # (in order, one question a week)
 CATEGORIES["keno"] = list(KENO)
+try:                                                 # (owner, 15 Dec 2026) the reference-script style (kahani_style.py)
+    import kahani_style as _KS
+    CATEGORIES["kahani"] = list(_KS.FALLBACK)
+except Exception:
+    pass
 LANGS["bn"]["labels"]["keno"] = "সায়নের কেন?"
 LANGS["hi"]["labels"]["keno"] = "सायन का क्यों?"
 extras.CAT_QUERIES[("cartoon", "keno")] = {"bn": ["বাচ্চাদের প্রশ্ন কেন", "ছোটদের বিজ্ঞান কার্টুন", "kids why questions bangla"],
@@ -5784,7 +5789,13 @@ def write_story(history, lang, L, FONT):
     global ART_STYLE
     theme = pick_theme(history)
     festival = None
-    fest = extras.festival_today("cartoon")
+    KAHANI, KAH = False, None
+    try:                                             # (owner, 15 Dec 2026) the reference-script style, trending topics,
+        import kahani_style as KS                    # no fixed subject categories any more (kahani_style.py)
+        KAHANI = KS.on()
+    except Exception as e:
+        log("  kahani style not loaded:", str(e)[:100])
+    fest = extras.festival_today("cartoon") if not KAHANI else None
     if fest and not any(h.get("festival") == fest[0] and h.get("date") and
                         (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(h["date"])).total_seconds() < 20 * 3600
                         for h in history[-4:]):
@@ -5795,7 +5806,43 @@ def write_story(history, lang, L, FONT):
     slot_hour = int(str(SLOT).split("@")[1]) if SLOT and "@" in str(SLOT) else None
     weekday = dt.datetime.now(extras.IST).weekday()
     part, total, prev, episode, voted = 0, 2, None, None, None
-    if not festival and env("ROUTINE") != "0":
+    if KAHANI:                                       # the day's trending topic in the reference script's style
+        cat = "kahani"
+        hint_ = ""
+        if not MOCK:
+            try:                                      # the owner's plain-word Telegram orders still count (as a hint)
+                import autopilot as _AP
+                day_iso = str(SLOT).split("@")[0] if SLOT and "@" in str(SLOT) else dt.datetime.now(extras.IST).date().isoformat()
+                ods_ = _AP.orders_for(_AP.fetch_orders(ORDERS_URL), day_iso, slot_hour or 0, "cartoon", _AP.orders_used(ASSETS))
+                if ods_:
+                    ORDERS_NOW[:] = ods_
+                    _AP.mark_used(ASSETS, ods_)
+                    hint_ = "THE OWNER ASKED FOR THIS TODAY (follow it): " + "; ".join(o["what"] for o in ods_)
+                    log(f"  your order(s) for this cartoon: {'; '.join(o['what'] for o in ods_)}")
+            except Exception as e:
+                log("  your orders not read:", str(e)[:100])
+        mine = (extras.take_creator_story(os.path.join(HERE, "assets", "my_stories.json"), "cartoon")
+                if slot_hour in (MORNING_HOUR, 19) else None)
+        if mine:                                     # YOUR OWN story from Telegram is today's story
+            theme = (cat, "the creator's own story")
+            CREATOR["story"] = mine
+            if re.search(r"[\u0980-\u09FF]", mine["text"]) and "bn" in LANGS:
+                lang, L, FONT = "bn", LANGS["bn"], find_font("bn")
+            elif re.search(r"[\u0900-\u097F]", mine["text"]) and "hi" in LANGS:
+                lang, L, FONT = "hi", LANGS["hi"], find_font("hi")
+            log(f"YOUR OWN STORY from Telegram is today's story ({len(mine['text'])} characters)")
+        else:
+            key_ = env("GEMINI_API_KEY")
+            sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
+            if key_ and not MOCK:
+                try:
+                    KAH = KS.pick(ASSETS, sk_, key_, gemini_models(key_)[:3], lang=L["name"], hint=hint_, log=log)
+                except Exception as e:
+                    log("  kahani topic skipped:", str(e)[:100])
+            theme = (cat, KS.premise_text(KAH) or KS.fallback_premise())
+        os.environ.setdefault("CARTOON_ANGLE", "0")  # (the old subject angles are gone too)
+        log("Kahani style: " + (f"today's trend '{KAH.get('trend')}' -> {KAH.get('title')}" if KAH else theme[1][:120]))
+    elif not festival and env("ROUTINE") != "0":
         if slot_hour == 13:                          # every noon: the Gopal Bhar TV cartoon (our animated series)
             cat = "gopal" if (env("GOPAL_DAILY") != "0" and (puppet_ready("gopal") or STYLE_3D)) else DAY_SPECIAL[weekday]
         elif slot_hour == MORNING_HOUR:
@@ -5949,7 +5996,7 @@ def write_story(history, lang, L, FONT):
                 extra += cr_
                 log("  craft school: this episode is built with - " + "; ".join(
                     ln_.split("] ", 1)[-1].split(":", 1)[0] for ln_ in cr_.splitlines() if ln_.startswith("* [")))
-            if key_ and not MOCK and str(sk_).endswith("@19") and category not in MYTH:
+            if key_ and not MOCK and str(sk_).endswith("@19") and category not in MYTH and not KAHANI:
                 extra += CS.web_seed(cpath_, "cartoon", key_, gemini_models(key_)[:3], sk_, log=log)
         except Exception as e:
             log("  craft school skipped:", str(e)[:100])
@@ -5960,11 +6007,13 @@ def write_story(history, lang, L, FONT):
         try:
             import trend_studio as TS_
             key_ = env("GEMINI_API_KEY")
+            if KAHANI:                               # study a much-watched story cartoon LIKE the reference
+                TS_.QUERIES = list(KS.QUERIES)
             if TS_.on() and key_:
                 sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
                 TREND_BP = TS_.pick(os.path.join(HERE, "assets"), sk_, key_, gemini_models(key_)[:3], log)
                 fixed_ = category in MYTH or category in globals().get("EPIC", ()) or \
-                    category in globals().get("PUPPET_SERIES", ())
+                    category in globals().get("PUPPET_SERIES", ()) or KAHANI   # (kahani: its structure is fixed)
                 extra += TS_.rule(TREND_BP, myth=fixed_)
         except Exception as e:
             log("  trend studio skipped:", str(e)[:120])
@@ -5976,8 +6025,10 @@ def write_story(history, lang, L, FONT):
             extra += extras.lessons_rule(extras.learn_lessons(history, "cartoon", lang, os.path.join(HERE, "assets")))
         except Exception as e:
             log("  lessons skipped:", str(e)[:100])
+    if KAHANI:
+        extra += KS.style_rule(KS.premise_text(KAH) if KAH else None)
     vote_ideas = None
-    if slot_hour == 13 and env("VOTE") != "0":      # viewers choose tomorrow evening's story
+    if slot_hour == 13 and env("VOTE") != "0" and not KAHANI:      # viewers choose tomorrow evening's story
         tcat = EVENING_GRID[(weekday + 1) % 7]
         if tcat in EPIC or tcat == "cnotun":         # an epic goes in its order / a series has its own - no vote then
             tcat = None

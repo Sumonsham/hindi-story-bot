@@ -52,7 +52,7 @@ def facts(part):
             "sources": [{"title": d["sources"][i]["name"], "url": d["sources"][i]["url"]}
                         for i in part.get("src", []) if i < len(d["sources"])],
             "never_say": ["any event, person, place, miracle, date or words not in these facts",
-                          "'সত্য ঘটনা'", "hemp / ganja, nudity, the woman sent to tempt him, anyone wishing to die"]}
+                          "'সত্য ঘটনা'", "any drawing of hemp smoking, nakedness, a death or a hanging - those facts are only TOLD"]}
 
 
 def rule(part, total):
@@ -72,8 +72,11 @@ def rule(part, total):
             "new happening or a new meaning. Where the facts say 'as devotees tell' / 'it is told' / 'a belief', the "
             "narrator says so in Bengali ('ভক্তরা বিশ্বাস করেন', 'লোকমুখে শোনা যায়', 'কথিত আছে'); never call it "
             "'সত্য ঘটনা'. Respectful Bengali for him and for Ma Tara (তিনি, বললেন, মা তারা). No joke, no parrot, "
-            "no modern people, no Sumon / Sayan / Lumi, no 12-beat drama, no trend story. Gentle for a family audience "
-            "(the cremation ground is calm and holy, never gory; no blood). The places are the real ones: {places}. "
+            "no modern people, no Sumon / Sayan / Lumi, no 12-beat drama, no trend story. For viewers of ALL AGES, "
+            "small and grown-up (the channel is for everybody): every fact is told honestly, but the hard ones (hemp, "
+            "his going without clothes, the woman sent to tempt him, a death, a man who wanted to end his life) are "
+            "only TOLD by the narrator in calm, respectful words - never drawn, never described in detail; he is always "
+            "drawn in his waist cloth; the cremation ground is calm and holy, never gory; no blood. The places are the real ones: {places}. "
             "The people (same names, same looks every part): {looks}.{recap} End with one line that makes viewers wait "
             "for the next part{end}.\nTHE FACTS OF THIS PART (all of them, in this order, nothing else):\n{facts}\n").format(
         facts="\n".join(f"{k + 1}. {e}" for k, e in enumerate(part["facts"])), n=part["n"], t=total, title=part["title_bn"], places="; ".join(part.get("places", [])),

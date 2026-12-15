@@ -432,6 +432,14 @@ GOD_SERIES = {
                         "Savitri wins back Satyavan from Yama", "Ma Lakshmi on Kojagari Purnima",
                         "Ma Annapurna of Kashi", "Ma Shitala (told as tradition tells it)", "Shashthi Ma and the children"]},
 }
+try:                                                 # (owner, 16 Dec 2026) the life of Sadhak Bamakhepa, every night
+    import sadhak_series as SADHAK
+    if SADHAK.on():
+        GOD_SERIES[SADHAK.SID] = {"bn": "সাধক বামাক্ষ্যাপা", "hi": "साधक बामाखेपा", "en": "Sadhak Bamakhepa",
+                                  "source": "the saved life of Sadhak Bamakhepa (assets/series/bamakhepa.json: Wikipedia "
+                                            "and the sources listed there)", "eps": SADHAK.topics()}
+except Exception as _e:
+    SADHAK = None
 EPIC.update({k: v["eps"] for k, v in GOD_SERIES.items()})
 MYTH = MYTH + tuple(GOD_SERIES)
 for _k, _g in GOD_SERIES.items():
@@ -606,6 +614,13 @@ MYTH_ALIASES.update({"shiv": "shiva", "mahadev": "shiva", "lord shiva": "shiva",
                      "balabhadra": "balabhadra", "yashoda maa": "yashoda", "lokkhi": "lakshmi", "laxmi": "lakshmi",
                      "kali maa": "kali", "ma kali": "kali", "ma durga": "durga", "saraswati maa": "saraswati",
                      "radhe": "radha", "kansa": "kamsa"})
+if SADHAK is not None and SADHAK.SID in GOD_SERIES:
+    MYTH_LOOKS.update(SADHAK.data()["looks"])
+    MYTH_ALIASES.update({"bamakhyapa": "bamakhepa", "bama khepa": "bamakhepa", "bamdev": "bamakhepa",
+                         "bamacharan": "bamakhepa", "little bama": "bama_balak", "young bama": "bama_balak",
+                         "bama": "bama_balak", "kailashpati baba": "kailashpati", "kailaspati baba": "kailashpati",
+                         "kailashpati": "kailashpati", "ma tara": "tara", "mother tara": "tara",
+                         "rajkumari devi": "rajkumari", "sarbananda": "sarbananda", "sarvananda": "sarbananda"})
 GOD_RULE = (
     "This is an episode of our nightly devotional series '{name}', told IN ORDER - episode {ep}: {topic}. Follow "
     "{source} FAITHFULLY. Never invent an event, a miracle, a person, a boon, a curse or a dialogue's meaning that the "
@@ -1848,6 +1863,8 @@ def make_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2,
         g_ = GOD_SERIES[category]
         ep_ = (g_["eps"].index(idea) + 1) if idea in g_["eps"] else ""
         kind_rules = GOD_RULE.format(name=g_["en"] if "en" in g_ else g_["bn"], ep=ep_, topic=idea, source=g_["source"])
+        if SADHAK is not None and category == SADHAK.SID and ep_:
+            kind_rules += SADHAK.rule(SADHAK.parts()[ep_ - 1], len(g_["eps"]))
     if category == "learn" and lang == "bn":
         kind_rules += learn_letters_rule(idea)
     kind_rules = kind_rules.replace("{lang}", L["name"])
@@ -2245,7 +2262,9 @@ def team_story(lang, theme, history, extra_rules="", part=0, prev=None, total=2)
     try:
         facts = None
         if category in MYTH and category != "gita":
-            facts = god_research(category, theme[1])
+            facts = (SADHAK.facts(SADHAK.parts()[SADHAK.topics().index(theme[1])])
+                     if SADHAK is not None and category == SADHAK.SID and theme[1] in SADHAK.topics()
+                     else god_research(category, theme[1]))
             TEAM["research"] = facts
             if facts:
                 extra_rules += _facts_text(facts)
@@ -5806,7 +5825,14 @@ def write_story(history, lang, L, FONT):
     slot_hour = int(str(SLOT).split("@")[1]) if SLOT and "@" in str(SLOT) else None
     weekday = dt.datetime.now(extras.IST).weekday()
     part, total, prev, episode, voted = 0, 2, None, None, None
-    if KAHANI:                                       # the day's trending topic in the reference script's style
+    SADHAK_PART = (SADHAK.next_part(history) if SADHAK is not None and SADHAK.SID in GOD_SERIES and slot_hour == 19
+                   and env("SADHAK_SERIES") != "0" else None)
+    if SADHAK_PART:                                  # (owner, 16 Dec 2026) every night the next part of Bamakhepa's life
+        cat = SADHAK.SID
+        episode = SADHAK_PART["n"]
+        theme = (cat, SADHAK_PART["topic"])
+        log(f"Sadhak Bamakhepa: part {episode} of {len(SADHAK.parts())} - {SADHAK_PART['title_bn']}")
+    elif KAHANI:                                     # the day's trending topic in the reference script's style
         cat = "kahani"
         hint_ = ""
         if not MOCK:
@@ -5982,7 +6008,7 @@ def write_story(history, lang, L, FONT):
                 log("  episode shape: " + b_[b_.find(":") + 1:][:160])
         except Exception as e:
             log("  story variety skipped:", str(e)[:100])
-    if part < 2:                                     # (owner, 6 Dec 2026, strict) the craft school + one web story a day
+    if part < 2 and category != "bamakhepa":         # (owner, 6 Dec 2026, strict) the craft school + one web story a day
         try:
             import craft_school as CS
             cpath_ = os.path.join(HERE, "assets", "craft_skills.json")
@@ -6001,7 +6027,7 @@ def write_story(history, lang, L, FONT):
         except Exception as e:
             log("  craft school skipped:", str(e)[:100])
     TREND_BP, TS_ = None, None
-    if part < 2 and not CREATOR.get("story") and env("TREND_STUDIO") != "0" and not MOCK:
+    if part < 2 and not CREATOR.get("story") and env("TREND_STUDIO") != "0" and not MOCK and category != "bamakhepa":
         # (owner, 14 Dec 2026: "Youtube, facebook theke trending story bar kore sei onusare video banaben") the
         # episode is modelled on a much-watched Bengali cartoon of this week, studied by watching it (trend_studio.py)
         try:
@@ -6025,7 +6051,9 @@ def write_story(history, lang, L, FONT):
             extra += extras.lessons_rule(extras.learn_lessons(history, "cartoon", lang, os.path.join(HERE, "assets")))
         except Exception as e:
             log("  lessons skipped:", str(e)[:100])
-    if KAHANI:
+    if category == "bamakhepa":                      # (owner, 16 Dec 2026) the saved life only: no trend / season /
+        extra = ""                                   # song / viewer-wish / lesson rules that could add anything
+    if KAHANI and category == "kahani":
         extra += KS.style_rule(KS.premise_text(KAH) if KAH else None)
     vote_ideas = None
     if slot_hour == 13 and env("VOTE") != "0" and not KAHANI:      # viewers choose tomorrow evening's story

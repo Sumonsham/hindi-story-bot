@@ -190,7 +190,8 @@ jobs:
           KAHANI_STYLE: ${{ vars.KAHANI_STYLE || '1' }}     # (owner, 15 Dec 2026) the reference-script style + trending topics; 0 = the old category programme
           KAHANI_TOPICS: ${{ vars.KAHANI_TOPICS || '1' }}   # 0 = the style without the day's trending topic
           C25D_ACT: ${{ vars.C25D_ACT || '1' }}
-          HYBRID_25D_BG: ${{ vars.HYBRID_25D_BG || '0' }}   # (owner, 15 Dec 2026 20:46) our own drawn, animated places (pencil); 1 = painted sets back
+          HYBRID_25D_BG: ${{ vars.HYBRID_25D_BG || '0' }}
+          SADHAK_SERIES: ${{ vars.SADHAK_SERIES || '1' }}   # (owner, 16 Dec 2026) the nightly 7 PM series সাধক বামাক্ষ্যাপা; 0 = off
           C25D_LOCK: ${{ vars.C25D_LOCK || '1' }}
           C25D_KIDS: '1'
           TVTOON_LOOK: ${{ vars.TVTOON_LOOK }}             # empty = bright kids' film look; flat = the plain TV cartoon

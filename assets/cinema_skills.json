@@ -52,9 +52,9 @@
    "source_title": "Silhouette",
    "url": "https://en.wikipedia.org/wiki/Silhouette",
    "day": "2026-12-12",
-   "used": 9,
+   "used": 10,
    "score": 0.0,
-   "last_used": "2026-12-15@13"
+   "last_used": "2026-12-15@19"
   },
   {
    "id": "3c8319ee31",
@@ -80,9 +80,9 @@
    "source_title": "Silhouette",
    "url": "https://en.wikipedia.org/wiki/Silhouette",
    "day": "2026-12-12",
-   "used": 4,
+   "used": 5,
    "score": 0.0,
-   "last_used": "2026-12-15@7"
+   "last_used": "2026-12-15@19"
   },
   {
    "id": "bef5dabc01",
@@ -108,9 +108,9 @@
    "source_title": "Foley (filmmaking)",
    "url": "https://en.wikipedia.org/wiki/Foley_(sound_design)",
    "day": "2026-12-14",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-14@13"
+   "last_used": "2026-12-15@19"
   },
   {
    "id": "af8e2651ce",
@@ -278,6 +278,11 @@
    "f7f8c765db",
    "3c8319ee31",
    "af8e2651ce"
+  ],
+  "2026-12-15@19": [
+   "f7f8c765db",
+   "9622b2bd7a",
+   "b2116f7f05"
   ]
  },
  "studied": [

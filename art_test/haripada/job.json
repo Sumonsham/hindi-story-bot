@@ -1,0 +1,82 @@
+{
+ "max_pictures": 12,
+ "jobs": [
+  {
+   "name": "rig",
+   "refs": [
+    "master.png"
+   ],
+   "w": 832,
+   "h": 1248,
+   "seed": 5101,
+   "cut": true,
+   "prompt": "Professional Indian 2D TV cartoon character artwork, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark brown outlines of even medium thickness, flat colours with ONE soft cel-shadow tone, realistic adult proportions about seven heads tall, slim natural body, natural expressive face. Plain flat light grey background, the WHOLE body inside the picture with wide margins, NO shadow on the ground, no floor, no other objects, no text. The character: Haripada Das, a 48-year-old Bengali village tea-stall owner: warm brown skin, short black side-parted hair with grey at the temples, thick black moustache, cream cotton kurta with sleeves rolled to the elbow and two small patches, a red-and-white checked gamchha over his left shoulder, white dhoti to just below the knees, OPEN brown leather chappals (sandals) showing the toes. EXACTLY the same character as the reference pictures: identical face, hair, moustache, skin colour, kurta, patches, gamchha, dhoti, chappals, colours, outline thickness and drawing style, seen in three-quarter view turned slightly to the RIGHT, standing in a RIGGING POSE: both arms held about 30 degrees away from the body with clear grey background between each arm and the kurta, elbows very slightly bent, hands relaxed and open, legs a little apart, feet flat, calm face, mouth closed, eyes open looking right."
+  },
+  {
+   "name": "walk_a",
+   "refs": [
+    "walk.png",
+    "master.png"
+   ],
+   "w": 832,
+   "h": 1248,
+   "seed": 5202,
+   "cut": true,
+   "prompt": "Professional Indian 2D TV cartoon character artwork, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark brown outlines of even medium thickness, flat colours with ONE soft cel-shadow tone, realistic adult proportions about seven heads tall, slim natural body, natural expressive face. Plain flat light grey background, the WHOLE body inside the picture with wide margins, NO shadow on the ground, no floor, no other objects, no text. The character: Haripada Das, a 48-year-old Bengali village tea-stall owner: warm brown skin, short black side-parted hair with grey at the temples, thick black moustache, cream cotton kurta with sleeves rolled to the elbow and two small patches, a red-and-white checked gamchha over his left shoulder, white dhoti to just below the knees, OPEN brown leather chappals (sandals) showing the toes. EXACTLY the same character as the reference pictures: identical face, hair, moustache, skin colour, kurta, patches, gamchha, dhoti, chappals, colours, outline thickness and drawing style, seen exactly from the SIDE in profile, walking to the RIGHT, the head and body upright, CONTACT pose: the leg nearest the viewer stretched FORWARD with only its heel touching the ground, the far leg stretched BEHIND with only its toes touching, the arm nearest the viewer swung BACK, the far arm swung forward."
+  },
+  {
+   "name": "walk_b",
+   "refs": [
+    "walk.png",
+    "master.png"
+   ],
+   "w": 832,
+   "h": 1248,
+   "seed": 5202,
+   "cut": true,
+   "prompt": "Professional Indian 2D TV cartoon character artwork, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark brown outlines of even medium thickness, flat colours with ONE soft cel-shadow tone, realistic adult proportions about seven heads tall, slim natural body, natural expressive face. Plain flat light grey background, the WHOLE body inside the picture with wide margins, NO shadow on the ground, no floor, no other objects, no text. The character: Haripada Das, a 48-year-old Bengali village tea-stall owner: warm brown skin, short black side-parted hair with grey at the temples, thick black moustache, cream cotton kurta with sleeves rolled to the elbow and two small patches, a red-and-white checked gamchha over his left shoulder, white dhoti to just below the knees, OPEN brown leather chappals (sandals) showing the toes. EXACTLY the same character as the reference pictures: identical face, hair, moustache, skin colour, kurta, patches, gamchha, dhoti, chappals, colours, outline thickness and drawing style, seen exactly from the SIDE in profile, walking to the RIGHT, the head and body upright, PASSING pose: standing on the leg nearest the viewer, straight and under the body, foot flat; the far leg bent at the knee with its foot lifted off the ground passing beside the standing leg; both arms hanging close to the body."
+  },
+  {
+   "name": "walk_c",
+   "refs": [
+    "walk.png",
+    "master.png"
+   ],
+   "w": 832,
+   "h": 1248,
+   "seed": 5202,
+   "cut": true,
+   "prompt": "Professional Indian 2D TV cartoon character artwork, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark brown outlines of even medium thickness, flat colours with ONE soft cel-shadow tone, realistic adult proportions about seven heads tall, slim natural body, natural expressive face. Plain flat light grey background, the WHOLE body inside the picture with wide margins, NO shadow on the ground, no floor, no other objects, no text. The character: Haripada Das, a 48-year-old Bengali village tea-stall owner: warm brown skin, short black side-parted hair with grey at the temples, thick black moustache, cream cotton kurta with sleeves rolled to the elbow and two small patches, a red-and-white checked gamchha over his left shoulder, white dhoti to just below the knees, OPEN brown leather chappals (sandals) showing the toes. EXACTLY the same character as the reference pictures: identical face, hair, moustache, skin colour, kurta, patches, gamchha, dhoti, chappals, colours, outline thickness and drawing style, seen exactly from the SIDE in profile, walking to the RIGHT, the head and body upright, CONTACT pose: the leg nearest the viewer stretched BEHIND with only its toes touching the ground, the far leg stretched FORWARD with only its heel touching, the arm nearest the viewer swung FORWARD, the far arm swung back."
+  },
+  {
+   "name": "walk_d",
+   "refs": [
+    "walk.png",
+    "master.png"
+   ],
+   "w": 832,
+   "h": 1248,
+   "seed": 5202,
+   "cut": true,
+   "prompt": "Professional Indian 2D TV cartoon character artwork, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark brown outlines of even medium thickness, flat colours with ONE soft cel-shadow tone, realistic adult proportions about seven heads tall, slim natural body, natural expressive face. Plain flat light grey background, the WHOLE body inside the picture with wide margins, NO shadow on the ground, no floor, no other objects, no text. The character: Haripada Das, a 48-year-old Bengali village tea-stall owner: warm brown skin, short black side-parted hair with grey at the temples, thick black moustache, cream cotton kurta with sleeves rolled to the elbow and two small patches, a red-and-white checked gamchha over his left shoulder, white dhoti to just below the knees, OPEN brown leather chappals (sandals) showing the toes. EXACTLY the same character as the reference pictures: identical face, hair, moustache, skin colour, kurta, patches, gamchha, dhoti, chappals, colours, outline thickness and drawing style, seen exactly from the SIDE in profile, walking to the RIGHT, the head and body upright, PASSING pose: standing on the far leg, straight and under the body; the leg nearest the viewer bent at the knee with its foot lifted off the ground passing forward; both arms hanging close to the body."
+  },
+  {
+   "name": "bg_stall",
+   "refs": [],
+   "w": 1536,
+   "h": 864,
+   "seed": 5303,
+   "cut": false,
+   "prompt": "Professional Indian 2D TV cartoon background painting, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark outlines, flat bright colours with soft shading, sunny daylight. A small Bengali village tea stall at the side of a village road, seen from the front at eye level: a rusty tin roof on bamboo posts, a wooden counter, on it a clay oven with a glowing fire and a big dented aluminium kettle, glass tumblers, clay cups, glass jars of biscuits, a bunch of bananas hanging from the front beam; a long wooden bench standing at the LEFT in front of the stall; behind: tiled-roof village houses, green trees, banana plants, blue sky with a few clouds. The stall stands in the RIGHT half of the picture; the left half is open earthen yard. The lower third of the picture is open flat earthen ground. EMPTY place: nobody in the picture, no person, no figure, no animal, no text, no letters, no signboard writing."
+  },
+  {
+   "name": "bg_road",
+   "refs": [],
+   "w": 1920,
+   "h": 768,
+   "seed": 5404,
+   "cut": false,
+   "prompt": "Professional Indian 2D TV cartoon background painting, hand-drawn digital illustration like a Hindi or Bengali animated moral-story series: clean dark outlines, flat bright colours with soft shading, sunny daylight. A very wide view of a Bengali village earthen road running straight from left to right across the whole picture, seen from the side at eye level: green paddy fields beyond the road, coconut and palm trees, a pond with a few lotus leaves far behind, thatched huts in the distance, blue sky with clouds. The lower third of the picture is the flat earthen road. EMPTY place: nobody in the picture, no person, no figure, no animal, no text, no letters, no signboard writing."
+  }
+ ]
+}

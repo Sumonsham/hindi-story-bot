@@ -1,0 +1,37 @@
+name: Art test (owner's order, no publishing)
+# Makes the pictures listed in <dir>/job.json with the cartoon bot's Cloudflare key and puts the results on the
+# branch 'art-test'. Run by hand only. Nothing posted, nothing goes into production.
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "folder with job.json (e.g. art_test/haripada)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow numpy opencv-python-headless
+      - name: Make the pictures
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID_2: ${{ secrets.CF_ACCOUNT_ID_2 }}
+          CF_API_TOKEN_2: ${{ secrets.CF_API_TOKEN_2 }}
+        run: python art_job.py "${{ github.event.inputs.dir }}"
+      - name: Put the results on the branch art-test
+        if: always()
+        run: |
+          mkdir -p /tmp/o && cp -r "${{ github.event.inputs.dir }}"/. /tmp/o/ && cd /tmp/o
+          git init -q -b art-test
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "art test ${{ github.run_id }}"
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" art-test

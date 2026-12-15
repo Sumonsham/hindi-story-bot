@@ -4589,9 +4589,14 @@ def build_video(scene_parts, lang, out):
     try:                                   # small "Like - Share - Follow" pill, top right, at the start and the end
         extras.make_badge(FONT, LANGS[lang]["badge"], os.path.join(WORK, "badge.png"), BADGE_COLORS)
         hook_png(HOOK_TEXT[0], os.path.join(WORK, "hook.png"))      # big words for people watching without sound
-        pic = ["-i", "badge.png", "-i", "hook.png", "-filter_complex",
-               f"[0:v]{vf}[b];[b][2:v]overlay=W-w-24:22:enable='{extras.badge_filter(total)}'[c];"
-               f"[c][3:v]overlay=0:0:enable='between(t,0,4.5)'[v]", "-map", "[v]"]
+        import channel_logo as CL                    # (owner, 15 Dec 2026) the channel's round logo, top right
+        lg_ = CL.make(WORK, H)
+        bx_ = (CL.size_for(H) + CL.margin(H) + 12) if lg_ else 0
+        pic = ["-i", "badge.png", "-i", "hook.png"] + (["-i", os.path.basename(lg_)] if lg_ else []) + [
+               "-filter_complex",
+               f"[0:v]{vf}[b];[b][2:v]overlay=W-w-24-{bx_}:22:enable='{extras.badge_filter(total)}'[c];"
+               f"[c][3:v]overlay=0:0:enable='between(t,0,4.5)'[v0]" + (CL.overlay("v0", 4, H, "v") if lg_ else ";[v0]null[v]"),
+               "-map", "[v]"]
     except Exception as e:
         log("  badge skipped:", str(e)[:120])
         pic = ["-vf", vf, "-map", "0:v"]
@@ -7191,9 +7196,14 @@ def portrait_source(st, en, lang):
     write_ass([(s - off, d, n, tx) for s, d, n, tx in segs if off <= s < off + dur], ass,
               LANGS[lang]["font_family"], size=(720, 1280))
     out = os.path.join(WORK, "portrait.mp4")
+    import channel_logo as CL                        # (owner, 15 Dec 2026) the channel's round logo, top right
+    lg_ = CL.make(WORK, 800, "channel_logo_v.png")
+    vf_ = f"ass=subs_v.ass:fontsdir={os.path.dirname(FONT)}:shaping=complex"
     _run_in(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-ss", f"{off:.2f}", "-t", f"{dur:.2f}",
-         "-i", os.path.join(WORK, "full.wav"), "-map", "0:v", "-map", "1:a", "-t", f"{dur:.2f}",
-         "-vf", f"ass=subs_v.ass:fontsdir={os.path.dirname(FONT)}:shaping=complex,format=yuv420p",
+         "-i", os.path.join(WORK, "full.wav")] + (["-i", os.path.basename(lg_)] if lg_ else []) + [
+         "-map", "[pv]" if lg_ else "0:v", "-map", "1:a", "-t", f"{dur:.2f}"] + (
+         ["-filter_complex", f"[0:v]{vf_}[s]" + CL.overlay("s", 2, 800, "s2") + ";[s2]format=yuv420p[pv]"] if lg_ else
+         ["-vf", vf_ + ",format=yuv420p"]) + [
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k", out],
         cwd=WORK)
     return out, off

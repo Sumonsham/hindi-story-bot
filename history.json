@@ -6282,7 +6282,17 @@
   "fb_story": "1882318032800328",
   "fb_reel2": "3229933410544529",
   "coloring": "122142707636735948",
-  "yt_short": "H6Doewc6pak"
+  "yt_short": "H6Doewc6pak",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 0,
+   "length_s": 1060,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-15T01:39+00:00"
+  }
  },
  {
   "date": "2026-12-14T07:31+00:00",
@@ -6345,16 +6355,7 @@
   "date": "2026-12-15T01:35+00:00",
   "lang": "bn",
   "slot": "2026-12-15@7",
-  "pending_comments": [
-   {
-    "id": "1564643498825220",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1577923924094413"
-   },
-   {
-    "id": "28671989135809609",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1577923924094413"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "bhutu",
   "idea": "A lone train compartment stops in a foggy, abandoned station at midnight where grandmother's old wooden trunk starts whispering names in Hindi. (told as a bhutu story for children)",
@@ -6387,5 +6388,49 @@
    "q": "পা নেই তবু হাজার মাইল চলে, মুখ নেই তবু হুইসেলে কথা বলে—বলতো আমি কে?",
    "a": "রেলগাড়ি (Train)"
   }
+ },
+ {
+  "date": "2026-12-15T04:04+00:00",
+  "lang": "bn",
+  "slot": "2026-12-15@13",
+  "pending_comments": [
+   {
+    "id": "1685116526354627",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1787665825630520"
+   },
+   {
+    "id": "1787665825630520",
+    "text": "তোমরা কি এই শীতে গরম নলেন গুড়ের পিঠে খেয়েছ? কমেন্টে জানাও! 🍯\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1685116526354627",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1787665825630520"
+   }
+  ],
+  "pub_off": 0,
+  "category": "gopal",
+  "idea": "A clever village youth starts a winter fire-wood business in a royal courtyard to trick greedy ministers. (told as a gopal story for children)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শীতের হাটে জাদুকরী কাঠ ও মন্ত্রীর জব্দ! 😂 গোপাল ভাঁড় ❄️🔥",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "সেনাপতির"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "লোভের শাস্তি সবসময় অপমানেই শেষ হয়, আর সততার জয় হয় চিরকাল।",
+  "title_b": "হিমেল শীতে জাদুকরী কাঠের রহস্য! ❄️ গোপালের বুদ্ধি",
+  "question_post": null,
+  "facebook": "1787665825630520",
+  "youtube": "GXme50r3shI",
+  "fb_reel": "1685116526354627",
+  "fb_story": "1844031693497015",
+  "yt_short": "2OcDnVmwUrE"
  }
 ]

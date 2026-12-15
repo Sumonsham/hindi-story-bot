@@ -1,5 +1,5 @@
 {
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -128,6 +128,10 @@
   "2026-12-14": {
    "yt": 11,
    "fb": 201
+  },
+  "2026-12-15": {
+   "yt": 11,
+   "fb": 203
   }
  },
  "openings": {},
@@ -136,8 +140,8 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 11 subscriber (+0 আজ, +2 এই সপ্তাহে)",
-   "📘 Facebook: 201 follower (+0 আজ, +15 এই সপ্তাহে)",
+   "▶️ YouTube: 11 subscriber (+0 আজ, +1 এই সপ্তাহে)",
+   "📘 Facebook: 203 follower (+2 আজ, +7 এই সপ্তাহে)",
    "📺 গড়ে ভিডিওর 1% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
    "🏆 সেরা: দেবদেবীর জন্মকথা পর্ব ৩: অলৌকিক ক্ষীরসমুদ্রের রহস্ (👁 135)"
@@ -148,37 +152,35 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "rows": 20,
   "rules": [
-   "Keep video duration strictly between 3 to 6 minutes until average retention exceeds 40%.",
-   "Hook viewers in the first 5 seconds with dialogue or action, cutting out long instrumental intro sounds.",
-   "Remove repetitive template words like 'অলৌকিক', 'রহস্য', and episode numbers from the title front.",
-   "Focus thumbnail text on one single emotional question or curiosity-driven visual element.",
-   "Schedule releases strictly to 1 consistent video per day instead of flooding multiple zero-view videos."
+   "Cut video duration down to 3 to 5 minutes until retention improves beyond 40%.",
+   "Replace generic sound intro with an immediate high-stakes dialogue or hook within the first 3 seconds.",
+   "Eliminate episode tags like 'Episode ১৯' or 'পর্ব ৩' from the front of the title to avoid discouraging new viewers.",
+   "Make titles question- or mystery-driven (e.g., 'কেন...?' format) rather than repetitive serial chapter names."
   ],
   "more": [
-   "devdevi",
    "keno",
    "bhootmoja",
-   "gopal"
+   "rohosyo",
+   "funny"
   ],
   "fewer": [
-   "bedtime",
-   "itihas",
-   "poribar",
-   "gram"
+   "mahadev",
+   "hanuman",
+   "jagannath",
+   "learn"
   ],
   "diagnosis_bn": [
-   "১৮টি ভিডিওর মধ্যে ১২টিতে ইউটিউবে ভিউ শূন্য, চ্যানেলটি অ্যালগরিদমে পৌঁছাতেই পারছে না।",
-   "দেবদেবীর গল্পে সর্বোচ্চ ১৩৪টি ইউটিউব ভিউ এলেও গড় ওয়াচটাইম মাত্র ১০.৩% (৮৬ সেকেন্ড), অর্থাৎ দর্শকরা পুরো দেখছে না।",
-   "কেনো (keno) ভিডিওতে ৩০ ভিউ হলেও ড্রপ-রেট শুরুতেই ৩% এবং গড় স্থায়িত্ব মাত্র ২২ সেকেন্ড।",
-   "ফেসবুকে ভূত-মজার ভিডিওটিতে ৭৫টি ভিউ এসেছে, অথচ ইউটিউবে সেটি শূন্য ভিউ পেয়েছে।",
-   "১০৫ মিনিটের ঘুমপাড়ানি ভিডিওতে ভিউ ০, অতিরিক্ত লম্বা ভিডিও নতুন চ্যানেলে কেউ ক্লিক করছে না।"
+   "অধিকাংশ ভিডিওতেই দর্শক নেই বললেই চলে, মোট ১৫টি প্রকাশিত ভিডিওর মধ্যে ৯টিতে ভিউ শূন্য (০)।",
+   "অডিয়েন্স রিটেনশন অত্যন্ত আশঙ্কাজনক; দর্শকরা গড়ে মাত্র ২ থেকে ৩০ সেকেন্ডের মধ্যে (০.৩% থেকে ৩.৮%) ভিডিও ছেড়ে দিচ্ছে।",
+   "ফেসবুকে 'ম্যাজিক আয়নার রহস্য' (bhootmoja) সর্বোচ্চ ৭৫ ভিউ পেলেও ইউটিউবে কোনো রেসপন্স পায়নি, অন্যদিকে ইউটিউবে বিজ্ঞানভিত্তিক কৌতূহলী গল্প 'keno' সর্বোচ্চ ৩০ ভিউ পেয়েছে।",
+   "ভিডিওগুলো ৮ থেকে ১৯ মিনিটের দীর্ঘ অথচ শুরুর প্রথম কয়েক সেকেন্ডেই (yt_drop_at_pct মাত্র ৩%) দর্শক ঝরে পড়ছে।"
   ],
   "policy_bn": [
-   "দিনে একাধিক একই ধরণের কাঠামোর ভিডিও দিলে ইউটিউব 'repetitive content' হিসেবে মনিটাইজেশন বাতিল করতে পারে।",
-   "টাইটেলে বারবার 'অলৌকিক/রহস্য/পর্ব' টেমপ্লেট ব্যবহার স্প্যাম মেটাডাটা হিসেবে গণ্য হতে পারে।"
+   "একই ধাঁচের এআই-জেনারেটেড ভিডিও এবং থাম্বনেইল অতিরিক্ত পোস্ট করলে ইউটিউব 'Repetitive Content' হিসেবে চিহ্নিত করতে পারে।",
+   "ভিডিওতে দর্শক না থাকা সত্ত্বেও প্রতিটি ভিডিওতে স্বয়ংক্রিয় ১টি করে লাইক/কমেন্ট থাকায় প্ল্যাটফর্ম স্প্যাম বা কৃত্রিম এনগেজমেন্ট সন্দেহ করতে পারে।"
   ],
   "data_enough": true
  }

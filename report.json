@@ -1,0 +1,33 @@
+{
+ "pictures_used": 7,
+ "report": [
+  {
+   "name": "rig",
+   "ok": true
+  },
+  {
+   "name": "walk_a",
+   "ok": true
+  },
+  {
+   "name": "walk_b",
+   "ok": true
+  },
+  {
+   "name": "walk_c",
+   "ok": true
+  },
+  {
+   "name": "walk_d",
+   "ok": true
+  },
+  {
+   "name": "bg_stall",
+   "ok": true
+  },
+  {
+   "name": "bg_road",
+   "ok": true
+  }
+ ]
+}

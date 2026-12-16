@@ -5411,6 +5411,14 @@ def load_script(slot):
 
 
 def save_script(slot, got):
+    try:                                             # (owner, 16 Dec 2026) the production bible made with the story
+        from tvtoon import preprod as _PPD
+        if isinstance(got, dict) and isinstance(got.get("story"), dict):
+            if SADHAK is not None and got.get("category") == SADHAK.SID:
+                got["story"]["_setting_hint"] = SADHAK.data().get("setting", "")
+            _PPD.build(got["story"], bot="cartoon", log=log)
+    except Exception as _e:
+        log("  pre-production skipped:", str(_e)[:100])
     d = _scripts()
     cut = (dt.date.today() - dt.timedelta(days=3)).isoformat()
     d = {k: v for k, v in d.items() if k[:10] >= cut}

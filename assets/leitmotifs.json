@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 27
+  "stories": 28
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 12
+  "stories": 13
  },
  "mithu": {
   "motif": "low cello drone",
@@ -505,6 +505,30 @@
  },
  "sadhu": {
   "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "shambhu": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "bholanath": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "motilal": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "zamindar bhupal": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "guard 1": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "guard 2": {
+  "motif": "gentle santoor melody",
   "stories": 1
  }
 }

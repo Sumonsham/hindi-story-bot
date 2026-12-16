@@ -687,5 +687,95 @@
    }
   },
   "facebook": {}
+ },
+ "KBNv5Sgx8xc": {
+  "title": "গোপাল ভাঁড় ও ভাসমান আমের রহস্য | Gopal Bhar Story 🥭✨",
+  "date": "2026-12-11T05:06",
+  "age_days": 4,
+  "kind": "gopal",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 0,
+   "watch_min": 0,
+   "avg_s": 0,
+   "avg_pct": 0.0,
+   "subs": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
+ },
+ "nIkoN6C9f5M": {
+  "title": "জগন্নাথের কথা পর্ব ৪: জগন্নাথের অসম্পূর্ণ বিগ্রহের গোপন রহস্য! 🕉️✨",
+  "date": "2026-12-11T14:49",
+  "age_days": 4,
+  "kind": "jagannath",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 0,
+   "watch_min": 0,
+   "avg_s": 0,
+   "avg_pct": 0.0,
+   "subs": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
+ },
+ "cNKq9tqTR38": {
+  "title": "ম্যাজিক আয়নার রহস্য! | Magic Mirror Mystery | EP ১৪৪",
+  "date": "2026-12-12T01:31",
+  "age_days": 3,
+  "kind": "bhootmoja",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 77,
+   "watch_min": 89,
+   "avg_s": 71,
+   "avg_pct": 10.0,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 88.3,
+    "NO_LINK_OTHER": 5.2,
+    "YT_OTHER_PAGE": 3.9,
+    "SUBSCRIBER": 2.6
+   },
+   "curve_points": 100,
+   "at_25pct": 9.0,
+   "biggest_drop": {
+    "at_pct": 9,
+    "lost_pct": 8.9
+   }
+  },
+  "facebook": {}
+ },
+ "zGt6mznPjrw": {
+  "title": "মহাভারত পর্ব ৫: রঙ্গভূমিতে কর্ণের অলৌকিক বাণ ও সূর্যের আশীর্বাদ! 🏹☀️",
+  "date": "2026-12-12T15:51",
+  "age_days": 3,
+  "kind": "mahabharat",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 3,
+   "watch_min": 0,
+   "avg_s": 0,
+   "avg_pct": 0.0,
+   "subs": 0,
+   "sources": {
+    "YT_SEARCH": 100.0,
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
  }
 }

@@ -6008,7 +6008,14 @@
    "at": "2026-12-12T11:34+00:00",
    "thumb": true
   },
-  "hook_done": true
+  "hook_done": true,
+  "second_chance": {
+   "day": "2026-12-16",
+   "old": "গোপাল ভাঁড় ও ভাসমান আমের রহস্য | Gopal Bhar Story 🥭✨",
+   "new": "গোপাল ভাঁড় ও ভাসমান আমের রহস্য | নতুন কার্টুন গল্প",
+   "views_then": 0,
+   "ok": true
+  }
  },
  {
   "date": "2026-12-11T14:49+00:00",
@@ -6186,7 +6193,8 @@
   "title_test": {
    "result": "kept",
    "views": 2
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-13T15:43+00:00",
@@ -6420,6 +6428,16 @@
   "riddle": {
    "q": "পা নেই তবু হাজার মাইল চলে, মুখ নেই তবু হুইসেলে কথা বলে—বলতো আমি কে?",
    "a": "রেলগাড়ি (Train)"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 99,
+   "length_s": 1102,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-15T22:39+00:00"
   }
  },
  {
@@ -6457,12 +6475,7 @@
   "date": "2026-12-15T14:37+00:00",
   "lang": "bn",
   "slot": "2026-12-15@19",
-  "pending_comments": [
-   {
-    "id": "2617797712061301",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1872841743751279"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "hanuman",
   "idea": "the sages' curse: Hanuman forgets his own strength",
@@ -6487,5 +6500,47 @@
   "youtube": "ZSi4ij7YNck",
   "fb_reel": "2617797712061301",
   "fb_story": "1627217019159671"
+ },
+ {
+  "date": "2026-12-16T02:02+00:00",
+  "lang": "bn",
+  "slot": "2026-12-16@7",
+  "pending_comments": [
+   {
+    "id": "1026405079943681",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1895897758230562"
+   },
+   {
+    "id": "1157229553951328",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1895897758230562"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "Title idea: দুই ধুনুরি ভাই\nLeads: Bholanath (30, round face, calm smile, faded checked lungi and muffler, carrying a wooden cotton-fluffing bow) and Shambhu (24, thin, restless eyes, patched brown kurta, carrying a brass bell).\nStory: In shivering Haripur village, two quilt-making brothers, honest Bholanath and impatient Shambhu, fluff cotton while Shambhu daydreams aloud of owning a grand wool palace in town. A rich customer suddenly storms in, falsely claims they stole half his wool, and throws them out into the freezing night unpaid. In their cold, drafty hut beneath their father's portrait, Shambhu despairs, but Bholanath recalls their late father's advice: 'A fake blanket gives warmth for an hour, but an honest hand warms a home for a lifetime.' Desperate for quick wealth, Shambhu persuades Bholanath to travel to chilly Raninagar and sell cheap painted hay stuffed inside cloth as 'magical Himalayan warming quilts.' Dressed in saffron turbans with brass seals as master Himalayan craftsmen, their trickery works instantly as shivering villagers shower them with coins and brass pots. However, when the local zamindar offers a chest of gold for thirty royal blankets for his ailing mother, Bholanath's conscience awakens and he refuses, causing a bitter quarrel where Shambhu grabs all the loot and abandons his brother. On the pitch-black mountain road, Shambhu swindles two shivering night guards out of their warm lanterns with useless fake quilts, but is soon caught in a howling blizzard where his own flimsy straw quilt tears apart, leaving him freezing and cornered by hungry wild jackals. Remembering his father's advice on true honesty, Shambhu burns his bag of dishonest money to spark a genuine bonfire that drives the beasts away; Bholanath arrives wrapping him in a real handmade cotton quilt, where Shambhu tearfully repents and hugs his brother.\nPlaces: Haripur village courtyard under cloudy winter skies, Rich customer's portico with stacked raw cotton, Brothers' humble clay hut with an oil lamp and framed photo, Raninagar town square under a makeshift silk canopy, Zamindar's courtyard with decorated pillars, Foggy mountain pass road lined with dry pine trees, A snowy ravine surrounded by howling jackals\nMoral (shown, not preached): লোভের নকল উত্তাপ চোখের নিমেষে মিলিয়ে যায়, কিন্তু সততার খাঁটি স্পর্শ চিরকাল আগলে রাখে।\n(from today's trend: West Bengal Weather: জাঁকিয়ে বসতে চলেছে শীত! কয়েক দিনে ৪-৬ ডিগ্রি নামতে পারে দক্ষিণবঙ্গের তাপমাত্রা, দার্জিলিংয়ে তুষারপাতের আভাস - With a sharp winter cold wave setting in across Bengal, families naturally connect to heartwarming stories about fighting the biting chill, warm quilts, and brotherly warmth over greed.)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "দুই ধুনুরি ভাই | পর্ব ১ | জাদুকরী লেপের রহস্য ও সততার ওম ❄️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "শেয়াল তাড়াতে ও অনুশোচনায়"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "লোভের নকল উত্তাপ চোখের নিমেষে মিলিয়ে যায়, কিন্তু সততার খাঁটি স্পর্শ চিরকাল আগলে রাখে।",
+  "title_b": "হিমালয়ের জাদুকরী লেপ নাকি চরম প্রতারণা? | দুই ধুনুরি ভাই 🌾",
+  "question_post": null,
+  "facebook": "1895897758230562",
+  "youtube": "vktnzYAZshU",
+  "fb_reel": "1026405079943681",
+  "fb_story": "1091267117320605",
+  "fb_reel2": "1157229553951328",
+  "coloring": "122142934676735948",
+  "yt_short": "n7Y74zNmbE8"
  }
 ]

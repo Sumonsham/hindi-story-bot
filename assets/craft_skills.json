@@ -11,7 +11,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 11,
-   "score": 2.0,
+   "score": 3.2,
    "last_used": "2026-12-15@19"
   },
   {
@@ -25,7 +25,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 11,
-   "score": 2.0,
+   "score": 3.2,
    "last_used": "2026-12-15@19"
   },
   {
@@ -39,7 +39,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 5,
-   "score": 2.0,
+   "score": 1.6,
    "last_used": "2026-12-13@19"
   },
   {
@@ -53,7 +53,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 3,
-   "score": 0.0,
+   "score": 1.0,
    "last_used": "2026-12-15@19"
   },
   {
@@ -67,7 +67,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 3,
-   "score": 0.0,
+   "score": 0.6,
    "last_used": "2026-12-15@13"
   },
   {
@@ -80,9 +80,51 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 6,
+   "used": 7,
+   "score": 1.6,
+   "last_used": "2026-12-16@7"
+  },
+  {
+   "id": "cfe29132bc",
+   "kind": "plot",
+   "name": "Whimsical Impossible Task Reversal",
+   "how": "Introduce an authority figure who issues an irrational, impossible task or riddle designed to publicly humiliate the protagonist. Instead of refusing or failing, have the underdog protagonist cheerfully accept the premise and counter with an equally absurd prerequisite that the challenger must supply first, neatly defusing the trap using the challenger's own flawed logic.",
+   "check": "Verify that an impossible decree from an authority figure is resolved not through physical force, but by the protagonist imposing a symmetrically absurd prerequisite condition.",
+   "source": "wikipedia",
+   "source_title": "Gopal Bhar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
+   "day": "2026-12-16",
+   "used": 1,
    "score": 0.0,
-   "last_used": "2026-12-15@19"
+   "last_used": "2026-12-16@7"
+  },
+  {
+   "id": "e90806ae47",
+   "kind": "dialogue",
+   "name": "Courteous Pomposity Puncturing",
+   "how": "Script the protagonist to speak with exaggerated deference and impeccable politeness while delivering sharp, literal observations that expose an arrogant character's foolishness. By maintaining outward respect and never engaging in overt insults, the protagonist allows the antagonist's own words and logic to reveal their ridiculousness without giving them grounds for punishment.",
+   "check": "Verify that the underdog character's spoken lines maintain formal politeness while dismantling the opponent's argument through precise literalism or ironic agreement.",
+   "source": "wikipedia",
+   "source_title": "Gopal Bhar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
+   "day": "2026-12-16",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-16@7"
+  },
+  {
+   "id": "4f5d32ebb6",
+   "kind": "twist",
+   "name": "Public Embarrassment Refraction",
+   "how": "Stage an elaborate public trial where powerful spectators gather explicitly to witness the humble protagonist's downfall. At the climax, reveal that the protagonist's seemingly clumsy compliance was actually bait that lures the instigator into committing a glaring social or intellectual blunder, abruptly shifting the audience's mocking laughter from the protagonist to the instigator.",
+   "check": "Verify that the intended public humiliation boomerangs completely onto the instigating antagonist before an assembled crowd of peers.",
+   "source": "wikipedia",
+   "source_title": "Gopal Bhar (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
+   "day": "2026-12-16",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-16@7"
   }
  ],
  "days": {
@@ -129,6 +171,12 @@
   "2026-12-15": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-16": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -192,12 +240,23 @@
    "b421253e40",
    "1fe1ab7b70",
    "91fefaadeb"
+  ],
+  "2026-12-16@7": [
+   "cfe29132bc",
+   "b421253e40",
+   "4f5d32ebb6",
+   "e90806ae47"
   ]
  },
  "credited": [
   "2026-12-12@19",
   "2026-12-12@7",
-  "2026-12-13@13"
+  "2026-12-13@13",
+  "2026-12-13@19",
+  "2026-12-14@13",
+  "2026-12-14@19",
+  "2026-12-14@7",
+  "2026-12-15@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -207,6 +266,8 @@
   "wiki:Running gag",
   "writer:Jnanadanandini Devi",
   "writer:Abanindranath Tagore (Kheerer Putul, Buro Angla)",
-  "wiki:Folk tale"
+  "wiki:Folk tale",
+  "wiki:Gopal Bhar",
+  "writer:the Jataka tales"
  ]
 }

@@ -1,25 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-13T11:34+00:00",
+  "made": "2026-12-15T22:45+00:00",
   "lessons": [
-   "Focus on popular mythological and magical characters like Mahadev, Sati, and Goddess Lakshmi since they drove the highest views (223 and 135 views respectively).",
-   "Keep educational and science-based explainers focused on simple, highly visual phenomena like rainbows to maintain viewer retention.",
-   "Ensure video openings start with immediate conflict rather than lengthy introductions, as low watch percentages across most videos indicate early drop-offs.",
-   "Incorporate mystery and spooky elements in daily life settings, as demonstrated by the strong performance of the magic mirror school story (75 views).",
-   "Maintain concise storytelling formats to prevent audience fatigue, avoiding overly long compilation videos that register zero interaction."
+   "Focus heavily on mythology and divine origins, as categories like 'mahadev' and 'devdevi' achieved the highest view counts (up to 223 views).",
+   "Keep mythlogical narratives and character introduction segments tightly paced in the first few chapters, as audience drop-offs happen early (around 3 to 4 percent marks).",
+   "Lower-performing educational and experimental formats need more dramatic hooks at the very beginning to capture immediate viewer attention.",
+   "Shorter, curiosity-driven episodes with high-stakes mysteries perform better than predictable narrative arcs.",
+   "Maintain consistent uploads in high-performing slots, but evaluate if the current storytelling length aligns with audience retention caps."
   ],
   "titles": [
-   "Titles that pose direct questions or use high-stakes emotional words (e.g., 'রহস্য', 'অলৌকিক') successfully capture viewer interest.",
-   "Swapping underperforming titles for action-driven alternatives featuring specific character names (like 'সতী' or 'লক্ষ্মী') boosts discoverability.",
-   "Adding relevant emojis and formatting hooks directly into the title text increases visual standout in the Bengali cartoon feed."
+   "Titles that pose direct, intriguing questions or highlight hidden secrets (e.g., 'রহস্য', 'কীভাবে') drive higher initial clicks.",
+   "Using emotional or high-impact descriptive words like 'মহাডিব্য জন্ম' or 'মহাদেবের শুভ বিবাহ' immediately signals high value to the target demographic.",
+   "Swapping underperforming titles for action-oriented and mystery-focused alternatives (title_b) helps salvage engagement on slower videos."
   ],
   "requests": [
-   "Stories featuring Bengali letters and alphabet learning activities like 'প, ফ, ব, ভ, ম'",
-   "Mythological tales involving Lord Rama and devotion-based storytelling",
-   "Mysterious treasure hunts and underground ancient secrets like underground kingdoms ('পাতালপুরী')",
-   "Witty and clever problem-solving tales featuring Gopal Bhar with floating mangoes",
-   "Spiritual devotion and temple darshan stories centered around Sri Jagannath",
-   "Winter-themed seasonal treats, traditional pitha recipes, and cozy village folktales"
+   "Stories featuring personal writing, letters, and traditional ink-pots (দোয়াত-কলমে চিঠি)",
+   "Favorite alphabets and educational characters from the lessons (প্রিয় বর্ণ)",
+   "Personal pilgrimage and spiritual experiences regarding the 51 Shakti Peethas (শক্তিপীঠ দর্শন)",
+   "Moral dilemmas about apologizing and admitting mistakes (ভুল করলে ক্ষমা চাওয়া)",
+   "Seasonal winter treats and traditional sweets like Nolen Gur Pithe (নলেন গুড়ের পিঠে)",
+   "Life lessons and personal anecdotes regarding overcoming pride and ego (অহংকার)"
   ]
  }
 }

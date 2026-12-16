@@ -222,6 +222,93 @@
     "views": 1366051,
     "how": "watched"
    }
+  },
+  "2026-12-16@7": {
+   "why_watched": "Audiences connect deeply with warm rural nostalgia, touching family bonds, and quirky village characters with lighthearted everyday banter.",
+   "genre": "moral family drama",
+   "premise_type": "A city-returned father and daughter re-entering village life, triggering neighborly gossip, unspoken village romances, and domestic reunions.",
+   "structure": [
+    "Scenic arrival: establishing lush countryside and returning travelers on a village flatbed van",
+    "Neighborly encounter: roadside greetings, catching up on town news, and affectionate boastful chatter",
+    "Embarrassed observer: a younger companion reacting silently to elders' exaggerated storytelling",
+    "Side subplot encounter: local gossip reveals a village lover pining from afar in humorous dialogue",
+    "Philosophical moment: romantic idealism contrasted with practical matchmaking realities",
+    "Arrival at the homestead: bags unloaded, playful calling out for household members"
+   ],
+   "characters": [
+    {
+     "role": "talkative returning father",
+     "age": "old",
+     "gender": "male",
+     "look": "expressive face, neat combed hair, medium build, lively smile",
+     "clothes": "light blue short-sleeved casual collared shirt, dark trousers",
+     "manner": "gestures enthusiastically with hands, chatty, boasts proudly about family hospitalities"
+    },
+    {
+     "role": "sensible daughter",
+     "age": "young",
+     "gender": "female",
+     "look": "slender, long black hair, expressive big eyes, subdued graceful demeanor",
+     "clothes": "purple traditional salwar kameez with black shoulder bag",
+     "manner": "quiet, observant, occasionally rolling eyes or smiling at her father's boasting"
+    },
+    {
+     "role": "friendly village elder",
+     "age": "old",
+     "gender": "male",
+     "look": "white hair and white beard, slim, smiling gentle countenance",
+     "clothes": "traditional grey panjabi",
+     "manner": "stands by his gate with hands behind his back, laughs warmly and welcomes back neighbors"
+    },
+    {
+     "role": "hopeless romantic villager",
+     "age": "adult",
+     "gender": "male",
+     "look": "receding hairline, round expressive face, slightly stocky build",
+     "clothes": "red and black plaid flannel shirt",
+     "manner": "dramatic, emotionally earnest, delivers high-minded monologues about selfless love"
+    },
+    {
+     "role": "skeptical village youth",
+     "age": "young",
+     "gender": "male",
+     "look": "athletic, short dark hair, tanned complexion",
+     "clothes": "grey polo sports t-shirt",
+     "manner": "pragmatic, teasing, brings comical reality checks to the romantic's illusions"
+    }
+   ],
+   "places": [
+    "Rural Bangladeshi countryside with lush green paddy fields and winding canals under bright daytime skies",
+    "Shaded village dirt road lined with betel nut trees, bamboo groves, and brick boundary walls",
+    "Traditional rural tin-roof homestead courtyard with wooden porch benches"
+   ],
+   "hook": "An aerial sweeping view over idyllic green village waterways and roads, instantly grounding the viewer in comforting rural life.",
+   "humour": "Gentle observational comedy: a father who never stops talking about city hospitality, and a comical one-sided lover delivering grand philosophical speeches while being teased by a teenager.",
+   "emotion": "Warm nostalgia and homecoming comfort, shifting into poignant yet comedic romantic longing.",
+   "pacing": "Relaxed and conversational; scenes linger patiently on extended character dialogues with natural pauses.",
+   "dialogue": "Authentic regional Bengali rural dialect, full of affectionate greetings, colloquial teasing, and poetic everyday turns of phrase.",
+   "animation": {
+    "style": "Cinematic live-action aesthetic translated to warm, saturated naturalistic 2D/3D cartoon art with lush greens and earthy tones",
+    "shots": "High aerial landscape master shots transitioning to medium profile two-shots and over-the-shoulder conversation framings",
+    "camera": "Smooth panning aerials, steady tracking shots alongside moving transport, and static eye-level dialogue cuts",
+    "acting": "Broad hand gestures, communicative facial expressions, comedic eye-rolls, and naturalistic posture shifts",
+    "backgrounds": "Lush tropical foliage, mud pathways, rural homesteads, waterways with cloud reflections, and roadside tea stalls",
+    "effects": "Warm sunlit lens flares, subtle atmospheric haze, and soft dust motes in tree canopy clearings"
+   },
+   "title_pattern": "[Theme/Emotion Phrase] | Episode [Number] | [Series Subtitle/Cast Details]",
+   "their_plot": "A father and daughter return to their ancestral village on a rickshaw van after visiting relatives in Dhaka, pausing to warmly boast to an elderly neighbor about city hospitality. Nearby in the orchards, a local man gets teased by a village boy about his secret, one-sided love for the returning girl, prompting him to defend the purity of loving without expecting anything in return. Finally arriving at their rustic homestead, the father steps down with luggage and loudly calls out to the family.",
+   "do_not_copy": [
+    "Fire Ashar Golpo",
+    "Characters named Osman, Rukaiya, Lukman, Sultan, Nurjahan, or Hitler",
+    "Cinemawala branding",
+    "Exact musical theme or title card layout"
+   ],
+   "_src": {
+    "id": "M02OqCDaf2E",
+    "title": "Fire Ashar Golpo | Episode 21 | MM Kamal Raz | Basar | Totini | Faizul | New Series 2026",
+    "views": 10118273,
+    "how": "watched"
+   }
   }
  },
  "used": {
@@ -239,6 +326,11 @@
    "day": "2026-12-15",
    "title": "চাদর দিতে গিয়ে বোম্বলের মহাবিপদ! 😂 | বাংলা ফানি কার্টুন | DuoStick #shorts",
    "views": 1366051
+  },
+  "M02OqCDaf2E": {
+   "day": "2026-12-16",
+   "title": "Fire Ashar Golpo | Episode 21 | MM Kamal Raz | Basar | Totini | Faizul | New Series 2026",
+   "views": 10118273
   }
  }
 }

@@ -3999,7 +3999,7 @@
    "yt_views": 2,
    "yt_avg_s": 12,
    "yt_avg_pct": 1.6,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4043,7 +4043,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4089,12 +4089,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 8,
+   "views": 9,
    "length_s": 833,
-   "yt_views": 6,
-   "yt_avg_s": 634,
-   "yt_avg_pct": 76.1,
-   "checked": "2026-12-13T11:33+00:00"
+   "yt_views": 8,
+   "yt_avg_s": 219,
+   "yt_avg_pct": 26.3,
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4336,7 +4336,7 @@
    "yt_views": 7,
    "yt_avg_s": 27,
    "yt_avg_pct": 6.1,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4383,10 +4383,10 @@
    "comments": 1,
    "views": 6,
    "length_s": 865,
-   "yt_views": 4,
-   "yt_avg_s": 13,
-   "yt_avg_pct": 1.6,
-   "checked": "2026-12-13T11:33+00:00"
+   "yt_views": 6,
+   "yt_avg_s": 17,
+   "yt_avg_pct": 2.0,
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4621,12 +4621,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 0,
+   "views": 1,
    "length_s": 790,
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4652,12 +4652,12 @@
   "stats": {
    "likes": 6,
    "comments": 0,
-   "views": 0,
+   "views": 2,
    "length_s": 9848,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-13T11:33+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 34,
+   "yt_avg_pct": 0.3,
+   "checked": "2026-12-16T11:33+00:00"
   }
  },
  {
@@ -4696,7 +4696,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5086,7 +5086,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5136,7 +5136,7 @@
    "yt_views": 2,
    "yt_avg_s": 23,
    "yt_avg_pct": 2.9,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5384,10 +5384,10 @@
    "comments": 1,
    "views": 4,
    "length_s": 933,
-   "yt_views": 3,
+   "yt_views": 4,
    "yt_avg_s": 8,
    "yt_avg_pct": 0.9,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5431,11 +5431,11 @@
    "comments": 1,
    "views": 135,
    "length_s": 839,
-   "yt_views": 134,
-   "yt_avg_s": 86,
-   "yt_avg_pct": 10.3,
+   "yt_views": 135,
+   "yt_avg_s": 85,
+   "yt_avg_pct": 10.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-13T11:33+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5771,7 +5771,7 @@
    "yt_avg_s": 22,
    "yt_avg_pct": 3.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-13T04:35+00:00"
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6093,12 +6093,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 75,
+   "views": 77,
    "length_s": 705,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-13T04:35+00:00"
+   "yt_views": 77,
+   "yt_avg_s": 71,
+   "yt_avg_pct": 10,
+   "yt_drop_at": 3,
+   "checked": "2026-12-16T11:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6483,6 +6484,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-16T02:06+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 282
   }
  },
  {
@@ -6513,7 +6518,17 @@
   "facebook": "1872841743751279",
   "youtube": "ZSi4ij7YNck",
   "fb_reel": "2617797712061301",
-  "fb_story": "1627217019159671"
+  "fb_story": "1627217019159671",
+  "stats": {
+   "likes": 4,
+   "comments": 1,
+   "views": 65,
+   "length_s": 1137,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-16T11:33+00:00"
+  }
  },
  {
   "date": "2026-12-16T02:02+00:00",
@@ -6578,5 +6593,40 @@
   "fb_reel": "1471757235169831",
   "fb_story": "1855021505541154",
   "yt_short": "uIXQ_O_Im_g"
+ },
+ {
+  "date": "2026-12-16T15:41+00:00",
+  "lang": "bn",
+  "slot": "2026-12-16@19",
+  "pending_comments": [
+   {
+    "id": "1944059336782085",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1597255108797351"
+   }
+  ],
+  "pub_off": 0,
+  "category": "bamakhepa",
+  "idea": "the birth of Bama in Atla village and his family",
+  "episode": 1,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১: সাধক আটলা গ্রামের বামা 🌺",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "আটলা গ্রাম"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "জাগতিক লাভ-ক্ষতির চেয়ে ঈশ্বরের প্রতি সরল ও নিঃস্বার্থ ভালোবাসাই জীবনের আসল ধন।",
+  "title_b": "আটলা গ্রামের বামা: কার ডাকে ব্যাকুল বালক? 🕉️",
+  "question_post": null,
+  "facebook": "1597255108797351",
+  "youtube": "NI8rX839kjc",
+  "fb_reel": "1944059336782085",
+  "fb_story": "1810070136715504"
  }
 ]

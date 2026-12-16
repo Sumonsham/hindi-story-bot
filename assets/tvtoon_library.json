@@ -9516,6 +9516,361 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_rajkumari_71acb": {
+   "spec": {
+    "name_bn": "rajkumari",
+    "name_en": "lib_k_rajkumari_71acb",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.885,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.844,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.089,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "broad",
+     "nose_size": 0.95,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "braid_long"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#120e0c",
+     "saree": "#f2f0e8",
+     "border": "#f2f0e8",
+     "blouse": "#c62828",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings",
+     "crown"
+    ],
+    "sample": false
+   },
+   "names": [
+    "rajkumari"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Rajkumari Devi, Bama's mother: a Bengali village mother of the 1840s-1870s, a plain white-and-red-border saree, sindoor, a worried loving face, later grey-haired",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা পর্ব ১: আটলা গ্রামের বামা 🌺",
+   "key": "",
+   "made": "2026-12-16T11:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     70278,
+     33752
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_sarbananda_f31c1": {
+   "spec": {
+    "name_bn": "sarbananda",
+    "name_en": "lib_k_sarbananda_f31c1",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.879,
+    "heads": 4.4,
+    "head": {
+     "shape": "oval",
+     "w": 0.931,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.068,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "pointed",
+     "nose_size": 1.15,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#1e1410",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0",
+     "beard": "#1e1410"
+    },
+    "accessories": [
+     "sacred_thread",
+     "tilak",
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "sarbananda"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Sarbananda Chattopadhyay, Bama's father: a poor Bengali Brahmin villager, white dhoti, a shawl, a sacred thread, a kind thin face, a short beard",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা পর্ব ১: আটলা গ্রামের বামা 🌺",
+   "key": "",
+   "made": "2026-12-16T11:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     60888,
+     34732
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_didi_b782d": {
+   "spec": {
+    "name_bn": "didi",
+    "name_en": "lib_k_didi_b782d",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.932,
+    "heads": 5.0,
+    "head": {
+     "shape": "square",
+     "w": 0.868,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.087,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "round",
+     "nose_size": 1.13,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#120e0c",
+     "saree": "#f2f0e8",
+     "border": "#2f3e5c",
+     "blouse": "#3a3a3a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "didi"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Bengali village young woman, widowed elder sister, wearing a simple plain white saree without border, modest bun, calm compassionate eyes and gentle smile.",
+    "doing": [],
+    "gender": "female",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা পর্ব ১: আটলা গ্রামের বামা 🌺",
+   "key": "",
+   "made": "2026-12-16T11:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     76663,
+     36316
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_ramcharan_11ca0": {
+   "spec": {
+    "name_bn": "ramcharan",
+    "name_en": "lib_k_ramcharan_11ca0",
+    "category": "boy",
+    "sample": false,
+    "age": 9,
+    "personality": "a naughty, curious boy who loves football and mangoes; brave in daylight, scared at night",
+    "voice": "boy",
+    "height": 0.567,
+    "heads": 3.3,
+    "head": {
+     "shape": "heart",
+     "w": 0.944,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.109,
+     "eye_spacing": 0.42,
+     "iris": "#3a2412",
+     "nose": "broad",
+     "nose_size": 1.01,
+     "mouth_w": 0.95,
+     "brow_thick": 1.0,
+     "eye_y": 0.46,
+     "child": 1,
+     "mouth_y": 0.18
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.38,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "sandal",
+     "foot": 1.1
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#120e0c",
+     "tshirt": "#8a4a2a",
+     "stripe": "#f4f1de",
+     "shorts": "#f2f0e8",
+     "shoe": "#333344",
+     "lip": "#9a5040"
+    },
+    "accessories": [
+     "shawl",
+     "tilak",
+     "sacred_thread"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "ramcharan"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Ramcharan, Bama's younger brother: a Bengali village Brahmin, white dhoti and a shawl, short hair",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা পর্ব ১: আটলা গ্রামের বামা 🌺",
+   "key": "",
+   "made": "2026-12-16T11:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     30694,
+     18399
+    ],
+    "unlike_others": 4
+   }
   }
  }
 }

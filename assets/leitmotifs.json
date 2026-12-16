@@ -570,5 +570,25 @@
  "bandit1": {
   "motif": "bansuri flute soft",
   "stories": 1
+ },
+ "sarbananda": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "didi": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "rajkumari": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "ramcharan": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "bama_balak": {
+  "motif": "gentle santoor melody",
+  "stories": 1
  }
 }

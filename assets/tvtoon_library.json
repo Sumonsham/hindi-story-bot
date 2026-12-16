@@ -8681,6 +8681,841 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_nitai_68cfa": {
+   "spec": {
+    "name_bn": "Nitai",
+    "name_en": "lib_k_nitai_68cfa",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.849,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.96,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "pointed",
+     "nose_size": 0.88,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#2a2a2a",
+     "kurta": "#f9c02a",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "glasses_round",
+     "patched"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Nitai"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "30-year-old calm Bengali metalsmith, round spectacles, short black hair, wearing a patched yellow cotton kurta and white dhoti, simple brown leather sandals.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     57795,
+     32493
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_madhab_5014a": {
+   "spec": {
+    "name_bn": "Madhab",
+    "name_en": "lib_k_madhab_5014a",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.992,
+    "heads": 4.4,
+    "head": {
+     "shape": "long",
+     "w": 0.868,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.074,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 0.85,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#2a2a2a",
+     "kurta": "#c62828",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Madhab"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "24-year-old restless metalsmith, messy curly black hair, dark eyes, wearing a flashy printed red shirt and white dhoti; later disguised in a neat silk turban and fine white dhoti.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     78202,
+     45123
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_gopesh_40387": {
+   "spec": {
+    "name_bn": "Gopesh",
+    "name_en": "lib_k_gopesh_40387",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.975,
+    "heads": 4.4,
+    "head": {
+     "shape": "oval",
+     "w": 0.888,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.072,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "pointed",
+     "nose_size": 1.14,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#8a8a84",
+     "kurta": "#2e7d32",
+     "dhoti": "#8a4a2a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Gopesh"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "50-year-old heavy-set workshop owner, bald head with grey side hair, angry sharp eyes, wearing a dark green kurta, carrying a thick bamboo ruler.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     72581,
+     40558
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_haradhan_9ef37": {
+   "spec": {
+    "name_bn": "Haradhan",
+    "name_en": "lib_k_haradhan_9ef37",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.923,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.951,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.075,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.87,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#2a1a10",
+     "kurta": "#c0603a",
+     "dhoti": "#a8862a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#2a1a10"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Haradhan"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "45-year-old pompous wealthy merchant, fat cheeks, thick moustache, wearing an expensive embroidered shawl over a silk kurta and gold rings.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     67685,
+     40123
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_shopper1_8bbc1": {
+   "spec": {
+    "name_bn": "Shopper1",
+    "name_en": "lib_k_shopper1_8bbc1",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.917,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.852,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 1.06,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#2a1a10",
+     "kurta": "#f2f0e8",
+     "dhoti": "#8a5a32",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Shopper1"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "40-year-old village father, warm round face, simple brown woolen shawl, white dhoti, holding a coin purse.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     66092,
+     38781
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_shopper2_f5aac": {
+   "spec": {
+    "name_bn": "Shopper2",
+    "name_en": "lib_k_shopper2_f5aac",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.924,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.856,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.079,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "broad",
+     "nose_size": 0.91,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "braid_long"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#1e1410",
+     "saree": "#1e5aa8",
+     "border": "#c62828",
+     "blouse": "#5a3a7a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings",
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Shopper2"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "35-year-old villager woman in a blue cotton saree with red border, winter shawl around shoulders.",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     76029,
+     36148
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_trader1_bde1e": {
+   "spec": {
+    "name_bn": "Trader1",
+    "name_en": "lib_k_trader1_bde1e",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.007,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.868,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.071,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "button",
+     "nose_size": 0.97,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#1e1410",
+     "shirt": "#2f3e5c",
+     "trousers": "#5a3a7a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Trader1"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "38-year-old trader, turbaned head, striped wool coat, holding a heavy velvet pouch.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     68832,
+     35876
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_trader2_b988e": {
+   "spec": {
+    "name_bn": "Trader2",
+    "name_en": "lib_k_trader2_b988e",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.985,
+    "heads": 4.4,
+    "head": {
+     "shape": "oval",
+     "w": 0.982,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.076,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 0.93,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#1e1410",
+     "kurta": "#8a4a2a",
+     "dhoti": "#8a4a2a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "turban": "#efe6cf",
+     "shawl": "#7a1a2a"
+    },
+    "accessories": [
+     "glasses_round",
+     "shawl",
+     "jewel",
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Trader2"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "42-year-old trader, shawl over kurta, spectacles on nose, checking coins.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     78608,
+     48005
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_banditleader_c403e": {
+   "spec": {
+    "name_bn": "BanditLeader",
+    "name_en": "lib_k_banditleader_c403e",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.957,
+    "heads": 5.0,
+    "head": {
+     "shape": "long",
+     "w": 0.859,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.068,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "broad",
+     "nose_size": 0.99,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#120e0c",
+     "shirt": "#8a4a2a",
+     "trousers": "#2e6a3a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "moustache": "#2a2a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "BanditLeader"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "40-year-old fierce bandit leader, dark rough face, heavy black moustache, red band on head, dark jacket, wielding a shiny sword.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     61191,
+     30963
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bandit1_ae067": {
+   "spec": {
+    "name_bn": "Bandit1",
+    "name_en": "lib_k_bandit1_ae067",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.046,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.874,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.074,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "pointed",
+     "nose_size": 0.94,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#1e1410",
+     "shirt": "#c0603a",
+     "trousers": "#7a2a22",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Bandit1"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "30-year-old rugged highway bandit, vest over shirt, cloth tied on head, carrying a bamboo stick.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী সেকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+   "key": "",
+   "made": "2026-12-16T02:15+00:00",
+   "check": {
+    "front_side_pixels": [
+     72699,
+     37081
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

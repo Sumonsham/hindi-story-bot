@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 28
+  "stories": 29
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 13
+  "stories": 14
  },
  "mithu": {
   "motif": "low cello drone",
@@ -217,7 +217,7 @@
  },
  "nitai": {
   "motif": "soft eerie music box melody",
-  "stories": 1
+  "stories": 2
  },
  "champa": {
   "motif": "gentle santoor melody",
@@ -529,6 +529,46 @@
  },
  "guard 2": {
   "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "madhab": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "gopesh": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "haradhan": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "shopper1": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "shopper2": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "zamindar": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "trader1": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "trader2": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "banditleader": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "bandit1": {
+  "motif": "bansuri flute soft",
   "stories": 1
  }
 }

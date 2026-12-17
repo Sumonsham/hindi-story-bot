@@ -42,5 +42,16 @@
   "score": 8.0,
   "faults": {},
   "notes": []
+ },
+ {
+  "at": "2026-12-17T04:30",
+  "kind": "children's cartoon",
+  "score": 8.0,
+  "faults": {
+   "story": 1
+  },
+  "notes": [
+   "shows daytime field instead of village night square"
+  ]
  }
 ]

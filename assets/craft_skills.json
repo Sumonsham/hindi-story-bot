@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 9,
+   "used": 10,
    "score": 4.6,
-   "last_used": "2026-12-17@7"
+   "last_used": "2026-12-17@13"
   },
   {
    "id": "cfe29132bc",
@@ -94,9 +94,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 3,
+   "used": 4,
    "score": 1.0,
-   "last_used": "2026-12-17@7"
+   "last_used": "2026-12-17@13"
   },
   {
    "id": "e90806ae47",
@@ -108,9 +108,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 2,
+   "used": 3,
    "score": 1.0,
-   "last_used": "2026-12-17@7"
+   "last_used": "2026-12-17@13"
   },
   {
    "id": "4f5d32ebb6",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 3,
+   "used": 4,
    "score": 1.0,
-   "last_used": "2026-12-17@7"
+   "last_used": "2026-12-17@13"
   }
  ],
  "days": {
@@ -258,6 +258,12 @@
    "39e19ec446"
   ],
   "2026-12-17@7": [
+   "cfe29132bc",
+   "b421253e40",
+   "4f5d32ebb6",
+   "e90806ae47"
+  ],
+  "2026-12-17@13": [
    "cfe29132bc",
    "b421253e40",
    "4f5d32ebb6",

@@ -10463,6 +10463,422 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_poltu_9effa": {
+   "spec": {
+    "name_bn": "Poltu",
+    "name_en": "lib_k_poltu_9effa",
+    "category": "adult_male",
+    "age": 28,
+    "cast": "story_lib",
+    "personality": "a confident young man from Kolkata who laughs at ghost stories - until the night on the shortcut",
+    "voice": "young male, confident",
+    "height": 1.071,
+    "heads": 5.3,
+    "head": {
+     "shape": "round",
+     "w": 0.732,
+     "ear": 0.95
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.076,
+     "eye_spacing": 0.42,
+     "iris": "#2a1a10",
+     "nose": "round",
+     "nose_size": 1.11,
+     "mouth_w": 1.0,
+     "brow_thick": 1.1,
+     "mouth_y": 0.15
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.702,
+     "chest": 0.7,
+     "waist": 0.58,
+     "hip": 0.56,
+     "arm_r": 0.095,
+     "leg_r": 0.12,
+     "leg": 0.47,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#120e0c",
+     "shirt": "#8a8a84",
+     "trousers": "#8a5a32",
+     "shoe": "#2a2a2a",
+     "lip": "#9a5a48",
+     "moustache": "#120e0c"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Poltu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "poor young cycle mechanic, round worried face, thin mustache, wearing a torn grey jacket over a faded green shirt, brown trousers, carrying a wrench in his pocket",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮",
+   "key": "",
+   "made": "2026-12-17T02:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     71079,
+     34321
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_boltu_46ec6": {
+   "spec": {
+    "name_bn": "Boltu",
+    "name_en": "lib_k_boltu_46ec6",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.994,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.984,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.069,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "pointed",
+     "nose_size": 0.99,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none",
+     "lower": "lungi"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#2a1a10",
+     "kurta": "#2e6a3a",
+     "dhoti": "#3d6a8a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Boltu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "greedy young cycle mechanic, sharp sly eyes, thin body, wearing a faded red woolen sweater, blue lungi, later a glittering velvet fortune-teller robe",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮",
+   "key": "",
+   "made": "2026-12-17T02:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     79823,
+     42847
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_haradhan_babu_d8815": {
+   "spec": {
+    "name_bn": "Haradhan Babu",
+    "name_en": "lib_k_haradhan_babu_d8815",
+    "category": "elderly_male",
+    "age": 80,
+    "cast": "story_lib",
+    "personality": "the old story-teller of the haunted tales; wrapped in a shawl, whispers, then shouts the scary part",
+    "voice": "very old male, husky",
+    "height": 0.859,
+    "heads": 4.5,
+    "head": {
+     "shape": "round",
+     "w": 0.864,
+     "ear": 1.25
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.065,
+     "eye_spacing": 0.41,
+     "iris": "#3a2a1a",
+     "nose": "button",
+     "nose_size": 0.86,
+     "mouth_w": 0.95,
+     "brow_thick": 1.2,
+     "brow_col": "#f4f4f0",
+     "wrinkles": true,
+     "beard": 0.6,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.68,
+     "chest": 0.62,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.12,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#d8d8d0",
+     "beard": "#f6f6f2",
+     "kurta": "#8a5a32",
+     "dhoti": "#c0603a",
+     "shoe": "#4a3020",
+     "lip": "#7a4a3a",
+     "shawl": "#6b4a32"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Haradhan Babu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "angry elderly cycle shop owner, stern wrinkled face, thick grey eyebrows, wearing a heavy woolen brown coat and a checked muffler around his neck",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮",
+   "key": "",
+   "made": "2026-12-17T02:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     51584,
+     28524
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bhuban_96b7a": {
+   "spec": {
+    "name_bn": "Bhuban",
+    "name_en": "lib_k_bhuban_96b7a",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.989,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.89,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.07,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.97,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#2a1a10",
+     "kurta": "#2b3f73",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "gamchha_waist": "#2e9a6a"
+    },
+    "accessories": [
+     "shawl",
+     "gamchha_waist"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bhuban"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "gullible middle-aged villager, round cheerful face, wide eyes, wearing a simple white panjabi, brown woolen shawl over shoulders",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮",
+   "key": "",
+   "made": "2026-12-17T02:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     76025,
+     42876
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_morol_babu_1c7be": {
+   "spec": {
+    "name_bn": "Morol Babu",
+    "name_en": "lib_k_morol_babu_1c7be",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.952,
+    "heads": 4.4,
+    "head": {
+     "shape": "oval",
+     "w": 0.927,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 1.05,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#2a1a10",
+     "kurta": "#a8862a",
+     "dhoti": "#e0b030",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Morol Babu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "rich arrogant village chief, stout body, proud posture, wearing an embroidered silk kurta, thick gold chain around neck, dhoti",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮",
+   "key": "",
+   "made": "2026-12-17T02:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     71264,
+     40239
+    ],
+    "unlike_others": 2
+   }
   }
  }
 }

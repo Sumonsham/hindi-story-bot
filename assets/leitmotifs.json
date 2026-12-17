@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 30
+  "stories": 31
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 15
+  "stories": 16
  },
  "mithu": {
   "motif": "low cello drone",
@@ -605,7 +605,7 @@
  },
  "bhuban": {
   "motif": "slow harmonium chord",
-  "stories": 1
+  "stories": 2
  },
  "bhavatosh": {
   "motif": "distant temple bell",
@@ -617,6 +617,22 @@
  },
  "drivertwo": {
   "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "haradhan babu": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "boltu": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "poltu": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "morol babu": {
+  "motif": "low cello drone",
   "stories": 1
  }
 }

@@ -389,6 +389,67 @@
     "views": 1658460,
     "how": "watched"
    }
+  },
+  "2026-12-17@13": {
+   "why_watched": "Parents and children are drawn to universally recognized moral fables reimagined with cute animation, high-energy pacing, and an emotional, heart-tugging twist.",
+   "genre": "animal fable",
+   "premise_type": "a contest between an overconfident fast animal and a patient, humble rival with an emotional twist",
+   "structure": [
+    "Setup: The swift animal openly mocks the slow animal and issues a race challenge",
+    "Start: The race begins and the swift animal sprints far ahead with ease",
+    "Divergence: The swift animal becomes complacent or distracted and takes a break",
+    "Struggle: The slow animal pushes forward despite exhaustion and quiet sadness",
+    "Climax: The slow animal nears the finish line while the sleeping rival wakes in panic",
+    "Resolution: An emotional victory that imparts a lesson on humility and steady perseverance"
+   ],
+   "characters": [
+    {
+     "role": "boastful runner",
+     "age": "young",
+     "gender": "male",
+     "look": "slender build, long expressive ears, big curious eyes, smug smile",
+     "clothes": "bright sports vest or minimal stylized runner gear",
+     "manner": "zippy, hyperactive gestures, theatrical mocking laughs, easily distracted"
+    },
+    {
+     "role": "humble crawler",
+     "age": "child",
+     "gender": "male",
+     "look": "round sturdy shell, large tearful or determined eyes, short stubby limbs",
+     "clothes": "bare shell with subtle scarf or small cap",
+     "manner": "slow, steady footfalls, quiet nodding, emotionally expressive face"
+    }
+   ],
+   "places": [
+    "Vibrant forest track lined with wildflowers, clear sunny day",
+    "Resting tree shade by the dirt path, warm afternoon lighting"
+   ],
+   "hook": "An immediate close-up confrontation showing the proud runner teasing the sad, tearful little rival before a dramatic race countdown.",
+   "humour": "Exaggerated cartoon sprint poses contrasted with comically microscopic slow-motion crawling.",
+   "emotion": "Heartwarming and sympathetic, peaking at the moment the struggling competitor sheds a tear and chooses not to give up.",
+   "pacing": "Ultra-fast short-form tempo with shot transitions every 2 to 3 seconds and rapid voice delivery under 60 seconds total.",
+   "dialogue": "Lively voiceover narration paired with brief, high-pitched character exclamations and catchy sound effects.",
+   "animation": {
+    "style": "Brightly saturated 2D or 3D cartoon style with soft shading and large expressive facial features",
+    "shots": "Alternating extreme close-up facial reactions and dynamic horizontal tracking shots",
+    "camera": "Quick snap-zooms on emotional expressions and fast horizontal panning during runs",
+    "acting": "Squash-and-stretch body mechanics, heavy blinking, comical sweat beads, and exaggerated sorrowful expressions",
+    "backgrounds": "Painterly green woodlands with looping cartoon foliage and dirt pathways",
+    "effects": "Sprint dust clouds, sweat drops, tear gleams, and sparkling finish-line impacts"
+   },
+   "title_pattern": "[Traditional Animal Pair] ki story [Sad or Pleading Emoji] #[format] #[trend] #[medium]",
+   "their_plot": "A boastful hare challenges a gentle tortoise to a foot race across the woodland to mock his slow speed. The hare bolts far into the lead but grows carelessly overconfident and stops to sleep beside the path. The patient tortoise pushes through exhaustion and crosses the finish line first, humbling the arrogant hare.",
+   "do_not_copy": [
+    "Specific Hindi title phrasing 'Khargosh aur kachua ki story'",
+    "Exact proprietary character model assets",
+    "Specific licensed background music and sound-bite dubbing"
+   ],
+   "_src": {
+    "id": "Y2hRi8Kw7a4",
+    "title": "Khargosh aur kachua ki story 🥺 #shorts #trending #animation",
+    "views": 1558047,
+    "how": "read"
+   }
   }
  },
  "used": {
@@ -431,6 +492,16 @@
    "day": "2026-12-17",
    "title": "गरीब लड़की बनी अनोखी रहस्यमयी हवेली की बहुरानी || Cartoon Videos || A poor girl becomes the daughter",
    "views": 1658460
+  },
+  "bWPjXORoZWs": {
+   "day": "2026-12-17",
+   "title": "90s train journey🚆💙| 1990s story|Hindi cartoon|village life story",
+   "views": 1625408
+  },
+  "Y2hRi8Kw7a4": {
+   "day": "2026-12-17",
+   "title": "Khargosh aur kachua ki story 🥺 #shorts #trending #animation",
+   "views": 1558047
   }
  }
 }

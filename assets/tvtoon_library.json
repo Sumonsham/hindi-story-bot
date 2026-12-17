@@ -9871,6 +9871,598 @@
     ],
     "unlike_others": 4
    }
+  },
+  "lib_k_gouranga_2b442": {
+   "spec": {
+    "name_bn": "Gouranga",
+    "name_en": "lib_k_gouranga_2b442",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.918,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.925,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.07,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.95,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#120e0c",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0",
+     "beard": "#120e0c"
+    },
+    "accessories": [
+     "tilak",
+     "rudraksha"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Gouranga"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "32 years old, quiet Bengali man, slim build, brown skin, wearing a worn woollen monkey cap and faded green dhoti.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     68870,
+     38988
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_nimai_8c70a": {
+   "spec": {
+    "name_bn": "Nimai",
+    "name_en": "lib_k_nimai_8c70a",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.924,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.865,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.075,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 1.07,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none",
+     "lower": "lungi"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#1e1410",
+     "kurta": "#7a2a22",
+     "dhoti": "#3d6a8a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Nimai"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "26 years old, restless Bengali youth, lean body, wheat skin, wearing a thin red muffler around neck and rolled-up checked lungi.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     67870,
+     36295
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_customer_b099b": {
+   "spec": {
+    "name_bn": "Customer",
+    "name_en": "lib_k_customer_b099b",
+    "category": "elderly_male",
+    "age": 80,
+    "cast": "story_lib",
+    "personality": "the old story-teller of the haunted tales; wrapped in a shawl, whispers, then shouts the scary part",
+    "voice": "very old male, husky",
+    "height": 0.858,
+    "heads": 4.5,
+    "head": {
+     "shape": "heart",
+     "w": 0.795,
+     "ear": 1.25
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.071,
+     "eye_spacing": 0.41,
+     "iris": "#3a2a1a",
+     "nose": "pointed",
+     "nose_size": 1.0,
+     "mouth_w": 0.95,
+     "brow_thick": 1.2,
+     "brow_col": "#f4f4f0",
+     "wrinkles": true,
+     "beard": 0.6,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.68,
+     "chest": 0.62,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.12,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#c8c8c0",
+     "beard": "#f6f6f2",
+     "kurta": "#7a2a22",
+     "dhoti": "#2f3e5c",
+     "shoe": "#4a3020",
+     "lip": "#7a4a3a",
+     "shawl": "#6b4a32"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Customer"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "60 years old village elder, grey hair, wearing a thick shawl and carrying a long wooden umbrella.",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     51055,
+     28843
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bhuban_e6b2c": {
+   "spec": {
+    "name_bn": "Bhuban",
+    "name_en": "lib_k_bhuban_e6b2c",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.966,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.857,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.07,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "pointed",
+     "nose_size": 0.93,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#2a1a10",
+     "shirt": "#2e6a3a",
+     "trousers": "#7a2a22",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Bhuban"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "45 years old arrogant wholesaler, heavy build, wearing a rich woollen coat and gold rings on fingers.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     62299,
+     31595
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bhavatosh_954b5": {
+   "spec": {
+    "name_bn": "Bhavatosh",
+    "name_en": "lib_k_bhavatosh_954b5",
+    "category": "elderly_male",
+    "age": 80,
+    "cast": "story_lib",
+    "personality": "the old story-teller of the haunted tales; wrapped in a shawl, whispers, then shouts the scary part",
+    "voice": "very old male, husky",
+    "height": 0.914,
+    "heads": 4.5,
+    "head": {
+     "shape": "round",
+     "w": 0.849,
+     "ear": 1.25
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.064,
+     "eye_spacing": 0.41,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 1.11,
+     "mouth_w": 0.95,
+     "brow_thick": 1.2,
+     "brow_col": "#f4f4f0",
+     "wrinkles": true,
+     "beard": 0.6,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.68,
+     "chest": 0.62,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.12,
+     "shoe": "sandal",
+     "belly": 0.25
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#e8e8e0",
+     "beard": "#f6f6f2",
+     "kurta": "#c62828",
+     "dhoti": "#2e6a3a",
+     "shoe": "#4a3020",
+     "lip": "#7a4a3a",
+     "shawl": "#6b4a32",
+     "turban": "#efe6cf"
+    },
+    "accessories": [
+     "shawl",
+     "turban",
+     "jewel"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bhavatosh"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "55 years old wealthy Zamindar, stout body, wearing a grand red shawl, silk turban, and gold chains.",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     60686,
+     35646
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_driverone_ff412": {
+   "spec": {
+    "name_bn": "DriverOne",
+    "name_en": "lib_k_driverone_ff412",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.967,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.789,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.067,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "pointed",
+     "nose_size": 0.94,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#2a1a10",
+     "shirt": "#2e6a3a",
+     "trousers": "#2f3e5c",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "DriverOne"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "40 years old poor bullock cart driver, thin frame, shivering in a thin woollen shawl.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     62074,
+     32478
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_drivertwo_1b8b6": {
+   "spec": {
+    "name_bn": "DriverTwo",
+    "name_en": "lib_k_drivertwo_1b8b6",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.965,
+    "heads": 5.0,
+    "head": {
+     "shape": "long",
+     "w": 0.774,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.073,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "round",
+     "nose_size": 0.94,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#120e0c",
+     "shirt": "#3a3a3a",
+     "trousers": "#5a3a7a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "DriverTwo"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "38 years old cart driver, dark skin, holding a brass oil lamp.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "মিথ্যে গুড়ের লোভ ❄️🍯",
+   "key": "",
+   "made": "2026-12-16T22:56+00:00",
+   "check": {
+    "front_side_pixels": [
+     61567,
+     30820
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

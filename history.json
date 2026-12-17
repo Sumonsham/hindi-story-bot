@@ -5815,7 +5815,7 @@
    "yt_views": 2,
    "yt_avg_s": 30,
    "yt_avg_pct": 3.4,
-   "checked": "2026-12-13T22:34+00:00"
+   "checked": "2026-12-16T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5864,7 +5864,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.3,
-   "checked": "2026-12-13T22:34+00:00"
+   "checked": "2026-12-16T22:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6060,6 +6060,13 @@
    "views_before": 0,
    "at": "2026-12-13T04:35+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-17",
+   "old": "জগন্নাথের কথা পর্ব ৪: জগন্নাথের অসম্পূর্ণ বিগ্রহের গোপন রহস্য! 🕉️✨",
+   "new": "জগন্নাথের অসমাপ্ত মূর্তি তৈরির আসল রহস্য কী? | জগন্নাথের কথা পর্ব ৪",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -6140,10 +6147,10 @@
    "comments": 1,
    "views": 3,
    "length_s": 1100,
-   "yt_views": 0,
+   "yt_views": 3,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-13T22:34+00:00"
+   "checked": "2026-12-16T22:37+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6348,7 +6355,8 @@
   "title_test": {
    "result": "kept",
    "views": 2
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-14T11:20+00:00",
@@ -6528,6 +6536,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-16T11:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 102
   }
  },
  {
@@ -6561,7 +6573,17 @@
   "fb_story": "1091267117320605",
   "fb_reel2": "1157229553951328",
   "coloring": "122142934676735948",
-  "yt_short": "n7Y74zNmbE8"
+  "yt_short": "n7Y74zNmbE8",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 54,
+   "length_s": 1033,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-16T22:37+00:00"
+  }
  },
  {
   "date": "2026-12-16T05:36+00:00",
@@ -6598,12 +6620,7 @@
   "date": "2026-12-16T15:41+00:00",
   "lang": "bn",
   "slot": "2026-12-16@19",
-  "pending_comments": [
-   {
-    "id": "1944059336782085",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1597255108797351"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "bamakhepa",
   "idea": "the birth of Bama in Atla village and his family",
@@ -6628,5 +6645,52 @@
   "youtube": "NI8rX839kjc",
   "fb_reel": "1944059336782085",
   "fb_story": "1810070136715504"
+ },
+ {
+  "date": "2026-12-17T01:49+00:00",
+  "lang": "bn",
+  "slot": "2026-12-17@7",
+  "pending_comments": [
+   {
+    "id": "1175293774951362",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1184533807282648"
+   },
+   {
+    "id": "1900056898017656",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1184533807282648"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "Title idea: মিথ্যে গুড়ের লোভ\nLeads: Two jaggery-maker cousins: Gouranga (32, quiet, wears a worn woollen monkey cap and faded green dhoti) and Nimai (26, restless, wears a thin red muffler and rolled-up checked lungi).\nStory: In foggy Gopalpur village, Gouranga and Nimai stir a steaming earthen vat of fresh date-palm jaggery while Nimai daydreams aloud about living like a city raja. An old customer's umbrella poked into Nimai's ribs snaps them back to reality, followed by an arrogant wholesaler falsely claiming their batch smells sour and driving them from the winter market. Shivering at night in their cold hut before a framed picture of Goddess Lakshmi, Nimai complains that honesty brings no respect, while Gouranga recalls their father's counsel: 'Patience and clean toil yield sweet jaggery; watered down with greed, it turns bitter and freezes you.' Nimai convinces Gouranga to take a shortcut, traveling to wealthy Nababganj to sell cheap boiled sugar syrup mixed with yellow dye as 'Rare Royal Golden Gur'. Dressed in embroidered vests and grand yellow turbans beside shiny brass urns, their trick works wonders as rich townsfolk pay handsomely and praise the 'miracle winter syrup'. When the town Zamindar offers a pouch of gold coins for twenty jars to feed his daughter's wedding guests, Gouranga refuses to poison a holy celebration, but an angry Nimai splits from him to deliver the fake syrup alone. Along the dense misty trail, Nimai cheats two shivering cart-drivers out of their woollen shawls and brass lamps for bottles of dyed sugar water, eager to flee rich. Lost in the freezing marshland fog at nightfall, Nimai's cart gets trapped in icy mud, wild wolves encircle him, and his watery adulterated syrup refuses to burn when he tries using it to make a torch. Remembering his father's words, Nimai repents, breaks the fake pots to free the cart, builds a real fire from honest dry palm leaves to drive the beasts away, and returns weeping at dawn to Gouranga's warm hearth to embrace his cousin.\nPlaces: Gopalpur palm grove boiling yard, Village weekly market shed, Gouranga's drafty mud cottage, Nababganj central bazaar, Zamindar's outer garden gate, Foggy marshland cart trail, Gouranga's warm hearth in Gopalpur\nMoral (shown, not preached): Sweetness earned through deceit quickly turns bitter and leaves you in the cold.\n(from today's trend: ১৩ ডিগ্রিতে নামল কলকাতার পারদ! মরসুমের শীতলতম দিন বুধবার, কুয়াশার সতর্কতা দক্ষিণবঙ্গ জুড়ে - The biting winter cold wave and dense fog across Bengal make a story about winter palm jaggery makers warm, relatable, and visually charming for family audiences.)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "মিথ্যে গুড়ের লোভ ❄️🍯",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "গাড়ি হালকা ও আগুন জ্বালাতে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "শঠতা ও অসততার মিষ্টি ক্ষণস্থায়ী, কেবল সততার পরিশ্রমেই মেলে পরম শান্তি ও সুরক্ষা।",
+  "title_b": "সোনালী গুড়ের রহস্য ও নিমাইয়ের সাজা! 😱🔥",
+  "question_post": null,
+  "facebook": "1184533807282648",
+  "youtube": "vyho76v22rs",
+  "fb_reel": "1175293774951362",
+  "fb_story": "1509749754381153",
+  "fb_reel2": "1900056898017656",
+  "coloring": "122143055126735948",
+  "yt_short": "bFSUFIgG30E",
+  "riddle_post": "122143055474735948",
+  "riddle": {
+   "q": "তিনটি চোখ আছে তার কিন্তু দেখতে পায় না, মাথায় আছে জটা কিন্তু সন্যাসী সে নয় না! বলো তো সেটা কী?",
+   "a": "ডাব বা নারকেল"
+  }
  }
 ]

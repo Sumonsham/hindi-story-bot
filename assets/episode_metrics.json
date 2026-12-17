@@ -777,5 +777,67 @@
    }
   },
   "facebook": {}
+ },
+ "OETM7ykN-CU": {
+  "title": "শীতের হাটে মায়াবী পিঠে ও গোপালের বুদ্ধি | Gopal Bhar Golpo 🥟✨",
+  "date": "2026-12-13T08:12",
+  "age_days": 3,
+  "kind": "gopal",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 2,
+   "watch_min": 0,
+   "avg_s": 2,
+   "avg_pct": 0.2,
+   "subs": 0,
+   "sources": {
+    "YT_SEARCH": 100.0,
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
+ },
+ "sbZnpI1krBQ": {
+  "title": "দেবদেবীর জন্মকথা পর্ব ৪: স্তব্ধ বীণার সুর | মা সরস্বতী ও অক্ষরের আলো 🌺",
+  "date": "2026-12-13T15:43",
+  "age_days": 3,
+  "kind": "devdevi",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 1,
+   "watch_min": 0,
+   "avg_s": 22,
+   "avg_pct": 2.2,
+   "subs": 0,
+   "sources": {
+    "YT_SEARCH": 100.0,
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
+ },
+ "tp6u0tD1UcU": {
+  "title": "🌙 ঘুমপাড়ানি গল্প | 105 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
+  "date": "2026-12-13T19:30",
+  "age_days": 3,
+  "kind": "compilation",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 0,
+   "watch_min": 0,
+   "avg_s": 0,
+   "avg_pct": 0.0,
+   "subs": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
  }
 }

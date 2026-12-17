@@ -1,0 +1,74 @@
+{
+ "day": "2026-12-16",
+ "n": 12,
+ "median_len_min": 16.1,
+ "median_title_len": 92,
+ "hours_ist": [
+  7,
+  11,
+  12,
+  13,
+  14,
+  18,
+  19
+ ],
+ "words": [
+  "bangla",
+  "cartoon",
+  "golpo",
+  "bhuter",
+  "bengali",
+  "horror",
+  "animated"
+ ],
+ "top": [
+  {
+   "title": "পরীক্ষা শেষ মানেই নানুবাড়ি। নানাবাড়ির সেই দিনগুলি| ডিসেম্বরের ছুটি (পুরা গল্প)",
+   "views": 1533025,
+   "len_s": 1777,
+   "hour_ist": 12,
+   "title_len": 79,
+   "channel": "Bulbul Islam"
+  },
+  {
+   "title": "পিঠে খেকো শাকচুন্নী | ভৌতিক গল্প | Horror Comedy | Shakchunni Cartoon | Story Bird Golpo",
+   "views": 1421353,
+   "len_s": 1589,
+   "hour_ist": 7,
+   "title_len": 88,
+   "channel": "Story Bird"
+  },
+  {
+   "title": "আমার বউয়ের ফোনে লুকানো ছিল এক পুরোনো রহস্য! 😱 | বাংলা রহস্যময় গল্প | Bangla Story #banglacartoon",
+   "views": 937155,
+   "len_s": 181,
+   "hour_ist": 19,
+   "title_len": 98,
+   "channel": "Radioshammi. com"
+  },
+  {
+   "title": "জমিতে বুনো শুয়োর ও ডাইনি | Bhuter Cartoon | WILD PIG O DAINI | Horror Stories | Notun Bangla Golpo",
+   "views": 831073,
+   "len_s": 860,
+   "hour_ist": 7,
+   "title_len": 99,
+   "channel": "FairyToons Bhuter Cartoon"
+  },
+  {
+   "title": "শীতের বৃষ্টিতে অচেনা অতিথি | গরীবের ঘরে মেমসাহেব! Bengali Animated Story | Bangla Cartoon Golpo",
+   "views": 828144,
+   "len_s": 1140,
+   "hour_ist": 7,
+   "title_len": 95,
+   "channel": "ধাঁধা Point"
+  },
+  {
+   "title": "খেজুর রসের হাঁড়ির ভেতরে ডাইনির সংসার | Bhuter Cartoon | Bangla Notun Cartoon | Dainir Cartoon",
+   "views": 811527,
+   "len_s": 1010,
+   "hour_ist": 7,
+   "title_len": 93,
+   "channel": "Rupkothar Goppo - রূপকথার গপ্পো "
+  }
+ ]
+}

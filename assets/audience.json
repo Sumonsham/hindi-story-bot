@@ -1,0 +1,80 @@
+{
+ "day": "2026-12-16",
+ "youtube": {
+  "age_gender": [
+   [
+    "age25-34",
+    "male",
+    35.4
+   ],
+   [
+    "age25-34",
+    "female",
+    25.1
+   ],
+   [
+    "age35-44",
+    "male",
+    16.8
+   ],
+   [
+    "age18-24",
+    "male",
+    9.9
+   ],
+   [
+    "age18-24",
+    "female",
+    6.9
+   ],
+   [
+    "age35-44",
+    "female",
+    4.5
+   ]
+  ],
+  "countries": [
+   [
+    "BD",
+    3620
+   ],
+   [
+    "IN",
+    791
+   ],
+   [
+    "US",
+    143
+   ]
+  ],
+  "devices": [
+   [
+    "MOBILE",
+    5166
+   ],
+   [
+    "TV",
+    187
+   ],
+   [
+    "DESKTOP",
+    66
+   ],
+   [
+    "TABLET",
+    40
+   ]
+  ],
+  "subscribed": [
+   [
+    "UNSUBSCRIBED",
+    5448
+   ],
+   [
+    "SUBSCRIBED",
+    11
+   ]
+  ]
+ },
+ "facebook": {}
+}

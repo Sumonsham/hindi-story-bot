@@ -309,6 +309,86 @@
     "views": 10118273,
     "how": "watched"
    }
+  },
+  "2026-12-17@7": {
+   "why_watched": "Audiences are drawn to emotional rags-to-riches fairy tales that contrast an innocent girl's hardships against wealthy arrogance, promising moral vindication and destined love.",
+   "genre": "moral family drama / romantic fairy tale",
+   "premise_type": "an impoverished, hardworking orphan girl with a hidden mysterious past endures mistreatment while a wealthy family seeks a virtuous bride.",
+   "structure": [
+    "Introduction of the poor heroine suffering cold and nightmares about a lost childhood escape.",
+    "Warm bond shown between heroine and an elderly guardian figure despite poverty.",
+    "Heroine faces public humiliation and haughty dismissals while doing menial street labour.",
+    "Contrast introduced: grand wealthy mansion hosting an opulent family party full of boastful relatives.",
+    "The humble son of the rich family returns, scorning the lavish lifestyle and vanity of his elders.",
+    "Family conflict over values sets up the search for a grounded, genuine life partner."
+   ],
+   "characters": [
+    {
+     "role": "humble poor orphan heroine",
+     "age": "young",
+     "gender": "female",
+     "look": "slender, wide expressive eyes, dark long hair",
+     "clothes": "simple yellow salwar kameez with modest dupatta",
+     "manner": "polite, shivering, resilient, tearful yet determined to care for her elder"
+    },
+    {
+     "role": "kind elderly guardian / aunt",
+     "age": "old",
+     "gender": "female",
+     "look": "grey hair tied back, gentle round face, bindi",
+     "clothes": "modest saree paired with a warm woollen cardigan",
+     "manner": "protective, affectionate, speaks softly with concern"
+    },
+    {
+     "role": "grounded rich son / male lead",
+     "age": "young",
+     "gender": "male",
+     "look": "neat short hair, moustache, upright posture",
+     "clothes": "brown winter jacket over shirt and grey jeans with yellow muffler",
+     "manner": "principled, irritated by family arrogance, walks away from vain chatter"
+    },
+    {
+     "role": "arrogant wealthy matriarch",
+     "age": "old",
+     "gender": "female",
+     "look": "grey hair, heavy jewellery, spectacles",
+     "clothes": "elaborate printed silk saree with decorated shawl",
+     "manner": "loud, boastful, excessively proud of family status and palace"
+    }
+   ],
+   "places": [
+    "Humble village hut exterior and dark interior bedroom, bitter cold winter night",
+    "Bustling city street pavement outside clothing shop, bright sunny cold day",
+    "Lavish palace hall decorated with balloons and buffet catering, evening festive atmosphere",
+    "Grand mansion royal drawing room with ornate furniture, daytime"
+   ],
+   "hook": "Opens with an ornate title slide hinting at mystery and royal marriage, instantly followed by dramatic howling winter wind and a terrifying childhood flashback nightmare.",
+   "humour": "Comedic contrast of snooty socialite aunties obsessed with showing off jewellery and designer shoes.",
+   "emotion": "Pathos and sympathy for the freezing orphan doing honest work, shifting to righteous indignation against haughty customers.",
+   "pacing": "Deliberate narrative pace with clear expository dialogue scenes averaging 20-40 seconds per exchange.",
+   "dialogue": "Moralistic Hindi dialogue with omniscient deep narrator framing transitions; dramatic voice tones expressing either sweet piety or shrill snobbery.",
+   "animation": {
+    "style": "2D cutout puppet animation with thick line art, bright vivid colours, and steam breath particles",
+    "shots": "Medium two-shots for conversation, cut-ins to shoe polishing hands, and wide profile walk-ins",
+    "camera": "Mostly static staging with occasional slow digital pans across opulent palace backgrounds",
+    "acting": "Limited limb gestures, head turns, mouth flap synced to dialogue, vibrating trembling body loops for cold",
+    "backgrounds": "Illustrated semi-realistic backgrounds of village mud huts and grand palace interiors with detailed chandeliers",
+    "effects": "Animated puffing breath cold air smoke effects, glowing sun, floating festive balloons"
+   },
+   "title_pattern": "[Poor/Helpless Character] + [Becomes Royal/Mysterious Figure] + [Story Type] + [High emotion hook]",
+   "their_plot": "Mahi lives in extreme poverty with Sunita, tormented by nightmares of escaping a mansion in her childhood, and polishes shoes on the road to survive. Arrogant rich ladies humiliate Mahi when she accidentally damages a fancy shoe due to shivering in the freezing cold. Meanwhile, inside a grand palace, the humble Aditya returns from abroad and confronts his family over their empty boasting and ostentatious lifestyle.",
+   "do_not_copy": [
+    "Mahi",
+    "Aditya",
+    "Shoe polishing on city roadside causing damaged sandal conflict",
+    "Specific mystery mansion childhood escape flashback"
+   ],
+   "_src": {
+    "id": "HbUmjT9yoig",
+    "title": "गरीब लड़की बनी अनोखी रहस्यमयी हवेली की बहुरानी || Cartoon Videos || A poor girl becomes the daughter",
+    "views": 1658460,
+    "how": "watched"
+   }
   }
  },
  "used": {
@@ -346,6 +426,11 @@
    "day": "2026-12-16",
    "title": "पतंग कैसे उड़ती है? 🪁 How Kites Fly | Chiku aur Beep Hindi Cartoon #shorts",
    "views": 1021638
+  },
+  "HbUmjT9yoig": {
+   "day": "2026-12-17",
+   "title": "गरीब लड़की बनी अनोखी रहस्यमयी हवेली की बहुरानी || Cartoon Videos || A poor girl becomes the daughter",
+   "views": 1658460
   }
  }
 }

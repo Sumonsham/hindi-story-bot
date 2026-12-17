@@ -1,5 +1,5 @@
 {
- "day": "2026-12-16",
+ "day": "2026-12-17",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -136,6 +136,10 @@
   "2026-12-16": {
    "yt": 12,
    "fb": 203
+  },
+  "2026-12-17": {
+   "yt": 14,
+   "fb": 203
   }
  },
  "openings": {},
@@ -144,10 +148,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 12 subscriber (+1 আজ, +1 এই সপ্তাহে)",
-   "📘 Facebook: 203 follower (+0 আজ, +7 এই সপ্তাহে)",
+   "▶️ YouTube: 14 subscriber (+2 আজ, +3 এই সপ্তাহে)",
+   "📘 Facebook: 203 follower (+0 আজ, +4 এই সপ্তাহে)",
    "📺 গড়ে ভিডিওর 1% দেখা হচ্ছে",
-   "🏆 সেরা: দেবদেবীর জন্মকথা পর্ব ৩: অলৌকিক ক্ষীরসমুদ্রের রহস্ (👁 135)"
+   "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
+   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 65)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -155,28 +160,36 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "rows": 20,
-  "rules": [],
+  "rules": [
+   "Cut target video duration down to 3 to 6 minutes until average view duration improves.",
+   "Remove all episode tags like 'পর্ব ৩' or 'EP ১৪৪' from the front of titles.",
+   "Deliver the core conflict or punchline hook in the first 5 seconds instead of generic ambient sound.",
+   "Limit publishing to 1 strong video per day instead of 3 low-performing uploads.",
+   "Design thumbnails showing a single clear emotional character face rather than cluttered scenes."
+  ],
   "more": [
+   "gopal",
+   "bhutu",
    "bhootmoja",
-   "mahadev",
-   "keno"
+   "hanuman"
   ],
   "fewer": [
-   "gopal",
    "learn",
+   "itihas",
    "devdevi"
   ],
   "diagnosis_bn": [
-   "ভিডিওর রিটেনশন অত্যন্ত কম; 'keno' ভিডিওটিতে মাত্র ৩% প্লেব্যাকের পর দর্শকেরা দেখা বন্ধ করে দিয়েছে এবং গড় দেখার সময় মাত্র ২২ সেকেন্ড।",
-   "ফেসবুকে 'bhootmoja' (৭৫ ভিউ) ও 'mahadev' (৪৭ ভিউ) কিছুটা ভিউ পেলেও ইউটিউবে অধিকাংশ ভিডিওতে ভিউ ০ থেকে ৩-এর মধ্যে সীমাবদ্ধ।",
-   "দিনে ২-৩টি করে ১০-২০ মিনিটের দীর্ঘ ভিডিও আপলোড করা সত্ত্বেও দর্শকেরা আকৃষ্ট হচ্ছে না, যেমন ১০৪ মিনিটের ভিডিওটিতে ০ ভিউ এসেছে।",
-   "'gopal' সিরিজের ৫টি ভিডিও পোস্ট করা হলেও গড়ে ১টি-২টির বেশি ভিউ পাওয়া যায়নি।"
+   "ইউটিউবে দর্শক প্রথম কয়েক সেকেন্ডেই চলে যাচ্ছে; 'bhootmoja'-তে রিটেনশন মাত্র ১০% এবং 'learn'-এ মাত্র ০.৩%।",
+   "ফেসবুকে 'gopal' (২৭৬ ভিউ), 'bhutu' (৯৯ ভিউ) ও 'hanuman' (৬৫ ভিউ) কিছুটা চললেও ইউটিউবে প্রায় সব ভিডিওতে ভিউ ০ থেকে ২-এ আটকে আছে।",
+   "নতুন চ্যানেলের জন্য ১২ থেকে ২০ মিনিটের গল্প অত্যন্ত দীর্ঘ, এমনকি ১০৪ মিনিটের ভিডিওতেও ০ ভিউ এসেছে।",
+   "শিরোনামে 'পর্ব ৩' বা 'পর্ব ৫' লেখার কারণে নতুন দর্শক আগের পর্ব না দেখার ভয়ে ক্লিক করছে না।"
   ],
   "policy_bn": [
-   "একই দিনে একাধিক গণ-উৎপাদিত (mass-produced) দীর্ঘ ভিডিও আপলোডের কারণে ইউটিউব ও ফেসবুকের 'Repetitive Content' বা 'Low-effort Content' নীতিতে অ্যাকাউন্ট ঝুঁকিতে পড়তে পারে।"
+   "দিনে ৩টি করে দীর্ঘ ভিডিও আপলোড করলে প্ল্যাটফর্ম এটিকে রোবোটিক বা 'mass-produced/unoriginal content' হিসেবে চিহ্নিত করে রিচ বন্ধ করতে পারে।",
+   "বাচ্চাদের অ্যানিমেশনে 'Made for Kids' সেটিং সঠিকভাবে নির্ধারণ না করলে মনিটাইজেশন ঝুঁকি তৈরি হতে পারে।"
   ],
-  "data_enough": false
+  "data_enough": true
  }
 }

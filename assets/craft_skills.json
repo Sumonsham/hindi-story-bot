@@ -11,7 +11,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 11,
-   "score": 3.2,
+   "score": 5.2,
    "last_used": "2026-12-15@19"
   },
   {
@@ -25,7 +25,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 11,
-   "score": 3.2,
+   "score": 5.2,
    "last_used": "2026-12-15@19"
   },
   {
@@ -53,7 +53,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 3,
-   "score": 1.0,
+   "score": 2.0,
    "last_used": "2026-12-15@19"
   },
   {
@@ -67,7 +67,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 3,
-   "score": 0.6,
+   "score": 1.6,
    "last_used": "2026-12-15@13"
   },
   {
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 8,
-   "score": 1.6,
-   "last_used": "2026-12-16@13"
+   "used": 9,
+   "score": 4.6,
+   "last_used": "2026-12-17@7"
   },
   {
    "id": "cfe29132bc",
@@ -94,9 +94,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 2,
-   "score": 0.0,
-   "last_used": "2026-12-16@13"
+   "used": 3,
+   "score": 1.0,
+   "last_used": "2026-12-17@7"
   },
   {
    "id": "e90806ae47",
@@ -108,9 +108,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 1,
-   "score": 0.0,
-   "last_used": "2026-12-16@7"
+   "used": 2,
+   "score": 1.0,
+   "last_used": "2026-12-17@7"
   },
   {
    "id": "4f5d32ebb6",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 2,
-   "score": 0.0,
-   "last_used": "2026-12-16@13"
+   "used": 3,
+   "score": 1.0,
+   "last_used": "2026-12-17@7"
   }
  ],
  "days": {
@@ -177,6 +177,10 @@
     "wikipedia"
    ],
    "new": 3
+  },
+  "2026-12-17": {
+   "sources": [],
+   "new": 0
   }
  },
  "uses": {
@@ -252,6 +256,12 @@
    "b421253e40",
    "4f5d32ebb6",
    "39e19ec446"
+  ],
+  "2026-12-17@7": [
+   "cfe29132bc",
+   "b421253e40",
+   "4f5d32ebb6",
+   "e90806ae47"
   ]
  },
  "credited": [
@@ -262,7 +272,10 @@
   "2026-12-14@13",
   "2026-12-14@19",
   "2026-12-14@7",
-  "2026-12-15@7"
+  "2026-12-15@13",
+  "2026-12-15@19",
+  "2026-12-15@7",
+  "2026-12-16@7"
  ],
  "studied": [
   "wiki:Children's literature",

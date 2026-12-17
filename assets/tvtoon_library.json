@@ -10879,6 +10879,90 @@
     ],
     "unlike_others": 2
    }
+  },
+  "lib_k_villagers_6210a": {
+   "spec": {
+    "name_bn": "villagers",
+    "name_en": "lib_k_villagers_6210a",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.938,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.928,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.075,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 1.13,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#120e0c",
+     "kurta": "#4d5a2c",
+     "dhoti": "#5a3a7a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "gamchha_shoulder": "#c0392b"
+    },
+    "accessories": [
+     "gamchha_shoulder"
+    ],
+    "sample": false
+   },
+   "names": [
+    "villagers"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Group of rural Bengali villagers wearing simple dhotis, some with gamchhas on shoulders, varied expressions of shock and anger.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "রাতের নদীর ঘাটে ছোট্ট বামার পুজো 🌺",
+   "key": "",
+   "made": "2026-12-17T11:57+00:00",
+   "check": {
+    "front_side_pixels": [
+     69166,
+     37323
+    ],
+    "unlike_others": 2
+   }
   }
  }
 }

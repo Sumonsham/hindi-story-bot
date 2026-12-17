@@ -573,7 +573,7 @@
  },
  "sarbananda": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "didi": {
   "motif": "slow harmonium chord",
@@ -581,7 +581,7 @@
  },
  "rajkumari": {
   "motif": "low cello drone",
-  "stories": 1
+  "stories": 2
  },
  "ramcharan": {
   "motif": "glass wind chimes",
@@ -589,7 +589,7 @@
  },
  "bama_balak": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "nimai": {
   "motif": "low tanpura drone",
@@ -633,6 +633,10 @@
  },
  "morol babu": {
   "motif": "low cello drone",
+  "stories": 1
+ },
+ "villagers": {
+  "motif": "gentle santoor melody",
   "stories": 1
  }
 }

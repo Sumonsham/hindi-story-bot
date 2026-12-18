@@ -6049,7 +6049,8 @@ def write_story(history, lang, L, FONT):
             if _YTM.on() and key_:
                 import brain as _brv
                 _vf = lambda vid, p_: _brv._gemini([{"fileData": {"fileUri": f"https://www.youtube.com/watch?v={vid}"},
-                                                     "videoMetadata": {"startOffset": "0s", "endOffset": "480s"}},
+                                                     "videoMetadata": {"startOffset": "0s",
+                                                                       "endOffset": f"{int(env('YT_WATCH_SEC') or 1500)}s"}},
                                                     {"text": p_}], key_, extras.helper_models(key_)[:3], log, video=True)
                 sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
                 YTM_REC = _YTM.model_for(os.path.join(HERE, "assets"), "cartoon", sk_, _vf, log=log)
@@ -6119,6 +6120,7 @@ def write_story(history, lang, L, FONT):
                     part=part, prev=prev, total=total)
             story["_yt_model"] = {k: YTM_REC.get(k) for k in ("id", "title", "views")}
             story["_yt_sheet"] = _YTM.sheet_looks(YTM_REC)
+            story["_yt_board"] = _YTM.board_text(YTM_REC)
         except Exception as e:
             log("  youtube model check skipped:", str(e)[:120])
     if TREND_BP and TS_ is not None:                 # the originality guard: the trend's KIND, never its plot

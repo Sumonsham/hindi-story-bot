@@ -8719,6 +8719,9 @@ def set_cinema():
         log("  cinema school skipped:", str(e)[:120])
 
 
+STORY_SETS = {}       # (18 Dec 2026) this run's story sets (set_studio.py)
+
+
 def paint_set(tv_ep, i, s, story, painted, seed):
     """26 Nov 2026 (owner: the horror bot's 2.5D look for the cartoon's video, "logically"): the HYBRID 2.5D
     cartoon. Behind our own LIVE characters (they still walk, act and talk - nothing of them becomes a picture) the
@@ -8727,9 +8730,31 @@ def paint_set(tv_ep, i, s, story, painted, seed):
     place in one story keeps the same painting; a scene whose painting fails (or the free limit is over, or
     HYBRID_25D_BG=0) keeps our drawn place exactly as before. tvtoon/paintbg.py has the rules."""
     from tvtoon import paintbg as PB
+    sc_tv = tv_ep["scenes"][min(i, len(tv_ep["scenes"]) - 1)]
+    try:                                             # (owner, 18 Dec 2026) every story's OWN new vector sets, in the
+        import set_studio as _SST                    # look of its model video (set_studio.py) - before anything else
+        if _SST.on() and sc_tv.get("location") not in ("boat", "train_inside", "bus_inside", "tram_inside", "sky"):
+            key_ = (story.get("title"), len(story.get("scenes") or []))
+            if STORY_SETS.get("key") != key_:
+                _ref = None
+                try:
+                    import yt_model as _YTMr
+                    _ref = ((_YTMr.record(os.path.join(HERE, "assets"), (story.get("_yt_model") or {}).get("id")) or {})
+                            .get("blueprint"))
+                except Exception:
+                    _ref = None
+                paths_, _rep = _SST.build(story, story.get("scenes") or [], os.path.join(HERE, "assets"), ref=_ref or {},
+                                          text_fn=_SST.gemini_text, video_fn=None, bot="cartoon", log=log)
+                STORY_SETS.update(key=key_, paths=paths_)
+            p_ = (STORY_SETS.get("paths") or [None] * (i + 1))[min(i, len(STORY_SETS.get("paths") or [1]) - 1)]
+            if p_ and os.path.exists(p_):
+                w_ = sc_tv.setdefault("world", {})
+                w_["_bg_image"], w_["_story_set"] = p_, True
+                return p_
+    except Exception as e:
+        log("  set studio skipped:", str(e)[:150])
     if env("HYBRID_25D_BG") != "1" or MOCK or CF_QUOTA_OUT:   # (owner, 15 Dec 2026 20:46: our own drawn places only)
         return None
-    sc_tv = tv_ep["scenes"][min(i, len(tv_ep["scenes"]) - 1)]
     if sc_tv.get("location") in PAINT_SKIP or any(v.get("lane") == "tracks" or v.get("kind") == "train"
                                                   for v in sc_tv.get("vehicles") or []):
         return None

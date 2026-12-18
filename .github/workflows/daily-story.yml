@@ -105,6 +105,7 @@ jobs:
           # the TV cartoon (tvtoon) draws with cairo; if it cannot be installed, the old pictures are used
           ( sudo timeout 180 apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=15 install -y -qq libcairo2-dev pkg-config > /dev/null 2>&1 || true )
           pip install -q pycairo || echo "pycairo not installed - the cartoon falls back to the old pictures"
+          pip install -q cairosvg || echo "cairosvg not installed - the set studio uses its own drawings"
 
       - name: Keep the free voice model saved between runs
         if: env.USE_FREE_MODEL == '1' && github.event.inputs.mode != 'live' && github.event.inputs.mode != 'write' && github.event.inputs.mode != 'assets'
@@ -186,6 +187,7 @@ jobs:
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '30 4 * * 0' && 'compilation') || '' }}
           JOB_LIMIT_MINUTES: "312"   # (10 Dec 2026) the job stops at 320 min (timeout-minutes) - not 350
           ANIM_MODE: ${{ vars.ANIM_MODE || 'tvtoon' }}   # (owner, 14 Dec 2026: 'victor character rakhte bollam') the vector puppets again; repo variable ANIM_MODE=painted = the painted 2D cartoon
+          STORY_SETS: ${{ vars.STORY_SETS || '1' }}   # (owner, 18 Dec 2026) every story's own new sets
           CARTOON_STYLE: ${{ vars.CARTOON_STYLE || '2d' }}
           KAHANI_STYLE: ${{ vars.KAHANI_STYLE || '1' }}     # (owner, 15 Dec 2026) the reference-script style + trending topics; 0 = the old category programme
           KAHANI_TOPICS: ${{ vars.KAHANI_TOPICS || '1' }}   # 0 = the style without the day's trending topic

@@ -1,25 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-15T22:45+00:00",
+  "made": "2026-12-18T01:40+00:00",
   "lessons": [
-   "Focus heavily on mythology and divine origins, as categories like 'mahadev' and 'devdevi' achieved the highest view counts (up to 223 views).",
-   "Keep mythlogical narratives and character introduction segments tightly paced in the first few chapters, as audience drop-offs happen early (around 3 to 4 percent marks).",
-   "Lower-performing educational and experimental formats need more dramatic hooks at the very beginning to capture immediate viewer attention.",
-   "Shorter, curiosity-driven episodes with high-stakes mysteries perform better than predictable narrative arcs.",
-   "Maintain consistent uploads in high-performing slots, but evaluate if the current storytelling length aligns with audience retention caps."
+   "Focus on high-stakes moral dilemmas: Videos like 'Greedy Metalsmith' and 'Magic Mirror' performed significantly better than abstract educational content.",
+   "Prioritize 'Mystery' and 'Supernatural' themes: Titles mentioning 'Secret', 'Mystery', or 'Magic' consistently drive higher engagement than generic episode titles.",
+   "Keep openings tight: Data shows viewers drop off around the 30% mark; start stories directly with the conflict or a mysterious event rather than slow introductions.",
+   "Leverage established characters: Gopal Bhar and mythological figures (Bamakhepa, Hanuman) have higher baseline interest than original or educational characters.",
+   "Use shorter, punchy narratives: The best-performing videos are self-contained stories that resolve within a single episode, avoiding long-form series fatigue."
   ],
   "titles": [
-   "Titles that pose direct, intriguing questions or highlight hidden secrets (e.g., 'রহস্য', 'কীভাবে') drive higher initial clicks.",
-   "Using emotional or high-impact descriptive words like 'মহাডিব্য জন্ম' or 'মহাদেবের শুভ বিবাহ' immediately signals high value to the target demographic.",
-   "Swapping underperforming titles for action-oriented and mystery-focused alternatives (title_b) helps salvage engagement on slower videos."
+   "Use emotional triggers: Titles that promise a 'punishment' for greed or a 'secret' reveal get more clicks than descriptive episode numbers.",
+   "Include visual emojis: Titles with emojis (e.g., 😱, 🪙, 👻) perform better as they stand out in the feed.",
+   "Focus on the 'Why' or 'How': Titles that pose a question (e.g., 'Why did Hanuman forget his power?') create curiosity gaps that drive clicks."
   ],
   "requests": [
-   "Stories featuring personal writing, letters, and traditional ink-pots (দোয়াত-কলমে চিঠি)",
-   "Favorite alphabets and educational characters from the lessons (প্রিয় বর্ণ)",
-   "Personal pilgrimage and spiritual experiences regarding the 51 Shakti Peethas (শক্তিপীঠ দর্শন)",
-   "Moral dilemmas about apologizing and admitting mistakes (ভুল করলে ক্ষমা চাওয়া)",
-   "Seasonal winter treats and traditional sweets like Nolen Gur Pithe (নলেন গুড়ের পিঠে)",
-   "Life lessons and personal anecdotes regarding overcoming pride and ego (অহংকার)"
+   "Stories involving moral dilemmas and consequences for greed.",
+   "More content featuring the early life of Bamakhepa.",
+   "Ghost-themed stories set in mundane locations like train stations or schools.",
+   "Interactive segments where viewers can choose the outcome of a character's decision.",
+   "Stories about magical objects with hidden, mysterious properties.",
+   "Content that explores the 'secret' origins of well-known mythological figures."
   ]
  }
 }

@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 32
+  "stories": 33
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 17
+  "stories": 18
  },
  "mithu": {
   "motif": "low cello drone",
@@ -541,7 +541,7 @@
  },
  "haradhan": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "shopper1": {
   "motif": "dark sitar drone",
@@ -553,7 +553,7 @@
  },
  "zamindar": {
   "motif": "low cello drone",
-  "stories": 1
+  "stories": 2
  },
  "trader1": {
   "motif": "low tanpura drone",
@@ -668,6 +668,34 @@
   "stories": 1
  },
  "bandit": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "jishnu": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "kesto": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "boy": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "manager": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "villager 1": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "villager 2": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "nagen": {
   "motif": "slow harmonium chord",
   "stories": 1
  }

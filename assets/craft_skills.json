@@ -66,9 +66,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 3,
+   "used": 4,
    "score": 1.6,
-   "last_used": "2026-12-15@13"
+   "last_used": "2026-12-18@13"
   },
   {
    "id": "b421253e40",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 11,
+   "used": 12,
    "score": 6.6,
-   "last_used": "2026-12-18@7"
+   "last_used": "2026-12-18@13"
   },
   {
    "id": "cfe29132bc",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 5,
+   "used": 6,
    "score": 3.0,
-   "last_used": "2026-12-18@7"
+   "last_used": "2026-12-18@13"
   },
   {
    "id": "e49d7eb49e",
@@ -150,8 +150,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 0,
-   "score": 0.0
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-18@13"
   },
   {
    "id": "a57c31926b",
@@ -321,6 +322,12 @@
    "b421253e40",
    "4f5d32ebb6",
    "a57c31926b"
+  ],
+  "2026-12-18@13": [
+   "e4f6d1756e",
+   "b421253e40",
+   "4f5d32ebb6",
+   "4d50c305b2"
   ]
  },
  "credited": [

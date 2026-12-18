@@ -530,6 +530,85 @@
     "views": 1552955,
     "how": "read"
    }
+  },
+  "2026-12-18@13": {
+   "why_watched": "Children and parents are captivated by relatable childhood mysteries and gentle supernatural thrill, especially the eerie idea of familiar play spaces becoming haunted after dark.",
+   "genre": "spooky mystery adventure / moral ghost story",
+   "premise_type": "a tight-knit group of children investigating an uncanny nocturnal event in a familiar daytime play area despite warnings",
+   "structure": [
+    "Daytime normalcy established as children play and discuss a local spooky rumor about an everyday object",
+    "First night omen where someone witnesses the object moving mysteriously under moonlight",
+    "Group pact formed where the children decide to secretly sneak out at night to investigate",
+    "Stealth journey through dark, eerie surroundings filled with atmospheric false alarms",
+    "Tense encounter at the site as the mysterious figure or ghostly movement is confronted directly",
+    "The reveal where the uncanny phenomenon is exposed as either a natural misunderstanding or a poignant, harmless truth",
+    "Warm resolution where fear turns into laughter, relief, and a lesson on courage and superstition"
+   ],
+   "characters": [
+    {
+     "role": "bold child investigator / group leader",
+     "age": "child",
+     "gender": "male",
+     "look": "slim, sharp eyes, messy black hair, confident stance",
+     "clothes": "bright t-shirt and rolled-up shorts",
+     "manner": "gestures actively, whispers urgently, walks ahead with cautious bravado"
+    },
+    {
+     "role": "timid friend / comedic relief",
+     "age": "child",
+     "gender": "male",
+     "look": "chubby, round wide eyes, expressive nervous face",
+     "clothes": "striped cotton polo shirt and knee-length shorts",
+     "manner": "clutches friends, stammers, reacts with exaggerated jumps at small noises"
+    },
+    {
+     "role": "clever observer / skeptic",
+     "age": "child",
+     "gender": "female",
+     "look": "neat braided hair, inquisitive eyebrows, alert posture",
+     "clothes": "traditional kurti or frock with small earrings",
+     "manner": "crosses arms, observes details closely, speaks with logical reasoning"
+    },
+    {
+     "role": "mysterious figure / nocturnal stranger",
+     "age": "old",
+     "gender": "female",
+     "look": "hunched posture, silver disheveled hair, deeply lined weathered face",
+     "clothes": "faded white or grey saree draped loosely",
+     "manner": "moves slowly with quiet rhythm, speaks in a gentle, melancholic whisper"
+    }
+   ],
+   "places": [
+    "Rural village playground by an ancient banyan tree at pitch-black midnight with drifting ground mist",
+    "Cozy courtyard and bedroom interior of a village home during twilight with warm lantern glow",
+    "Narrow unpaved village lane flanked by bamboo groves under pale blue moonlight"
+   ],
+   "hook": "Close-up of a rustic wooden swing rocking empty in the moonlight with a rhythmic creak while an eerie voice whispers a question about who sits there at night.",
+   "humour": "Comedic panic reactions, slapstick tripping over roots in the dark, and mistaking harmless nocturnal animals for terrifying specters.",
+   "emotion": "Tense, spine-tingling anticipation that softens into heartfelt warmth and relief once the mystery is unraveled.",
+   "pacing": "Brisk setup in daylight, transitioning into slow, quiet suspense during the nighttime stakeout, punctuated by rapid comedic frights.",
+   "dialogue": "Colloquial Bengali village dialogue with dramatic narrator pauses, hushed conspiratorial whispers, and sudden alarmed squeals.",
+   "animation": {
+    "style": "Vibrant 2D vector style with stark contrast between warm daytime palettes and saturated indigo-blue night palettes",
+    "shots": "Alternates between atmospheric wide establishing night shots and tight dramatic close-ups of wide-eyed characters",
+    "camera": "Slow forward creep towards eerie focal points, punctuated by sudden whip-pans during jump-scare moments",
+    "acting": "Exaggerated facial expressions of terror and determination, trembling limbs, and synchronised group reactions",
+    "backgrounds": "Painterly Bengali rural landscapes featuring rustic huts, moonlit bamboo groves, and textured tree bark",
+    "effects": "Creeping fog overlays, rhythmic swing shadow animation, moonlight rim lighting, and subtle lens flare"
+   },
+   "title_pattern": "[Spooky Intriguing Question about a Common Object or Time] [Scared Emoji] | [Peer Group Reference + Mystery Hook] | [Category Label]",
+   "their_plot": "Four neighborhood children hear strange rumors about a playground swing moving by itself late at night and decide to investigate after dark. When they sneak out past bedtime and corner the swaying swing, they come face-to-face with a startling figure that terrifies them at first. They soon discover the harmless and touchingly real reason behind the nightly visits, resolving their fear and returning home enlightened.",
+   "do_not_copy": [
+    "Specific character names and exact visual outfits of the four children",
+    "The exact identity or backstory of the person found on the swing",
+    "Proprietary channel intro sequence, signature music cues, and specific dialogue catchphrases"
+   ],
+   "_src": {
+    "id": "LNUuyKG0-e8",
+    "title": "Who Was on the Swing at Night? 😨 | A Mysterious Story of Four Kids | Cartoon Story",
+    "views": 2087813,
+    "how": "read"
+   }
   }
  },
  "used": {
@@ -587,6 +666,11 @@
    "day": "2026-12-18",
    "title": "পরীক্ষা শেষ মানেই নানুবাড়ি। নানাবাড়ির সেই দিনগুলি| ডিসেম্বরের ছুটি (পুরা গল্প)",
    "views": 1552955
+  },
+  "LNUuyKG0-e8": {
+   "day": "2026-12-18",
+   "title": "Who Was on the Swing at Night? 😨 | A Mysterious Story of Four Kids | Cartoon Story",
+   "views": 2087813
   }
  }
 }

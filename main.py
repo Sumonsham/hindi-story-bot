@@ -5416,6 +5416,13 @@ def save_script(slot, got):
         if isinstance(got, dict) and isinstance(got.get("story"), dict):
             if SADHAK is not None and got.get("category") == SADHAK.SID:
                 got["story"]["_setting_hint"] = SADHAK.data().get("setting", "")
+                try:                                 # (owner, 18 Dec 2026) everyone ages together (logic.py R11)
+                    _th = (got.get("theme") or ["", ""])[1]
+                    _pt = SADHAK.parts()[SADHAK.topics().index(_th)]
+                    got["story"]["_series_life"] = dict(SADHAK.data().get("life") or {}, id=SADHAK.SID,
+                                                        hero_age=_pt.get("hero_age"))
+                except Exception:
+                    pass
             _PPD.build(got["story"], bot="cartoon", log=log)
     except Exception as _e:
         log("  pre-production skipped:", str(_e)[:100])
@@ -6034,8 +6041,26 @@ def write_story(history, lang, L, FONT):
                 extra += CS.web_seed(cpath_, "cartoon", key_, gemini_models(key_)[:3], sk_, log=log)
         except Exception as e:
             log("  craft school skipped:", str(e)[:100])
-    TREND_BP, TS_ = None, None
-    if part < 2 and not CREATOR.get("story") and env("TREND_STUDIO") != "0" and not MOCK and category != "bamakhepa":
+    TREND_BP, TS_, YTM_REC = None, None, None
+    if part < 2 and not CREATOR.get("story") and not MOCK and category != "bamakhepa":
+        try:                                         # (owner, 18 Dec 2026) every cartoon modelled on the most watched
+            import yt_model as _YTM                  # story cartoon of the week + its character sheet (yt_model.py)
+            key_ = env("GEMINI_API_KEY")
+            if _YTM.on() and key_:
+                import brain as _brv
+                _vf = lambda vid, p_: _brv._gemini([{"fileData": {"fileUri": f"https://www.youtube.com/watch?v={vid}"},
+                                                     "videoMetadata": {"startOffset": "0s", "endOffset": "480s"}},
+                                                    {"text": p_}], key_, extras.helper_models(key_)[:3], log, video=True)
+                sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
+                YTM_REC = _YTM.model_for(os.path.join(HERE, "assets"), "cartoon", sk_, _vf, log=log)
+                if YTM_REC:
+                    extra += _YTM.rule(YTM_REC, "cartoon")
+                    extra += ("\nCOLOURFUL: a bright, colourful cartoon world - vivid clothes, sunny or warmly lit places, "
+                              "cheerful colours in every scene (night scenes lit warm and readable).\n")
+        except Exception as e:
+            log("  youtube model skipped:", str(e)[:120])
+    if part < 2 and not CREATOR.get("story") and env("TREND_STUDIO") != "0" and not MOCK and category != "bamakhepa" \
+            and not YTM_REC:
         # (owner, 14 Dec 2026: "Youtube, facebook theke trending story bar kore sei onusare video banaben") the
         # episode is modelled on a much-watched Bengali cartoon of this week, studied by watching it (trend_studio.py)
         try:
@@ -6061,7 +6086,7 @@ def write_story(history, lang, L, FONT):
             log("  lessons skipped:", str(e)[:100])
     if category == "bamakhepa":                      # (owner, 16 Dec 2026) the saved life only: no trend / season /
         extra = ""                                   # song / viewer-wish / lesson rules that could add anything
-    if KAHANI and category == "kahani":
+    if KAHANI and category == "kahani" and not YTM_REC:      # (the YouTube model gives its own structure)
         extra += KS.style_rule(KS.premise_text(KAH) if KAH else None)
     vote_ideas = None
     if slot_hour == 13 and env("VOTE") != "0" and not KAHANI:      # viewers choose tomorrow evening's story
@@ -6080,6 +6105,22 @@ def write_story(history, lang, L, FONT):
                   "narrator, sounds and fun small moments - never new main events or a different ending. Keep it "
                   "child-friendly. If something is unclear or missing, fill it in the creator's own spirit.\n")
     story = team_story(lang, theme, history, extra_rules=extra, part=part, prev=prev, total=total)   # v118: the team
+    if YTM_REC:                                      # (18 Dec 2026) never a copy of the model video's plot
+        try:
+            import yt_model as _YTM
+            import brain as _brv
+            key_ = env("GEMINI_API_KEY")
+            _close, _why = _YTM.too_close(YTM_REC, story, lambda p_: _brv._gemini([{"text": p_}], key_,
+                                                                                    extras.helper_models(key_)[:3], log), log=log)
+            if _close:
+                story = team_story(lang, theme, history, extra_rules=extra + (
+                    "\nORIGINALITY - THE LAST DRAFT COPIED THE MODEL VIDEO (" + _why + "). Keep the same KIND of story "
+                    "and characters, but invent a completely NEW chain of events, new names, new lines and a new title.\n"),
+                    part=part, prev=prev, total=total)
+            story["_yt_model"] = {k: YTM_REC.get(k) for k in ("id", "title", "views")}
+            story["_yt_sheet"] = _YTM.sheet_looks(YTM_REC)
+        except Exception as e:
+            log("  youtube model check skipped:", str(e)[:120])
     if TREND_BP and TS_ is not None:                 # the originality guard: the trend's KIND, never its plot
         try:
             key_ = env("GEMINI_API_KEY")
@@ -6316,6 +6357,16 @@ def main():
         try:
             from tvtoon import kidsbot as tvk
             tv_ep = tvk.plan(story, category)
+            try:                                     # (owner, 18 Dec 2026: the boy Bama drawn as the tallest)
+                from tvtoon import logic as _LGa         # every character at the size of his age in this story
+                _LGa.fit_ages(tv_ep, story, log=log)
+            except Exception as e_:
+                log("  age check skipped:", str(e_)[:120])
+            try:                                     # (owner, 18 Dec 2026) nothing ever shown twice (tvtoon/unique.py)
+                from tvtoon import unique as _UQ
+                _UQ.apply_ep(tv_ep, SLOT or "", log=log)
+            except Exception as e_:
+                log("  never-twice skipped:", str(e_)[:120])
             TVEP[0] = tv_ep
             pups = [None] * len(scenes)               # (the old puppets stay only as the fallback for Lumi Didi)
             log(f"Cartoon (tvtoon): {len(tv_ep['scenes'])} scenes, cast " +

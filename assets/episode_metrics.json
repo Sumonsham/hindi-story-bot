@@ -839,5 +839,77 @@
    }
   },
   "facebook": {}
+ },
+ "pVAsSqNBUF8": {
+  "title": "শিখি মজায় পর্ব ৮: অক্ষরাপুরীর জাদুকরী সাত বর্ণ 🐿️✨",
+  "date": "2026-12-14T02:45",
+  "age_days": 3,
+  "kind": "learn",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 0,
+   "watch_min": 0,
+   "avg_s": 0,
+   "avg_pct": 0.0,
+   "subs": 0,
+   "sources": {
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
+ },
+ "eCMYBg42MVI": {
+  "title": "কুয়াশার খাঁচায় সোনার ধুলো! ❄️🍯 | গোপাল ভাঁড়ের সেরা বুদ্ধি",
+  "date": "2026-12-14T07:31",
+  "age_days": 3,
+  "kind": "gopal",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 3,
+   "watch_min": 0,
+   "avg_s": 18,
+   "avg_pct": 1.9,
+   "subs": 0,
+   "sources": {
+    "YT_CHANNEL": 33.3,
+    "YT_SEARCH": 33.3,
+    "RELATED_VIDEO": 33.3,
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
+ },
+ "UAbdzEFbrCY": {
+  "title": "মহাদেবের কথা পর্ব ৪: মহাদেবের একান্ন শক্তিপীঠের অলৌকিক জন্ম ও দুই ভাইয়ের মহাপরীক্ষা! 🕉️✨",
+  "date": "2026-12-14T11:20",
+  "age_days": 3,
+  "kind": "mahadev",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 93,
+   "watch_min": 44,
+   "avg_s": 29,
+   "avg_pct": 3.6,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 95.7,
+    "YT_OTHER_PAGE": 2.2,
+    "NO_LINK_OTHER": 1.1,
+    "SUBSCRIBER": 1.1
+   },
+   "curve_points": 85,
+   "at_25pct": 2.3,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 12.6
+   }
+  },
+  "facebook": {}
  }
 }

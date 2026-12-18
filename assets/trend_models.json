@@ -450,6 +450,86 @@
     "views": 1558047,
     "how": "read"
    }
+  },
+  "2026-12-18@7": {
+   "why_watched": "Families and children watch for the comforting nostalgia of post-exam relief, rural holiday freedom, and the universally cherished bond between grandchildren and their maternal grandparents.",
+   "genre": "Nostalgic family comedy / rural slice-of-life",
+   "premise_type": "Children escaping strict academic routines to spend seasonal winter holidays enjoying simple village adventures at their grandparents' home.",
+   "structure": [
+    "Exam hall release and collective euphoria over starting winter vacation",
+    "Packing bags and embarking on a nostalgic trip to the maternal village home",
+    "Warm welcome by affectionate grandparents with traditional winter hospitality",
+    "Daily carefree mischief, open field play, and village exploration with peers",
+    "A minor, comical mishap during an outdoor rural escapade",
+    "Comfort and resolution under the loving care and home cooking of grandparents",
+    "Bittersweet winter evening farewell promising to return next year"
+   ],
+   "characters": [
+    {
+     "role": "Exuberant city child",
+     "age": "child",
+     "gender": "male",
+     "look": "Chubby cheeks, large curious eyes, messy black hair",
+     "clothes": "Colorful knitted sweater over casual denim",
+     "manner": "Bouncy, easily excited, talks fast with boundless energy"
+    },
+    {
+     "role": "Pampering grandmother",
+     "age": "old",
+     "gender": "female",
+     "look": "Soft wrinkled face, silver hair in a loose low bun, kind smile",
+     "clothes": "Classic handloom cotton sari with a light woolen shawl",
+     "manner": "Slow, protective, constantly offering food and affectionate head pats"
+    },
+    {
+     "role": "Indulgent grandfather",
+     "age": "old",
+     "gender": "male",
+     "look": "Lean build, spectacles perched low, thin grey mustache",
+     "clothes": "Checked lungi, white kurta, and a wrapped chador",
+     "manner": "Chuckles warmly, tells folktales, lets kids get away with small mischief"
+    },
+    {
+     "role": "Mischievous village cousin",
+     "age": "child",
+     "gender": "female",
+     "look": "Athletic, bright eyes, quick braided hair",
+     "clothes": "Bright salwar suit with rolled-up sleeves and dusty sneakers",
+     "manner": "Confident, daring, leads outdoor tree-climbing and field adventures"
+    }
+   ],
+   "places": [
+    "School courtyard bursting with departing students on a clear afternoon",
+    "Rural mud-and-brick homestead with an open courtyard in foggy December morning light",
+    "Lush green village pond bank and mustard field under bright midday winter sun",
+    "Warm clay veranda illuminated by a lantern glow during a chilly rural evening"
+   ],
+   "hook": "The loud final school bell rings, and students burst through the gates tossing their bags into the air while shouting plans for village holidays.",
+   "humour": "Slapstick village mishaps like slipping while plucking fruit, dodging grumpy domestic ducks, and competitive overeating of seasonal sweet cakes.",
+   "emotion": "Heartfelt warmth and bittersweet nostalgia, peaking when the family gathers around an open hearth eating steaming seasonal treats.",
+   "pacing": "Fast and energetic during the school escape and travel, easing into a cozy, lingering tempo during village life.",
+   "dialogue": "Lively conversational Bengali featuring everyday family banter, warm affectionate teasing, and sweet grandparent nicknames without voiceover narration.",
+   "animation": {
+    "style": "Clean 2D digital animation with soft outlines and vibrant earthy village tones contrasted with misty pastel skies",
+    "shots": "Wide establishing shots of scenic countryside alternating with intimate medium close-ups during character interactions",
+    "camera": "Gentle horizontal tracking along village paths, static theatrical shots on verandas, and quick push-ins for comedic shock",
+    "acting": "Broad, bouncy gestures for children; gentle, grounded, and expressive facial warmth for elderly characters",
+    "backgrounds": "Detailed rural Bengali architecture, date palm clusters, thatched roofs, earthen stoves, and misty open fields",
+    "effects": "Drifting morning fog, glowing lantern flickers, and soft rising steam from traditional earthen cooking"
+   },
+   "title_pattern": "[Milestone/Event + Meaning] | [Evocative Memory Phrase] | [Season/Occasion tag + (Format indicator)]",
+   "their_plot": "Students celebrate the conclusion of their final exams and travel directly to their maternal grandparents' countryside home for the December break. Once there, they spend carefree winter days exploring rural surroundings, plucking seasonal fruit, and eating traditional treats prepared by their doting grandparents. After a series of playful outdoor misadventures, the holiday concludes on a tender note as the children prepare to head back home.",
+   "do_not_copy": [
+    "Exact proprietary character designs or recurring channel mascots",
+    "Specific proprietary catchphrases and theme jingles",
+    "Direct replication of exact family dialogue scripts and naming conventions"
+   ],
+   "_src": {
+    "id": "n4giPMeok6w",
+    "title": "পরীক্ষা শেষ মানেই নানুবাড়ি। নানাবাড়ির সেই দিনগুলি| ডিসেম্বরের ছুটি (পুরা গল্প)",
+    "views": 1552955,
+    "how": "read"
+   }
   }
  },
  "used": {
@@ -502,6 +582,11 @@
    "day": "2026-12-17",
    "title": "Khargosh aur kachua ki story 🥺 #shorts #trending #animation",
    "views": 1558047
+  },
+  "n4giPMeok6w": {
+   "day": "2026-12-18",
+   "title": "পরীক্ষা শেষ মানেই নানুবাড়ি। নানাবাড়ির সেই দিনগুলি| ডিসেম্বরের ছুটি (পুরা গল্প)",
+   "views": 1552955
   }
  }
 }

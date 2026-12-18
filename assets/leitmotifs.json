@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 31
+  "stories": 32
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 16
+  "stories": 17
  },
  "mithu": {
   "motif": "low cello drone",
@@ -181,7 +181,7 @@
  },
  "driver": {
   "motif": "soft eerie music box melody",
-  "stories": 1
+  "stories": 2
  },
  "village head": {
   "motif": "low tanpura drone",
@@ -637,6 +637,38 @@
  },
  "villagers": {
   "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "shanto": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "haridas": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "headman": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "passenger 1": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "passenger 2": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "merchant": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "dock worker": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "bandit": {
+  "motif": "slow harmonium chord",
   "stories": 1
  }
 }

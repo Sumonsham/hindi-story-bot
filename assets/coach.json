@@ -1,5 +1,5 @@
 {
- "day": "2026-12-17",
+ "day": "2026-12-18",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -140,6 +140,10 @@
   "2026-12-17": {
    "yt": 14,
    "fb": 203
+  },
+  "2026-12-18": {
+   "yt": 15,
+   "fb": 203
   }
  },
  "openings": {},
@@ -148,8 +152,8 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 14 subscriber (+2 আজ, +3 এই সপ্তাহে)",
-   "📘 Facebook: 203 follower (+0 আজ, +4 এই সপ্তাহে)",
+   "▶️ YouTube: 15 subscriber (+1 আজ, +4 এই সপ্তাহে)",
+   "📘 Facebook: 203 follower (+0 আজ, +3 এই সপ্তাহে)",
    "📺 গড়ে ভিডিওর 1% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
    "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 65)"
@@ -160,35 +164,35 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "rows": 20,
   "rules": [
-   "Cut target video duration down to 3 to 6 minutes until average view duration improves.",
-   "Remove all episode tags like 'পর্ব ৩' or 'EP ১৪৪' from the front of titles.",
-   "Deliver the core conflict or punchline hook in the first 5 seconds instead of generic ambient sound.",
-   "Limit publishing to 1 strong video per day instead of 3 low-performing uploads.",
-   "Design thumbnails showing a single clear emotional character face rather than cluttered scenes."
+   "Replace ambient 'sound' openings with immediate character dialogue ('voice') within the first 3 seconds.",
+   "Cut video duration from 12-20 minutes down to 4-7 minutes to improve completion rate.",
+   "Reduce publishing frequency to 1 video per day instead of 3 automated daily drops to prevent spam suppression.",
+   "Remove episode tags like 'পর্ব ৪' or 'EP ১৪৪' from titles to avoid turning away casual viewers.",
+   "Focus thumbnails and titles on suspense or funny conflicts rather than generic mythological phrases."
   ],
   "more": [
    "gopal",
+   "kahani",
    "bhutu",
-   "bhootmoja",
-   "hanuman"
+   "bhootmoja"
   ],
   "fewer": [
    "learn",
-   "itihas",
-   "devdevi"
+   "devdevi",
+   "itihas"
   ],
   "diagnosis_bn": [
-   "ইউটিউবে দর্শক প্রথম কয়েক সেকেন্ডেই চলে যাচ্ছে; 'bhootmoja'-তে রিটেনশন মাত্র ১০% এবং 'learn'-এ মাত্র ০.৩%।",
-   "ফেসবুকে 'gopal' (২৭৬ ভিউ), 'bhutu' (৯৯ ভিউ) ও 'hanuman' (৬৫ ভিউ) কিছুটা চললেও ইউটিউবে প্রায় সব ভিডিওতে ভিউ ০ থেকে ২-এ আটকে আছে।",
-   "নতুন চ্যানেলের জন্য ১২ থেকে ২০ মিনিটের গল্প অত্যন্ত দীর্ঘ, এমনকি ১০৪ মিনিটের ভিডিওতেও ০ ভিউ এসেছে।",
-   "শিরোনামে 'পর্ব ৩' বা 'পর্ব ৫' লেখার কারণে নতুন দর্শক আগের পর্ব না দেখার ভয়ে ক্লিক করছে না।"
+   "ইউটিউবে রিটেনশন মারাত্মক কম; 'ম্যাজিক আয়নার রহস্য' ভিডিওতে ৩% সময়েই দর্শকেরা ভিডিও ছেড়েছে (yt_drop_at_pct: 3%) এবং গড় ভিউ মাত্র ১০% বা ৭১ সেকেন্ড।",
+   "ইউটিউবে ভিউ প্রায় শূন্য হলেও ফেসবুকে তুলনামূলক ভালো সাড়া মিলছে, যেমন 'গোপাল ভাঁড়'-এ ২৭৬ ভিউ এবং 'লোভী স্যাকরা'-তে ১১৩ ভিউ এসেছে।",
+   "প্রতিদিন ৩টি করে ১২ থেকে ২০ মিনিটের দীর্ঘ ভিডিও আপলোড হচ্ছে, যা নতুন চ্যানেলের দর্শক ধরে রাখার পক্ষে মাত্রাতিরিক্ত বড়।",
+   "প্রায় সব ভিডিওতে 'sound' ওপেনিং ব্যবহার করা হয়েছে; একমাত্র ভয়েস ওপেনিং থাকা 'ভুতুর কাণ্ড' ভিডিওটি ফেসবুকে ৯৯ ভিউ পেয়েছে।"
   ],
   "policy_bn": [
-   "দিনে ৩টি করে দীর্ঘ ভিডিও আপলোড করলে প্ল্যাটফর্ম এটিকে রোবোটিক বা 'mass-produced/unoriginal content' হিসেবে চিহ্নিত করে রিচ বন্ধ করতে পারে।",
-   "বাচ্চাদের অ্যানিমেশনে 'Made for Kids' সেটিং সঠিকভাবে নির্ধারণ না করলে মনিটাইজেশন ঝুঁকি তৈরি হতে পারে।"
+   "দিনে ৩টি লম্বা স্বয়ংক্রিয় ভিডিও প্রকাশ করলে ইউটিউবের 'repetitive and mass-produced content' এবং ফেসবুকের 'low-effort content' হিসেবে মনিটাইজেশন বাতিল হতে পারে।",
+   "বাচ্চাদের কনটেন্ট হিসেবে চিহ্নিত হলে সঠিক 'Made for Kids' সেটিংস ও এআই কনটেন্ট ডিসক্লোজার না দিলে চ্যানেল পেনাল্টির ঝুঁকিতে পড়বে।"
   ],
   "data_enough": true
  }

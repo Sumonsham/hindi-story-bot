@@ -39,7 +39,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 6,
-   "score": 1.6,
+   "score": 2.6,
    "last_used": "2026-12-16@13"
   },
   {
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 10,
-   "score": 4.6,
-   "last_used": "2026-12-17@13"
+   "used": 11,
+   "score": 6.6,
+   "last_used": "2026-12-18@7"
   },
   {
    "id": "cfe29132bc",
@@ -95,7 +95,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 4,
-   "score": 1.0,
+   "score": 3.0,
    "last_used": "2026-12-17@13"
   },
   {
@@ -109,7 +109,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 3,
-   "score": 1.0,
+   "score": 2.0,
    "last_used": "2026-12-17@13"
   },
   {
@@ -122,9 +122,50 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 4,
-   "score": 1.0,
-   "last_used": "2026-12-17@13"
+   "used": 5,
+   "score": 3.0,
+   "last_used": "2026-12-18@7"
+  },
+  {
+   "id": "e49d7eb49e",
+   "kind": "structure",
+   "name": "Dual-Track Visual Counterpoint",
+   "how": "Script the spoken narration or character dialogue to maintain an innocent, matter-of-fact, or authoritative tone while directing the visual animation to actively contradict the words. Allow the visual gags and physical perils to carry the story's true escalating conflict so that the spoken line acts merely as an ironic foil. This dynamic forces the young viewer to bridge the gap between what is heard and what is seen, amplifying both suspense and comedic relief.",
+   "check": "Reading the spoken script alone leaves the comedic climax unexplained, as the punchline depends entirely on visual action running counter to the voice track.",
+   "source": "wikipedia",
+   "source_title": "Picture book",
+   "url": "https://en.wikipedia.org/wiki/Picture_book",
+   "day": "2026-12-18",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-18@7"
+  },
+  {
+   "id": "e4f6d1756e",
+   "kind": "plot",
+   "name": "Abstract Query Physicalization",
+   "how": "Open the narrative with an innocent protagonist pondering a grand, intangible life question or emotional conundrum. Transform this philosophical inquiry into a concrete episodic journey where the hero visits various local figures who interpret the abstract idea solely through their physical trades and daily labor. Conclude the episode by having the protagonist synthesize these disparate, tangible demonstrations into a comforting, childlike rule of thumb.",
+   "check": "Verify that the protagonist's quest begins with a purely abstract concept that is resolved entirely through tangible, hands-on interactions with working characters.",
+   "source": "wikipedia",
+   "source_title": "Picture book",
+   "url": "https://en.wikipedia.org/wiki/Picture_book",
+   "day": "2026-12-18",
+   "used": 0,
+   "score": 0.0
+  },
+  {
+   "id": "a57c31926b",
+   "kind": "dialogue",
+   "name": "Acoustic Cadence Vocabulary Tiering",
+   "how": "Introduce rich, poetic, or sophisticated vocabulary within rhythmic, grandiloquent character lines, but immediately anchor them with earthy, sensory reactions. Follow every high-sounding statement with a plainspoken, instinctive retort or expressive physical movement from a companion that translates the intent instantly. This delights older listeners with verbal music while ensuring young children follow the emotional stakes without stumbling.",
+   "check": "Confirm that every complex, elevated word is immediately paired with a basic, sensory action or colloquial retort that clarifies its meaning contextually.",
+   "source": "wikipedia",
+   "source_title": "Picture book",
+   "url": "https://en.wikipedia.org/wiki/Picture_book",
+   "day": "2026-12-18",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-18@7"
   }
  ],
  "days": {
@@ -181,6 +222,12 @@
   "2026-12-17": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-18": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -268,6 +315,12 @@
    "b421253e40",
    "4f5d32ebb6",
    "e90806ae47"
+  ],
+  "2026-12-18@7": [
+   "e49d7eb49e",
+   "b421253e40",
+   "4f5d32ebb6",
+   "a57c31926b"
   ]
  },
  "credited": [
@@ -281,7 +334,9 @@
   "2026-12-15@13",
   "2026-12-15@19",
   "2026-12-15@7",
-  "2026-12-16@7"
+  "2026-12-16@13",
+  "2026-12-16@7",
+  "2026-12-17@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -293,6 +348,8 @@
   "writer:Abanindranath Tagore (Kheerer Putul, Buro Angla)",
   "wiki:Folk tale",
   "wiki:Gopal Bhar",
-  "writer:the Jataka tales"
+  "writer:the Jataka tales",
+  "writer:Aesop's fables",
+  "wiki:Picture book"
  ]
 }

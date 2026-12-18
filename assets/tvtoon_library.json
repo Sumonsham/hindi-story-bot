@@ -10963,6 +10963,427 @@
     ],
     "unlike_others": 2
    }
+  },
+  "lib_k_haridas_4dc23": {
+   "spec": {
+    "name_bn": "Haridas",
+    "name_en": "lib_k_haridas_4dc23",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.84,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.849,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.072,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.93,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#2a2a2a",
+     "kurta": "#2e7d32",
+     "dhoti": "#efe6cf",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "patched"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Haridas"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "28 years old Bengali man, calm and sincere face, short black hair, wearing a patched brown woollen muffler, faded green kurta, cream pyjama, carrying a brass tea pot.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo 2026 | শীতের অলৌকিক চা ❄️☕",
+   "key": "",
+   "made": "2026-12-17T22:49+00:00",
+   "check": {
+    "front_side_pixels": [
+     55389,
+     30793
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_shanto_989c8": {
+   "spec": {
+    "name_bn": "Shanto",
+    "name_en": "lib_k_shanto_989c8",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.916,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.985,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 0.87,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a2a2a",
+     "kurta": "#f2f0e8",
+     "dhoti": "#c62828",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Shanto"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "24 years old energetic Bengali young man, short messy black hair, impatient sharp eyes, wearing a torn red sweater, white pyjama, continuously wiping a brass kettle with a cloth.",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo 2026 | শীতের অলৌকিক চা ❄️☕",
+   "key": "",
+   "made": "2026-12-17T22:49+00:00",
+   "check": {
+    "front_side_pixels": [
+     67015,
+     38038
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_driver_788d2": {
+   "spec": {
+    "name_bn": "Driver",
+    "name_en": "lib_k_driver_788d2",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.992,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.959,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.066,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 1.02,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#1e1410",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0",
+     "moustache": "#1e1410",
+     "beard": "#1e1410"
+    },
+    "accessories": [
+     "tilak",
+     "shawl",
+     "rudraksha"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Driver"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "40 years old village bullock-cart driver, thick moustache, wearing a brown woollen monkey cap and dark blue shawl over a simple dhoti.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo 2026 | শীতের অলৌকিক চা ❄️☕",
+   "key": "",
+   "made": "2026-12-17T22:49+00:00",
+   "check": {
+    "front_side_pixels": [
+     81351,
+     50195
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_headman_c9063": {
+   "spec": {
+    "name_bn": "Headman",
+    "name_en": "lib_k_headman_c9063",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.039,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.787,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.069,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "broad",
+     "nose_size": 1.12,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.25
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#120e0c",
+     "shirt": "#6a3a8a",
+     "trousers": "#2f3e5c",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "moustache": "#120e0c"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Headman"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "50 years old arrogant bazaar headman, stout build, wide thick handlebar moustache, wearing a rich purple woollen coat and dark shawl.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo 2026 | শীতের অলৌকিক চা ❄️☕",
+   "key": "",
+   "made": "2026-12-17T22:49+00:00",
+   "check": {
+    "front_side_pixels": [
+     71545,
+     38549
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bandit_4336b": {
+   "spec": {
+    "name_bn": "Bandit",
+    "name_en": "lib_k_bandit_4336b",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.12,
+    "heads": 5.0,
+    "head": {
+     "shape": "oval",
+     "w": 0.8,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.065,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "round",
+     "nose_size": 0.98,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#120e0c",
+     "shirt": "#2f3e5c",
+     "trousers": "#8a4a2a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "beard": "#120e0c"
+    },
+    "accessories": [
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bandit"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "45 years old tall fierce bandit leader, dark rough skin, wild untamed hair and beard, wearing a red turban, dark vest, holding a curved iron ramda blade.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo 2026 | শীতের অলৌকিক চা ❄️☕",
+   "key": "",
+   "made": "2026-12-17T22:49+00:00",
+   "check": {
+    "front_side_pixels": [
+     83666,
+     43875
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

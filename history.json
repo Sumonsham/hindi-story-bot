@@ -6248,6 +6248,13 @@
    "views_before": 0,
    "at": "2026-12-14T22:36+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-18",
+   "old": "দেবদেবীর জন্মকথা পর্ব ৪: স্তব্ধ বীণার সুর | মা সরস্বতী ও অক্ষরের আলো 🌺",
+   "new": "মা সরস্বতীর জন্ম ও অক্ষর আবিষ্কারের পৌরাণিক কাহিনী | দেবদেবীর জন্মকথা",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -6496,7 +6503,8 @@
   "title_test": {
    "result": "kept",
    "views": 282
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-15T14:37+00:00",
@@ -6662,7 +6670,21 @@
   "facebook": "1597255108797351",
   "youtube": "NI8rX839kjc",
   "fb_reel": "1944059336782085",
-  "fb_story": "1810070136715504"
+  "fb_story": "1810070136715504",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 106,
+   "length_s": 898,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-17T22:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 106
+  }
  },
  {
   "date": "2026-12-17T01:49+00:00",
@@ -6700,6 +6722,16 @@
   "riddle": {
    "q": "তিনটি চোখ আছে তার কিন্তু দেখতে পায় না, মাথায় আছে জটা কিন্তু সন্যাসী সে নয় না! বলো তো সেটা কী?",
    "a": "ডাব বা নারকেল"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 277,
+   "length_s": 1027,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-17T22:34+00:00"
   }
  },
  {
@@ -6734,12 +6766,7 @@
   "date": "2026-12-17T15:29+00:00",
   "lang": "bn",
   "slot": "2026-12-17@19",
-  "pending_comments": [
-   {
-    "id": "2084536625569867",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1153955017227809"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "bamakhepa",
   "idea": "little Bama's secret worship by the river",
@@ -6764,5 +6791,52 @@
   "youtube": "cgJf2DJ3qmM",
   "fb_reel": "2084536625569867",
   "fb_story": "2054070475525932"
+ },
+ {
+  "date": "2026-12-18T01:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-18@7",
+  "pending_comments": [
+   {
+    "id": "1494971225405405",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4522880364690972"
+   },
+   {
+    "id": "986430737672095",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4522880364690972"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "Title idea: চা-ওয়ালার লোভ\nLeads: Brothers Haridas (28, calm and sincere, wears a patched brown woollen muffler and faded green kurta) and Shanto (24, impatient and ambitious, wears a torn red sweater and continually wipes his brass kettle).\nStory: At a frosty village crossroads, Haridas and Shanto shiver over a sputtering clay stove boiling spiced tea, as Shanto daydreams aloud of owning a glittering three-storied winter tea pavilion in the capital. Lost in his grand vision, Shanto forgets the pot until an impatient bullock-cart driver shouts, jolting them both as steaming tea boils over into the fire. The haughty bazaar headman marches over, kicks their mud stove apart for making a mess without paying extra hush money, and evicts them into the biting wind. That night in their damp shanty under a faded picture of Goddess Lakshmi, Haridas laments their poverty while recalling their late father's advice: 'A single earthen cup of honest milk and pure ginger warms the soul; water down the pot, and you drown your own fortune.' Driven by desperation, Shanto persuades Haridas to relocate to the freezing river-wharf town of Ranighat with a deceptive shortcut: boiling bitter yellow roots and molasses to sell as 'Himalayan Miracle Warmth Brew' that allegedly banishes winter chills forever. Dressed in dramatic saffron shawls with rudraksha beads and shiny brass cups, the brothers fool shivering ferry passengers, rapidly piling up clay jars filled with coins. When the town's wealthy merchant offers five hundred silver coins to cater an entire chilly wedding party, Haridas's conscience awakens to his father's words and he refuses to serve a fake cure, causing Shanto to curse him, take the advance, and storm off alone. Consumed by greed, Shanto secretly dilutes the brew with ditch water to cheat shivering dock workers, pockets the extra coins, and slips into the freezing midnight mist to escape to the city. Deep inside the pitch-black, frost-bitten sal forest, shivering uncontrollably and trapped by armed bandits, Shanto remembers his father's advice, tearfully empties his fraud coin sack, uses his last dry twigs to brew genuine hot ginger tea from his personal flask, and offers it unconditionally to the freezing robbers. Moved by the pure, life-saving warmth, the bandits return his empty kettle and spare his life, allowing a remorseful Shanto to run back, embrace Haridas, and rebuild their modest, honest tea stall together.\nPlaces: Frosty village crossroads, Brothers' damp tin-roof shanty, Ranighat river ferry wharf, Banyan tree marketplace, Merchant's grand mansion gates, Freezing foggy sal forest trail, Abandoned woodcutter's hearth\nMoral (shown, not preached): খাঁটি সততার তাপেই জীবনের সবথেকে বড় বরফ গলে যায়।\n(from today's trend: মরশুমের শীতলতম দিন কলকাতায়, ১২ ডিগ্রির ঘরে নামল পারদ - Winter chill is at its peak across Bengal, making stories about warming roadside tea stalls, steaming earthen cups, and winter hardships instantly relatable and cozy for family audiences.)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo ২০২৬ | শীতের অলৌকিক চা ❄️☕",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "খাঁটি আদা-দুধের চা"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "খাঁটি সততার তাপেই জীবনের সবথেকে বড় বরফ গলে যায়।",
+  "title_b": "লোভী চা-ওয়ালা ও অলৌকিক শীতের চা | শীতের নতুন বাংলা কার্টুন ❄️🔥",
+  "question_post": null,
+  "facebook": "4522880364690972",
+  "youtube": "PbBWPkvMxE8",
+  "fb_reel": "1494971225405405",
+  "fb_story": "1870141074030027",
+  "fb_reel2": "986430737672095",
+  "coloring": "122143158752735948",
+  "yt_short": "rGE8OnuRPG4",
+  "riddle_post": "122143160942735948",
+  "riddle": {
+   "q": "গরম জলে ডুব দিলে আমি লাল-বাদামি হয়ে যাই, কনকনে শীতে সবার মন আমি কাড়ি ভাই! বলতো আমি কে?",
+   "a": "চা (Tea)"
+  }
  }
 ]

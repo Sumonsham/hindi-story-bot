@@ -12064,6 +12064,92 @@
     ],
     "unlike_others": 2
    }
+  },
+  "lib_k_uncle_d5b2a": {
+   "spec": {
+    "name_bn": "uncle",
+    "name_en": "lib_k_uncle_d5b2a",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.891,
+    "heads": 4.4,
+    "head": {
+     "shape": "long",
+     "w": 0.91,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.075,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 1.02,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "kurta": "#4d5a2c",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#2a1a10",
+     "gamchha_head": "#b8312f"
+    },
+    "accessories": [
+     "shawl",
+     "gamchha_head"
+    ],
+    "sample": false
+   },
+   "names": [
+    "uncle"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Prosperous middle-aged Bengali villager, stout build, white dhoti with a grey shawl, short grey-black hair, stern face with thick moustache.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা পর্ব ৩: বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো 🌺",
+   "key": "",
+   "made": "2026-12-18T11:54+00:00",
+   "check": {
+    "front_side_pixels": [
+     62347,
+     35278
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

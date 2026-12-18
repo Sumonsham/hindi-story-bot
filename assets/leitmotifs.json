@@ -581,15 +581,15 @@
  },
  "rajkumari": {
   "motif": "low cello drone",
-  "stories": 2
+  "stories": 3
  },
  "ramcharan": {
   "motif": "glass wind chimes",
-  "stories": 1
+  "stories": 2
  },
  "bama_balak": {
   "motif": "gentle santoor melody",
-  "stories": 2
+  "stories": 3
  },
  "nimai": {
   "motif": "low tanpura drone",
@@ -697,6 +697,10 @@
  },
  "nagen": {
   "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "uncle": {
+  "motif": "soft eerie music box melody",
   "stories": 1
  }
 }

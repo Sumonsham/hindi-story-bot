@@ -6162,7 +6162,15 @@ def write_story(history, lang, L, FONT):
     return {"lang": lang, "category": category, "continues": continues, "episode": episode, "festival": festival, "part": part, "prev": prev, "series_id": series_id, "slot_hour": slot_hour, "story": story, "theme": theme, "total": total, "vnames": vnames, "vote_ideas": vote_ideas, "voted": voted, "weekday": weekday, "creator": dict(CREATOR)}
 
 
+KNOWN_MODES = {"", "auto", "story", "write", "assets", "amavasya", "compilation", "live", "tvtoon_demo", "rig_demo",
+               "rig_art", "painted_demo"}
+
+
 def main():
+    if env("MODE") not in KNOWN_MODES:
+        # (18 Dec 2026) a mode this code does not know is NEVER run as a normal posting run
+        log(f"UNKNOWN MODE '{env('MODE')}' - this code does not know it; nothing is made, nothing is posted")
+        return
     if env("MODE") == "tvtoon_demo":                 # (14 Dec 2026) the upgraded vector cartoon (nothing posted)
         import tvtoon_demo
         return tvtoon_demo.main()

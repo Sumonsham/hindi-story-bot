@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 11,
+   "used": 12,
    "score": 5.2,
-   "last_used": "2026-12-15@19"
+   "last_used": "2026-12-19@7"
   },
   {
    "id": "1fe1ab7b70",
@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 11,
+   "used": 12,
    "score": 5.2,
-   "last_used": "2026-12-15@19"
+   "last_used": "2026-12-19@7"
   },
   {
    "id": "39e19ec446",
@@ -52,9 +52,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 3,
+   "used": 4,
    "score": 2.0,
-   "last_used": "2026-12-15@19"
+   "last_used": "2026-12-19@7"
   },
   {
    "id": "4d50c305b2",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 12,
-   "score": 6.6,
-   "last_used": "2026-12-18@13"
+   "used": 13,
+   "score": 8.6,
+   "last_used": "2026-12-19@7"
   },
   {
    "id": "cfe29132bc",
@@ -95,7 +95,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 4,
-   "score": 3.0,
+   "score": 4.0,
    "last_used": "2026-12-17@13"
   },
   {
@@ -109,7 +109,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 3,
-   "score": 2.0,
+   "score": 3.0,
    "last_used": "2026-12-17@13"
   },
   {
@@ -123,7 +123,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 6,
-   "score": 3.0,
+   "score": 5.0,
    "last_used": "2026-12-18@13"
   },
   {
@@ -137,7 +137,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 1,
-   "score": 0.0,
+   "score": 1.0,
    "last_used": "2026-12-18@7"
   },
   {
@@ -165,7 +165,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 1,
-   "score": 0.0,
+   "score": 1.0,
    "last_used": "2026-12-18@7"
   }
  ],
@@ -229,6 +229,10 @@
     "wikipedia"
    ],
    "new": 3
+  },
+  "2026-12-19": {
+   "sources": [],
+   "new": 0
   }
  },
  "uses": {
@@ -328,6 +332,12 @@
    "b421253e40",
    "4f5d32ebb6",
    "4d50c305b2"
+  ],
+  "2026-12-19@7": [
+   "c9d8fcb9e0",
+   "b421253e40",
+   "1fe1ab7b70",
+   "91fefaadeb"
   ]
  },
  "credited": [
@@ -343,7 +353,9 @@
   "2026-12-15@7",
   "2026-12-16@13",
   "2026-12-16@7",
-  "2026-12-17@7"
+  "2026-12-17@13",
+  "2026-12-17@7",
+  "2026-12-18@7"
  ],
  "studied": [
   "wiki:Children's literature",

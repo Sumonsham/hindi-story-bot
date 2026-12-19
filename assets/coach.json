@@ -1,5 +1,5 @@
 {
- "day": "2026-12-18",
+ "day": "2026-12-19",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -144,6 +144,10 @@
   "2026-12-18": {
    "yt": 15,
    "fb": 203
+  },
+  "2026-12-19": {
+   "yt": 16,
+   "fb": 207
   }
  },
  "openings": {},
@@ -152,9 +156,9 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 15 subscriber (+1 আজ, +4 এই সপ্তাহে)",
-   "📘 Facebook: 203 follower (+0 আজ, +3 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 1% দেখা হচ্ছে",
+   "▶️ YouTube: 16 subscriber (+1 আজ, +5 এই সপ্তাহে)",
+   "📘 Facebook: 207 follower (+4 আজ, +6 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 2% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
    "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 65)"
   ],
@@ -164,35 +168,34 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "rows": 20,
   "rules": [
-   "Replace ambient 'sound' openings with immediate character dialogue ('voice') within the first 3 seconds.",
-   "Cut video duration from 12-20 minutes down to 4-7 minutes to improve completion rate.",
-   "Reduce publishing frequency to 1 video per day instead of 3 automated daily drops to prevent spam suppression.",
-   "Remove episode tags like 'পর্ব ৪' or 'EP ১৪৪' from titles to avoid turning away casual viewers.",
-   "Focus thumbnails and titles on suspense or funny conflicts rather than generic mythological phrases."
+   "Cut target video duration down to 4-7 minutes until average percentage viewed exceeds 30%.",
+   "Replace generic sound openings with an immediate high-stakes voice hook or character conflict within the first 3 seconds.",
+   "Remove duplicate story concepts and titles like 'চালাক সাইকেল মিস্ত্রি' immediately to avoid spam penalties.",
+   "Do not add irrelevant or misleading metadata tags like 'New Bangla Natok ২০২৬' to an animated cartoon."
   ],
   "more": [
-   "gopal",
    "kahani",
-   "bhutu",
+   "gopal",
+   "mahadev",
    "bhootmoja"
   ],
   "fewer": [
    "learn",
    "devdevi",
-   "itihas"
+   "bedtime"
   ],
   "diagnosis_bn": [
-   "ইউটিউবে রিটেনশন মারাত্মক কম; 'ম্যাজিক আয়নার রহস্য' ভিডিওতে ৩% সময়েই দর্শকেরা ভিডিও ছেড়েছে (yt_drop_at_pct: 3%) এবং গড় ভিউ মাত্র ১০% বা ৭১ সেকেন্ড।",
-   "ইউটিউবে ভিউ প্রায় শূন্য হলেও ফেসবুকে তুলনামূলক ভালো সাড়া মিলছে, যেমন 'গোপাল ভাঁড়'-এ ২৭৬ ভিউ এবং 'লোভী স্যাকরা'-তে ১১৩ ভিউ এসেছে।",
-   "প্রতিদিন ৩টি করে ১২ থেকে ২০ মিনিটের দীর্ঘ ভিডিও আপলোড হচ্ছে, যা নতুন চ্যানেলের দর্শক ধরে রাখার পক্ষে মাত্রাতিরিক্ত বড়।",
-   "প্রায় সব ভিডিওতে 'sound' ওপেনিং ব্যবহার করা হয়েছে; একমাত্র ভয়েস ওপেনিং থাকা 'ভুতুর কাণ্ড' ভিডিওটি ফেসবুকে ৯৯ ভিউ পেয়েছে।"
+   "ইউটিউবে ওয়াচটাইম অত্যন্ত খারাপ; 'মহাদেব' ভিডিওতে ৯৩ ভিউ এলেও দর্শকরা গড়ে মাত্র ২৯ সেকেন্ড (৩.৬%) দেখেই বেরিয়ে যাচ্ছে এবং ৩%-এই বড় ড্রপ হচ্ছে।",
+   "ফেসবুকে গল্পগুলো তুলনামূলক বেশি চলছে (যেমন গোপাল ভাঁড় ২৭৬ ভিউ, মিথ্যে গুড়ের লোভ ২৭৭ ভিউ), কিন্তু ইউটিউবে ভিউ প্রায় শূন্যের কোঠায় নেমে গেছে।",
+   "ভিডিওর দৈর্ঘ্য ১৫ থেকে ১৯ মিনিট রাখা হলেও দর্শকরা শুরুর ১ মিনিটও দেখছে না, ফলে বড় ভিডিও অ্যালগরিদমে নেগেটিভ সিগন্যাল দিচ্ছে।",
+   "অধিকাংশ ভিডিওতে শুধু 'sound' দিয়ে শুরু হওয়ায় শুরুর হুক দুর্বল হয়েছে, যার কারণে দর্শকরা প্রথম কয়েক সেকেন্ডেই ভিডিও ছেড়ে দিচ্ছে।"
   ],
   "policy_bn": [
-   "দিনে ৩টি লম্বা স্বয়ংক্রিয় ভিডিও প্রকাশ করলে ইউটিউবের 'repetitive and mass-produced content' এবং ফেসবুকের 'low-effort content' হিসেবে মনিটাইজেশন বাতিল হতে পারে।",
-   "বাচ্চাদের কনটেন্ট হিসেবে চিহ্নিত হলে সঠিক 'Made for Kids' সেটিংস ও এআই কনটেন্ট ডিসক্লোজার না দিলে চ্যানেল পেনাল্টির ঝুঁকিতে পড়বে।"
+   "কার্টুন ভিডিওতে 'New Bangla Natok' জাতীয় বিভ্রান্তিকর টাইটেল দিলে মিসলিডিং মেটাডাটা পলিসি ভায়োলেশন হতে পারে।",
+   "একই সাইকেল মিস্ত্রির গল্প সামান্য বদলে দুবার আপলোড করায় ইউটিউব ও ফেসবুকে রিপিটিটিভ এবং লো-এফোর্ট কনটেন্ট হিসেবে ডিমনেটাইজেশনের ঝুঁকি রয়েছে।"
   ],
   "data_enough": true
  }

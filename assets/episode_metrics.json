@@ -911,5 +911,97 @@
    }
   },
   "facebook": {}
+ },
+ "L3I3ukhqIzU": {
+  "title": "ভুতুর কাণ্ড: কুয়াশা স্টেশন ও কাঠের ট্রাঙ্ক! 🚂👻",
+  "date": "2026-12-15T01:35",
+  "age_days": 3,
+  "kind": "bhutu",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 112,
+   "watch_min": 116,
+   "avg_s": 66,
+   "avg_pct": 6.0,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 92.9,
+    "SUBSCRIBER": 3.6,
+    "YT_OTHER_PAGE": 2.7,
+    "YT_SEARCH": 0.9,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 4.8,
+   "biggest_drop": {
+    "at_pct": 8,
+    "lost_pct": 3.9
+   }
+  },
+  "facebook": {}
+ },
+ "GXme50r3shI": {
+  "title": "শীতের হাটে জাদুকরী কাঠ ও মন্ত্রীর জব্দ! 😂 গোপাল ভাঁড় ❄️🔥",
+  "date": "2026-12-15T04:04",
+  "age_days": 3,
+  "kind": "gopal",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 323,
+   "watch_min": 368,
+   "avg_s": 73,
+   "avg_pct": 6.3,
+   "subs": 1,
+   "sources": {
+    "RELATED_VIDEO": 83.5,
+    "SUBSCRIBER": 10.2,
+    "YT_OTHER_PAGE": 3.4,
+    "NO_LINK_OTHER": 1.6,
+    "YT_SEARCH": 0.9,
+    "YT_CHANNEL": 0.3
+   },
+   "curve_points": 100,
+   "at_25pct": 4.9,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 6.6
+   }
+  },
+  "facebook": {}
+ },
+ "ZSi4ij7YNck": {
+  "title": "হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির গোপন রহস্য! 🕉️✨",
+  "date": "2026-12-15T14:37",
+  "age_days": 3,
+  "kind": "hanuman",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 113,
+   "watch_min": 113,
+   "avg_s": 62,
+   "avg_pct": 5.5,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 85.8,
+    "SUBSCRIBER": 10.6,
+    "YT_OTHER_PAGE": 1.8,
+    "YT_CHANNEL": 0.9,
+    "YT_SEARCH": 0.9,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 5.4,
+   "biggest_drop": {
+    "at_pct": 8,
+    "lost_pct": 2.2
+   }
+  },
+  "facebook": {}
  }
 }

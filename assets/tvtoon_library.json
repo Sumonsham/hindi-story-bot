@@ -12150,6 +12150,353 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_panchu_6172d": {
+   "spec": {
+    "name_bn": "Panchu",
+    "name_en": "lib_k_panchu_6172d",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.988,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.871,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.076,
+     "eye_spacing": 0.42,
+     "iris": "#8a5a32",
+     "nose": "button",
+     "nose_size": 0.89,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#1e1410",
+     "kurta": "#c0603a",
+     "dhoti": "#c0603a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "patched"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Panchu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "elder brother, 28, quiet and cautious, soft brown eyes, wheat skin, wearing a faded check muffler wrapped tight around his neck and a patched simple dhoti.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী কুমোর ও মায়াবী উনুন 😱🔥",
+   "key": "",
+   "made": "2026-12-18T22:53+00:00",
+   "check": {
+    "front_side_pixels": [
+     78226,
+     42360
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_tinkari_d4b7c": {
+   "spec": {
+    "name_bn": "Tinkari",
+    "name_en": "lib_k_tinkari_d4b7c",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.956,
+    "heads": 4.4,
+    "head": {
+     "shape": "long",
+     "w": 0.914,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.078,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 0.92,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#1e1410",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0",
+     "beard": "#1e1410"
+    },
+    "accessories": [
+     "tilak",
+     "rudraksha"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Tinkari"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "younger brother, 24, impatient and glib, expressive animated face, wearing a tight woolen monkey cap and a frayed dark woolen half-sweater over a simple kurta.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লোভী কুমোর ও মায়াবী উনুন 😱🔥",
+   "key": "",
+   "made": "2026-12-18T22:53+00:00",
+   "check": {
+    "front_side_pixels": [
+     76898,
+     44421
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_madhab_9f648": {
+   "spec": {
+    "name_bn": "Madhab",
+    "name_en": "lib_k_madhab_9f648",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.962,
+    "heads": 4.8,
+    "head": {
+     "shape": "heart",
+     "w": 0.797,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.068,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "long",
+     "nose_size": 0.93,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#d8d8d0",
+     "moustache": "#e8e8e0",
+     "kurta": "#a8862a",
+     "dhoti": "#8a8a84",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Madhab"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "pottery master, 60, stern scowling face, thick grey moustache, wearing a warm brown woolen shawl over a grey dhoti.",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "লোভী কুমোর ও মায়াবী উনুন 😱🔥",
+   "key": "",
+   "made": "2026-12-18T22:53+00:00",
+   "check": {
+    "front_side_pixels": [
+     66872,
+     35487
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_dewan_f3493": {
+   "spec": {
+    "name_bn": "Dewan",
+    "name_en": "lib_k_dewan_f3493",
+    "category": "elderly_male",
+    "age": 80,
+    "cast": "story_lib",
+    "personality": "the old story-teller of the haunted tales; wrapped in a shawl, whispers, then shouts the scary part",
+    "voice": "very old male, husky",
+    "height": 0.853,
+    "heads": 4.5,
+    "head": {
+     "shape": "egg",
+     "w": 0.74,
+     "ear": 1.25
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.072,
+     "eye_spacing": 0.41,
+     "iris": "#3a2a1a",
+     "nose": "button",
+     "nose_size": 0.87,
+     "mouth_w": 0.95,
+     "brow_thick": 1.2,
+     "brow_col": "#f4f4f0",
+     "wrinkles": true,
+     "beard": 0.6,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.68,
+     "chest": 0.62,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.12,
+     "shoe": "sandal",
+     "belly": 0.25
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#d8d8d0",
+     "beard": "#f6f6f2",
+     "kurta": "#1e5aa8",
+     "dhoti": "#5a3a7a",
+     "shoe": "#4a3020",
+     "lip": "#7a4a3a",
+     "shawl": "#6b4a32"
+    },
+    "accessories": [
+     "shawl",
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Dewan"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "wealthy nobleman, 55, plump, wearing a rich blue silk shawl with heavy gold embroidery, velvet turban, and gold neck chains.",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "লোভী কুমোর ও মায়াবী উনুন 😱🔥",
+   "key": "",
+   "made": "2026-12-18T22:53+00:00",
+   "check": {
+    "front_side_pixels": [
+     54043,
+     30089
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

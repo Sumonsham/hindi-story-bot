@@ -1,0 +1,369 @@
+{
+ "slots": {
+  "2026-12-19@7": {
+   "id": "LNUuyKG0-e8",
+   "title": "Who Was on the Swing at Night? 😨 | A Mysterious Story of Four Kids | Cartoon Story",
+   "views": 2127277,
+   "day": "2026-12-19",
+   "blueprint": {
+    "premise_kind": "kids investigate a mysterious white figure near a banyan tree at night and discover it's an old man with a white sheet, leading to a mission to clear blocked village water canals",
+    "structure": [
+     "Children spot a white figure swinging on a banyan tree at night",
+     "They wake up their grandparents and show them the eerie sight",
+     "Grandfather identifies clues (red cloth, old bell, map) pointing to the forgotten water canal system",
+     "The family finds an old map and clues hidden under a pillow",
+     "Morning search begins by following the canal route on the map",
+     "Children and grandfather clear debris, stones, and logs blocking the canal",
+     "Water starts flowing again through the old gates to the village fields",
+     "They uncover the mystery: the white 'ghost' was actually an old man whose white sheet blew in the wind from the banyan tree",
+     "The village unites to restore the entire canal system, bringing life back to the fields"
+    ],
+    "hook": "A quiet night in a rustic village bedroom is abruptly disturbed by the silhouette of a white figure swaying on a banyan tree under the full moon, captured through a window frame.",
+    "setting": "rural village in India, transitioning from night to bright morning",
+    "era": "modern rural",
+    "mood": "mysterious, suspenseful, turning into adventurous and heartwarming",
+    "pacing": "slow suspense at the start, fast investigative momentum during daytime, satisfying and cheerful at the end",
+    "characters": [
+     {
+      "role": "Aarav (lead curious boy)",
+      "gender": "male",
+      "age": 10,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black messy",
+      "face": "round face with expressive wide eyes",
+      "clothes": "yellow t-shirt and brown shorts",
+      "colours": [
+       "#E5C158",
+       "#6B4423"
+      ],
+      "accessories": "none",
+      "manner": "energetic, investigative, fearless leader"
+     },
+     {
+      "role": "Grandfather (Dada ji)",
+      "gender": "male",
+      "age": 68,
+      "build": "thin",
+      "height": "tall",
+      "skin": "brown",
+      "hair": "white short hair with white stubble and beard",
+      "face": "wrinkled wise face with round glasses",
+      "clothes": "white kurta and white dhoti, red gamchha",
+      "colours": [
+       "#FFFFFF",
+       "#C23B22"
+      ],
+      "accessories": "round wire-rimmed glasses, wooden cane, hurricane lantern",
+      "manner": "calm, wise, guiding hand"
+     },
+     {
+      "role": "Sister (Priya)",
+      "gender": "female",
+      "age": 9,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black braided hair with red ribbons",
+      "face": "gentle round face with bindi",
+      "clothes": "pink salwar kameez",
+      "colours": [
+       "#F4C2C2",
+       "#C23B22"
+      ],
+      "accessories": "gold jhumkas, glass bangles",
+      "manner": "observant, smart, holds the map"
+     },
+     {
+      "role": "Old Rahim (the 'ghost')",
+      "gender": "male",
+      "age": 70,
+      "build": "thin",
+      "height": "tall",
+      "skin": "brown",
+      "hair": "white hair and beard",
+      "face": "friendly wrinkled face",
+      "clothes": "white kurta and dhoti",
+      "colours": [
+       "#FFFFFF",
+       "#D3D3D3"
+      ],
+      "accessories": "lantern, white bedsheet",
+      "manner": "gentle, well-meaning elder"
+     }
+    ],
+    "places": [
+     {
+      "name": "Village bedroom",
+      "look": "mud walls painted blue, wooden framed windows, rope cots (khatiyas), ceiling fan, piled blankets on a shelf, earthen water pot"
+     },
+     {
+      "name": "Banyan tree courtyard",
+      "look": "massive ancient banyan tree with hanging aerial roots, rope swing, stone-paved canal, muddy tracks, surrounding agricultural fields"
+     },
+     {
+      "name": "Grandparents' room",
+      "look": "wooden door, oil lamp on a stool, framed landscape painting on the cracked yellow wall, wooden bed with quilt"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "Wooden handcart",
+      "look": "two spoked wooden wheels, rectangular wooden bed with low sides, used for carrying tools, soil, and baskets"
+     }
+    ],
+    "props": [
+     {
+      "name": "Hurricane lantern",
+      "look": "brass body, glass chimney, wire handle, glowing yellow flame"
+     },
+     {
+      "name": "Treasure map",
+      "look": "aged yellow parchment paper with hand-drawn sketches of trees, well, gates, and water streams"
+     },
+     {
+      "name": "Brass bell",
+      "look": "small polished golden bell with a ring handle"
+     },
+     {
+      "name": "Shovel",
+      "look": "wooden handle with a rusted iron blade"
+     }
+    ],
+    "look": "vibrant 2D digital animation, clean black outlines, soft cel shading, detailed backgrounds depicting rural Indian architecture and nature",
+    "backgrounds": [
+     {
+      "place": "Children's bedroom at night",
+      "layers": "mud wall / blue paint / rope cots with sleeping kids / window looking out to moonlight",
+      "colours": [
+       "#1B263B",
+       "#415A77",
+       "#778DA9"
+      ],
+      "light": "cool blue moonlight filtering through the window",
+      "moving": "ceiling fan blades rotating slowly"
+     },
+     {
+      "place": "Banyan tree at night",
+      "layers": "dark sky / full moon / massive banyan tree silhouette / hanging roots / swing",
+      "colours": [
+       "#0D1B2A",
+       "#1B263B",
+       "#415A77"
+      ],
+      "light": "bright white full moon glow",
+      "moving": "leaves rustling, swing swaying gently"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "Children's bedroom",
+      "who": "three children sleeping on rope cots",
+      "action": "camera pans across the dark room as wind blows and a boy wakes up",
+      "camera": "pan right"
+     },
+     {
+      "t": "0:02",
+      "shot": "medium",
+      "place": "Children's bedroom window",
+      "who": "Aarav",
+      "action": "Aarav sits up on his cot, rubs his eyes, and looks out the open window in utter shock",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:04",
+      "shot": "wide",
+      "place": "Banyan tree outside",
+      "who": "white-clad figure on swing",
+      "action": "a mysterious figure in a white robe swings back and forth under the moonlight",
+      "camera": "still"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium",
+      "place": "Children's bedroom",
+      "who": "Aarav and his sleeping siblings",
+      "action": "Aarav panics, gets off the bed, and rushes to wake up his brother",
+      "camera": "pan"
+     },
+     {
+      "t": "0:14",
+      "shot": "medium",
+      "place": "Window view",
+      "who": "the ghostly figure",
+      "action": "the figure turns its face towards the window, eerie wind blows",
+      "camera": "still"
+     },
+     {
+      "t": "0:16",
+      "shot": "wide",
+      "place": "Children's bedroom",
+      "who": "four children gathered by window",
+      "action": "all children point at the window, whispering in fear",
+      "camera": "slight pan"
+     },
+     {
+      "t": "0:22",
+      "shot": "close-up",
+      "place": "Banyan tree swing",
+      "who": "ghostly figure",
+      "action": "the swing abruptly stops, and the figure stares straight at the house",
+      "camera": "zoom-in"
+     },
+     {
+      "t": "0:31",
+      "shot": "medium",
+      "place": "Window",
+      "who": "ghostly figure and Aarav",
+      "action": "the figure slowly raises its arm towards the window",
+      "camera": "still"
+     },
+     {
+      "t": "0:44",
+      "shot": "wide",
+      "place": "Banyan tree base",
+      "who": "floating firefly light and ghost",
+      "action": "a glowing lantern light flickers near the tree roots behind the figure",
+      "camera": "pan"
+     },
+     {
+      "t": "0:51",
+      "shot": "medium",
+      "place": "Banyan tree",
+      "who": "ghostly figure",
+      "action": "a golden bell falls from the branch and hits the ground with a chime",
+      "camera": "tilt-down"
+     },
+     {
+      "t": "1:03",
+      "shot": "medium",
+      "place": "Bedroom window",
+      "who": "boy with torch",
+      "action": "one boy picks up a flashlight to inspect while another tells him to wait",
+      "camera": "still"
+     },
+     {
+      "t": "1:09",
+      "shot": "wide",
+      "place": "Indoor corridor and stairs",
+      "who": "four children",
+      "action": "children run out of the bedroom and up the wooden stairs to their grandparents' room",
+      "camera": "tracking shot"
+     },
+     {
+      "t": "1:18",
+      "shot": "medium",
+      "place": "Grandparents' doorway",
+      "who": "grandfather, grandmother, children",
+      "action": "grandfather opens the door holding a lantern, looking surprised at the late-night visit",
+      "camera": "still"
+     },
+     {
+      "t": "1:28",
+      "shot": "wide",
+      "place": "Children's bedroom window",
+      "who": "grandfather and children",
+      "action": "grandfather brings the lantern to the window and looks out at the banyan tree",
+      "camera": "pan"
+     },
+     {
+      "t": "1:40",
+      "shot": "close-up",
+      "place": "Banyan tree branch",
+      "who": "grandfather's hand",
+      "action": "grandfather points at a red cloth tied to the swing rope, recognizing it as an old marker",
+      "camera": "zoom-in"
+     },
+     {
+      "t": "1:56",
+      "shot": "medium",
+      "place": "Grandparents' room wall",
+      "who": "grandfather",
+      "action": "grandfather points to an old framed picture of the village canal system on the wall",
+      "camera": "pan"
+     },
+     {
+      "t": "2:07",
+      "shot": "medium",
+      "place": "Children's bedroom floor",
+      "who": "children",
+      "action": "children lift a pillow off a cot and discover an old folded map on the floor mat",
+      "camera": "tilt-down"
+     },
+     {
+      "t": "2:17",
+      "shot": "close-up",
+      "place": "Grandfather's bed",
+      "who": "grandfather and children",
+      "action": "grandfather spreads the treasure map across the bed and points out the secret path",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:24",
+      "shot": "wide",
+      "place": "House courtyard",
+      "who": "grandfather, grandmother, children",
+      "action": "entire family walks out into the courtyard with a lantern to check the backyard door",
+      "camera": "tracking"
+     },
+     {
+      "t": "2:36",
+      "shot": "medium",
+      "place": "Backyard door",
+      "who": "grandfather",
+      "action": "grandfather unlatches the wooden door hidden behind ivy vines",
+      "camera": "still"
+     },
+     {
+      "t": "2:50",
+      "shot": "close-up",
+      "place": "Door threshold",
+      "who": "grandfather and children",
+      "action": "grandfather pulls a rusted iron handle, revealing flowing water and a red cloth",
+      "camera": "zoom-in"
+     },
+     {
+      "t": "3:06",
+      "shot": "wide",
+      "place": "Village exterior in morning",
+      "who": "rooster and pigeons on tile roofs",
+      "action": "sun rises over the village, pigeons fly off roofs as morning begins",
+      "camera": "pan"
+     },
+     {
+      "t": "3:14",
+      "shot": "wide",
+      "place": "Village path",
+      "who": "grandfather and children",
+      "action": "group walks out of the village gate with map and shovel in hand",
+      "camera": "tracking"
+     },
+     {
+      "t": "3:25",
+      "shot": "medium",
+      "place": "Banyan tree in daylight",
+      "who": "grandfather and children",
+      "action": "they inspect the swing where a white cloth is now tied in broad daylight",
+      "camera": "pan"
+     },
+     {
+      "t": "3:49",
+      "shot": "medium",
+      "place": "Canal opening",
+      "who": "boy",
+      "action": "boy removes dried leaves covering a concrete canal cover stone",
+      "camera": "push-in"
+     }
+    ],
+    "why_watched": "combines eerie supernatural mystery with an adventurous rural treasure hunt and community problem-solving",
+    "plot_two_lines": "Children mistake a swaying white bedsheet on a banyan tree for a ghost at night. By investigating with their grandfather, they uncover clogged village water canals and work together to restore water to the parched fields."
+   }
+  }
+ },
+ "used": [
+  "LNUuyKG0-e8"
+ ]
+}

@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 33
+  "stories": 34
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 18
+  "stories": 19
  },
  "mithu": {
   "motif": "low cello drone",
@@ -533,7 +533,7 @@
  },
  "madhab": {
   "motif": "distant temple bell",
-  "stories": 1
+  "stories": 2
  },
  "gopesh": {
   "motif": "soft eerie music box melody",
@@ -700,6 +700,18 @@
   "stories": 1
  },
  "uncle": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "panchu": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "tinkari": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "dewan": {
   "motif": "soft eerie music box melody",
   "stories": 1
  }

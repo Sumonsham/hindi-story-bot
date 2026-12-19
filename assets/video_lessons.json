@@ -67,5 +67,16 @@
   "score": 8.0,
   "faults": {},
   "notes": []
+ },
+ {
+  "at": "2026-12-19T02:05",
+  "kind": "children's cartoon",
+  "score": 8.0,
+  "faults": {
+   "broken": 1
+  },
+  "notes": [
+   "Overlapping garbled text overlay on the education card."
+  ]
  }
 ]

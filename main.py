@@ -957,7 +957,9 @@ def load_history():
 # voices and then the cartoon (which is drawn to the voices' timing) need that long: 2:30 -> 7 AM, 8:30 -> 1 PM,
 # 14:30 -> 7 PM. MORNING_HOUR (repo variable) moves the morning video (default 7).
 MORNING_HOUR = int(os.environ.get("MORNING_HOUR") or 7)
-TRIGGERS = [(MORNING_HOUR - 5 if MORNING_HOUR >= 5 else 2, 30, MORNING_HOUR), (8, 30, 13), (14, 30, 19)]
+# (owner, 19 Dec 2026: "je time er jonno 6 ghonta agey theke action run hoi") every video run starts 6 hours before
+# its video goes online (cron-job.org: 01:00, 07:00, 13:00 India time; the write run 21:00, the assets run 23:00)
+TRIGGERS = [(MORNING_HOUR - 6 if MORNING_HOUR >= 6 else 0, 0, MORNING_HOUR), (7, 0, 13), (13, 0, 19)]
 JOB_START = time.time()                          # GitHub stops a job after 6 hours
 
 
@@ -3017,7 +3019,21 @@ def prepare_voices(parts_lines, voices, lang):
             hr_ = None
         win_ = [h_ for h_ in (19, 7, 13) if h_ in {t_[2] for t_ in TRIGGERS}]
         if left and hr_ in win_ and env("VOICE_FAIR_SHARE") != "0":
-            rest_ = len(win_) - win_.index(hr_)
+            # (19 Dec 2026: the runs start 6 h before their videos now, so the order inside Google's voice day is
+            # worked out from the clock) this video + the runs that still START before the next 13:30 reset
+            now_ = dt.datetime.now(extras.IST)
+            reset_ = now_.replace(hour=13, minute=30, second=0, microsecond=0)
+            if reset_ <= now_:
+                reset_ += dt.timedelta(days=1)
+            rest_ = 1
+            for _hh, _mm, _post in TRIGGERS:
+                if _post == hr_:
+                    continue
+                st_ = now_.replace(hour=_hh, minute=_mm, second=0, microsecond=0)
+                if st_ <= now_:
+                    st_ += dt.timedelta(days=1)
+                if st_ < reset_:
+                    rest_ += 1
             share_ = max(1, -(-left // rest_))
             for pieces_, chars_ in ((20, 1700), (28, 2300), (36, 2900), (44, 3400)):
                 extras.TTS_PLAN.update({"pieces": pieces_, "chars": chars_})

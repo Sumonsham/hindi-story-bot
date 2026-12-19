@@ -7039,6 +7039,12 @@ def main():
             if any(f_.lower() in tl for f_ in forms) and not any(f_.lower() in _story_txt for f_ in forms) \
                     and k_ not in str(category).lower():
                 return False
+        try:                                          # (19 Dec 2026) 'bhuter cartoon' / 'horror' / 'movie' / 'song'
+            import growth_engines as _GE_            # only when the story shows it (the gate blocked a Bamakhepa
+            if _GE_.relevant([t], _story_txt, str(story.get("scenes", ""))[:30000])[1]:   # video)
+                return False
+        except Exception:
+            pass
         return True
     dropped_ = [t for t in list(trend_tags) + list(seo_words) if not _relevant(t)]
     trend_tags = [t for t in trend_tags if _relevant(t)]

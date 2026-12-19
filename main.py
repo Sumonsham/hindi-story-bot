@@ -7105,7 +7105,8 @@ def main():
                 return sc_.get("place", ""), ln_
             vrep_ = _VR.review(video, story, _moment, WORK, "children's cartoon", log=log)
             if vrep_:
-                (extras.telegram if hasattr(extras, "telegram") else extras.note)(f"🎬 পোস্টের আগে পুরো কার্টুন দেখা হলো: {vrep_['score']:.0f}/10 - {vrep_['summary_bn']}")
+                (extras.telegram if hasattr(extras, "telegram") else extras.note)(f"🎬 পোস্টের আগে পুরো কার্টুন দেখা হলো: {vrep_['score']:.0f}/10 - {vrep_['summary_bn']}"
+                    + (f"\n{vrep_['ratchet_bn']}" if vrep_.get("ratchet_bn") else ""))
                 if not vrep_["pass"]:                 # (only a truly broken film - the rest = next video's lessons)
                     raise RuntimeError(f"director's last look failed ({vrep_['score']:.0f}/10, "
                                        f"{vrep_['severe_share']:.0%} frames not fitting the story) - not posted")

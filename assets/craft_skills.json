@@ -67,7 +67,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 4,
-   "score": 1.6,
+   "score": 2.6,
    "last_used": "2026-12-18@13"
   },
   {
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 14,
-   "score": 8.6,
-   "last_used": "2026-12-19@13"
+   "used": 15,
+   "score": 9.6,
+   "last_used": "2026-12-20@7"
   },
   {
    "id": "cfe29132bc",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 7,
-   "score": 5.0,
-   "last_used": "2026-12-19@13"
+   "used": 8,
+   "score": 6.0,
+   "last_used": "2026-12-20@7"
   },
   {
    "id": "e49d7eb49e",
@@ -151,7 +151,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 1,
-   "score": 0.0,
+   "score": 1.0,
    "last_used": "2026-12-18@13"
   },
   {
@@ -167,6 +167,48 @@
    "used": 2,
    "score": 1.0,
    "last_used": "2026-12-19@13"
+  },
+  {
+   "id": "9a7bb2cd19",
+   "kind": "structure",
+   "name": "Threefold Folktale Trial Progression",
+   "how": "Structure a central challenge around three sequential attempts or encounters where the first two efforts fail, delay, or escalate the stakes. Let the third attempt deliver the decisive breakthrough, magical resolution, or transformative change. This tripartite progression satisfies the listener's innate sense of narrative rhythm while giving young viewers enough repetition to anticipate and savor the final triumph.",
+   "check": "An editor can verify that the protagonist undergoes exactly three distinct, escalating trials where the third action resolves the central narrative roadblock.",
+   "source": "wikipedia",
+   "source_title": "Rule of three (writing)",
+   "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
+   "day": "2026-12-20",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-20@7"
+  },
+  {
+   "id": "dcf34ac690",
+   "kind": "dialogue",
+   "name": "Triadic Cadence Rhetorical Phrasing",
+   "how": "Compose a memorable character motto, declaration, or narrative warning using three balanced, parallel rhythmic units of equal grammatical weight. Stringing three rhythmic terms or short imperatives together gives spoken lines a natural musical cadence that anchors the audience's attention. Keep each element brief so young listeners can effortlessly retain, anticipate, and chant along with the phrase.",
+   "check": "An editor can identify key character proclamations or narrator summaries arranged into three grammatically matched, rhythmic beats.",
+   "source": "wikipedia",
+   "source_title": "Rule of three (writing)",
+   "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
+   "day": "2026-12-20",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-20@7"
+  },
+  {
+   "id": "c825eae158",
+   "kind": "atmosphere",
+   "name": "Triadic Minimal Environmental Dressing",
+   "how": "Stage scene backgrounds by grouping visual scenic props or natural elements in clusters of exactly three. Placing three matching background objects conveys the impression of an organic, populated environment without visually overcrowding the frame or distracting from the animated characters. This creates an uncluttered, balanced atmosphere where children instantly comprehend the setting's textures without cognitive overload.",
+   "check": "An editor can examine scenic descriptions or layout notes to confirm background props are composed in minimal groups of three rather than confusing scatters.",
+   "source": "wikipedia",
+   "source_title": "Rule of three (writing)",
+   "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
+   "day": "2026-12-20",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-20@7"
   }
  ],
  "days": {
@@ -233,6 +275,12 @@
   "2026-12-19": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-20": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -344,6 +392,13 @@
    "b421253e40",
    "4f5d32ebb6",
    "a57c31926b"
+  ],
+  "2026-12-20@7": [
+   "9a7bb2cd19",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "dcf34ac690"
   ]
  },
  "credited": [
@@ -361,6 +416,7 @@
   "2026-12-16@7",
   "2026-12-17@13",
   "2026-12-17@7",
+  "2026-12-18@13",
   "2026-12-18@7"
  ],
  "studied": [
@@ -375,6 +431,8 @@
   "wiki:Gopal Bhar",
   "writer:the Jataka tales",
   "writer:Aesop's fables",
-  "wiki:Picture book"
+  "wiki:Picture book",
+  "wiki:Rule of three (writing)",
+  "writer:Upendrakishore Ray Chowdhury (Tuntunir Boi)"
  ]
 }

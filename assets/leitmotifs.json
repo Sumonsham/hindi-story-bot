@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 35
+  "stories": 36
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 20
+  "stories": 21
  },
  "mithu": {
   "motif": "low cello drone",
@@ -729,6 +729,14 @@
  },
  "sardar": {
   "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "bhubaneswari": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "ramlochan": {
+  "motif": "soft eerie music box melody",
   "stories": 1
  }
 }

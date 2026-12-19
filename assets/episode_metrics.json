@@ -1003,5 +1003,92 @@
    }
   },
   "facebook": {}
+ },
+ "vktnzYAZshU": {
+  "title": "দুই ধুনুরি ভাই | পর্ব ১ | জাদুকরী লেপের রহস্য ও সততার ওম ❄️",
+  "date": "2026-12-16T02:02",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 60,
+   "watch_min": 48,
+   "avg_s": 49,
+   "avg_pct": 4.8,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 90.0,
+    "NO_LINK_OTHER": 3.3,
+    "YT_CHANNEL": 3.3,
+    "YT_OTHER_PAGE": 3.3
+   },
+   "curve_points": 100,
+   "at_25pct": 5.3,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 5.3
+   }
+  },
+  "facebook": {}
+ },
+ "o34JayZNPsg": {
+  "title": "লোভী স্যাকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
+  "date": "2026-12-16T05:36",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 126,
+   "watch_min": 234,
+   "avg_s": 117,
+   "avg_pct": 14.1,
+   "subs": 1,
+   "sources": {
+    "RELATED_VIDEO": 92.1,
+    "SUBSCRIBER": 5.6,
+    "YT_OTHER_PAGE": 1.6,
+    "NO_LINK_OTHER": 0.8
+   },
+   "curve_points": 100,
+   "at_25pct": 13.0,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 5.2
+   }
+  },
+  "facebook": {}
+ },
+ "NI8rX839kjc": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১: সাধক আটলা গ্রামের বামা 🌺",
+  "date": "2026-12-16T15:41",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 44,
+   "watch_min": 34,
+   "avg_s": 45,
+   "avg_pct": 5.0,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 93.2,
+    "YT_SEARCH": 4.5,
+    "YT_OTHER_PAGE": 2.3,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 95,
+   "at_25pct": 2.4,
+   "biggest_drop": {
+    "at_pct": 12,
+    "lost_pct": 4.8
+   }
+  },
+  "facebook": {}
  }
 }

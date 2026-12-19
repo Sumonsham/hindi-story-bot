@@ -1,5 +1,5 @@
 {
- "day": "2026-12-19",
+ "day": "2026-12-20",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -148,6 +148,10 @@
   "2026-12-19": {
    "yt": 16,
    "fb": 207
+  },
+  "2026-12-20": {
+   "yt": 16,
+   "fb": 211
   }
  },
  "openings": {},
@@ -156,11 +160,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 16 subscriber (+1 আজ, +5 এই সপ্তাহে)",
-   "📘 Facebook: 207 follower (+4 আজ, +6 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 2% দেখা হচ্ছে",
+   "▶️ YouTube: 16 subscriber (+0 আজ, +5 এই সপ্তাহে)",
+   "📘 Facebook: 211 follower (+4 আজ, +10 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 3% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
-   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 65)"
+   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 137)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -168,34 +172,36 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "rows": 20,
   "rules": [
-   "Cut target video duration down to 4-7 minutes until average percentage viewed exceeds 30%.",
-   "Replace generic sound openings with an immediate high-stakes voice hook or character conflict within the first 3 seconds.",
-   "Remove duplicate story concepts and titles like 'চালাক সাইকেল মিস্ত্রি' immediately to avoid spam penalties.",
-   "Do not add irrelevant or misleading metadata tags like 'New Bangla Natok ২০২৬' to an animated cartoon."
+   "Hook viewers within the first 10 seconds with high-stakes action or dialogue instead of generic sound openings.",
+   "Keep video length between 8 to 12 minutes until average retention exceeds 30%, abandoning 15+ minute formats.",
+   "Write concise titles highlighting conflict and humor rather than generic repetitive episode templates like 'পর্ব X'.",
+   "Design thumbnails showing a high-contrast facial reaction or dilemma rather than calm scenery.",
+   "Stop uploading duplicate plot variations like 'চালাক সাইকেল মিস্ত্রি' on consecutive days to avoid spam flags."
   ],
   "more": [
-   "kahani",
    "gopal",
    "mahadev",
-   "bhootmoja"
+   "hanuman",
+   "bamakhepa"
   ],
   "fewer": [
    "learn",
-   "devdevi",
-   "bedtime"
+   "bedtime",
+   "kahani",
+   "devdevi"
   ],
   "diagnosis_bn": [
-   "ইউটিউবে ওয়াচটাইম অত্যন্ত খারাপ; 'মহাদেব' ভিডিওতে ৯৩ ভিউ এলেও দর্শকরা গড়ে মাত্র ২৯ সেকেন্ড (৩.৬%) দেখেই বেরিয়ে যাচ্ছে এবং ৩%-এই বড় ড্রপ হচ্ছে।",
-   "ফেসবুকে গল্পগুলো তুলনামূলক বেশি চলছে (যেমন গোপাল ভাঁড় ২৭৬ ভিউ, মিথ্যে গুড়ের লোভ ২৭৭ ভিউ), কিন্তু ইউটিউবে ভিউ প্রায় শূন্যের কোঠায় নেমে গেছে।",
-   "ভিডিওর দৈর্ঘ্য ১৫ থেকে ১৯ মিনিট রাখা হলেও দর্শকরা শুরুর ১ মিনিটও দেখছে না, ফলে বড় ভিডিও অ্যালগরিদমে নেগেটিভ সিগন্যাল দিচ্ছে।",
-   "অধিকাংশ ভিডিওতে শুধু 'sound' দিয়ে শুরু হওয়ায় শুরুর হুক দুর্বল হয়েছে, যার কারণে দর্শকরা প্রথম কয়েক সেকেন্ডেই ভিডিও ছেড়ে দিচ্ছে।"
+   "দর্শকরা ভিডিওর শুরুতেই চলে যাচ্ছেন—YouTube-এ গড় ভিউ সময় মাত্র ১৮ থেকে ৭৩ সেকেন্ড (গড় শতকরা ২.২% থেকে ৬.৩%), আর শুরুর ৩% সময়েই বেশিরভাগ দর্শক ড্রপ করছেন।",
+   "গোপাল ভাঁড় (৩৯১ ভিউ) এবং মহাদেব/হনুমান/বামাক্ষ্যাপার মতো ভক্তিমূলক ও প্রচলিত গল্পগুলোতে ভিউ তুলনামূলক বেশি (১০৬ থেকে ২৩৫ ভিউ), কিন্তু সাধারণ 'kahani' গুলোতে সাড়া কম।",
+   "১০৫ মিনিটের ঘুমপাড়ানি গল্পে ০ ভিউ এবং অক্ষরাপুরী (learn) গল্পেও ০ ভিউ—অতি দীর্ঘ বা শিক্ষামূলক নীরস বিষয়বস্তু দর্শক টানতে পারছে না।",
+   "বেশিরভাগ সাম্প্রতিক ভিডিওতে YouTube ভিউ ০ দেখাচ্ছে কিন্তু মোট ভিউ কিছু আছে (যেমন মিথ্যে গুড়ের লোভ-এ মোট ২৭৭ কিন্তু YT ০), যা নির্দেশ করে ট্রাফিক মূলত ফেসবুক নির্ভর এবং ইউটিউব অ্যালগরিদমে ভিডিও পৌঁছাচ্"
   ],
   "policy_bn": [
-   "কার্টুন ভিডিওতে 'New Bangla Natok' জাতীয় বিভ্রান্তিকর টাইটেল দিলে মিসলিডিং মেটাডাটা পলিসি ভায়োলেশন হতে পারে।",
-   "একই সাইকেল মিস্ত্রির গল্প সামান্য বদলে দুবার আপলোড করায় ইউটিউব ও ফেসবুকে রিপিটিটিভ এবং লো-এফোর্ট কনটেন্ট হিসেবে ডিমনেটাইজেশনের ঝুঁকি রয়েছে।"
+   "একই বিষয়বস্তু বারবার সামান্য বদলে দেওয়া (যেমন চালাক সাইকেল মিস্ত্রি পরপর দুই দিন) ইউটিউবের 'Repetitive Content' নিয়মে মনিটাইজেশন বাতিল করতে পারে।",
+   "টাইটেলে অপ্রাসঙ্গিক কিওয়ার্ড (যেমন 'New Bangla Natok ২০২৬') ব্যবহার মেটাডেটা স্প্যাম এবং মিসলিডিং হিসেবে গণ্য হতে পারে।"
   ],
   "data_enough": true
  }

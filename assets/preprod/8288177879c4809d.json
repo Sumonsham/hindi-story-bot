@@ -1,0 +1,528 @@
+{
+ "era": "traditional rural Bengal",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot inside the misty bedroom showing father and son under the quilt",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_cot",
+      "posture": "lie",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "thick red razai quilts",
+    "flickering warm hurricane lanterns",
+    "foggy window panes",
+    "glowing blue light from window"
+   ],
+   "variant": 32,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide shot panning down to the mysterious wooden chest in the dark corner",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "lantern"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "ancient carved wooden chest",
+    "dark brass bindings",
+    "silvery ice glow",
+    "three heavy silver padlocks frozen in ice"
+   ],
+   "variant": 80,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.6,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up shot on the intricate padlock symbols and the silver keys",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "three engraved symbols on padlocks",
+    "old silver keys on the floor",
+    "blue icy aura"
+   ],
+   "variant": 54,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.7,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium action shot showing frost erupting from the first keyhole",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "frozen silver key covered in frost",
+    "burst of freezing wind"
+   ],
+   "variant": 4,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot at the doorway as Dadi enters the room",
+   "staging": {
+    "people": {
+     "দিদিমা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "green saree worn by grandmother",
+    "glowing wooden chest emitting sweet aroma"
+   ],
+   "variant": 1,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.9,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium wide shot capturing Ramlochan barging in greedily",
+   "staging": {
+    "people": {
+     "রামলোচন": {
+      "where": "doorway",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "blue sweater and monkey cap on Ramlochan",
+    "silver key yanked forcibly"
+   ],
+   "variant": 55,
+   "angle": 5
+  },
+  {
+   "i": 6,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide shot showing Ramlochan tumbling backwards from the cold blast",
+   "staging": {
+    "people": {
+     "রামলোচন": {
+      "where": "on_floor",
+      "posture": "lie",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "frozen numb hands of Ramlochan",
+    "wooden floor where Ramlochan falls"
+   ],
+   "variant": 13,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.2,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "close-up shot on the smoking clay pot heating the first padlock",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": true
+   },
+   "show": [
+    "clay pot with burning charcoal and smoke",
+    "melting ice on the first padlock"
+   ],
+   "variant": 91,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.4,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium close-up shot as Sayan wraps the red scarf on the chest",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "soft red woolen scarf wrapped over second padlock",
+    "glowing magical light"
+   ],
+   "variant": 44,
+   "angle": 2
+  },
+  {
+   "i": 9,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide angle shot as the ancient chest fully opens revealing treasures",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "large jar of nolen gur",
+    "old fairytale notebook with pages glowing"
+   ],
+   "variant": 30,
+   "angle": 3
+  },
+  {
+   "i": 10,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.6,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot showing Ramlochan getting his face smeared with gur by the shadow",
+   "staging": {
+    "people": {
+     "রামলোচন": {
+      "where": "on_floor",
+      "posture": "run",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "nolen gur sticky on Ramlochan's face",
+    "magical shadow spirit"
+   ],
+   "variant": 59,
+   "angle": 4
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide outdoor shot of the village courtyard in morning sunlight",
+   "staging": {
+    "people": {
+     "রামলোচন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "mud houses and neem trees",
+    "villagers gathered around laughing at Ramlochan's sticky face"
+   ],
+   "variant": 36,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "ghar",
+   "room": "kitchen",
+   "exterior": "village_courtyard",
+   "establish": true,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot in the traditional earthen kitchen preparing sweets",
+   "staging": {
+    "people": {
+     "দিদিমা": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রামলোচন": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": true
+   },
+   "show": [
+    "burning earthen chulha",
+    "fresh hot gokul pithe dipped in nolen gur"
+   ],
+   "variant": 27,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot of father and son sleeping comfortably under the heavy quilt",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_cot",
+      "posture": "lie",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_cot",
+      "posture": "lie",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "thick red razai quilts",
+    "warm bed under winter night"
+   ],
+   "variant": 32,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "8288177879c4809d"
+}

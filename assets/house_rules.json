@@ -1,12 +1,12 @@
 {
- "day": "2026-12-13",
+ "day": "2026-12-20",
  "rules": {
-  "writer": "Incorporate at least three plot choices and ensure historical or situational accuracy across all episode drafts.",
-  "editor": "Check all subtitles for spelling and pacing to maintain zero rapid-line errors per video.",
-  "art": "Re-draw or fix all flagged clips with float or hand_face issues through the AI inspector before final rendering.",
-  "sound": "Ensure returning character themes match the required count for every episode's musical score.",
-  "voice": "Maintain proper emotional alignment and dialogue delivery styles for all speaking characters in every scene.",
-  "thumbnail": "Remove any repetitive promotional text and maintain a clean, policy-compliant title and thumbnail format."
+  "writer": "Ensure all story pitches clearly outline central character motivations and regional details before script approval.",
+  "editor": "Maintain strict zero-error checks on Bengali subtitles while keeping line delivery speeds optimal.",
+  "art": "Mandate mandatory re-checks on all AI inspector-flagged clips involving weather, hand-face, and float adjustments.",
+  "sound": "Verify that all returning character themes play correctly in every episode score.",
+  "voice": "Ensure all character dialogue emotional tones match the storyboard context perfectly.",
+  "thumbnail": "Review all video titles and metadata to remove redundant tags and ensure character accuracy."
  },
- "summary_bn": "এই সপ্তাহে আমাদের অ্যানিমেশন প্রোডাকশন হাউসে বিভিন্ন স্টোরিবোর্ড, ভয়েস ওভার এবং এআই ক্লিপ অত্যন্ত সফলভাবে রি-ড্র এবং রিভিউ করা হয়েছে। দর্শকদের প্যানেল থেকে ভালো রেটিং পাওয়া গেছে এবং সমস্ত নীতি-নিয়ম মেনে ভিডিওর কাজ এগিয়ে চলেছে।"
+ "summary_bn": "এই সপ্তাহে আমাদের কার্টুন প্রোডাকশন হাউসে প্রতিটি পর্বের এআই পরিবর্ধন, সাবটাইটেল এবং সাউন্ড ডিজাইন নিখুঁতভাবে সম্পন্ন হয়েছে। দর্শকের গড় রেটিং সন্তোষজনক এবং নীতি-অফিসার কিছু অতিরিক্ত ট্যাগ সফলভাবে অপসারণ করেছেন।"
 }

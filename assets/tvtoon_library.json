@@ -12651,6 +12651,179 @@
     ],
     "unlike_others": 4
    }
+  },
+  "lib_k_bhubaneswari_fac03": {
+   "spec": {
+    "name_bn": "Bhubaneswari",
+    "name_en": "lib_k_bhubaneswari_fac03",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.778,
+    "heads": 4.3,
+    "head": {
+     "shape": "round",
+     "w": 0.798,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.07,
+     "eye_spacing": 0.4,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 0.97,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#c8c8c0",
+     "saree": "#2e7d32",
+     "border": "#1f5f7a",
+     "blouse": "#8a4a2a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [
+     "glasses_round"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bhubaneswari"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "wise elderly grandmother of 65, slender build, dark skin, snowy white hair neatly pinned in a bun, wrinkled gentle face with round wire spectacles, wearing a traditional forest-green saree with a white cotton dupatta over her shoulder",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️",
+   "key": "",
+   "made": "2026-12-19T19:44+00:00",
+   "check": {
+    "front_side_pixels": [
+     51005,
+     25853
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_ramlochan_096d3": {
+   "spec": {
+    "name_bn": "Ramlochan",
+    "name_en": "lib_k_ramlochan_096d3",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.839,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.991,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.069,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 0.98,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#2a2a2a",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0",
+     "beard": "#2a2a2a"
+    },
+    "accessories": [
+     "tilak",
+     "rudraksha"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Ramlochan"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "greedy neighbor of 45, chubby short build, tan skin, short black hair tucked under a snug navy-blue woolen monkey cap, wearing a bright yellow knitted sweater over a brown shirt and grey trousers",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️",
+   "key": "",
+   "made": "2026-12-19T19:44+00:00",
+   "check": {
+    "front_side_pixels": [
+     59899,
+     35023
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

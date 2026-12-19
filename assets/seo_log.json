@@ -519,5 +519,92 @@
    ]
   ],
   "at": "2026-12-19T18:32"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-19T21:50"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 28,
+  "keywords": [
+   "কুয়াশা",
+   "কুয়াশা ছবি",
+   "কুয়াশা রাতে অজানা ভয়",
+   "কুয়াশা রাতে অজানা ভয় পাট ২",
+   "কুয়াশা রাতে মাছ ধরা"
+  ],
+  "title": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️ | bhuter cartoon | Bangla Cartoon",
+  "thumb_click": 8.3,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-19T21:52"
  }
 ]

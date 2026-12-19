@@ -753,9 +753,376 @@
     "plot_two_lines": "Ananya gets lost in the Kuwait desert at night and meets an old woman who tells her the tragic tale of a singer trapped in a ghostly wedding. Returning to Mumbai, Ananya discovers the ghost appears in her photos, revealing she never left the cursed desert.",
     "not_our_kind": false
    }
+  },
+  "2026-12-20@7": {
+   "id": "2mUj7x6TqbM",
+   "title": "3 बच्चे, रजाई में 4 पैर थे 😨 | लाल रजाई का रहस्य | Horror Cartoon Hindi",
+   "views": 3332915,
+   "day": "2026-12-20",
+   "blueprint": {
+    "premise_kind": "Three children sleeping under a heavy quilt at their grandmother's village home feel an extra pair of freezing feet every night, leading to a chilling discovery about an unfulfilled promise from 30 years ago.",
+    "structure": [
+     "Three kids sleep under a heavy red quilt at their dadi's village home in December 1995.",
+     "Every night when the lantern goes out, an extra pair of ice-cold feet appears under the quilt.",
+     "The kids play a game to count the feet and discover four pairs instead of three.",
+     "Dadi warns them never to count feet and never to push away any cold feet they touch.",
+     "On consecutive cold nights, the kids break the rules out of fear and push the cold feet away with a thud.",
+     "A ghost girl appears under the cot weeping about her unfinished socks and broken promises.",
+     "Dadi reveals the 30-year-old story of Gauri, a young helper whose socks were never finished.",
+     "Years later, when the grandchildren return, they welcome Gauri's feet under the quilt with warmth.",
+     "Gauri's spirit finds peace, and the red quilt stays warm forever."
+    ],
+    "hook": "An intriguing voiceover asks a riddle about three children sleeping with four pairs of feet under a single quilt on a freezing winter night.",
+    "setting": "A mud-brick village house with a central courtyard, a neem tree, and an earthen kitchen stove; winter nights, late December.",
+    "era": "1995 village setting",
+    "mood": "Suspenseful, eerie, nostalgic, and heartwarming",
+    "pacing": "Slow-burn narrative tension building up to emotional release",
+    "characters": [
+     {
+      "role": "Bablu",
+      "gender": "male",
+      "age": 11,
+      "build": "average",
+      "height": "short",
+      "skin": "brown",
+      "hair": "short black under a blue woolen cap",
+      "face": "round face with curious eyes",
+      "clothes": "red-and-white striped t-shirt, blue trousers",
+      "colours": [
+       "#1e3d59",
+       "#e84545",
+       "#ffffff"
+      ],
+      "accessories": "blue woolen cap",
+      "manner": "inquisitive and bold",
+      "ghost_form": null
+     },
+     {
+      "role": "Golu",
+      "gender": "male",
+      "age": 9,
+      "build": "chubby",
+      "height": "short",
+      "skin": "brown",
+      "hair": "hidden under a large maroon turban",
+      "face": "round cheerful face",
+      "clothes": "yellow sweater over brown shirt",
+      "colours": [
+       "#ff6e40",
+       "#ffc107",
+       "#4e342e"
+      ],
+      "accessories": "maroon turban",
+      "manner": "playful and laughing",
+      "ghost_form": null
+     },
+     {
+      "role": "Rinki",
+      "gender": "female",
+      "age": 8,
+      "build": "slim",
+      "height": "short",
+      "skin": "brown",
+      "hair": "black hair in two braids with red bands",
+      "face": "timid and expressive eyes",
+      "clothes": "pink cardigan, purple skirt",
+      "colours": [
+       "#f06292",
+       "#7b1fa2",
+       "#fff176"
+      ],
+      "accessories": "hair bands",
+      "manner": "easily frightened",
+      "ghost_form": null
+     },
+     {
+      "role": "Dadi",
+      "gender": "female",
+      "age": 65,
+      "build": "slender",
+      "height": "average",
+      "skin": "dark",
+      "hair": "white hair",
+      "face": "wrinkled face with round spectacles",
+      "clothes": "green saree with white dupatta",
+      "colours": [
+       "#2e7d32",
+       "#ffffff",
+       "#37474f"
+      ],
+      "accessories": "round spectacles, white dupatta",
+      "manner": "wise, solemn, and sorrowful",
+      "ghost_form": null
+     },
+     {
+      "role": "Gauri (Ghost)",
+      "gender": "female",
+      "age": 10,
+      "build": "slim",
+      "height": "short",
+      "skin": "greyish pale",
+      "hair": "long messy black hair",
+      "face": "sad blue lips, tearful eyes",
+      "clothes": "faded white cotton frock",
+      "colours": [
+       "#b0bec5",
+       "#cfd8dc",
+       "#ffffff"
+      ],
+      "accessories": "half-knitted red woolen sock",
+      "manner": "silent and shivering",
+      "ghost_form": "pale glowing blue aura, icy blue feet with cracked skin, tear-stained face"
+     }
+    ],
+    "places": [
+     {
+      "name": "Dadi's Village House Interior",
+      "look": "Mud-brown walls, wooden cot with red floral quilt, hurricane lantern on a stool, barred window showing foggy night sky, earthen chulha in the kitchen."
+     },
+     {
+      "name": "Village Courtyard",
+      "look": "Open mud courtyard with a neem tree in the center, clay pot with a green plant, wooden ladder leaning against the wall, string clothesline."
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "Hurricane Lantern",
+      "look": "Metal frame with glass chimney, warm glowing yellow flame inside."
+     },
+     {
+      "name": "Red Floral Razai",
+      "look": "Heavy red quilted blanket with yellow flower patterns and a blue patchwork corner."
+     },
+     {
+      "name": "Knitting Needles and Wool",
+      "look": "Two wooden knitting needles with a half-knitted red woolen sock."
+     }
+    ],
+    "look": "2D digital vector animation with clean dark outlines, rich warm and cold color grading, subtle lighting shifts for eerie atmosphere.",
+    "backgrounds": [
+     {
+      "place": "Village bedroom at night",
+      "layers": "Dark brown wall / barred window with fog / wooden cot with red quilt",
+      "colours": [
+       "#1a0f0a",
+       "#2c1810",
+       "#3e2723"
+      ],
+      "light": "Flickering orange glow from lantern and cold blue moonlight from window",
+      "moving": "Swirling fog outside window, flickering lantern light"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "Bablu, Golu, Rinki",
+      "action": "Three children sleeping under a red floral quilt with a lantern on the bedside table",
+      "camera": "still"
+     },
+     {
+      "t": "0:06",
+      "shot": "medium",
+      "place": "stage floor",
+      "who": "feet pairs",
+      "action": "Four pairs of bare feet shown lined up on the wooden floor",
+      "camera": "still"
+     },
+     {
+      "t": "0:22",
+      "shot": "wide",
+      "place": "village exterior",
+      "who": "house",
+      "action": "Night exterior of the mud house with a neem tree under foggy moonlight",
+      "camera": "still"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium",
+      "place": "kitchen",
+      "who": "Dadi",
+      "action": "Dadi standing near burning earthen chulha",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "medium",
+      "place": "hallway",
+      "who": "Bablu",
+      "action": "Bablu standing with character intro card overhead",
+      "camera": "still"
+     },
+     {
+      "t": "0:50",
+      "shot": "medium",
+      "place": "courtyard",
+      "who": "Golu and Rinki",
+      "action": "Golu and Rinki standing near the neem tree",
+      "camera": "still"
+     },
+     {
+      "t": "1:02",
+      "shot": "medium",
+      "place": "room",
+      "who": "Dadi, Bablu, Golu, Rinki",
+      "action": "Dadi opens a large trunk and pulls out the heavy red razai",
+      "camera": "still"
+     },
+     {
+      "t": "1:24",
+      "shot": "wide",
+      "place": "bed",
+      "who": "Bablu, Golu, Rinki",
+      "action": "Three children tucked together under the red razai",
+      "camera": "still"
+     },
+     {
+      "t": "1:31",
+      "shot": "wide",
+      "place": "house exterior",
+      "who": "house",
+      "action": "Night scene with title card 'Pehli Raat'",
+      "camera": "still"
+     },
+     {
+      "t": "1:34",
+      "shot": "close",
+      "place": "window",
+      "who": "none",
+      "action": "Frosty window with barred bars and blurred blue lights",
+      "camera": "still"
+     },
+     {
+      "t": "1:41",
+      "shot": "over-the-shoulder",
+      "place": "bed",
+      "who": "Golu, Bablu, Rinki",
+      "action": "Golu smiling and proposing the foot-counting game",
+      "camera": "still"
+     },
+     {
+      "t": "1:55",
+      "shot": "medium",
+      "place": "stage floor",
+      "who": "Bablu's hand and feet pairs",
+      "action": "Bablu reaching down in the dark to count feet on the floor",
+      "camera": "pan"
+     },
+     {
+      "t": "2:16",
+      "shot": "medium",
+      "place": "bed",
+      "who": "Bablu, Golu, Rinki",
+      "action": "Bablu looks shocked as he discovers four pairs of feet",
+      "camera": "still"
+     },
+     {
+      "t": "2:29",
+      "shot": "medium",
+      "place": "stage floor",
+      "who": "Bablu's hand",
+      "action": "Bablu's hand pushes the cold fourth pair away with a thud",
+      "camera": "still"
+     },
+     {
+      "t": "2:33",
+      "shot": "wide",
+      "place": "stage floor",
+      "who": "feet pairs",
+      "action": "Title card 'Mozon Wali Raat' with colorful socks on feet",
+      "camera": "still"
+     },
+     {
+      "t": "2:48",
+      "shot": "wide",
+      "place": "bed",
+      "who": "Bablu",
+      "action": "Bablu awake in bed counting numbers through the night",
+      "camera": "still"
+     },
+     {
+      "t": "3:01",
+      "shot": "medium",
+      "place": "stage floor",
+      "who": "feet pairs",
+      "action": "Cold bare feet creeping toward the colored socked feet",
+      "camera": "still"
+     },
+     {
+      "t": "3:31",
+      "shot": "wide",
+      "place": "bed",
+      "who": "razai",
+      "action": "Morning view showing frost on the edge of the red razai",
+      "camera": "still"
+     },
+     {
+      "t": "3:35",
+      "shot": "medium",
+      "place": "floor",
+      "who": "footprints",
+      "action": "Small barefoot prints on muddy floor leading to the cot",
+      "camera": "pan"
+     },
+     {
+      "t": "3:47",
+      "shot": "medium",
+      "place": "courtyard",
+      "who": "Dadi, Bablu",
+      "action": "Dadi peeling peas in sunlight while Bablu talks to her",
+      "camera": "still"
+     },
+     {
+      "t": "4:01",
+      "shot": "medium",
+      "place": "courtyard",
+      "who": "Dadi, Bablu",
+      "action": "Dadi explains her strict rules about the quilt and cold feet",
+      "camera": "still"
+     },
+     {
+      "t": "4:51",
+      "shot": "wide",
+      "place": "bed",
+      "who": "Bablu, Golu, Rinki",
+      "action": "Children in bed under quilt with title card 'Dadi ka niyam'",
+      "camera": "still"
+     },
+     {
+      "t": "5:12",
+      "shot": "medium",
+      "place": "stage floor",
+      "who": "feet pairs",
+      "action": "Socked feet with the fourth cold pair approaching again",
+      "camera": "still"
+     },
+     {
+      "t": "5:39",
+      "shot": "close",
+      "place": "bed",
+      "who": "Bablu",
+      "action": "Bablu angrily kicks the cold feet away shouting 'Nikal yahan se!'",
+      "camera": "still"
+     },
+     {
+      "t": "5:50",
+      "shot": "medium",
+      "place": "stage",
+      "who": "Gauri's ghost",
+      "action": "Gauri's ghost sitting on the floor sobbing in blue light",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "Compelling blend of childhood nostalgia, eerie supernatural mystery, and a touching emotional resolution about empathy and unfulfilled promises.",
+    "plot_two_lines": "Children visiting their dadi's village in winter repeatedly encounter a mysterious freezing pair of feet under their quilt. They discover it belongs to the spirit of a young helper who died waiting for her promised woolen socks.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
+  "2mUj7x6TqbM",
   "DYCx9julXKc",
   "LNUuyKG0-e8"
  ]

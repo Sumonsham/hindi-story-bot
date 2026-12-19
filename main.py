@@ -5872,6 +5872,10 @@ def write_story(history, lang, L, FONT):
             elif re.search(r"[\u0900-\u097F]", mine["text"]) and "hi" in LANGS:
                 lang, L, FONT = "hi", LANGS["hi"], find_font("hi")
             log(f"YOUR OWN STORY from Telegram is today's story ({len(mine['text'])} characters)")
+        elif env("YT_MODEL") != "0" and not MOCK and env("GEMINI_API_KEY"):
+            # (owner, 18-19 Dec 2026: "youtube theke golpo bar kore ... sei vabe sob banabe") the story comes from the
+            # slot's trending YouTube model (yt_model.py, below) - not from a separate trend topic
+            theme = (cat, "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)")
         else:
             key_ = env("GEMINI_API_KEY")
             sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
@@ -8744,6 +8748,7 @@ def paint_set(tv_ep, i, s, story, painted, seed):
                 except Exception:
                     _ref = None
                 paths_, _rep = _SST.build(story, story.get("scenes") or [], os.path.join(HERE, "assets"), ref=_ref or {},
+                                          hints=_SST.hints_from_ep(tv_ep),
                                           text_fn=_SST.gemini_text, video_fn=None, bot="cartoon", log=log)
                 STORY_SETS.update(key=key_, paths=paths_)
             p_ = (STORY_SETS.get("paths") or [None] * (i + 1))[min(i, len(STORY_SETS.get("paths") or [1]) - 1)]

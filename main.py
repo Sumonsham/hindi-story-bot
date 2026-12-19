@@ -6073,10 +6073,10 @@ def write_story(history, lang, L, FONT):
             key_ = env("GEMINI_API_KEY")
             if _YTM.on() and key_:
                 import brain as _brv
-                _vf = lambda vid, p_: _brv._gemini([{"fileData": {"fileUri": f"https://www.youtube.com/watch?v={vid}"},
-                                                     "videoMetadata": {"startOffset": "0s",
-                                                                       "endOffset": f"{int(env('YT_WATCH_SEC') or 1500)}s"}},
-                                                    {"text": p_}], key_, extras.helper_models(key_)[:3], log, video=True)
+                _vf = lambda vid, p_: _brv.gemini_any(      # (19 Dec 2026) every key in turn
+                    [{"fileData": {"fileUri": f"https://www.youtube.com/watch?v={vid}"},
+                      "videoMetadata": {"startOffset": "0s", "endOffset": f"{int(env('YT_WATCH_SEC') or 1500)}s"}},
+                     {"text": p_}], log, video=True, models_fn=lambda k_: extras.helper_models(k_)[:3])
                 sk_ = SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}"
                 YTM_REC = _YTM.model_for(os.path.join(HERE, "assets"), "cartoon", sk_, _vf, log=log)
                 if YTM_REC:

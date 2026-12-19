@@ -6456,12 +6456,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 99,
+   "views": 139,
    "length_s": 1102,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-15T22:39+00:00"
+   "yt_views": 112,
+   "yt_avg_s": 66,
+   "yt_avg_pct": 6.0,
+   "yt_drop_at": 3,
+   "checked": "2026-12-19T02:16+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6499,14 +6500,15 @@
   "fb_story": "1844031693497015",
   "yt_short": "2OcDnVmwUrE",
   "stats": {
-   "likes": 1,
+   "likes": 2,
    "comments": 1,
-   "views": 276,
+   "views": 391,
    "length_s": 1174,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-16T02:06+00:00"
+   "yt_views": 322,
+   "yt_avg_s": 73,
+   "yt_avg_pct": 6.3,
+   "yt_drop_at": 3,
+   "checked": "2026-12-19T02:16+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6880,6 +6882,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-18T22:36+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 63
   }
  },
  {
@@ -6911,7 +6917,17 @@
   "youtube": "I0BbhPPfHto",
   "fb_reel": "2195462364415640",
   "fb_story": "1634465861308993",
-  "yt_short": "UkPjnURtC_E"
+  "yt_short": "UkPjnURtC_E",
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 65,
+   "length_s": 1030,
+   "yt_views": 0,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-19T02:16+00:00"
+  }
  },
  {
   "date": "2026-12-18T14:27+00:00",
@@ -6947,16 +6963,7 @@
   "date": "2026-12-19T02:11+00:00",
   "lang": "bn",
   "slot": "2026-12-19@7",
-  "pending_comments": [
-   {
-    "id": "1024459223543714",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1144954934823575"
-   },
-   {
-    "id": "1206055879047737",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1144954934823575"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "kahani",
   "idea": "Title idea: লোভী কুমোর\nLeads: Panchu (elder brother, 28, quiet and cautious, wearing a faded check muffler and patched dhoti) and Tinkari (younger brother, 24, impatient and glib, wearing a tight woolen monkey cap and frayed half-sweater)\nStory: In freezing Nabagram village, elder brother Panchu and younger brother Tinkari mould thick clay winter braziers while Tinkari daydreams aloud of lounging in a royal palace wrapped in pashmina shawls before scented fires. A sudden freezing gust slaps river water onto Tinkari's face, making him stumble backward and squash a whole rack of drying braziers into mud. Their furious pottery master arrives, blames them for ruining the seasonal order, kicks their remaining pots into pieces, and drives them into the cold without wages. Shivering that night beneath a faded picture of Lord Shiva in their leaky hut, Panchu recalls their late father's advice: \"The only fire that truly warms is fed by honest fuel; false embers spark bright for a moment and then burn the hand that holds them.\" Tinkari scoffs and schemes to paint cheap scrap pots with glittering mica dust, traveling to wealthy Sonapur disguised as a sage merchant selling miraculous \"never-cooling Himalayan braziers.\" The trick dazzles shivering townsfolk as Tinkari hides burning camphor inside to produce smokeless heat, showering them with coins until the wealthy Dewan offers fifty gold coins for twenty braziers to heat his daughter's wedding hall. Panchu refuses the dangerous gamble and walks away, but greedy Tinkari takes the gold, swindles three more freezing shopkeepers with painted earthen junk, and flees into the midnight fog with his loot. Trapped on a lonely forest path by a freezing blizzard, Tinkari lights one of his own fragile scrap braziers to survive, but the brittle clay shatters, scattering hot embers that set his shawl ablaze and leave him burned and frozen in a ditch. Remembering his father's words, Tinkari smothers the fire in honest river mud, discards his ill-gotten coins, and crawls weeping back to Panchu, who wraps him in his own worn blanket as the brothers tearfully reconcile.\nPlaces: Nabagram riverbank pottery kiln, Brothers' leaky thatched hut, Sonapur winter market square, Dewan's grand mansion gate, Dense fog-covered Bamboo Grove, Panchu's roadside clay shelter\nMoral (shown, not preached): The warmth gained through deceit will always burn the hands that sought it.\n(from today's trend: temperature now - As winter temperatures plunge across Bengal, families seeking warmth can connect deeply with a story about traditional clay hearths, deceptive shortcuts, and the genuine warmth of honesty.)",
@@ -6984,5 +6991,49 @@
   "fb_reel2": "1206055879047737",
   "coloring": "122143267238735948",
   "yt_short": "lPl5JK1avW4"
+ },
+ {
+  "date": "2026-12-19T04:45+00:00",
+  "lang": "bn",
+  "slot": "2026-12-19@13",
+  "pending_comments": [
+   {
+    "id": "2280597869527925",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1482085680041029"
+   },
+   {
+    "id": "1482085680041029",
+    "text": "তোমরা কি কখনো জ্যোতিষীর কথায় বিশ্বাস করেছো? কমেন্টে জানাও! 🔮👇\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2280597869527925",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1482085680041029"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "Title idea: ভণ্ড জ্যোতিষী\nLeads: Gour (28, elder brother, honest and cautious, wears a patched green dhoti and round horn-rimmed glasses) and Nitai (24, younger brother, quick-tongued and ambitious, wears a faded yellow vest and a red gamchha).\nStory: In the dusty outskirts of Shantipur, basket-weaving brothers Gour and Nitai split green bamboo strips while Nitai daydreams aloud of being hailed as an all-knowing sage whom rich merchants shower with gifts. A hurried grocer trips over their drying reed mats, smashing their work and angrily getting the village elder to banish the brothers from the local bazaar. Shivering in their dim clay hut beneath a faded picture of Lord Shiva, Gour remembers their late father’s advice: 'Never exploit someone’s fear of tomorrow to feed your belly today; only honest work turns danger away.' Desperate for quick respect, Nitai concocts a scheme to capitalize on the townspeople's obsession with zodiac horoscopes ('rashi') and drags Gour to the bustling pilgrim town of Nabaganj. Wearing bright saffron robes, brass beads, and waving an old calendar chart, they pose as renowned astrologers whose flattering predictions quickly draw crowds and baskets of coins. The test comes when a wealthy merchant begs them to cleanse a supposed planetary curse from his gold vault for a handsome reward; Gour remembers their father's words and refuses the lie, but greedy Nitai takes the chest of coins and scoffs at his brother. Nitai tricks an anxious weaver and a grocer out of silver bracelets with fabricated star warnings, then slips into the dark Sal forest to flee alone. Deep among the trees, armed highwaymen surround Nitai with bared daggers, ready to kill him for his heavy bag of loot. Remembering his father’s warning, Nitai drops the bag, sheds his fake mystic persona, and confesses with pure honesty that he is merely a cowardly cheat who stole by exploiting fear; astonished by his fearless truthfulness, the bandits spare his life and leave him barefoot, sending a weeping Nitai back to hug Gour at their weaving stool.\nPlaces: Shantipur village craft yard, Brothers' humble thatched hut, Nabaganj marketplace, Under the giant banyan tree, The wealthy merchant's mansion, The dark Sal forest path, The weaving stool at dawn\nMoral (shown, not preached): True dignity comes from honest labor, while trading on people's fears only invites peril.\n(from today's trend: ರಾಶಿ - With the changing planetary positions in the new year, people across towns obsessively consult astrology and zodiac horoscopes ('rashi') to secure their luck, making it the perfect setting to show how exploiting people's anxieties backfires and only honest labor brings safety.)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "ভণ্ড জ্যোতিষীর রাশিফাঁদ! 😱🔮 | Bhuter Cartoon Style Golpo",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "বাঁশের কাজ"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "সৎ পরিশ্রমেই প্রকৃত সম্মান ও শান্তি, অন্যের ভয়ের সুযোগ নিয়ে ছলনা করলে বিপদের সম্মুখীন হতে হয়।",
+  "title_b": "রাশিফলের নামে ভণ্ডামি! 🔮😱 | বাংলা রূপকথা কার্টুন গল্প",
+  "question_post": null,
+  "facebook": "1482085680041029",
+  "youtube": "D6YUb7TlRmQ",
+  "fb_reel": "2280597869527925",
+  "fb_story": "4616613811885947",
+  "yt_short": "P6csw9y12LM"
  }
 ]

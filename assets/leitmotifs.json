@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 34
+  "stories": 35
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 19
+  "stories": 20
  },
  "mithu": {
   "motif": "low cello drone",
@@ -217,7 +217,7 @@
  },
  "nitai": {
   "motif": "soft eerie music box melody",
-  "stories": 2
+  "stories": 3
  },
  "champa": {
   "motif": "gentle santoor melody",
@@ -713,6 +713,22 @@
  },
  "dewan": {
   "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "modhol": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "gour": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "dhanapati": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "sardar": {
+  "motif": "low tanpura drone",
   "stories": 1
  }
 }

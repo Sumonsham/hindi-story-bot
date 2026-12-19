@@ -1,0 +1,111 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Dusty outskirts craft yard of Shantipur village",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Brothers' humble thatched clay hut in winter night",
+   "hour": 21.5,
+   "weather": "rain",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Misty village dirt road to Nabaganj at dawn",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Nabaganj marketplace under giant ancient banyan tree",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Nabaganj fair crowd near banyan tree",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Under banyan tree platform",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "The wealthy merchant's courtyard moving into dark forest edge",
+   "hour": 21.5,
+   "weather": "rain",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "The dark Sal forest path in deep dusk fog",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Deep inside dark Sal forest path",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Dark forest path under moonlight",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Sal forest path in dark night",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Dark Sal forest path in late night moonlight",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Forest edge path at winter dawn",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "The weaving stool at Shantipur craft yard at bright dawn",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 0,
+  "procedural": 16
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/1639192154",
+ "vehicles": [],
+ "props": [],
+ "reference": true
+}

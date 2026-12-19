@@ -361,9 +361,402 @@
     "why_watched": "combines eerie supernatural mystery with an adventurous rural treasure hunt and community problem-solving",
     "plot_two_lines": "Children mistake a swaying white bedsheet on a banyan tree for a ghost at night. By investigating with their grandfather, they uncover clogged village water canals and work together to restore water to the parched fields."
    }
+  },
+  "2026-12-19@13": {
+   "id": "DYCx9julXKc",
+   "title": "Jinn Wedding | Hindi Horror Stories | Scary Pumpkin",
+   "views": 1722235,
+   "day": "2026-12-19",
+   "blueprint": {
+    "premise_kind": "a tourist gets lost in a desert at night, meets a mysterious woman who tells the terrifying story of a cursed wedding, and escapes at dawn",
+    "structure": [
+     "Introduction to the desert's horrors at night",
+     "Ananya arrives in Kuwait for work and decides to visit the desert",
+     "She gets separated from her tour group during sunset photography",
+     "Lost in the dark, she finds an old woman with a lantern sitting on a dune",
+     "The woman warns Ananya and tells her the story of Noora Takaka, a singer",
+     "Story of Noora: singing at a wedding in a mysterious desert mansion",
+     "Noora meets guests who have strange behaviors and finds a bride with hooves instead of feet",
+     "The bride is a ghost; Noora escapes and runs for her life",
+     "Morning arrives, Ananya thanks the woman and finds her way back to the road",
+     "Back in Mumbai, Ananya sees a selfie with the ghost woman standing behind her"
+    ],
+    "hook": "A dramatic content warning about mature horror animations featuring psychological themes, jumpscares, and disturbing imagery.",
+    "setting": "Kuwait desert, a grand mansion, and modern office spaces; transitions from day to night",
+    "era": "modern (2025)",
+    "mood": "creepy, suspenseful, and eerie",
+    "pacing": "slow build-up with fast-paced thrilling moments during encounters with ghosts",
+    "characters": [
+     {
+      "role": "Ananya",
+      "gender": "female",
+      "age": 32,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long wavy brown",
+      "face": "expressive eyes, sharp jawline",
+      "clothes": "red shirt, cargo pants, orange scarf",
+      "colours": [
+       "#8B0000",
+       "#D2691E",
+       "#2F4F4F"
+      ],
+      "accessories": "backpack, camera, smartphone, watch",
+      "manner": "curious, confident initially, then terrified",
+      "ghost_form": null
+     },
+     {
+      "role": "Desert Woman / Ghost Bride",
+      "gender": "female",
+      "age": 60,
+      "build": "average",
+      "height": "average",
+      "skin": "greyish pale",
+      "hair": "white",
+      "face": "wrinkled, pitch-black eyes",
+      "clothes": "long black abaya, black niqab",
+      "colours": [
+       "#000000",
+       "#2F2F2F"
+      ],
+      "accessories": "lantern, silver rings",
+      "manner": "calm, ominous, speaks in a chilling tone",
+      "ghost_form": {
+       "eyes": "completely black, hollow sockets",
+       "teeth": "sharp",
+       "skin": "cracked, pale grey",
+       "clothes": "black abaya / red bridal dress with hooves"
+      }
+     },
+     {
+      "role": "Noora Takaka",
+      "gender": "female",
+      "age": 28,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "black, covered in hijab",
+      "face": "expressive, emotional singer",
+      "clothes": "black abaya, grey hijab",
+      "colours": [
+       "#000000",
+       "#D3D3D3"
+      ],
+      "accessories": "microphone, musical instruments",
+      "manner": "passionate singer, becomes terrified in the mansion",
+      "ghost_form": null
+     },
+     {
+      "role": "Desert Safari Guide",
+      "gender": "male",
+      "age": 40,
+      "build": "stout",
+      "height": "tall",
+      "skin": "wheatish",
+      "hair": "black",
+      "face": "beard, turban",
+      "clothes": "safari vest, beige shirt, keffiyeh",
+      "colours": [
+       "#D2B48C",
+       "#F5F5DC"
+      ],
+      "accessories": "walkie-talkie",
+      "manner": "helpful, cautious",
+      "ghost_form": null
+     },
+     {
+      "role": "Driver",
+      "gender": "male",
+      "age": 45,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "thick moustache",
+      "clothes": "white shirt",
+      "colours": [
+       "#FFFFFF",
+       "#D3D3D3"
+      ],
+      "accessories": null,
+      "manner": "concerned, curious",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "Kuwait Desert",
+      "look": "vast sand dunes, blue sky in day, dark blue with moonlight at night, sparse bushes"
+     },
+     {
+      "name": "Grand Mansion",
+      "look": "massive carved wooden doors, golden pillars, chandeliers, red velvet curtains, stone balconies"
+     },
+     {
+      "name": "Ananya's Office in Kuwait",
+      "look": "modern glass windows, laptop, globe, city skyline view of Kuwait towers"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "Desert Safari Van",
+      "look": "white van with 'Desert Safari Tours' logo, tinted windows"
+     },
+     {
+      "name": "Luxury SUV",
+      "look": "black SUV with tinted windows, modern alloy wheels"
+     }
+    ],
+    "props": [
+     {
+      "name": "Hurricane Lantern",
+      "look": "classic brass kerosene lantern with a glowing orange flame"
+     },
+     {
+      "name": "Black Rotary Telephone",
+      "look": "old-fashioned push-button telephone on a wooden table"
+     },
+     {
+      "name": "Gold Necklace",
+      "look": "heavy traditional gold bridal necklace with intricate design"
+     }
+    ],
+    "look": "2D animated characters set against realistic, painterly photographic backgrounds with strong contrast and moody lighting",
+    "backgrounds": [
+     {
+      "place": "Desert at Night",
+      "layers": "dark blue sky with clouds / distant dunes / foreground sand",
+      "colours": [
+       "#0B1D3A",
+       "#1E3F66",
+       "#2C3539"
+      ],
+      "light": "moonlight and glowing lantern",
+      "moving": "wind blowing sand and clouds"
+     },
+     {
+      "place": "Mansion Interior",
+      "layers": "golden arches / chandeliers / red velvet curtains / marble floor",
+      "colours": [
+       "#FFD700",
+       "#8B0000",
+       "#4B0082"
+      ],
+      "light": "warm yellow chandeliers and wall sconces",
+      "moving": "dancing guests and flickering candles"
+     }
+    ],
+    "board": [
+     {
+      "t": "00:03",
+      "shot": "wide",
+      "place": "Kuwait Desert",
+      "who": "An old man with camels",
+      "action": "Walking through sand dunes in daylight, shifting to night",
+      "camera": "pan"
+     },
+     {
+      "t": "00:16",
+      "shot": "close-up",
+      "place": "Desert at Night",
+      "who": "Old man",
+      "action": "Looking up at a mysterious figure on a dune under the moonlight",
+      "camera": "push-in"
+     },
+     {
+      "t": "00:31",
+      "shot": "close-up",
+      "place": "Desert at Night",
+      "who": "Ghost figure",
+      "action": "Creepy glowing eyes glaring into the camera",
+      "camera": "still"
+     },
+     {
+      "t": "00:43",
+      "shot": "wide",
+      "place": "Kuwait International Airport",
+      "who": "Ananya and colleagues",
+      "action": "Walking down airplane stairs arriving in Kuwait",
+      "camera": "pan"
+     },
+     {
+      "t": "00:55",
+      "shot": "medium",
+      "place": "Ananya's Office",
+      "who": "Ananya",
+      "action": "Working on laptop, thinking about desert safari",
+      "camera": "still"
+     },
+     {
+      "t": "01:07",
+      "shot": "medium",
+      "place": "Kuwait Desert",
+      "who": "Ananya",
+      "action": "Riding a camel, taking selfies during sunset",
+      "camera": "pan"
+     },
+     {
+      "t": "01:17",
+      "shot": "medium",
+      "place": "Desert Safari Van",
+      "who": "Guide and Ananya",
+      "action": "Guide tells Ananya to return before dark, she asks for 5 more minutes",
+      "camera": "shot-reverse-shot"
+     },
+     {
+      "t": "01:36",
+      "shot": "wide",
+      "place": "Desert at Sunset",
+      "who": "Ananya",
+      "action": "Taking photos, walking too far away from the vehicles",
+      "camera": "push-in"
+     },
+     {
+      "t": "01:45",
+      "shot": "medium",
+      "place": "Desert at Sunset",
+      "who": "Ananya",
+      "action": "Turns around, realizes the vehicles and tour group are gone",
+      "camera": "pan"
+     },
+     {
+      "t": "01:52",
+      "shot": "close-up",
+      "place": "Desert at Sunset",
+      "who": "Ananya",
+      "action": "Checks phone, no network, calls out for help",
+      "camera": "push-in"
+     },
+     {
+      "t": "02:01",
+      "shot": "wide",
+      "place": "Desert at Night",
+      "who": "Ananya",
+      "action": "Standing alone as red sunset turns into dark night, wind blowing",
+      "camera": "pull-out"
+     },
+     {
+      "t": "02:25",
+      "shot": "wide",
+      "place": "Desert at Night",
+      "who": "Ananya",
+      "action": "Spots a small light in the distance and walks towards it",
+      "camera": "pan"
+     },
+     {
+      "t": "02:40",
+      "shot": "medium",
+      "place": "Desert Dune",
+      "who": "Old Woman with Lantern",
+      "action": "Sitting on sand dune with a lantern, covered in black abaya",
+      "camera": "push-in"
+     },
+     {
+      "t": "02:50",
+      "shot": "shot-reverse-shot",
+      "place": "Desert Dune",
+      "who": "Ananya and Old Woman",
+      "action": "Ananya asks for help; woman warns her not to wander alone at night",
+      "camera": "still"
+     },
+     {
+      "t": "03:22",
+      "shot": "medium",
+      "place": "Desert Dune",
+      "who": "Ananya and Old Woman",
+      "action": "Ananya sits down; woman offers to tell her the story of Noora Takaka",
+      "camera": "pan"
+     },
+     {
+      "t": "03:46",
+      "shot": "wide",
+      "place": "Kuwait Village (Flashback)",
+      "who": "Noora Takaka",
+      "action": "Village scenes from years ago, introducing Noora the singer",
+      "camera": "pan"
+     },
+     {
+      "t": "03:56",
+      "shot": "medium",
+      "place": "Village Wedding",
+      "who": "Noora and musicians",
+      "action": "Singing and performing at a traditional wedding",
+      "camera": "pan"
+     },
+     {
+      "t": "04:34",
+      "shot": "close-up",
+      "place": "Village House",
+      "who": "Noora",
+      "action": "Receiving a mysterious phone call offering a high-paying wedding gig",
+      "camera": "push-in"
+     },
+     {
+      "t": "05:29",
+      "shot": "medium",
+      "place": "Luxury SUV",
+      "who": "Noora and Driver",
+      "action": "Driver picks up Noora in a black luxury car to take her to the desert mansion",
+      "camera": "pan"
+     },
+     {
+      "t": "05:49",
+      "shot": "wide",
+      "place": "Desert Mansion",
+      "who": "Noora",
+      "action": "Car arrives at a massive, brightly lit palace in the middle of the desert",
+      "camera": "push-in"
+     },
+     {
+      "t": "06:13",
+      "shot": "medium",
+      "place": "Mansion Hall",
+      "who": "Noora and Guests",
+      "action": "Noora enters, sees hundreds of well-dressed guests with expressionless faces",
+      "camera": "pan"
+     },
+     {
+      "t": "06:46",
+      "shot": "wide",
+      "place": "Mansion Hall",
+      "who": "Noora and Dancers",
+      "action": "Guests dancing in a circle with eerie, unnatural movements",
+      "camera": "pan"
+     },
+     {
+      "t": "07:31",
+      "shot": "medium",
+      "place": "Mansion Hall",
+      "who": "Host and Noora",
+      "action": "Host gives Noora a gold necklace, telling her not to stop singing",
+      "camera": "shot-reverse-shot"
+     },
+     {
+      "t": "07:46",
+      "shot": "close-up",
+      "place": "Mansion Hall",
+      "who": "Elderly Woman Ghost",
+      "action": "Staring at Noora with pitch-black eyes, putting finger to lips to signal silence",
+      "camera": "push-in"
+     },
+     {
+      "t": "08:31",
+      "shot": "wide",
+      "place": "Mansion Hall",
+      "who": "Bride",
+      "action": "Red-robed bride enters the hall slowly",
+      "camera": "pan"
+     }
+    ],
+    "why_watched": "Engaging storytelling combined with supernatural suspense and a haunting folklore mystery keeps viewers hooked till the twist ending.",
+    "plot_two_lines": "Ananya gets lost in the Kuwait desert at night and meets an old woman who tells her the tragic tale of a singer trapped in a ghostly wedding. Returning to Mumbai, Ananya discovers the ghost appears in her photos, revealing she never left the cursed desert.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
+  "DYCx9julXKc",
   "LNUuyKG0-e8"
  ]
 }

@@ -9521,65 +9521,59 @@
    "spec": {
     "name_bn": "rajkumari",
     "name_en": "lib_k_rajkumari_71acb",
-    "category": "adult_female",
-    "age": 34,
+    "category": "adult_male",
+    "age": 55,
     "cast": "story_lib",
-    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
-    "voice": "adult female, warm",
-    "height": 0.885,
-    "heads": 5.0,
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.934,
+    "heads": 4.4,
     "head": {
      "shape": "heart",
-     "w": 0.844,
-     "ear": 0.9
+     "w": 0.924,
+     "ear": 1.1
     },
     "face": {
      "eye_style": "almond",
-     "eye_size": 0.089,
-     "eye_spacing": 0.43,
-     "iris": "#2a160c",
+     "eye_size": 0.078,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
      "nose": "broad",
      "nose_size": 0.95,
-     "mouth_w": 0.95,
-     "lashes": true,
-     "brow_thick": 0.85,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
      "blush": true
     },
     "hair": {
-     "style": "braid_long"
+     "style": "side_part"
     },
     "body": {
-     "shoulder": 0.66,
-     "chest": 0.68,
-     "waist": 0.6,
-     "hip": 0.72,
-     "belly": 0.05,
-     "arm_r": 0.09,
-     "leg_r": 0.11,
-     "leg": 0.45,
-     "arm": 0.41,
-     "shoe": "sandal",
-     "foot": 0.85
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
     },
     "costume": {
-     "type": "saree",
-     "sleeve": "short"
+     "type": "kurta_dhoti",
+     "sleeve": "half"
     },
     "colours": {
      "skin": "#a87452",
      "hair": "#120e0c",
-     "saree": "#f2f0e8",
-     "border": "#f2f0e8",
-     "blouse": "#c62828",
-     "shoe": "#6a3a2a",
-     "lip": "#a0404a"
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
     },
     "accessories": [
-     "sindoor",
-     "bindi",
-     "bangles",
-     "earrings",
-     "crown"
+     "crown",
+     "jewel"
     ],
     "sample": false
    },
@@ -9592,17 +9586,17 @@
    "brief": {
     "look": "Rajkumari Devi, Bama's mother: a Bengali village mother of the 1840s-1870s, a plain white-and-red-border saree, sindoor, a worried loving face, later grey-haired",
     "doing": [],
-    "gender": "female",
+    "gender": "male",
     "age": "adult",
     "kind": "human"
    },
-   "story": "সাধক বামাক্ষ্যাপা পর্ব ১: আটলা গ্রামের বামা 🌺",
+   "story": "সাধক বামাক্ষ্যাপা পর্ব ৪: মা তারা বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে 🌺",
    "key": "",
-   "made": "2026-12-16T11:56+00:00",
+   "made": "2026-12-19T16:14+00:00",
    "check": {
     "front_side_pixels": [
-     70278,
-     33752
+     70032,
+     39877
     ],
     "unlike_others": 2
    }

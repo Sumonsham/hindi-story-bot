@@ -4336,7 +4336,7 @@
    "yt_views": 7,
    "yt_avg_s": 27,
    "yt_avg_pct": 6.1,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4386,7 +4386,7 @@
    "yt_views": 6,
    "yt_avg_s": 17,
    "yt_avg_pct": 2.0,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -4621,12 +4621,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 1,
+   "views": 3,
    "length_s": 790,
-   "yt_views": 0,
+   "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4654,10 +4654,10 @@
    "comments": 0,
    "views": 2,
    "length_s": 9848,
-   "yt_views": 1,
-   "yt_avg_s": 34,
-   "yt_avg_pct": 0.3,
-   "checked": "2026-12-16T11:33+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 25,
+   "yt_avg_pct": 0.2,
+   "checked": "2026-12-19T15:44+00:00"
   }
  },
  {
@@ -4696,7 +4696,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5086,7 +5086,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5131,12 +5131,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 2,
+   "views": 3,
    "length_s": 795,
-   "yt_views": 2,
+   "yt_views": 3,
    "yt_avg_s": 23,
    "yt_avg_pct": 2.9,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5382,12 +5382,12 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 4,
+   "views": 5,
    "length_s": 933,
-   "yt_views": 4,
+   "yt_views": 5,
    "yt_avg_s": 8,
    "yt_avg_pct": 0.9,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5435,7 +5435,7 @@
    "yt_avg_s": 85,
    "yt_avg_pct": 10.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5771,7 +5771,7 @@
    "yt_avg_s": 22,
    "yt_avg_pct": 3.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6100,13 +6100,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 77,
+   "views": 78,
    "length_s": 705,
    "yt_views": 77,
    "yt_avg_s": 71,
    "yt_avg_pct": 10,
    "yt_drop_at": 3,
-   "checked": "2026-12-16T11:33+00:00"
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6546,14 +6546,15 @@
   "fb_reel": "2617797712061301",
   "fb_story": "1627217019159671",
   "stats": {
-   "likes": 4,
+   "likes": 5,
    "comments": 1,
-   "views": 65,
+   "views": 137,
    "length_s": 1137,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-16T11:33+00:00"
+   "yt_views": 113,
+   "yt_avg_s": 62,
+   "yt_avg_pct": 5.5,
+   "yt_drop_at": 3,
+   "checked": "2026-12-19T15:44+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6927,6 +6928,10 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-19T02:16+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 102
   }
  },
  {
@@ -6957,7 +6962,20 @@
   "facebook": "2583072725520547",
   "youtube": "58XT55bdFp8",
   "fb_reel": "1526266322978379",
-  "fb_story": "1535841605056505"
+  "fb_story": "1535841605056505",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 235,
+   "length_s": 841,
+   "yt_views": 235,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-19T15:44+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 223
+  }
  },
  {
   "date": "2026-12-19T02:11+00:00",
@@ -7022,5 +7040,43 @@
   "fb_reel": "2280597869527925",
   "fb_story": "4616613811885947",
   "yt_short": "P6csw9y12LM"
+ },
+ {
+  "date": "2026-12-19T18:33+00:00",
+  "lang": "bn",
+  "slot": "2026-12-19@19",
+  "pending_comments": [
+   {
+    "id": "1736701121497255",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1484420233117809"
+   },
+   {
+    "id": "1525248482857731",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1484420233117809"
+   }
+  ],
+  "pub_off": 0,
+  "category": "bamakhepa",
+  "idea": "Bama lost in 'Ma Tara', kept at home, swims the Dwarka to Tarapith",
+  "episode": 4,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৪: সাধক মা তারা বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে 🌺",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "সংসারের মায়া ছাড়িয়ে যার মন মা তারার চরণে সমর্পিত, তাকে কোনো বাঁধাই আটকে রাখতে পারে না।",
+  "title_b": "দ্বারকা সাঁতরে তারাপীঠে কিশোর বামা! 🌊",
+  "question_post": null,
+  "facebook": "1484420233117809",
+  "youtube": "M8-lAMNBKwY",
+  "fb_reel": "1736701121497255",
+  "fb_story": "3641642099369964",
+  "fb_reel2": "1525248482857731",
+  "coloring": "122143352042735948"
  }
 ]

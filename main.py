@@ -5829,7 +5829,8 @@ def write_story(history, lang, L, FONT):
         KAHANI = KS.on()
     except Exception as e:
         log("  kahani style not loaded:", str(e)[:100])
-    fest = extras.festival_today("cartoon") if not KAHANI else None
+    NO_CAT = env("YT_MODEL") != "0" and not MOCK    # (owner, 19 Dec 2026) no old category / desk picks a subject
+    fest = extras.festival_today("cartoon") if (not KAHANI or NO_CAT) else None   # big festivals stay
     if fest and not any(h.get("festival") == fest[0] and h.get("date") and
                         (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(h["date"])).total_seconds() < 20 * 3600
                         for h in history[-4:]):
@@ -5872,6 +5873,9 @@ def write_story(history, lang, L, FONT):
             elif re.search(r"[\u0900-\u097F]", mine["text"]) and "hi" in LANGS:
                 lang, L, FONT = "hi", LANGS["hi"], find_font("hi")
             log(f"YOUR OWN STORY from Telegram is today's story ({len(mine['text'])} characters)")
+        elif NO_CAT and festival:
+            theme = (cat, f"a festival special for {festival}: {fest[1]} - a NEW story told the way TODAY'S MODEL "
+                          "(the trending cartoon described below) tells its story")
         elif env("YT_MODEL") != "0" and not MOCK and env("GEMINI_API_KEY"):
             # (owner, 18-19 Dec 2026: "youtube theke golpo bar kore ... sei vabe sob banabe") the story comes from the
             # slot's trending YouTube model (yt_model.py, below) - not from a separate trend topic
@@ -6003,7 +6007,7 @@ def write_story(history, lang, L, FONT):
                 extra += _AP.order_rule(ORDERS_NOW)
             import studio_house as SH                # owner 30 Nov: the production house's writers' room
             key_ = env("GEMINI_API_KEY")
-            if part < 2:
+            if part < 2 and not NO_CAT:
                 extra += SH.pitch_room(ASSETS, f"{category}: {theme}", "family cartoon story (all ages)",
                                        LANGS[lang]["name"], key_, extras.helper_models(key_) if key_ else [], log=log)
             if category not in MYTH:
@@ -6013,11 +6017,11 @@ def write_story(history, lang, L, FONT):
                 if dt.datetime.now(extras.IST).weekday() == 4:
                     extra += SH.LYRIC_RULE
             extra += SH.ACTION_RULE + SH.house_rules_text(ASSETS) + SH.policy_rules_text(ASSETS) + SH.fans_rule(ASSETS)
-            if part < 2 and category not in MYTH:
+            if part < 2 and category not in MYTH and not NO_CAT:
                 extra += channel_plus.viewer_idea_rule(os.path.join(HERE, "assets"), lang)
         except Exception:
             pass
-    if part < 2 and category not in MYTH:            # (5 Dec 2026) every episode its own shape - never one kind
+    if part < 2 and category not in MYTH and not NO_CAT:   # (5 Dec 2026) every episode its own shape
         try:
             import story_variety as SV
             b_ = SV.brief("cartoon", SLOT or f"{dt.datetime.now(extras.IST).date().isoformat()}@{dt.datetime.now(extras.IST).hour}",

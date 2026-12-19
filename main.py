@@ -4127,6 +4127,10 @@ def plan_shots(segments, total):
     for i, (img, st, en, _) in enumerate(segs):
         d = en - st
         parts = 1 if d < 8 else (2 if d < 15 else 3)
+        # (19 Dec 2026) a text card (words / quiz / lesson) is never cut to a close-up: the 1.25x zoom cut the
+        # card's title and the first letters of the English words off ('onest', 'orest'); CARD_CLOSE=1 = before
+        if env("CARD_CLOSE") != "1" and re.search(r"(?:^|/)(?:words|quiz_[qa]|lesson_card|card_\d+)\.jpg$", str(img)):
+            parts = 1
         for p in range(parts):
             out.append((img, st + d * p / parts, st + d * (p + 1) / parts, p % 2 == 1))
     return out

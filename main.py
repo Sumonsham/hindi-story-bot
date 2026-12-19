@@ -2914,6 +2914,7 @@ if os.getenv("REAL_VOICE") != "0":                   # owner 29 Nov: real people
 GEMINI_CACHE = {}
 GEMINI_READY = False
 TTS_USAGE = os.path.join(HERE, "assets", "tts_usage.json")        # v85: Gemini requests today + Chirp letters this month
+os.environ.setdefault("TITLE_SEARCH_SUFFIX", "Bangla Cartoon | Bengali Cartoon Story")   # (19 Dec 2026) searched words at the end of the YouTube title
 os.environ.setdefault("CHIRP_RATE", "1.0")                         # cartoons: a lively, normal speed (horror: 0.9)
 
 

@@ -1951,6 +1951,11 @@ Story rules:
   উঠল খ্রিং খ্রিং করে'). The noise itself goes into that line's "sfx" (an English sound name, "when": before /
   during / after) and the listener HEARS it. The voices say only the story's words: the characters' dialogue and,
   where needed, short narration of what is SEEN and DONE - never of what is heard.
+- THE STORYTELLER STAYS, BUT A CONVERSATION IS SPOKEN BY THE CHARACTERS (owner, 19 Dec 2026): whenever people
+  talk to each other, every sentence they say is THEIR OWN line (speaker = that character) - the narrator never
+  reports what someone said ('সে বলল যে...', 'মা জানালেন...'), he only bridges the scenes and tells what is seen.
+  Nobody turns up from nowhere: a character who is not yet in the scene first ARRIVES in the story's words (walks
+  in through the door, comes along the path, calls from the gate) before he speaks or acts.
 - Give every line an emotion so the voice acts it.
 {extras.STORY_CRAFT}{extras.HOOK_RULES}{extras.WRITING_RULES.get(lang, "")}{extras.VOICE_ACTING}{ANIMATION_DETAIL}
 Return ONLY JSON with exactly these keys:

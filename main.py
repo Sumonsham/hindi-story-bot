@@ -1945,6 +1945,12 @@ Story rules:
 - SOUND DESIGN like a family audio drama: when a line mentions an action or a thing that makes a sound
   (door, footsteps, birds, splash, laughing, a bell, wind, an elephant trumpeting, a cuckoo, clapping),
   put that real sound in the line's "sfx" with the right timing. 0-2 sfx per line, only real story events.
+- SOUNDS ARE HEARD, NEVER SPOKEN (owner's strict rule): no line - narrator or character - imitates a noise
+  (never 'ঢং ঢং', 'ঠক ঠক', 'খটখট', 'ক্যাঁচ', 'খ্রিং খ্রিং', 'দুম', 'ধপাস', 'হা হা হা', 'ঝনঝন', 'টুং', 'शोर' words,
+  'खट-खट', 'टन-टन'), and the narrator NEVER describes what is heard ('একটা শব্দ ভেসে এল', 'আওয়াজ হল', 'ফোন বেজে
+  উঠল খ্রিং খ্রিং করে'). The noise itself goes into that line's "sfx" (an English sound name, "when": before /
+  during / after) and the listener HEARS it. The voices say only the story's words: the characters' dialogue and,
+  where needed, short narration of what is SEEN and DONE - never of what is heard.
 - Give every line an emotion so the voice acts it.
 {extras.STORY_CRAFT}{extras.HOOK_RULES}{extras.WRITING_RULES.get(lang, "")}{extras.VOICE_ACTING}{ANIMATION_DETAIL}
 Return ONLY JSON with exactly these keys:
@@ -4448,6 +4454,12 @@ def build_video(scene_parts, lang, out):
             log(f"  {n_} line(s): an English stage direction was taken out of the spoken words (kept as the action)")
     except Exception as e_:
         log("  English check skipped:", str(e_)[:100])
+    try:                                             # (owner, 19 Dec 2026) a noise is HEARD, never said by the voice
+        import spoken_sounds as _SS
+        import set_studio as _SST
+        _SS.scrub({"scenes": scene_parts}, ask=_SST.gemini_text, kind="Bengali family cartoon", log=log)
+    except Exception as e_:
+        log("  spoken-sounds check skipped:", str(e_)[:100])
     GEMINI_CACHE.clear()
     prepare_voices([sp["lines"] for sp in scene_parts], voices, lang)
     if not MOCK:

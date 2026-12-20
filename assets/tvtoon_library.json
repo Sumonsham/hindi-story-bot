@@ -13078,6 +13078,96 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_mokshadananda_2ae2c": {
+   "spec": {
+    "name_bn": "mokshadananda",
+    "name_en": "lib_k_mokshadananda_2ae2c",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.961,
+    "heads": 4.8,
+    "head": {
+     "shape": "oval",
+     "w": 0.768,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.065,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "round",
+     "nose_size": 1.06,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "jata"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#f08a1a",
+     "dhoti": "#f08a1a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040",
+     "beard": "#8a8a84"
+    },
+    "accessories": [
+     "rudraksha",
+     "tilak"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "mokshadananda"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Mokshadananda (Vedagya Mokshadananda), Bama's second teacher: an elderly learned sadhu with grey hair tied up, a grey beard, a saffron cloth, a sacred thread, a palm-leaf book",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "গুরু কৈলাসপতি বাবা 🌺",
+   "key": "",
+   "made": "2026-12-20T07:43+00:00",
+   "check": {
+    "front_side_pixels": [
+     69702,
+     37666
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

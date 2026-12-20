@@ -747,5 +747,141 @@
    ]
   ],
   "at": "2026-12-20T01:38"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৫: গুরু কৈলাসপতি বাবা 🌺",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-20T09:26"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 22,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা বই",
+   "সাধক বামাক্ষ্যাপা সিনেমা",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৫: গুরু কৈলাসপতি বাবা 🌺 | bangla cartoon golpo",
+  "thumb_click": 8.0,
+  "checklist_score": 79,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-20T09:28"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 26,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা বই",
+   "সাধক বামাক্ষ্যাপা সিনেমা",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৫: গুরু কৈলাসপতি বাবা 🌺 #Shorts | Bangla Cartoon | Bengal",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-20T09:29"
  }
 ]

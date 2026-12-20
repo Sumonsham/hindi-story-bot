@@ -1,0 +1,125 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Dwarka riverbank near Tarapith under twilight glow",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Tarapith cremation ground beside the Tara temple at night",
+   "hour": 20.0,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Steps of the main Tara temple under night sky",
+   "hour": 21.0,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Outside hut doorway facing cremation ground",
+   "hour": 22.5,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Outside Kailashpati Baba's hut courtyard",
+   "hour": 23.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Courtyard of Kailashpati Baba's hut",
+   "hour": 23.3,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Under banyan tree near hut in moonlight",
+   "hour": 23.6,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Courtyard near the sacred dhuni altar under night sky",
+   "hour": 23.9,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Ashram courtyard near dhuni fire in early dawn light",
+   "hour": 5.5,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Tarapith cremation ground at midnight under full moon",
+   "hour": 0.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Riverside path near Dwarka in morning light",
+   "hour": 7.0,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Tara temple courtyard near banyan tree",
+   "hour": 9.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Open ashram courtyard under evening glow",
+   "hour": 17.5,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "In front of the grand entrance of Tara temple at dusk",
+   "hour": 18.2,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  },
+  {
+   "scene": 17,
+   "place": "Near sacred dhuni fire outside temple",
+   "hour": 19.0,
+   "weather": "clear",
+   "file": "set_17.jpg"
+  },
+  {
+   "scene": 18,
+   "place": "Path through Tarapith cremation ground leading toward temple under starry sky",
+   "hour": 22.0,
+   "weather": "clear",
+   "file": "set_18.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 0,
+  "procedural": 21
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/f8e1b45cdb",
+ "vehicles": [],
+ "props": [],
+ "reference": false
+}

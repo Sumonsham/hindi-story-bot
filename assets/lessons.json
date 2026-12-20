@@ -1,25 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-18T01:40+00:00",
+  "made": "2026-12-20T07:34+00:00",
   "lessons": [
-   "Focus on high-stakes moral dilemmas: Videos like 'Greedy Metalsmith' and 'Magic Mirror' performed significantly better than abstract educational content.",
-   "Prioritize 'Mystery' and 'Supernatural' themes: Titles mentioning 'Secret', 'Mystery', or 'Magic' consistently drive higher engagement than generic episode titles.",
-   "Keep openings tight: Data shows viewers drop off around the 30% mark; start stories directly with the conflict or a mysterious event rather than slow introductions.",
-   "Leverage established characters: Gopal Bhar and mythological figures (Bamakhepa, Hanuman) have higher baseline interest than original or educational characters.",
-   "Use shorter, punchy narratives: The best-performing videos are self-contained stories that resolve within a single episode, avoiding long-form series fatigue."
+   "Focus heavily on traditional moral stories, folk tales, and regional legends like 'লোভী স্যাকরা' and winter-themed fables, as they achieve significantly higher view counts than mythologies.",
+   "Keep standard narrative pacing tight because viewers frequently drop off around chapter 3, requiring faster conflict setups and earlier hooks.",
+   "Target runtime lengths around 8 to 12 minutes based on audience retention patterns for top-performing daily uploads.",
+   "Include relatable common characters like greedy merchants, clever craftsmen, and simple villagers who face instant poetic justice.",
+   "Design satisfying, clear moral endings that resolve all tension quickly to prevent late-video drop-offs."
   ],
   "titles": [
-   "Use emotional triggers: Titles that promise a 'punishment' for greed or a 'secret' reveal get more clicks than descriptive episode numbers.",
-   "Include visual emojis: Titles with emojis (e.g., 😱, 🪙, 👻) perform better as they stand out in the feed.",
-   "Focus on the 'Why' or 'How': Titles that pose a question (e.g., 'Why did Hanuman forget his power?') create curiosity gaps that drive clicks."
+   "Titles that emphasize direct consequences, punishment, or greed (e.g., 'লোভী সেকরার সাজা!') generate higher curiosity clicks.",
+   "Using bright, highly emotional emojis (🪙, 😱, ❄️) combined with a high-stakes local mystery drastically improves title click-throughs.",
+   "Keeping titles concise and focused on a single striking object or twist (like 'জাদুকরী লেপ' or 'সোনালী গুড়') performs much better than long, convoluted descriptions."
   ],
   "requests": [
-   "Stories involving moral dilemmas and consequences for greed.",
-   "More content featuring the early life of Bamakhepa.",
-   "Ghost-themed stories set in mundane locations like train stations or schools.",
-   "Interactive segments where viewers can choose the outcome of a character's decision.",
-   "Stories about magical objects with hidden, mysterious properties.",
-   "Content that explores the 'secret' origins of well-known mythological figures."
+   "Stories featuring hot winter tea and cozy family moments",
+   "Tales about honesty and receiving unexpected gifts",
+   "Accounts of simple, unwavering devotion and pure faith like young Bama",
+   "Interactive moral choices or quiz scenarios about what the viewer would do in the protagonist's place",
+   "Mysteries involving hidden boxes, secret vaults, and magical items",
+   "Discussions and tales involving local fortune tellers and astrology warnings"
   ]
  }
 }

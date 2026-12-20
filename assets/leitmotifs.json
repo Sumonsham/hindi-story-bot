@@ -754,5 +754,17 @@
  "tea seller": {
   "motif": "bansuri flute soft",
   "stories": 1
+ },
+ "bamakhepa": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "kailashpati": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "mokshadananda": {
+  "motif": "gentle santoor melody",
+  "stories": 1
  }
 }

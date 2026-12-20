@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 37
+  "stories": 40
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 22
+  "stories": 25
  },
  "mithu": {
   "motif": "low cello drone",
@@ -201,7 +201,7 @@
  },
  "dadu": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "indra": {
   "motif": "gentle santoor melody",
@@ -581,7 +581,7 @@
  },
  "rajkumari": {
   "motif": "low cello drone",
-  "stories": 4
+  "stories": 5
  },
  "ramcharan": {
   "motif": "glass wind chimes",
@@ -757,14 +757,66 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 1
+  "stories": 2
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "mokshadananda": {
   "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "anik": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "roopa": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "raychaudhuri": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "reena": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "subal": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "beena": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "bikash": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "madhav": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "sabitri": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "subhal": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "bimal": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "haricharan": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "durga charan sarkar": {
+  "motif": "low cello drone",
   "stories": 1
  }
 }

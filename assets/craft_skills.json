@@ -11,7 +11,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 12,
-   "score": 5.2,
+   "score": 4.8,
    "last_used": "2026-12-19@7"
   },
   {
@@ -25,7 +25,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 12,
-   "score": 5.2,
+   "score": 4.8,
    "last_used": "2026-12-19@7"
   },
   {
@@ -53,7 +53,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 4,
-   "score": 2.0,
+   "score": 1.6,
    "last_used": "2026-12-19@7"
   },
   {
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 16,
-   "score": 9.6,
-   "last_used": "2026-12-20@13"
+   "used": 18,
+   "score": 10.2,
+   "last_used": "2026-12-21@13"
   },
   {
    "id": "cfe29132bc",
@@ -94,9 +94,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 4,
+   "used": 5,
    "score": 4.0,
-   "last_used": "2026-12-17@13"
+   "last_used": "2026-12-21@7"
   },
   {
    "id": "e90806ae47",
@@ -108,9 +108,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 3,
+   "used": 4,
    "score": 3.0,
-   "last_used": "2026-12-17@13"
+   "last_used": "2026-12-21@7"
   },
   {
    "id": "4f5d32ebb6",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 9,
-   "score": 6.0,
-   "last_used": "2026-12-20@13"
+   "used": 11,
+   "score": 7.0,
+   "last_used": "2026-12-21@13"
   },
   {
    "id": "e49d7eb49e",
@@ -136,9 +136,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 2,
-   "score": 1.0,
-   "last_used": "2026-12-19@13"
+   "used": 3,
+   "score": 2.0,
+   "last_used": "2026-12-21@13"
   },
   {
    "id": "e4f6d1756e",
@@ -164,9 +164,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 2,
-   "score": 1.0,
-   "last_used": "2026-12-19@13"
+   "used": 3,
+   "score": 2.0,
+   "last_used": "2026-12-21@13"
   },
   {
    "id": "9a7bb2cd19",
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 2,
+   "used": 4,
    "score": 0.0,
-   "last_used": "2026-12-20@13"
+   "last_used": "2026-12-21@13"
   }
  ],
  "days": {
@@ -281,6 +281,10 @@
     "wikipedia"
    ],
    "new": 3
+  },
+  "2026-12-21": {
+   "sources": [],
+   "new": 0
   }
  },
  "uses": {
@@ -406,6 +410,20 @@
    "c825eae158",
    "4f5d32ebb6",
    "39e19ec446"
+  ],
+  "2026-12-21@7": [
+   "cfe29132bc",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "e90806ae47"
+  ],
+  "2026-12-21@13": [
+   "e49d7eb49e",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "a57c31926b"
   ]
  },
  "credited": [
@@ -424,7 +442,9 @@
   "2026-12-17@13",
   "2026-12-17@7",
   "2026-12-18@13",
-  "2026-12-18@7"
+  "2026-12-18@7",
+  "2026-12-19@13",
+  "2026-12-19@7"
  ],
  "studied": [
   "wiki:Children's literature",

@@ -1473,12 +1473,665 @@
     "plot_two_lines": "a family goes on a train trip and enjoys a picnic in a park. they share happy moments throughout the journey.",
     "not_our_kind": false
    }
+  },
+  "2026-12-21@7": {
+   "id": "-5QPKI-cq5o",
+   "title": "Fire Ashar Golpo | 2nd Phase Story | MM Kamal Raz | Basar | Totini | Faizul | New Series 2026",
+   "views": 3642467,
+   "day": "2026-12-20",
+   "blueprint": {
+    "premise_kind": "A multi-generational family drama exploring misunderstandings, social status, and the eventual reconciliation of estranged members.",
+    "structure": [
+     "Introduction of the central couple and their social class disparity.",
+     "The couple faces opposition from their respective families due to status.",
+     "A series of misunderstandings and conflicts arise, leading to a major family fallout.",
+     "The couple is separated, and the families suffer from the consequences of their actions.",
+     "A moment of realization occurs for the elders regarding their rigid beliefs.",
+     "The couple attempts to reconnect, but external pressures persist.",
+     "A climactic confrontation occurs where the truth is revealed.",
+     "The families begin to see the humanity in each other beyond social status.",
+     "A heartfelt apology and reconciliation take place.",
+     "The family reunites, emphasizing that love and relationships are more important than status."
+    ],
+    "hook": "The video starts with a high-energy, product-focused montage that quickly transitions into a dramatic, emotionally charged narrative, immediately engaging the viewer with a relatable family conflict.",
+    "setting": "Modern-day urban setting, primarily in residential homes and university environments.",
+    "era": "Modern",
+    "mood": "Sentimental, dramatic, and hopeful.",
+    "pacing": "Fast-paced, alternating between intense dialogue and emotional reflection.",
+    "characters": [
+     {
+      "role": "Male Protagonist (Adil)",
+      "gender": "male",
+      "age": 25,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, styled",
+      "face": "well-groomed beard",
+      "clothes": "casual shirts and trousers",
+      "colours": [
+       "#4A3C31",
+       "#D3D3D3"
+      ],
+      "accessories": "messenger bag",
+      "manner": "earnest and determined"
+     },
+     {
+      "role": "Female Protagonist (Rapee)",
+      "gender": "female",
+      "age": 23,
+      "build": "slim",
+      "height": "average",
+      "skin": "fair",
+      "hair": "long, tied back",
+      "face": "expressive",
+      "clothes": "traditional salwar kameez",
+      "colours": [
+       "#800080",
+       "#FFD700"
+      ],
+      "accessories": "earrings",
+      "manner": "graceful and articulate"
+     }
+    ],
+    "places": [
+     {
+      "name": "Family Dining Room",
+      "look": "Warm lighting, wooden furniture, traditional wall art, and a large dining table set for a meal."
+     },
+     {
+      "name": "University Corridor",
+      "look": "Modern architecture, glass doors, notice boards, and busy student traffic."
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "Motorcycle",
+      "look": "Modern, sleek black design, used for commuting."
+     }
+    ],
+    "props": [
+     {
+      "name": "Mobile Phone",
+      "look": "Standard modern smartphone."
+     },
+     {
+      "name": "Single Red Rose",
+      "look": "Vibrant red, symbol of affection."
+     }
+    ],
+    "look": "High-definition, professional color grading, sharp focus, and polished production values typical of modern television dramas.",
+    "backgrounds": [
+     {
+      "place": "Urban Street",
+      "layers": "Buildings, trees, and road traffic.",
+      "colours": [
+       "#A9A9A9",
+       "#2F4F4F"
+      ],
+      "light": "Daylight",
+      "moving": "Vehicles and pedestrians."
+     }
+    ],
+    "board": [
+     {
+      "t": "0:05",
+      "shot": "medium",
+      "place": "Living Room",
+      "who": "Rapee",
+      "action": "Rapee speaks to Adil about being liked by her family.",
+      "camera": "still"
+     },
+     {
+      "t": "0:07",
+      "shot": "medium",
+      "place": "Living Room",
+      "who": "Adil",
+      "action": "Adil responds with curiosity.",
+      "camera": "still"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium",
+      "place": "Living Room",
+      "who": "Rapee",
+      "action": "Rapee confirms her feelings.",
+      "camera": "still"
+     },
+     {
+      "t": "0:11",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Adil",
+      "action": "Adil celebrates with joy.",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "close",
+      "place": "Living Room",
+      "who": "Rapee",
+      "action": "Rapee reads a letter.",
+      "camera": "still"
+     },
+     {
+      "t": "0:17",
+      "shot": "medium",
+      "place": "Park",
+      "who": "Adil and Rapee",
+      "action": "They talk while Adil is on his bike.",
+      "camera": "still"
+     },
+     {
+      "t": "0:19",
+      "shot": "medium",
+      "place": "Park",
+      "who": "Rapee",
+      "action": "Rapee responds to Adil.",
+      "camera": "still"
+     },
+     {
+      "t": "0:20",
+      "shot": "wide",
+      "place": "Road",
+      "who": "Adil and Rapee",
+      "action": "They ride the motorcycle together.",
+      "camera": "still"
+     },
+     {
+      "t": "0:21",
+      "shot": "medium",
+      "place": "Park",
+      "who": "Adil",
+      "action": "Adil asks for more time.",
+      "camera": "still"
+     },
+     {
+      "t": "0:22",
+      "shot": "medium",
+      "place": "Park",
+      "who": "Rapee",
+      "action": "Rapee listens.",
+      "camera": "still"
+     },
+     {
+      "t": "0:23",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Adil",
+      "action": "Adil rides away.",
+      "camera": "still"
+     },
+     {
+      "t": "0:24",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Rapee",
+      "action": "Rapee watches him.",
+      "camera": "still"
+     },
+     {
+      "t": "0:25",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Adil",
+      "action": "Adil puts a helmet on Rapee.",
+      "camera": "still"
+     },
+     {
+      "t": "0:26",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Adil and Rapee",
+      "action": "They ride off.",
+      "camera": "still"
+     },
+     {
+      "t": "0:27",
+      "shot": "medium",
+      "place": "Park",
+      "who": "Two men",
+      "action": "They discuss the couple.",
+      "camera": "still"
+     },
+     {
+      "t": "0:28",
+      "shot": "medium",
+      "place": "Park",
+      "who": "Two men",
+      "action": "They continue their conversation.",
+      "camera": "still"
+     },
+     {
+      "t": "0:30",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Adil and Rapee",
+      "action": "They interact.",
+      "camera": "still"
+     },
+     {
+      "t": "0:32",
+      "shot": "medium",
+      "place": "Office",
+      "who": "Boss",
+      "action": "Boss offers Adil a job.",
+      "camera": "still"
+     },
+     {
+      "t": "0:34",
+      "shot": "medium",
+      "place": "Office",
+      "who": "Boss and Adil",
+      "action": "Adil accepts the offer.",
+      "camera": "still"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium",
+      "place": "Dining Room",
+      "who": "Adil and Rapee",
+      "action": "They dance.",
+      "camera": "still"
+     },
+     {
+      "t": "0:37",
+      "shot": "medium",
+      "place": "Dining Room",
+      "who": "Adil",
+      "action": "Adil talks to his mother.",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "medium",
+      "place": "Dining Room",
+      "who": "Mother",
+      "action": "Mother reacts.",
+      "camera": "still"
+     },
+     {
+      "t": "0:41",
+      "shot": "medium",
+      "place": "Dining Room",
+      "who": "Father",
+      "action": "Father reacts.",
+      "camera": "still"
+     },
+     {
+      "t": "0:43",
+      "shot": "medium",
+      "place": "Street",
+      "who": "Adil",
+      "action": "Adil hugs a friend.",
+      "camera": "still"
+     },
+     {
+      "t": "0:44",
+      "shot": "medium",
+      "place": "Shop",
+      "who": "Shopkeeper",
+      "action": "Shopkeeper talks to Adil.",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "It effectively blends commercial product placement with a compelling, emotionally resonant family drama that keeps the audience hooked.",
+    "plot_two_lines": "Two young people from different social backgrounds fall in love, facing intense family opposition and misunderstandings. Through trials and eventual reconciliation, they prove that their bond transcends social status.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-21@13": {
+   "id": "HYiwRHFsFdY",
+   "title": "ठंड में गरीब घर आए मेहमान | Thand ki kahani | Cartoon Story | Hindi Animated Story | Moral Stories",
+   "views": 1938305,
+   "day": "2026-12-20",
+   "blueprint": {
+    "premise_kind": "two sisters married into families of vastly different wealth levels host their poor aunt-uncle in winter, leading to humorous class friction and tests of generosity",
+    "structure": [
+     "winter season sets in with heavy fog and cold in a village",
+     "two sisters Pushpa and Lalita get married into neighbouring households with contrasting lifestyles",
+     "Pushpa's husband wins a lottery, bringing wealth and a big house",
+     "Lalita lives in a modest hut with her hardworking labourer husband Mohan",
+     "Pushpa's poor maternal uncle and aunt plan to visit",
+     "Pushpa tries to avoid hosting them due to her status anxiety",
+     "Lalita warmly welcomes the poor relatives into her humble home despite hardship",
+     "Humorous winter comedy ensues as class expectations clash during the cold nights"
+    ],
+    "hook": "Stunning visuals of winter village mornings accompanied by dramatic narration about bone-chilling cold set up the premise instantly.",
+    "setting": "rural Indian village Bharatpur, winter season, morning to late night",
+    "era": "modern rural setting",
+    "mood": "humorous, dramatic, socio-economic contrast",
+    "pacing": "steady and narrative-driven",
+    "characters": [
+     {
+      "role": "Pushpa",
+      "gender": "female",
+      "age": 28,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "black hair tied in a neat bun",
+      "face": "expressive round face",
+      "clothes": "purple and pink saree with gold border",
+      "colours": [
+       "#512b58",
+       "#e40066"
+      ],
+      "accessories": "gold bangles and earrings",
+      "manner": "proud, status-conscious, dramatic gestures",
+      "ghost_form": null
+     },
+     {
+      "role": "Lalita",
+      "gender": "female",
+      "age": 26,
+      "build": "slim",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "black hair in a long braid",
+      "face": "gentle round face",
+      "clothes": "pink saree with yellow blouse",
+      "colours": [
+       "#ff6f61",
+       "#f9d56e"
+      ],
+      "accessories": "simple glass bangles",
+      "manner": "humble, warm, caring",
+      "ghost_form": null
+     },
+     {
+      "role": "Rohan",
+      "gender": "male",
+      "age": 32,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, side parted",
+      "face": "thin moustache",
+      "clothes": "pink shirt and white dhoti",
+      "colours": [
+       "#ffb6c1",
+       "#ffffff"
+      ],
+      "accessories": "none",
+      "manner": "confident businessman",
+      "ghost_form": null
+     },
+     {
+      "role": "Mohan",
+      "gender": "male",
+      "age": 30,
+      "build": "muscular",
+      "height": "tall",
+      "skin": "dark",
+      "hair": "short black",
+      "face": "stubborn moustache",
+      "clothes": "blue kurta and white dhoti",
+      "colours": [
+       "#0056b3",
+       "#ffffff"
+      ],
+      "accessories": "gamchha on shoulder",
+      "manner": "hardworking, simple",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "Pushpa's large mansion",
+      "look": "Double-story concrete building with pink and white arches, large balcony, flower pots, glass windows"
+     },
+     {
+      "name": "Lalita's mud hut",
+      "look": "Single-room thatched roof hut with mud walls, small wooden window, earthen hearth"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "blue hatchback car",
+      "look": "Modern compact blue car parked outside Pushpa's mansion"
+     }
+    ],
+    "props": [
+     {
+      "name": "electric room heater",
+      "look": "Small portable white electric heater with glowing red coils"
+     },
+     {
+      "name": "quilts and blankets",
+      "look": "Piled-up colorful floral razais and old faded blankets"
+     }
+    ],
+    "look": "Bright 2D digital animation with clean black outlines, soft gradients, and fully detailed village backgrounds.",
+    "backgrounds": [
+     {
+      "place": "village landscape at sunrise",
+      "layers": "sky with rising sun / distant green hills / flying birds / river with water reflections / village huts and trees",
+      "colours": [
+       "#87ceeb",
+       "#ffcc00",
+       "#2e8b57",
+       "#4682b4"
+      ],
+      "light": "warm morning golden sunlight",
+      "moving": "birds flying across the sky, flowing river water"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:01",
+      "shot": "wide",
+      "place": "village landscape at sunrise",
+      "who": "none",
+      "action": "birds fly across the sky over a peaceful river village at sunrise",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "medium",
+      "place": "village lane",
+      "who": "villagers in winter shawls",
+      "action": "villagers walk around wrapped in shawls in the cold December weather",
+      "camera": "pan"
+     },
+     {
+      "t": "0:10",
+      "shot": "wide",
+      "place": "outdoor courtyard",
+      "who": "woman and family",
+      "action": "a woman warms herself near a clay stove outside a thatched hut in the morning fog",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "medium",
+      "place": "village street",
+      "who": "Pushpa and Lalita",
+      "action": "two sisters Pushpa and Lalita converse while walking on a foggy village road",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:19",
+      "shot": "wide",
+      "place": "village common area",
+      "who": "villagers",
+      "action": "elderly people and children move about near a water well in the morning chill",
+      "camera": "pan"
+     },
+     {
+      "t": "0:23",
+      "shot": "medium",
+      "place": "village path",
+      "who": "farmers and villagers",
+      "action": "farmers chat outside a hut while crane birds fly overhead",
+      "camera": "still"
+     },
+     {
+      "t": "0:29",
+      "shot": "medium",
+      "place": "village path",
+      "who": "Pushpa and Lalita",
+      "action": "Pushpa and Lalita walk together through the cold misty village",
+      "camera": "still"
+     },
+     {
+      "t": "0:35",
+      "shot": "wide",
+      "place": "Lalita's hut exterior",
+      "who": "Lalita",
+      "action": "Lalita stands outside her modest mud house near a well",
+      "camera": "still"
+     },
+     {
+      "t": "0:37",
+      "shot": "wide",
+      "place": "Pushpa's mansion exterior",
+      "who": "Pushpa",
+      "action": "Pushpa stands proudly outside her large double-story house",
+      "camera": "still"
+     },
+     {
+      "t": "0:41",
+      "shot": "medium",
+      "place": "Pushpa's bedroom",
+      "who": "Pushpa and Rohan",
+      "action": "Rohan talks to Pushpa sitting on a large decorated bed in their luxurious bedroom",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:48",
+      "shot": "medium",
+      "place": "Lalita's bedroom",
+      "who": "Mohan and Lalita",
+      "action": "Mohan talks to Lalita inside their simple room",
+      "camera": "still"
+     },
+     {
+      "t": "0:51",
+      "shot": "wide",
+      "place": "Lalita's courtyard",
+      "who": "Mohan",
+      "action": "Mohan walks through the foggy courtyard before heading to work",
+      "camera": "pan"
+     },
+     {
+      "t": "0:54",
+      "shot": "wide",
+      "place": "agricultural field",
+      "who": "Mohan",
+      "action": "Mohan works hard with a spade in the fields during winter",
+      "camera": "still"
+     },
+     {
+      "t": "0:57",
+      "shot": "medium",
+      "place": "Lalita's room",
+      "who": "Mohan and Lalita",
+      "action": "Mohan informs Lalita about her uncle and aunt visiting from their maternal home",
+      "camera": "still"
+     },
+     {
+      "t": "1:02",
+      "shot": "wide",
+      "place": "Pushpa's mansion exterior",
+      "who": "Rohan",
+      "action": "Rohan arrives home in his blue car in the evening fog",
+      "camera": "push-in"
+     },
+     {
+      "t": "1:07",
+      "shot": "medium",
+      "place": "Pushpa's bedroom",
+      "who": "Pushpa and Rohan",
+      "action": "Pushpa complains to Rohan about being bored and wanting to travel",
+      "camera": "still"
+     },
+     {
+      "t": "1:20",
+      "shot": "medium",
+      "place": "Pushpa's bedroom",
+      "who": "Rohan",
+      "action": "Rohan explains how he invested the lottery money into business and cannot travel right now",
+      "camera": "still"
+     },
+     {
+      "t": "2:01",
+      "shot": "medium",
+      "place": "Pushpa's hallway",
+      "who": "Rohan",
+      "action": "Rohan walks out of the bedroom towards the kitchen for dinner",
+      "camera": "pan"
+     },
+     {
+      "t": "2:05",
+      "shot": "medium",
+      "place": "Pushpa's bedroom",
+      "who": "Pushpa",
+      "action": "Pushpa sits alone plotting how to avoid hosting her poor uncle and aunt",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:33",
+      "shot": "medium",
+      "place": "Lalita's bedroom",
+      "who": "Mohan and Lalita",
+      "action": "Mohan and Lalita sit on the floor eating dinner in their small home",
+      "camera": "still"
+     },
+     {
+      "t": "2:49",
+      "shot": "over-the-shoulder",
+      "place": "Lalita's bedroom",
+      "who": "Mohan and Lalita",
+      "action": "Mohan notices Lalita's sad face and asks why she is worried",
+      "camera": "push-in"
+     },
+     {
+      "t": "3:03",
+      "shot": "medium",
+      "place": "Lalita's bedroom",
+      "who": "Lalita",
+      "action": "Lalita explains her concern about hosting her relatives in winter",
+      "camera": "still"
+     },
+     {
+      "t": "3:43",
+      "shot": "wide",
+      "place": "Pushpa's bedroom at night",
+      "who": "Pushpa and Rohan",
+      "action": "Pushpa and Rohan sleep under warm blankets on separate beds",
+      "camera": "still"
+     },
+     {
+      "t": "3:52",
+      "shot": "close",
+      "place": "Pushpa's bed",
+      "who": "Pushpa",
+      "action": "Pushpa wakes up restless in the middle of the night thinking about her guests",
+      "camera": "push-in"
+     },
+     {
+      "t": "4:07",
+      "shot": "wide",
+      "place": "Pushpa's courtyard at night",
+      "who": "Pushpa",
+      "action": "Pushpa sneaks out of her house into the freezing fog",
+      "camera": "pan"
+     }
+    ],
+    "why_watched": "Relatable family dynamics, sharp class contrast comedy, and cozy winter village aesthetics.",
+    "plot_two_lines": "Two sisters married into different economic backgrounds navigate the unexpected winter visit of their poor relatives, leading to hilarious hospitality rivalry.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
+  "-5QPKI-cq5o",
   "2mUj7x6TqbM",
   "DYCx9julXKc",
+  "HYiwRHFsFdY",
   "LNUuyKG0-e8",
+  "LOLWQNlXR-k",
   "bWPjXORoZWs"
  ]
 }

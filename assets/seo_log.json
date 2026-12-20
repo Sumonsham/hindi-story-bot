@@ -883,5 +883,87 @@
    ]
   ],
   "at": "2026-12-20T09:29"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [],
+  "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-20T10:44"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search"
+  ],
+  "added_hashtags": [],
+  "tags": 10,
+  "keywords": [
+   "ঘুমপাড়ানি কবিতা",
+   "রাতের শেষ বাস",
+   "ঘুমের সুর",
+   "রাতের কান্না",
+   "ঘুমের ছড়া"
+  ],
+  "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤 | Bangla Cartoon | Benga",
+  "thumb_click": 8.2,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-20T11:39"
  }
 ]

@@ -965,5 +965,89 @@
    ]
   ],
   "at": "2026-12-20T11:39"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "অহংকারী কর্তার কুয়াশা ফাঁদ! ❄️ অনীকের বুদ্ধি ও নলেন গুড়",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-20T23:15"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 18,
+  "keywords": [
+   "অহংকার কাটুন",
+   "অহংকার কার্টুন"
+  ],
+  "title": "অহংকারী কর্তার কুয়াশা ফাঁদ! ❄️ অনীকের বুদ্ধি ও নলেন গুড় | bangla cartoon golpo",
+  "thumb_click": 7.8,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-20T23:18"
  }
 ]

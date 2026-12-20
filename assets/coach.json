@@ -1,5 +1,5 @@
 {
- "day": "2026-12-20",
+ "day": "2026-12-21",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -152,6 +152,10 @@
   "2026-12-20": {
    "yt": 16,
    "fb": 211
+  },
+  "2026-12-21": {
+   "yt": 16,
+   "fb": 211
   }
  },
  "openings": {},
@@ -161,8 +165,8 @@
  "last_report": {
   "lines": [
    "▶️ YouTube: 16 subscriber (+0 আজ, +5 এই সপ্তাহে)",
-   "📘 Facebook: 211 follower (+4 আজ, +10 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 3% দেখা হচ্ছে",
+   "📘 Facebook: 211 follower (+0 আজ, +10 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 2% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
    "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 137)"
   ],
@@ -172,36 +176,35 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "rows": 20,
   "rules": [
-   "Hook viewers within the first 10 seconds with high-stakes action or dialogue instead of generic sound openings.",
-   "Keep video length between 8 to 12 minutes until average retention exceeds 30%, abandoning 15+ minute formats.",
-   "Write concise titles highlighting conflict and humor rather than generic repetitive episode templates like 'পর্ব X'.",
-   "Design thumbnails showing a high-contrast facial reaction or dilemma rather than calm scenery.",
-   "Stop uploading duplicate plot variations like 'চালাক সাইকেল মিস্ত্রি' on consecutive days to avoid spam flags."
+   "Cut video duration down to 4 to 7 minutes instead of 14+ minutes to drastically improve completion rate.",
+   "Hook the audience within the first 5 seconds with a dramatic dialogue or mystery question instead of generic music or slow intro.",
+   "Stop publishing repetitive episodic titles like 'পর্ব ১', 'পর্ব ২'; make each title a standalone engaging story hook.",
+   "Remove misleading and spammy keywords from titles (e.g., 'New Bangla Natok ২০২৬', 'Bhuter Cartoon Style Golpo').",
+   "Focus on clear moral dilemmas or humorous conflicts (like Gopal Bhar) rather than slow biographical narratives."
   ],
   "more": [
    "gopal",
-   "mahadev",
-   "hanuman",
-   "bamakhepa"
+   "moral",
+   "panchatantra",
+   "witty"
   ],
   "fewer": [
-   "learn",
-   "bedtime",
+   "bamakhepa",
    "kahani",
-   "devdevi"
+   "mahadev"
   ],
   "diagnosis_bn": [
-   "দর্শকরা ভিডিওর শুরুতেই চলে যাচ্ছেন—YouTube-এ গড় ভিউ সময় মাত্র ১৮ থেকে ৭৩ সেকেন্ড (গড় শতকরা ২.২% থেকে ৬.৩%), আর শুরুর ৩% সময়েই বেশিরভাগ দর্শক ড্রপ করছেন।",
-   "গোপাল ভাঁড় (৩৯১ ভিউ) এবং মহাদেব/হনুমান/বামাক্ষ্যাপার মতো ভক্তিমূলক ও প্রচলিত গল্পগুলোতে ভিউ তুলনামূলক বেশি (১০৬ থেকে ২৩৫ ভিউ), কিন্তু সাধারণ 'kahani' গুলোতে সাড়া কম।",
-   "১০৫ মিনিটের ঘুমপাড়ানি গল্পে ০ ভিউ এবং অক্ষরাপুরী (learn) গল্পেও ০ ভিউ—অতি দীর্ঘ বা শিক্ষামূলক নীরস বিষয়বস্তু দর্শক টানতে পারছে না।",
-   "বেশিরভাগ সাম্প্রতিক ভিডিওতে YouTube ভিউ ০ দেখাচ্ছে কিন্তু মোট ভিউ কিছু আছে (যেমন মিথ্যে গুড়ের লোভ-এ মোট ২৭৭ কিন্তু YT ০), যা নির্দেশ করে ট্রাফিক মূলত ফেসবুক নির্ভর এবং ইউটিউব অ্যালগরিদমে ভিডিও পৌঁছাচ্"
+   "দর্শকরা ভিডিওর প্রথম ৩-৪ শতাংশের মধ্যেই চলে যাচ্ছে (yt_drop_at_pct মাত্র ৩% থেকে ৪%), যার মানে ভিডিওর শুরুতেই হুক বা আকর্ষণ তৈরি হচ্ছে না।",
+   "গোপাল ভাঁড় (৩২১ ভিউ, ৭৩ সেকেন্ড গড় সময়) এবং লোভী স্যাকরা (১৯৪ ভিউ, ১৩.৫% রিটেনশন) ভালো ফল করেছে, যা স্পষ্ট করে যে কমেডি ও মোরাল লোকগাথা মানুষ বেশি দেখছে।",
+   "১৩ থেকে ১৯ মিনিটের লম্বা ভিডিওর তুলনায় দর্শক মাত্র ২৯ থেকে ১১১ সেকেন্ড দেখছে, এত বড় ভিডিও দেখার ধৈর্য দর্শকদের নেই।",
+   "বামাক্ষ্যাপা বা ধারাবাহিক পর্বে ভিউ কমে গিয়ে ০ থেকে ৮০-তে নেমে এসেছে, কেবল পর্ব ৩-এ কিছুটা ভিউ এলেও ধারাবাহিক কনটেন্ট দর্শক টানতে পারছে না।"
   ],
   "policy_bn": [
-   "একই বিষয়বস্তু বারবার সামান্য বদলে দেওয়া (যেমন চালাক সাইকেল মিস্ত্রি পরপর দুই দিন) ইউটিউবের 'Repetitive Content' নিয়মে মনিটাইজেশন বাতিল করতে পারে।",
-   "টাইটেলে অপ্রাসঙ্গিক কিওয়ার্ড (যেমন 'New Bangla Natok ২০২৬') ব্যবহার মেটাডেটা স্প্যাম এবং মিসলিডিং হিসেবে গণ্য হতে পারে।"
+   "টাইটেলে অপ্রাসঙ্গিক কিওয়ার্ড (যেমন 'New Bangla Natok') ব্যবহার মেটাডেটা স্প্যাম এবং ইউটিউবের মিসলিডিং মেটাডেটা পলিসির লঙ্ঘন।",
+   "একই ধরণের ধারাবাহিক পর্ব এবং এআই-জেনারেটেড ভাব থাকলে ইউটিউবের 'repetitive / mass-produced content' নিয়মে মনিটাইজেশন আটকে যেতে পারে।"
   ],
   "data_enough": true
  }

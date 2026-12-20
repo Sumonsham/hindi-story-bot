@@ -4744,13 +4744,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 225,
+   "views": 227,
    "length_s": 832,
-   "yt_views": 224,
+   "yt_views": 225,
    "yt_avg_s": 47,
-   "yt_avg_pct": 5.8,
+   "yt_avg_pct": 5.7,
    "yt_drop_at": 4,
-   "checked": "2026-12-17T11:34+00:00"
+   "checked": "2026-12-20T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5458,7 +5458,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-17T11:34+00:00"
+   "checked": "2026-12-20T19:35+00:00"
   }
  },
  {
@@ -5505,7 +5505,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-17T11:34+00:00"
+   "checked": "2026-12-20T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6196,7 +6196,7 @@
    "yt_views": 2,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.2,
-   "checked": "2026-12-17T11:34+00:00"
+   "checked": "2026-12-20T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6794,7 +6794,8 @@
   "title_test": {
    "result": "kept",
    "views": 71
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-17T15:29+00:00",
@@ -6969,11 +6970,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 235,
+   "views": 283,
    "length_s": 841,
-   "yt_views": 235,
+   "yt_views": 283,
    "yt_analytics_wait": true,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-20T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7099,7 +7100,20 @@
   "fb_reel": "1736701121497255",
   "fb_story": "3641642099369964",
   "fb_reel2": "1525248482857731",
-  "coloring": "122143352042735948"
+  "coloring": "122143352042735948",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 54,
+   "length_s": 639,
+   "yt_views": 54,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-20T19:35+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 55
+  }
  },
  {
   "date": "2026-12-19T21:53+00:00",
@@ -7129,7 +7143,16 @@
   "facebook": "1511372334485509",
   "youtube": "cLtfu9LjZf4",
   "fb_reel": "1487262406911524",
-  "fb_story": "1525875252731384"
+  "fb_story": "1525875252731384",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 43,
+   "length_s": 740,
+   "yt_views": 43,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-20T19:35+00:00"
+  }
  },
  {
   "date": "2026-12-20T01:38+00:00",
@@ -7200,5 +7223,59 @@
   "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
   "facebook": "1653541219146804",
   "youtube": "zdcNSR1tJ40"
+ },
+ {
+  "date": "2026-12-20T23:20+00:00",
+  "lang": "bn",
+  "slot": "2026-12-21@7",
+  "pending_comments": [
+   {
+    "id": "2301757277422798",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4568261633413459"
+   },
+   {
+    "id": "1188106360336811",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4568261633413459"
+   },
+   {
+    "id": "4568261633413459",
+    "text": "রায়চৌধুরী জমিদারের জায়গায় তোমরা থাকলে অনীককে কী করতে বলতে? কমেন্টে জানাও! ❄️\n\n🏆 আগের গল্পের কুইজে ঠিক উত্তর: Little - দারুণ!\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2301757277422798",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/4568261633413459"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "অহংকারী কর্তার কুয়াশা ফাঁদ! ❄️ অনীকের বুদ্ধি ও নলেন গুড়",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "কাঁচের চাদর"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "অহংকার মানুষকে অন্ধ করে, কিন্তু নম্রতা ও বুদ্ধি দিয়ে যেকোনো কঠিন পরিস্থিতি জয় করা যায়।",
+  "title_b": "রায়চৌধুরী মশাইয়ের অহংকার চুরমার! ❄️ অনীকের অলৌকিক বুদ্ধি",
+  "question_post": null,
+  "facebook": "4568261633413459",
+  "youtube": "eznEGZPR2e8",
+  "fb_reel": "2301757277422798",
+  "fb_story": "1167181362984764",
+  "fb_reel2": "1188106360336811",
+  "coloring": "122143506752735948",
+  "riddle_post": "122143506914735948",
+  "riddle": {
+   "q": "সকালে চার পায়ে চলে, দুপুরে দু পায়ে চলে, আর সন্ধ্যায় তিন পায়ে চলে। বলো তো আমি কে?",
+   "a": "মানুষ (শিশুকালেই চার পা, যৌবনে দুই পা, বার্ধক্যে লাঠি সহ তিন পা)"
+  }
  }
 ]

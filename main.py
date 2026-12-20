@@ -6395,6 +6395,12 @@ def main():
     for c in cast.chars.values():
         log(f"  {c['name']} ({c['gender']}, {c['age']}, {c['kind']}) -> Gemini voice {gemini_persona(voices, c['name'])[0]}")
     seed = random.randint(1, 1_000_000)
+    try:                                    # (owner, 20 Dec 2026) the picture goes where the narration goes: a scene
+        if env("STORY_SPLIT") != "0":       # is cut where its narration moves the people to another place
+            from tvtoon import story as _TSPL
+            story = _TSPL.split_story(story, log=log)
+    except Exception as e:
+        log("  place split skipped:", str(e)[:100])
     scenes = story["scenes"][:24]          # never cut the story short
 
     pup = puppet_ready(category) if env("ANIM_MODE") != "painted" else None   # (13 Dec 2026) painted: no puppets

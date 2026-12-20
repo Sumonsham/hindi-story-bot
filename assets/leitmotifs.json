@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 36
+  "stories": 37
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 21
+  "stories": 22
  },
  "mithu": {
   "motif": "low cello drone",
@@ -313,7 +313,7 @@
  },
  "chhanda": {
   "motif": "eerie flute melody",
-  "stories": 3
+  "stories": 4
  },
  "gopal me": {
   "motif": "bansuri flute soft",
@@ -737,6 +737,22 @@
  },
  "ramlochan": {
   "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "riya": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "auto driver": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "ticket inspector": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "tea seller": {
+  "motif": "bansuri flute soft",
   "stories": 1
  }
 }

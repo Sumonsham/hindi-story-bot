@@ -606,5 +606,146 @@
    ]
   ],
   "at": "2026-12-19T21:52"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে?",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-20T01:34"
+ },
+ {
+  "platform": "youtube",
+  "score": 69,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search"
+  ],
+  "added_hashtags": [
+   "#রসায়নেরজনককে",
+   "#রসায়নেরকার্টুন",
+   "#রসায়নেরনতুনভিডিও"
+  ],
+  "tags": 11,
+  "keywords": [
+   "রসায়নের জনক কে",
+   "রসায়নের কার্টুন",
+   "রসায়নের নতুন ভিডিও",
+   "রসায়ন বিজ্ঞান"
+  ],
+  "title": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে? | Bangla C",
+  "thumb_click": 7.8,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-20T01:37"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 17,
+  "keywords": [
+   "রসায়নের জনক কে",
+   "রসায়নের কার্টুন",
+   "রসায়নের নতুন ভিডিও",
+   "রসায়ন বিজ্ঞান"
+  ],
+  "title": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে? #Shorts | ",
+  "thumb_click": null,
+  "checklist_score": 21,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-20T01:38"
  }
 ]

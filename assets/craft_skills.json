@@ -38,9 +38,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 6,
+   "used": 7,
    "score": 2.6,
-   "last_used": "2026-12-16@13"
+   "last_used": "2026-12-20@13"
   },
   {
    "id": "91fefaadeb",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 15,
+   "used": 16,
    "score": 9.6,
-   "last_used": "2026-12-20@7"
+   "last_used": "2026-12-20@13"
   },
   {
    "id": "cfe29132bc",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 8,
+   "used": 9,
    "score": 6.0,
-   "last_used": "2026-12-20@7"
+   "last_used": "2026-12-20@13"
   },
   {
    "id": "e49d7eb49e",
@@ -150,9 +150,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 1,
+   "used": 2,
    "score": 1.0,
-   "last_used": "2026-12-18@13"
+   "last_used": "2026-12-20@13"
   },
   {
    "id": "a57c31926b",
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 1,
+   "used": 2,
    "score": 0.0,
-   "last_used": "2026-12-20@7"
+   "last_used": "2026-12-20@13"
   }
  ],
  "days": {
@@ -399,6 +399,13 @@
    "c825eae158",
    "4f5d32ebb6",
    "dcf34ac690"
+  ],
+  "2026-12-20@13": [
+   "e4f6d1756e",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "39e19ec446"
   ]
  },
  "credited": [

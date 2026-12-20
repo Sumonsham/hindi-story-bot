@@ -12824,6 +12824,260 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_riya_576ad": {
+   "spec": {
+    "name_bn": "Riya",
+    "name_en": "lib_k_riya_576ad",
+    "category": "girl",
+    "sample": false,
+    "age": 8,
+    "personality": "a clever, chatty girl who asks 'why?' about everything; Bappa's best friend and rival",
+    "voice": "girl",
+    "height": 0.536,
+    "heads": 3.2,
+    "head": {
+     "shape": "long",
+     "w": 0.891,
+     "ear": 0.95
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.115,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0e",
+     "nose": "round",
+     "nose_size": 1.13,
+     "mouth_w": 0.85,
+     "lashes": true,
+     "brow_thick": 0.75,
+     "eye_y": 0.46,
+     "child": 1,
+     "blush": true
+    },
+    "hair": {
+     "style": "pigtails"
+    },
+    "body": {
+     "shoulder": 0.522,
+     "chest": 0.56,
+     "waist": 0.52,
+     "hip": 0.54,
+     "arm_r": 0.08,
+     "leg_r": 0.095,
+     "leg": 0.39,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "shoe",
+     "foot": 1.0,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "frock",
+     "sleeve": "puff"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "frock": "#f48fb1",
+     "trim": "#fffaf0",
+     "shoe": "#8b2e2e",
+     "lip": "#b5505a",
+     "ribbon": "#d62839"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Riya"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "a thin sweet girl of 6, wheatish skin, short black hair tied in two pigtails, round cheerful face with small red bindi, wearing a bright pink polka dot dress and simple sandals",
+    "doing": [],
+    "gender": "female",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে?",
+   "key": "",
+   "made": "2026-12-19T22:20+00:00",
+   "check": {
+    "front_side_pixels": [
+     33516,
+     18371
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_ticket_inspector_38028": {
+   "spec": {
+    "name_bn": "Ticket Inspector",
+    "name_en": "lib_k_ticket_inspector_38028",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 1.016,
+    "heads": 5.0,
+    "head": {
+     "shape": "round",
+     "w": 0.838,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.075,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "button",
+     "nose_size": 1.14,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a1a10",
+     "shirt": "#1e2a5a",
+     "trousers": "#6a6a2a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "moustache": "#2a1a10"
+    },
+    "accessories": [
+     "glasses_round"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Ticket Inspector"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "pompous male guard of 45, sturdy build, dark wheatish skin, broad thin moustache, crooked spectacles, navy blue official train uniform with shiny brass buttons and navy cap",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে?",
+   "key": "",
+   "made": "2026-12-19T22:20+00:00",
+   "check": {
+    "front_side_pixels": [
+     72797,
+     33860
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_tea_seller_fb168": {
+   "spec": {
+    "name_bn": "Tea Seller",
+    "name_en": "lib_k_tea_seller_fb168",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.949,
+    "heads": 4.4,
+    "head": {
+     "shape": "long",
+     "w": 0.885,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 0.86,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a1a10",
+     "kurta": "#f9c02a",
+     "dhoti": "#2e6a3a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Tea Seller"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "cheerful energetic man of 40, medium build, dark skin, wearing a warm brown woolen shawl over a yellow kurta, carrying a steaming metal kettle and earthen cups",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে?",
+   "key": "",
+   "made": "2026-12-19T22:20+00:00",
+   "check": {
+    "front_side_pixels": [
+     71603,
+     41863
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

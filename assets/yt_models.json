@@ -1119,11 +1119,366 @@
     "plot_two_lines": "Children visiting their dadi's village in winter repeatedly encounter a mysterious freezing pair of feet under their quilt. They discover it belongs to the spirit of a young helper who died waiting for her promised woolen socks.",
     "not_our_kind": false
    }
+  },
+  "2026-12-20@13": {
+   "id": "bWPjXORoZWs",
+   "title": "90s train journey🚆💙| 1990s story|Hindi cartoon|village life story",
+   "views": 1638894,
+   "day": "2026-12-20",
+   "blueprint": {
+    "premise_kind": "a family prepares for and takes a train journey, followed by a picnic in a park",
+    "structure": [
+     "family discusses the upcoming train trip",
+     "children imagine the journey and pack their bags",
+     "mother prepares food for the trip",
+     "father confirms the train tickets",
+     "family gets ready and leaves for the station",
+     "family travels by auto-rickshaw to the station",
+     "family arrives at the station and waits for the train",
+     "the train arrives and the family boards",
+     "family settles into their seats and enjoys the view",
+     "family eats a meal on the train",
+     "family arrives at their destination and leaves the station",
+     "family takes an auto-rickshaw to a park and enjoys a picnic"
+    ],
+    "hook": "the family is shown in a cozy, warm living room setting, immediately establishing a relatable and happy family dynamic",
+    "setting": "a modern, comfortable home, a train station, a train, and a park, during the day and night",
+    "era": "modern",
+    "mood": "warm, cheerful, and adventurous",
+    "pacing": "leisurely and steady, focusing on the excitement of the journey",
+    "characters": [
+     {
+      "role": "father",
+      "gender": "male",
+      "age": 40,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, side parted",
+      "face": "thin moustache",
+      "clothes": "blue shirt, dark trousers",
+      "colours": [
+       "#0000FF",
+       "#000000"
+      ],
+      "accessories": "none",
+      "manner": "enthusiastic and caring"
+     },
+     {
+      "role": "mother",
+      "gender": "female",
+      "age": 35,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black, braided",
+      "face": "round face, bindi",
+      "clothes": "red and gold saree",
+      "colours": [
+       "#FF0000",
+       "#FFD700"
+      ],
+      "accessories": "gold bangles, earrings",
+      "manner": "gentle and organized"
+     },
+     {
+      "role": "son",
+      "gender": "male",
+      "age": 8,
+      "build": "thin",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "round face",
+      "clothes": "blue t-shirt, dark trousers",
+      "colours": [
+       "#0000FF",
+       "#000000"
+      ],
+      "accessories": "none",
+      "manner": "energetic and curious"
+     },
+     {
+      "role": "daughter",
+      "gender": "female",
+      "age": 6,
+      "build": "thin",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "two pigtails",
+      "face": "round face, bindi",
+      "clothes": "pink polka dot dress",
+      "colours": [
+       "#FFC0CB",
+       "#FFFFFF"
+      ],
+      "accessories": "none",
+      "manner": "playful and excited"
+     }
+    ],
+    "places": [
+     {
+      "name": "living room",
+      "look": "cozy, warm lighting, comfortable sofa, wall clock, framed pictures, indoor plants"
+     },
+     {
+      "name": "kitchen",
+      "look": "modern, clean, stove, cooking utensils, steam rising from food"
+     },
+     {
+      "name": "train station",
+      "look": "large, busy, platform, signs, passengers, tracks"
+     },
+     {
+      "name": "park",
+      "look": "green, lush, fountain, flowers, benches, playground equipment"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "train",
+      "look": "modern, blue and white, multiple carriages"
+     },
+     {
+      "name": "auto-rickshaw",
+      "look": "yellow and green, three-wheeled"
+     }
+    ],
+    "props": [
+     {
+      "name": "suitcase",
+      "look": "large, brown, leather-like"
+     },
+     {
+      "name": "tiffin box",
+      "look": "stainless steel, stacked"
+     }
+    ],
+    "look": "vibrant, clean, 2D digital animation, clear outlines, bright colors, soft shading",
+    "backgrounds": [
+     {
+      "place": "living room",
+      "layers": "wall, sofa, window, floor",
+      "colours": [
+       "#F5F5DC",
+       "#D2B48C"
+      ],
+      "light": "warm sunlight",
+      "moving": "none"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "living room",
+      "who": "family",
+      "action": "family sitting in the living room",
+      "camera": "still"
+     },
+     {
+      "t": "0:01",
+      "shot": "medium",
+      "place": "living room",
+      "who": "father",
+      "action": "father announces the trip",
+      "camera": "still"
+     },
+     {
+      "t": "0:07",
+      "shot": "medium",
+      "place": "living room",
+      "who": "children",
+      "action": "children react with excitement",
+      "camera": "still"
+     },
+     {
+      "t": "0:10",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "children",
+      "action": "children talk about the train",
+      "camera": "still"
+     },
+     {
+      "t": "0:19",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "mother, daughter",
+      "action": "mother packs clothes",
+      "camera": "still"
+     },
+     {
+      "t": "0:29",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "family",
+      "action": "father brings a large suitcase",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "medium",
+      "place": "kitchen",
+      "who": "mother, son",
+      "action": "mother cooks food",
+      "camera": "still"
+     },
+     {
+      "t": "0:48",
+      "shot": "close",
+      "place": "living room",
+      "who": "father",
+      "action": "father checks tickets on phone",
+      "camera": "still"
+     },
+     {
+      "t": "0:58",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "children",
+      "action": "son packs toys",
+      "camera": "still"
+     },
+     {
+      "t": "1:07",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "daughter",
+      "action": "daughter gets ready",
+      "camera": "still"
+     },
+     {
+      "t": "1:17",
+      "shot": "medium",
+      "place": "living room",
+      "who": "family",
+      "action": "family finishes packing",
+      "camera": "still"
+     },
+     {
+      "t": "1:27",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "family",
+      "action": "family goes to sleep",
+      "camera": "still"
+     },
+     {
+      "t": "1:36",
+      "shot": "medium",
+      "place": "living room",
+      "who": "family",
+      "action": "family prepares to leave",
+      "camera": "still"
+     },
+     {
+      "t": "1:46",
+      "shot": "medium",
+      "place": "dining room",
+      "who": "family",
+      "action": "family eats breakfast",
+      "camera": "still"
+     },
+     {
+      "t": "1:55",
+      "shot": "medium",
+      "place": "house entrance",
+      "who": "family",
+      "action": "family leaves the house",
+      "camera": "still"
+     },
+     {
+      "t": "2:05",
+      "shot": "medium",
+      "place": "street",
+      "who": "family",
+      "action": "family boards an auto-rickshaw",
+      "camera": "still"
+     },
+     {
+      "t": "2:24",
+      "shot": "wide",
+      "place": "station",
+      "who": "family",
+      "action": "family arrives at the station",
+      "camera": "still"
+     },
+     {
+      "t": "2:34",
+      "shot": "medium",
+      "place": "station",
+      "who": "family",
+      "action": "family walks on the platform",
+      "camera": "still"
+     },
+     {
+      "t": "2:43",
+      "shot": "medium",
+      "place": "platform",
+      "who": "family",
+      "action": "family waits for the train",
+      "camera": "still"
+     },
+     {
+      "t": "3:02",
+      "shot": "wide",
+      "place": "platform",
+      "who": "family",
+      "action": "train arrives",
+      "camera": "still"
+     },
+     {
+      "t": "3:12",
+      "shot": "medium",
+      "place": "platform",
+      "who": "family",
+      "action": "family boards the train",
+      "camera": "still"
+     },
+     {
+      "t": "3:21",
+      "shot": "medium",
+      "place": "train",
+      "who": "family",
+      "action": "family settles in",
+      "camera": "still"
+     },
+     {
+      "t": "3:39",
+      "shot": "medium",
+      "place": "train",
+      "who": "family",
+      "action": "train departs",
+      "camera": "still"
+     },
+     {
+      "t": "4:09",
+      "shot": "medium",
+      "place": "train",
+      "who": "family",
+      "action": "family eats a meal",
+      "camera": "still"
+     },
+     {
+      "t": "7:10",
+      "shot": "wide",
+      "place": "station",
+      "who": "family",
+      "action": "family arrives at destination",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "it depicts a relatable, wholesome family experience that resonates with viewers",
+    "plot_two_lines": "a family goes on a train trip and enjoys a picnic in a park. they share happy moments throughout the journey.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
   "2mUj7x6TqbM",
   "DYCx9julXKc",
-  "LNUuyKG0-e8"
+  "LNUuyKG0-e8",
+  "bWPjXORoZWs"
  ]
 }

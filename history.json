@@ -4894,7 +4894,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4945,7 +4945,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4998,7 +4998,7 @@
    "yt_views": 1,
    "yt_avg_s": 19,
    "yt_avg_pct": 2.6,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5041,7 +5041,7 @@
    "yt_views": 1,
    "yt_avg_s": 8,
    "yt_avg_pct": 1.8,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5292,7 +5292,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5335,10 +5335,10 @@
    "comments": 1,
    "views": 8,
    "length_s": 889,
-   "yt_views": 7,
-   "yt_avg_s": 235,
-   "yt_avg_pct": 26.5,
-   "checked": "2026-12-18T11:36+00:00"
+   "yt_views": 8,
+   "yt_avg_s": 192,
+   "yt_avg_pct": 21.6,
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5552,7 +5552,7 @@
    "yt_views": 1,
    "yt_avg_s": 13,
    "yt_avg_pct": 1.6,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5612,7 +5612,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5665,7 +5665,7 @@
    "yt_views": 3,
    "yt_avg_s": 7,
    "yt_avg_pct": 1.5,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5710,7 +5710,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6000,7 +6000,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6053,7 +6053,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6314,7 +6314,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6361,10 +6361,10 @@
    "likes": 0,
    "comments": 0,
    "views": 2,
-   "yt_views": 3,
-   "yt_avg_s": 18,
-   "yt_avg_pct": 1.9,
-   "checked": "2026-12-18T11:36+00:00"
+   "yt_views": 2,
+   "yt_avg_s": 0,
+   "yt_avg_pct": 0,
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6401,15 +6401,15 @@
   "fb_reel": "2140774613229184",
   "fb_story": "2347929249322896",
   "stats": {
-   "likes": 0,
+   "likes": 1,
    "comments": 1,
-   "views": 143,
+   "views": 190,
    "length_s": 817,
-   "yt_views": 93,
-   "yt_avg_s": 29,
-   "yt_avg_pct": 3.6,
+   "yt_views": 162,
+   "yt_avg_s": 41,
+   "yt_avg_pct": 5.1,
    "yt_drop_at": 3,
-   "checked": "2026-12-18T11:36+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6832,12 +6832,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 81,
+   "views": 196,
    "length_s": 981,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-18T11:36+00:00"
+   "yt_views": 119,
+   "yt_avg_s": 88,
+   "yt_avg_pct": 9.0,
+   "yt_drop_at": 3,
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6973,11 +6974,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 283,
+   "views": 318,
    "length_s": 841,
-   "yt_views": 283,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-20T19:35+00:00"
+   "yt_views": 187,
+   "yt_avg_s": 75,
+   "yt_avg_pct": 9.0,
+   "yt_drop_at": 3,
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7030,7 +7033,8 @@
    "views_before": 1,
    "at": "2026-12-20T07:34+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-19T04:45+00:00",
@@ -7107,11 +7111,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 54,
+   "views": 69,
    "length_s": 639,
-   "yt_views": 54,
+   "yt_views": 69,
    "yt_analytics_wait": true,
-   "checked": "2026-12-20T19:35+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7148,13 +7152,13 @@
   "fb_reel": "1487262406911524",
   "fb_story": "1525875252731384",
   "stats": {
-   "likes": 0,
+   "likes": 1,
    "comments": 1,
-   "views": 43,
+   "views": 57,
    "length_s": 740,
-   "yt_views": 43,
+   "yt_views": 57,
    "yt_analytics_wait": true,
-   "checked": "2026-12-20T19:35+00:00"
+   "checked": "2026-12-21T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7243,6 +7247,12 @@
    "yt_views": 8,
    "yt_analytics_wait": true,
    "checked": "2026-12-21T07:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 24,
+   "at": "2026-12-21T19:37+00:00",
+   "thumb": true
   }
  },
  {
@@ -7297,6 +7307,15 @@
   "riddle": {
    "q": "সকালে চার পায়ে চলে, দুপুরে দু পায়ে চলে, আর সন্ধ্যায় তিন পায়ে চলে। বলো তো আমি কে?",
    "a": "মানুষ (শিশুকালেই চার পা, যৌবনে দুই পা, বার্ধক্যে লাঠি সহ তিন পা)"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 84,
+   "length_s": 880,
+   "yt_views": 84,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-21T19:35+00:00"
   }
  },
  {
@@ -7360,5 +7379,59 @@
   "fb_reel": "1079362167895923",
   "fb_story": "1738834084330203",
   "yt_short": "RLLoBPQoL_4"
+ },
+ {
+  "date": "2026-12-21T21:11+00:00",
+  "lang": "bn",
+  "slot": "2026-12-22@7",
+  "pending_comments": [
+   {
+    "id": "1652742209991857",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2289181331662863"
+   },
+   {
+    "id": "2472295866639444",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2289181331662863"
+   },
+   {
+    "id": "2289181331662863",
+    "text": "আপনার পছন্দের মিষ্টি কী? কমেন্টে জানান! 🍬\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1652742209991857",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/2289181331662863"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "নলেন গুড়ের ম্যাজিক | শীতে সবার মন জয়! ❄️🍯",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "কখনোই শেষ হলো না"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অহংকার নয়, ভালোবাসা ও সততাই হলো জীবনের আসল স্বাদ।",
+  "title_b": "হরো-কাকার অহংকার ও জাদুকরী নারু! 😱✨",
+  "question_post": null,
+  "facebook": "2289181331662863",
+  "youtube": "O463tsUvsMM",
+  "fb_reel": "1652742209991857",
+  "fb_story": "975382485506208",
+  "fb_reel2": "2472295866639444",
+  "coloring": "122143647152735948",
+  "riddle_post": "122143647296735948",
+  "riddle": {
+   "q": "কোন জিনিস কাটলে আলাদা হয় না, বরং জোড়া লেগে যায়?",
+   "a": "নদী"
+  }
  }
 ]

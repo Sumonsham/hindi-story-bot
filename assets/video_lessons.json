@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-17T04:30",
-  "kind": "children's cartoon",
-  "score": 8.0,
-  "faults": {
-   "story": 1
-  },
-  "notes": [
-   "shows daytime field instead of village night square"
-  ]
- },
- {
   "at": "2026-12-18T00:52",
   "kind": "children's cartoon",
   "score": 9.0,
@@ -98,5 +87,12 @@
   "notes": [
    "character cut off at top showing only legs and basket"
   ]
+ },
+ {
+  "at": "2026-12-21T21:07",
+  "kind": "children's cartoon",
+  "score": 10.0,
+  "faults": {},
+  "notes": []
  }
 ]

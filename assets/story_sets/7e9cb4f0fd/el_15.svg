@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bg-pebbles">
+    <!-- Base earth mound -->
+    <path d="M 0,330 Q 100,310 200,320 Q 300,310 400,330 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0,350 Q 150,335 400,350 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Small grass tufts scattered -->
+    <path d="M 40,335 L 35,310 L 45,330" fill="#81C784" stroke="#1b1410" stroke-width="4" />
+    <path d="M 45,335 L 50,315 L 53,332" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    
+    <path d="M 180,325 L 175,300 L 185,320" fill="#81C784" stroke="#1b1410" stroke-width="4" />
+    <path d="M 186,326 L 195,305 L 193,324" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M 320,332 L 315,310 L 325,328" fill="#81C784" stroke="#1b1410" stroke-width="4" />
+    <path d="M 327,333 L 335,312 L 333,330" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Scattered Pebbles and Stones -->
+    
+    <!-- Pebble 1 (Far left) -->
+    <path d="M 20,360 Q 15,350 30,345 Q 45,350 40,365 Q 25,370 20,360 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 22,359 Q 28,352 38,353 Q 35,362 25,365 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 2 (Lower left) -->
+    <path d="M 60,385 Q 55,370 75,368 Q 90,375 85,390 Q 70,395 60,385 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 63,382 Q 72,372 82,375 Q 80,385 65,390 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 3 (Mid-left cluster) -->
+    <path d="M 100,345 Q 95,335 110,330 Q 125,335 120,350 Q 105,355 100,345 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 103,343 Q 112,336 118,340 Q 115,348 105,350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 4 (Small yellow-tinted stone) -->
+    <path d="M 135,370 Q 130,362 142,360 Q 150,366 145,375 Q 138,378 135,370 Z" fill="#FFF176" stroke="#1b1410" stroke-width="5" />
+    <path d="M 137,368 Q 142,363 147,365 Q 144,372 138,373 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 5 (Center large boulder-like pebble) -->
+    <path d="M 160,350 Q 150,330 175,325 Q 200,330 205,355 Q 210,380 185,385 Q 160,390 160,350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+    <path d="M 165,348 Q 175,332 188,335 Q 200,345 198,365 Q 190,380 175,380 Q 163,375 165,348 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 6 (Foreground bottom center) -->
+    <path d="M 215,375 Q 210,360 230,355 Q 250,360 245,380 Q 240,395 220,395 Q 212,390 215,375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 218,372 Q 225,362 238,363 Q 242,375 230,390 Q 220,390 218,372 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 7 (Right side medium) -->
+    <path d="M 270,340 Q 260,328 280,325 Q 295,330 292,345 Q 290,360 275,358 Q 265,355 270,340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 273,338 Q 280,330 288,333 Q 290,342 280,352 Q 272,352 273,338 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 8 (Far right lower) -->
+    <path d="M 330,370 Q 325,355 345,350 Q 365,355 360,375 Q 355,390 335,390 Q 325,385 330,370 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 333,368 Q 342,355 355,358 Q 358,372 345,385 Q 335,382 333,368 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 9 (Far right edge) -->
+    <path d="M 375,335 Q 370,325 390,320 Q 405,330 400,345 L 400,360 Q 380,355 375,335 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 378,333 Q 385,325 395,328 Q 398,340 385,350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Tiny filler pebbles -->
+    <circle cx="145" cy="340" r="6" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <circle cx="245" cy="345" r="8" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <path d="M 245,343 A 6 6 0 0 1 251 349 L 245,351 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="3" />
+
+    <circle cx="305" cy="375" r="7" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <circle cx="110" cy="385" r="9" fill="#FFF176" stroke="#1b1410" stroke-width="4" />
+    <path d="M 108,381 A 7 7 0 0 1 117 387 L 110,392 Z" fill="#cdb592" stroke="#1b1410" stroke-width="3" />
+
+    <circle cx="30" cy="325" r="5" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="365" cy="330" r="6" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional leaf details on the ground -->
+    <path d="M 230,340 Q 235,325 220,320 Q 215,335 230,340 Z" fill="#81C784" stroke="#1b1410" stroke-width="4" />
+    <path d="M 90,365 Q 85,355 95,350 Q 100,360 90,365 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 350,335 Q 360,320 345,315 Q 335,325 350,335 Z" fill="#81C784" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

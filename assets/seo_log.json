@@ -1332,5 +1332,94 @@
    ]
   ],
   "at": "2026-12-21T10:12"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "নলেন গুড়ের ম্যাজিক | শীতে সবার মন জয়! ❄️🍯",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-21T21:08"
+ },
+ {
+  "platform": "youtube",
+  "score": 79,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the first 150 letters of the description do not name what people search"
+  ],
+  "added_hashtags": [
+   "#নলেনগুড়",
+   "#নলেনগুড়েরপায়েস",
+   "#নলেনগুড়েরকেক"
+  ],
+  "tags": 26,
+  "keywords": [
+   "নলেন গুড়",
+   "নলেন গুড়ের পায়েস",
+   "নলেন গুড়ের কেক",
+   "নলেন গুড়ের আইসক্রিম",
+   "নলেন গুড়ের মিষ্টি"
+  ],
+  "title": "নলেন গুড়ের ম্যাজিক | শীতে সবার মন জয়! ❄️🍯 | Bangla moral story | Bangla Cartoon",
+  "thumb_click": 8.0,
+  "checklist_score": 79,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-21T21:09"
  }
 ]

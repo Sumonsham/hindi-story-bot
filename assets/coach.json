@@ -1,5 +1,5 @@
 {
- "day": "2026-12-21",
+ "day": "2026-12-22",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -156,6 +156,10 @@
   "2026-12-21": {
    "yt": 16,
    "fb": 211
+  },
+  "2026-12-22": {
+   "yt": 16,
+   "fb": 211
   }
  },
  "openings": {},
@@ -165,8 +169,8 @@
  "last_report": {
   "lines": [
    "▶️ YouTube: 16 subscriber (+0 আজ, +5 এই সপ্তাহে)",
-   "📘 Facebook: 211 follower (+0 আজ, +10 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 2% দেখা হচ্ছে",
+   "📘 Facebook: 211 follower (+0 আজ, +8 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 3% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
    "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 137)"
   ],
@@ -176,35 +180,32 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "rows": 20,
   "rules": [
-   "Cut video duration down to 4 to 7 minutes instead of 14+ minutes to drastically improve completion rate.",
-   "Hook the audience within the first 5 seconds with a dramatic dialogue or mystery question instead of generic music or slow intro.",
-   "Stop publishing repetitive episodic titles like 'পর্ব ১', 'পর্ব ২'; make each title a standalone engaging story hook.",
-   "Remove misleading and spammy keywords from titles (e.g., 'New Bangla Natok ২০২৬', 'Bhuter Cartoon Style Golpo').",
-   "Focus on clear moral dilemmas or humorous conflicts (like Gopal Bhar) rather than slow biographical narratives."
+   "Keep story intros under 15 seconds; start with a conflict or a question immediately.",
+   "Reduce video length to 5-8 minutes to improve retention rates.",
+   "Create unique, high-contrast thumbnails for every video instead of using repetitive templates.",
+   "Vary the story themes; stop posting back-to-back episodes of the same series in a single day."
   ],
   "more": [
-   "gopal",
    "moral",
-   "panchatantra",
-   "witty"
+   "funny",
+   "fairy",
+   "bedtime"
   ],
   "fewer": [
    "bamakhepa",
-   "kahani",
-   "mahadev"
+   "kahani"
   ],
   "diagnosis_bn": [
-   "দর্শকরা ভিডিওর প্রথম ৩-৪ শতাংশের মধ্যেই চলে যাচ্ছে (yt_drop_at_pct মাত্র ৩% থেকে ৪%), যার মানে ভিডিওর শুরুতেই হুক বা আকর্ষণ তৈরি হচ্ছে না।",
-   "গোপাল ভাঁড় (৩২১ ভিউ, ৭৩ সেকেন্ড গড় সময়) এবং লোভী স্যাকরা (১৯৪ ভিউ, ১৩.৫% রিটেনশন) ভালো ফল করেছে, যা স্পষ্ট করে যে কমেডি ও মোরাল লোকগাথা মানুষ বেশি দেখছে।",
-   "১৩ থেকে ১৯ মিনিটের লম্বা ভিডিওর তুলনায় দর্শক মাত্র ২৯ থেকে ১১১ সেকেন্ড দেখছে, এত বড় ভিডিও দেখার ধৈর্য দর্শকদের নেই।",
-   "বামাক্ষ্যাপা বা ধারাবাহিক পর্বে ভিউ কমে গিয়ে ০ থেকে ৮০-তে নেমে এসেছে, কেবল পর্ব ৩-এ কিছুটা ভিউ এলেও ধারাবাহিক কনটেন্ট দর্শক টানতে পারছে না।"
+   "ভিউয়াররা ভিডিওর শুরুতে বেশিক্ষণ থাকছেন না (avg_pct মাত্র ৫-১৪%), যার মানে গল্পের শুরুটা আকর্ষণীয় নয়।",
+   "একই ধরনের 'kahani' এবং 'bamakhepa' সিরিজ বারবার আপলোড করায় দর্শকদের আগ্রহ কমে যাচ্ছে।",
+   "ভিডিওর দৈর্ঘ্য ১৫-১৮ মিনিট বাচ্চাদের জন্য খুব বেশি, তাই মাঝপথেই তারা ভিডিও ছেড়ে চলে যাচ্ছে।"
   ],
   "policy_bn": [
-   "টাইটেলে অপ্রাসঙ্গিক কিওয়ার্ড (যেমন 'New Bangla Natok') ব্যবহার মেটাডেটা স্প্যাম এবং ইউটিউবের মিসলিডিং মেটাডেটা পলিসির লঙ্ঘন।",
-   "একই ধরণের ধারাবাহিক পর্ব এবং এআই-জেনারেটেড ভাব থাকলে ইউটিউবের 'repetitive / mass-produced content' নিয়মে মনিটাইজেশন আটকে যেতে পারে।"
+   "একই ধরনের কন্টেন্ট বারবার আপলোড করলে ইউটিউব 'Repetitive Content' হিসেবে চিহ্নিত করতে পারে।",
+   "ভিডিওর শুরুতে আকর্ষণ না থাকলে 'Low-effort content' হিসেবে ফেসবুকের মনিটাইজেশন বাধাগ্রস্ত হতে পারে।"
   ],
   "data_enough": true
  }

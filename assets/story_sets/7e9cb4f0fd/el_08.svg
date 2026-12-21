@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="hanging-lanterns-bg">
+    <!-- Top Support Bamboo/Wood Beam -->
+    <rect x="20" y="40" width="360" height="24" rx="4" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 30 40 L 30 64 M 80 40 L 80 64 M 140 40 L 140 64 M 200 40 L 200 64 M 260 40 L 260 64 M 320 40 L 320 64 M 370 40 L 370 64" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Supporting Tie Ropes/Strings -->
+    <!-- Lantern 1 (Left, Green) -->
+    <line x1="70" y1="64" x2="70" y2="150" stroke="#1b1410" stroke-width="5" />
+    <!-- Lantern 2 (Center-Left, Yellow) -->
+    <line x1="150" y1="64" x2="150" y2="120" stroke="#1b1410" stroke-width="5" />
+    <!-- Lantern 3 (Center-Right, Green) -->
+    <line x1="250" y1="64" x2="250" y2="140" stroke="#1b1410" stroke-width="5" />
+    <!-- Lantern 4 (Right, Yellow) -->
+    <line x1="330" y1="64" x2="330" y2="110" stroke="#1b1410" stroke-width="5" />
+
+    <!-- LANTERN 1 (Left - Round Green) -->
+    <!-- Top Cap -->
+    <path d="M 50 150 Q 70 140 90 150 L 85 160 Q 70 153 55 160 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Main Body -->
+    <circle cx="70" cy="195" r="40" fill="#81C784" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade shadow on body -->
+    <path d="M 70 155 C 92 155 110 173 110 195 C 110 210 100 225 85 233 C 95 220 98 205 95 190 C 90 175 80 165 70 155 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <!-- Horizontal Ribs -->
+    <path d="M 32 180 Q 70 188 108 180 M 30 195 Q 70 203 110 195 M 32 210 Q 70 218 108 210" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Bottom Cap -->
+    <path d="M 55 230 Q 70 237 85 230 L 80 242 Q 70 245 60 242 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Tassel -->
+    <line x1="70" y1="242" x2="70" y2="270" stroke="#1b1410" stroke-width="5" />
+    <path d="M 62 270 L 78 270 L 70 290 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+
+    <!-- LANTERN 2 (Center-Left - Round Yellow) -->
+    <!-- Top Cap -->
+    <path d="M 130 120 Q 150 110 170 120 L 165 130 Q 150 123 135 130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Main Body -->
+    <circle cx="150" cy="165" r="45" fill="#FFF176" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade shadow on body -->
+    <path d="M 150 120 C 175 120 195 140 195 165 C 195 182 185 200 170 208 C 180 193 183 175 178 160 C 170 145 160 135 150 120 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <!-- Horizontal Ribs -->
+    <path d="M 108 150 Q 150 158 192 150 M 105 165 Q 150 173 195 165 M 108 180 Q 150 188 192 180" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Bottom Cap -->
+    <path d="M 135 200 Q 150 207 165 200 L 160 212 Q 150 215 140 212 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Tassel -->
+    <line x1="150" y1="212" x2="150" y2="245" stroke="#1b1410" stroke-width="5" />
+    <path d="M 142 245 L 158 245 L 150 265 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- LANTERN 3 (Center-Right - Round Green) -->
+    <!-- Top Cap -->
+    <path d="M 230 140 Q 250 130 270 140 L 265 150 Q 250 143 235 150 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Main Body -->
+    <circle cx="250" cy="185" r="45" fill="#81C784" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade shadow on body -->
+    <path d="M 250 140 C 275 140 295 160 295 185 C 295 202 285 220 270 228 C 280 213 283 195 278 180 C 270 165 260 155 250 140 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <!-- Horizontal Ribs -->
+    <path d="M 208 170 Q 250 178 292 170 M 205 185 Q 250 193 295 185 M 208 200 Q 250 208 292 200" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Bottom Cap -->
+    <path d="M 235 220 Q 250 227 265 220 L 260 232 Q 250 235 240 232 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Tassel -->
+    <line x1="250" y1="232" x2="250" y2="265" stroke="#1b1410" stroke-width="5" />
+    <path d="M 242 265 L 258 265 L 250 285 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+
+    <!-- LANTERN 4 (Right - Round Yellow) -->
+    <!-- Top Cap -->
+    <path d="M 310 110 Q 330 100 350 110 L 345 120 Q 330 113 315 120 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Main Body -->
+    <circle cx="330" cy="155" r="45" fill="#FFF176" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade shadow on body -->
+    <path d="M 330 110 C 355 110 375 130 375 155 C 375 172 365 190 350 198 C 360 183 363 165 358 150 C 350 135 340 125 330 110 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <!-- Horizontal Ribs -->
+    <path d="M 288 140 Q 330 148 372 140 M 285 155 Q 330 163 375 155 M 288 170 Q 330 178 372 170" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Bottom Cap -->
+    <path d="M 315 190 Q 330 197 345 190 L 340 202 Q 330 205 320 202 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Tassel -->
+    <line x1="330" y1="202" x2="330" y2="235" stroke="#1b1410" stroke-width="5" />
+    <path d="M 322 235 L 338 235 L 330 255 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Bottom Architectural Base Elements (Village House Wall / Pillars touching y=400) -->
+    <!-- Left mud wall segment -->
+    <rect x="20" y="320" width="110" height="80" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Wall texture/brick hints -->
+    <path d="M 20 350 L 130 350 M 20 380 L 130 380 M 60 320 L 60 350 M 100 350 L 100 380 M 40 380 L 40 400" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Center Foliage / Bush Base (Leaves as separate shapes) -->
+    <path d="M 120 400 Q 110 350 140 330 Q 160 310 180 340 Q 200 320 220 350 Q 250 330 270 370 Q 280 390 290 400 Z" fill="#81C784" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade on foliage -->
+    <path d="M 140 330 Q 160 310 180 340 Q 200 320 220 350 Q 200 370 170 360 Q 140 370 140 330 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 125 370 Q 135 350 155 360 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220 350 Q 240 330 260 360 Q 240 390 220 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Right mud wall segment -->
+    <rect x="270" y="300" width="110" height="100" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <!-- Wooden door frame on right wall -->
+    <path d="M 300 400 L 300 330 Q 325 310 350 330 L 350 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Door cel-shade -->
+    <path d="M 300 400 L 300 330 Q 325 310 325 400 Z" fill="#544031" stroke="#1b1410" stroke-width="4" />
+    <!-- Wall Texture -->
+    <path d="M 270 340 L 300 340 M 350 340 L 380 340 M 270 370 L 300 370 M 350 370 L 380 370" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

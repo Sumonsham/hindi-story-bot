@@ -1179,5 +1179,97 @@
    }
   },
   "facebook": {}
+ },
+ "PbBWPkvMxE8": {
+  "title": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo ২০২৬ | শীতের অলৌকিক চা ❄️☕",
+  "date": "2026-12-18T01:31",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 67,
+   "watch_min": 167,
+   "avg_s": 159,
+   "avg_pct": 17.5,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 82.1,
+    "SUBSCRIBER": 7.5,
+    "YT_OTHER_PAGE": 7.5,
+    "NO_LINK_OTHER": 1.5,
+    "YT_SEARCH": 1.5
+   },
+   "curve_points": 100,
+   "at_25pct": 24.6,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 7.0
+   }
+  },
+  "facebook": {}
+ },
+ "I0BbhPPfHto": {
+  "title": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভাগ্যচক্র! 🚲🔮 | New Bangla Natok ২০২৬",
+  "date": "2026-12-18T05:46",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 81,
+   "watch_min": 128,
+   "avg_s": 101,
+   "avg_pct": 9.9,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 93.8,
+    "SUBSCRIBER": 2.5,
+    "YT_SEARCH": 1.2,
+    "YT_OTHER_PAGE": 1.2,
+    "END_SCREEN": 1.2,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 11.3,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 8.5
+   }
+  },
+  "facebook": {}
+ },
+ "58XT55bdFp8": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৩: সাধক বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো 🌺",
+  "date": "2026-12-18T14:27",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 187,
+   "watch_min": 252,
+   "avg_s": 75,
+   "avg_pct": 9.0,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 91.4,
+    "SUBSCRIBER": 5.3,
+    "YT_OTHER_PAGE": 2.1,
+    "YT_CHANNEL": 0.5,
+    "YT_SEARCH": 0.5,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 8.9,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 9.5
+   }
+  },
+  "facebook": {}
  }
 }

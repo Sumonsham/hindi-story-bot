@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Wooden Fruit Crates Stacked Near Stall (Day) -->
+  <g id="wooden-crates-stack">
+    
+    <!-- === CRATE 3 (TOP, TILTED SLIGHTLY/SMALLER) === -->
+    <g id="crate-top">
+      <!-- Back inner shadow/wall visible -->
+      <path d="M 170 170 L 290 160 L 285 195 L 165 205 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      
+      <!-- Crate Top Base (Front Face) -->
+      <path d="M 160 200 L 300 190 L 295 245 L 155 255 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cel-shade inner bottom/right -->
+      <path d="M 155 255 L 300 190 L 295 245 L 160 255 Z" fill="#8e5e44" opacity="0.4" stroke="none"/>
+      
+      <!-- Wooden Slats & Cutouts (Front Face Top Crate) -->
+      <line x1="180" y1="251" x2="185" y2="203" stroke="#1b1410" stroke-width="4"/>
+      <line x1="225" y1="248" x2="230" y2="198" stroke="#1b1410" stroke-width="4"/>
+      <line x1="270" y1="245" x2="275" y2="195" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Center Hand-hole cutout -->
+      <rect x="210" y="210" width="35" height="18" rx="6" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Crate Left Side Panel -->
+      <path d="M 120 220 L 160 200 L 155 255 L 115 270 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <line x1="135" y1="264" x2="140" y2="211" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+    <!-- === CRATE 2 (MIDDLE, WIDE & PROTRUDING) === -->
+    <g id="crate-middle">
+      <!-- Crate Front Face -->
+      <path d="M 90 260 L 320 240 L 310 320 L 80 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Cel-shade tone -->
+      <path d="M 80 340 L 320 240 L 310 320 L 85 340 Z" fill="#8e5e44" opacity="0.35" stroke="none"/>
+      
+      <!-- Horizontal/Vertical Planks & Slats -->
+      <line x1="135" y1="335" x2="140" y2="255" stroke="#1b1410" stroke-width="5"/>
+      <line x1="190" y1="330" x2="195" y2="250" stroke="#1b1410" stroke-width="5"/>
+      <line x1="245" y1="325" x2="250" y2="246" stroke="#1b1410" stroke-width="5"/>
+      <line x1="285" y1="322" x2="290" y2="243" stroke="#1b1410" stroke-width="5"/>
+      
+      <!-- Hand-hole cutouts (characteristic of Bengali wooden crates) -->
+      <rect x="155" y="275" width="28" height="16" rx="5" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+      <rect x="210" y="270" width="28" height="16" rx="5" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+      <rect x="265" y="265" width="28" height="16" rx="5" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    </g>
+
+    <!-- === CRATE 1 (BOTTOM, LARGEST & HEAVIEST) === -->
+    <g id="crate-bottom">
+      <!-- Crate Front Face -->
+      <path d="M 60 335 L 350 310 L 340 397 L 50 397 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Cel-shade / Darker tone -->
+      <path d="M 50 397 L 350 310 L 340 397 L 50 397 Z" fill="#4f7a4a" opacity="0.25" stroke="none"/>
+      
+      <!-- Vertical Slats -->
+      <line x1="110" y1="397" x2="115" y2="330" stroke="#1b1410" stroke-width="5"/>
+      <line x1="165" y1="397" x2="170" y2="325" stroke="#1b1410" stroke-width="5"/>
+      <line x1="220" y1="397" x2="225" y2="320" stroke="#1b1410" stroke-width="5"/>
+      <line x1="275" y1="397" x2="280" y2="315" stroke="#1b1410" stroke-width="5"/>
+      <line x1="315" y1="397" x2="320" y2="313" stroke="#1b1410" stroke-width="5"/>
+
+      <!-- Hand-hole cutouts bottom crate -->
+      <rect x="130" y="345" width="30" height="18" rx="6" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+      <rect x="190" y="340" width="30" height="18" rx="6" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+      <rect x="250" y="335" width="30" height="18" rx="6" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+      
+      <!-- Crate Right Side Panel (Visible perspective) -->
+      <path d="M 350 310 L 385 330 L 380 385 L 340 397 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+      <line x1="365" y1="322" x2="360" y2="388" stroke="#1b1410" stroke-width="5"/>
+    </g>
+
+    <!-- === STRAY TROPICAL LEAVES & FRUIT ACCENTS (WILD/VIVID CARTOON STYLE) === -->
+    <g id="cart-vegetation-accents">
+      <!-- Banana Leaf / Mango Leaf poking out from behind crates -->
+      <path d="M 40 330 Q 20 290 60 270 Q 80 260 70 300 Z" fill="#81C784" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 50 315 Q 60 285 55 278" fill="none" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Fallen Bright Yellow Mango / Citrus near base (Bengali market vibe) -->
+      <circle cx="95" cy="385" r="14" fill="#FFF176" stroke="#1b1410" stroke-width="5"/>
+      <path d="M 95 371 Q 97 365 101 367" fill="none" stroke="#1b1410" stroke-width="4"/>
+      <!-- Second small fruit -->
+      <circle cx="320" cy="380" r="11" fill="#FFF176" stroke="#1b1410" stroke-width="5"/>
+
+      <!-- Extra loose leaf on top of middle crate -->
+      <path d="M 110 260 Q 95 240 120 230 Q 135 235 130 255 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 118 249 Q 125 240 122 233" fill="none" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+  </g>
+</svg>

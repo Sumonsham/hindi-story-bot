@@ -65,5 +65,14 @@
   },
   "vs_last": 0.0,
   "best10": 9.0
+ },
+ {
+  "at": "2026-12-21T21:07",
+  "kind": "children's cartoon",
+  "score": 10.0,
+  "severe": 0.0,
+  "faults": {},
+  "vs_last": 2.0,
+  "best10": 9.0
  }
 ]

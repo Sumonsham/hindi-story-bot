@@ -2123,12 +2123,571 @@
     "plot_two_lines": "Two sisters married into different economic backgrounds navigate the unexpected winter visit of their poor relatives, leading to hilarious hospitality rivalry.",
     "not_our_kind": false
    }
+  },
+  "2026-12-22@7": {
+   "id": "BxVgenUED_c",
+   "title": "When Adhaiya Scrubbed Kanha Too Hard During Bath Time! 😱 | Krishna Leela | 3D Animation",
+   "views": 2185443,
+   "day": "2026-12-21",
+   "blueprint": {
+    "premise_kind": "a naive devotee attempts to serve a deity with excessive, misguided zeal, causing the deity physical pain.",
+    "structure": [
+     "The devotee cleans the deity with rough tools, causing pain.",
+     "The guru leaves for a few days, entrusting the deity to the devotee.",
+     "The devotee decides to clean the deity thoroughly.",
+     "The devotee uses harsh cleaning agents and tools, causing visible pain to the deity.",
+     "The devotee misinterprets the deity's pain as 'shine' or 'beauty'.",
+     "The guru returns and notices the deity's suffering.",
+     "The guru realizes the devotee's mistake.",
+     "The guru teaches the devotee the true meaning of love and service.",
+     "The devotee understands and changes their approach.",
+     "The deity is restored and happy."
+    ],
+    "hook": "The contrast between the cute, innocent-looking characters and the deity's visible, tearful distress creates immediate curiosity.",
+    "setting": "An ashram in a village, daytime.",
+    "era": "Mythological/Timeless.",
+    "mood": "Sentimental, instructional, and slightly melancholic.",
+    "pacing": "Slow and deliberate, focusing on emotional beats.",
+    "characters": [
+     {
+      "role": "Adhaiya (devotee)",
+      "gender": "male",
+      "age": 8,
+      "build": "stout",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "bald",
+      "face": "round, expressive",
+      "clothes": "orange dhoti, beads",
+      "colours": [
+       "#FF9800",
+       "#FFC107"
+      ],
+      "accessories": "beads",
+      "manner": "energetic, naive, well-meaning"
+     },
+     {
+      "role": "Krishna (deity)",
+      "gender": "male",
+      "age": 5,
+      "build": "slender",
+      "height": "short",
+      "skin": "blue",
+      "hair": "black, curly",
+      "face": "round, large eyes",
+      "clothes": "yellow dhoti, jewelry",
+      "colours": [
+       "#2196F3",
+       "#FFEB3B"
+      ],
+      "accessories": "peacock feather",
+      "manner": "gentle, suffering silently"
+     },
+     {
+      "role": "Guruji",
+      "gender": "male",
+      "age": 70,
+      "build": "thin",
+      "height": "tall",
+      "skin": "brown",
+      "hair": "white, long",
+      "face": "white beard, wise",
+      "clothes": "orange robes",
+      "colours": [
+       "#FF9800",
+       "#FFFFFF"
+      ],
+      "accessories": "beads",
+      "manner": "calm, authoritative"
+     }
+    ],
+    "places": [
+     {
+      "name": "Ashram courtyard",
+      "look": "Open space with a Tulsi plant in the center, stone flooring, traditional Indian architecture, warm sunlight."
+     },
+     {
+      "name": "Inner sanctum",
+      "look": "Dimly lit room with stone pillars, deity throne, oil lamps, floral decorations."
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "Cleaning brush",
+      "look": "Wooden handle with coarse bristles."
+     },
+     {
+      "name": "Oil lamp",
+      "look": "Brass, traditional design."
+     }
+    ],
+    "look": "3D animation, soft lighting, vibrant colors, detailed textures.",
+    "backgrounds": [
+     {
+      "place": "Ashram",
+      "layers": "Sky, distant trees, temple structure, courtyard floor.",
+      "colours": [
+       "#FFF9C4",
+       "#81C784"
+      ],
+      "light": "Warm, golden hour sunlight.",
+      "moving": "Leaves blowing, dust motes."
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "close-up",
+      "place": "Ashram",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya brushes Krishna's cheek, Krishna looks sad.",
+      "camera": "still"
+     },
+     {
+      "t": "0:03",
+      "shot": "medium",
+      "place": "Ashram",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya continues brushing, bubbles float around.",
+      "camera": "still"
+     },
+     {
+      "t": "0:10",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji",
+      "action": "Guruji sleeps, a blue aura leaves him.",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "close-up",
+      "place": "Dreamscape",
+      "who": "Krishna",
+      "action": "Krishna sits in clouds, crying.",
+      "camera": "still"
+     },
+     {
+      "t": "0:20",
+      "shot": "medium",
+      "place": "Dreamscape",
+      "who": "Guruji and Krishna",
+      "action": "Guruji touches Krishna's cheek, asks about the wounds.",
+      "camera": "still"
+     },
+     {
+      "t": "0:26",
+      "shot": "close-up",
+      "place": "Dreamscape",
+      "who": "Krishna",
+      "action": "Krishna explains the devotee rubbed him too hard.",
+      "camera": "still"
+     },
+     {
+      "t": "0:32",
+      "shot": "wide",
+      "place": "Ashram",
+      "who": "Guruji and Adhaiya",
+      "action": "Guruji walks, Adhaiya sweeps.",
+      "camera": "pan"
+     },
+     {
+      "t": "0:42",
+      "shot": "medium",
+      "place": "Room",
+      "who": "Guruji and Adhaiya",
+      "action": "Guruji wakes Adhaiya up.",
+      "camera": "still"
+     },
+     {
+      "t": "0:52",
+      "shot": "close-up",
+      "place": "Inner sanctum",
+      "who": "Guruji and Krishna",
+      "action": "Guruji cleans Krishna with a soft cloth.",
+      "camera": "still"
+     },
+     {
+      "t": "1:02",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji, Adhaiya, Krishna",
+      "action": "Guruji asks Adhaiya to turn on the heater.",
+      "camera": "still"
+     },
+     {
+      "t": "1:12",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji and Adhaiya",
+      "action": "Guruji explains Krishna is alive.",
+      "camera": "still"
+     },
+     {
+      "t": "1:22",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji and Krishna",
+      "action": "Guruji turns on the fan.",
+      "camera": "still"
+     },
+     {
+      "t": "1:32",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji, Adhaiya, Krishna",
+      "action": "Adhaiya admires Krishna.",
+      "camera": "still"
+     },
+     {
+      "t": "1:42",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji and Adhaiya",
+      "action": "Adhaiya asks to serve Krishna.",
+      "camera": "still"
+     },
+     {
+      "t": "1:52",
+      "shot": "medium",
+      "place": "Ashram",
+      "who": "Guruji",
+      "action": "Guruji reads a letter.",
+      "camera": "still"
+     },
+     {
+      "t": "2:02",
+      "shot": "medium",
+      "place": "Ashram",
+      "who": "Guruji and Adhaiya",
+      "action": "Guruji tells Adhaiya he is leaving.",
+      "camera": "still"
+     },
+     {
+      "t": "2:12",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Guruji, Adhaiya, Krishna",
+      "action": "Guruji gives instructions.",
+      "camera": "still"
+     },
+     {
+      "t": "2:22",
+      "shot": "wide",
+      "place": "Ashram",
+      "who": "Guruji and Adhaiya",
+      "action": "Guruji leaves.",
+      "camera": "still"
+     },
+     {
+      "t": "2:32",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya promises to serve Krishna.",
+      "camera": "still"
+     },
+     {
+      "t": "2:42",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya sweeps.",
+      "camera": "still"
+     },
+     {
+      "t": "2:52",
+      "shot": "close-up",
+      "place": "Inner sanctum",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya notices dirt on Krishna.",
+      "camera": "still"
+     },
+     {
+      "t": "3:02",
+      "shot": "medium",
+      "place": "Inner sanctum",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya talks to Krishna.",
+      "camera": "still"
+     },
+     {
+      "t": "3:12",
+      "shot": "medium",
+      "place": "Ashram",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya prepares a bath.",
+      "camera": "still"
+     },
+     {
+      "t": "3:22",
+      "shot": "medium",
+      "place": "Ashram",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya shows soap to Krishna.",
+      "camera": "still"
+     },
+     {
+      "t": "3:32",
+      "shot": "medium",
+      "place": "Ashram",
+      "who": "Adhaiya and Krishna",
+      "action": "Adhaiya bathes Krishna.",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "The emotional connection between the devotee and the deity, combined with the cute animation style, keeps viewers engaged.",
+    "plot_two_lines": "A well-meaning devotee tries to clean his deity with harsh tools, causing the deity pain. The guru returns, realizes the mistake, and teaches the devotee the true meaning of service.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-22@13": {
+   "id": "GdcGdnY6nUM",
+   "title": "जंगल की चुड़ैल | 😨 Bhoot Wala Cartoon | Bhutiya Cartoon | Horror Cartoon Story Hindi",
+   "views": 1580254,
+   "day": "2026-12-21",
+   "blueprint": {
+    "premise_kind": "a group of friends walking home at night realize one of them is actually a shape-shifting entity",
+    "structure": [
+     "three friends walk through a dark forest",
+     "they notice an extra shadow following them",
+     "they hear a woman crying from a tree",
+     "a ghost appears hanging upside down from a tree",
+     "the ghost claims one of them will stay with her",
+     "the friends run away in terror",
+     "one friend disappears while running",
+     "the remaining two are separated",
+     "the protagonist encounters the missing friend who acts strangely",
+     "the protagonist realizes the friend is the ghost in disguise",
+     "the protagonist discovers the real friends are dead",
+     "the ghost reveals her true form and attacks"
+    ],
+    "hook": "the visual discrepancy between three people walking and four shadows creates immediate, unsettling curiosity",
+    "setting": "a dense, dark forest at night",
+    "era": "modern",
+    "mood": "eerie, suspenseful, and terrifying",
+    "pacing": "fast-paced, building tension through rapid reveals",
+    "characters": [
+     {
+      "role": "protagonist (male)",
+      "gender": "male",
+      "age": 20,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "round face, expressive eyes",
+      "clothes": "blue t-shirt, brown trousers",
+      "colours": [
+       "#00BFFF",
+       "#A52A2A"
+      ],
+      "accessories": "none",
+      "manner": "nervous, observant",
+      "ghost_form": null
+     },
+     {
+      "role": "friend (male)",
+      "gender": "male",
+      "age": 20,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "messy brown",
+      "face": "glasses, wide eyes",
+      "clothes": "orange shirt, white inner shirt, black pants",
+      "colours": [
+       "#FF4500",
+       "#FFFFFF",
+       "#000000"
+      ],
+      "accessories": "glasses",
+      "manner": "anxious",
+      "ghost_form": null
+     },
+     {
+      "role": "friend (female)",
+      "gender": "female",
+      "age": 20,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "brown bun",
+      "face": "round face, large eyes",
+      "clothes": "pink kurta, white dupatta, pink pants",
+      "colours": [
+       "#FF69B4",
+       "#FFFFFF"
+      ],
+      "accessories": "earrings",
+      "manner": "calm, then sinister",
+      "ghost_form": "eyes turn glowing red, mouth stretches wide with sharp, jagged teeth, skin becomes pale and cracked"
+     }
+    ],
+    "places": [
+     {
+      "name": "dark forest path",
+      "look": "dark blue/black background, silhouettes of trees, ground with sparse grass, mysterious shadows"
+     }
+    ],
+    "vehicles": [],
+    "props": [],
+    "look": "2D vector-style animation, clean thick black outlines, minimal shading, flat colors, dark atmospheric background",
+    "backgrounds": [
+     {
+      "place": "forest path",
+      "layers": "dark blue sky, black tree silhouettes, ground with subtle texture",
+      "colours": [
+       "#000033",
+       "#000000"
+      ],
+      "light": "dim, moonlight-inspired blue glow",
+      "moving": "subtle swaying of tree branches"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "forest path",
+      "who": "three friends",
+      "action": "walking, shadows cast on ground",
+      "camera": "still"
+     },
+     {
+      "t": "0:06",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "three friends",
+      "action": "walking, talking",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:11",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "three friends",
+      "action": "stopping to listen",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "three friends",
+      "action": "walking towards tree",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:18",
+      "shot": "close-up",
+      "place": "tree",
+      "who": "ghost",
+      "action": "hanging upside down",
+      "camera": "tilt down"
+     },
+     {
+      "t": "0:21",
+      "shot": "close-up",
+      "place": "tree",
+      "who": "ghost",
+      "action": "speaking",
+      "camera": "still"
+     },
+     {
+      "t": "0:27",
+      "shot": "wide",
+      "place": "forest path",
+      "who": "three friends",
+      "action": "running away",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:30",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "two friends",
+      "action": "realizing one is missing",
+      "camera": "still"
+     },
+     {
+      "t": "0:33",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "two friends",
+      "action": "holding hands, walking",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "protagonist",
+      "action": "seeing friend",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "close-up",
+      "place": "forest path",
+      "who": "friend",
+      "action": "shaking, pointing",
+      "camera": "still"
+     },
+     {
+      "t": "0:45",
+      "shot": "medium",
+      "place": "forest path",
+      "who": "protagonist",
+      "action": "looking at friend",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "close-up",
+      "place": "forest path",
+      "who": "friend",
+      "action": "feet turning, face changing",
+      "camera": "still"
+     },
+     {
+      "t": "0:50",
+      "shot": "close-up",
+      "place": "forest path",
+      "who": "ghost (friend)",
+      "action": "smiling with sharp teeth",
+      "camera": "still"
+     },
+     {
+      "t": "0:57",
+      "shot": "close-up",
+      "place": "forest path",
+      "who": "protagonist",
+      "action": "blood dripping on face",
+      "camera": "still"
+     },
+     {
+      "t": "1:03",
+      "shot": "wide",
+      "place": "forest path",
+      "who": "protagonist",
+      "action": "looking up at hanging bodies",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "the effective use of a simple, creepy visual hook (the extra shadow) keeps the audience engaged to see the mystery unfold",
+    "plot_two_lines": "three friends walking through a forest are haunted by a shape-shifting ghost. The ghost kills two of them and tricks the survivor by mimicking one of the friends.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
   "-5QPKI-cq5o",
   "2mUj7x6TqbM",
+  "BxVgenUED_c",
   "DYCx9julXKc",
+  "GdcGdnY6nUM",
   "HYiwRHFsFdY",
   "LNUuyKG0-e8",
   "LOLWQNlXR-k",

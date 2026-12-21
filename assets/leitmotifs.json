@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 40
+  "stories": 41
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 25
+  "stories": 26
  },
  "mithu": {
   "motif": "low cello drone",
@@ -649,7 +649,7 @@
  },
  "headman": {
   "motif": "bansuri flute soft",
-  "stories": 1
+  "stories": 2
  },
  "passenger 1": {
   "motif": "slow harmonium chord",
@@ -757,7 +757,7 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 2
+  "stories": 3
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
@@ -817,6 +817,22 @@
  },
  "durga charan sarkar": {
   "motif": "low cello drone",
+  "stories": 1
+ },
+ "horo-kaka": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "passerby": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "priest": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "villager": {
+  "motif": "soft eerie music box melody",
   "stories": 1
  }
 }

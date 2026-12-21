@@ -1,0 +1,526 @@
+{
+ "era": "contemporary rural Bengal",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "wide establishing pan across sunny fairground clearing to Suman and Sayan walking in",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "Horo-kaka": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "colorful bunting flags fluttering in winter breeze",
+    "clay pots of date palm jaggery stacked neatly",
+    "villagers hurrying away from a sweet stall",
+    "Horo-kaka shouting angrily in background",
+    "Suman holding Sayan's hand entering fair"
+   ],
+   "variant": 38,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "medium shot framing Horo-kaka towering over his sweet counter facing Suman",
+   "staging": {
+    "people": {
+     "Horo-kaka": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "brass trays stacked with hard round coconut narus",
+    "Horo-kaka thumping his chest boastfully",
+    "Suman greeting with folded hands and a calm smile",
+    "Sayan looking suspiciously at the sweets",
+    "earthen handis of jaggery on shop bench"
+   ],
+   "variant": 67,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "tense",
+   "camera": "close two-shot switching from Horo-kaka's scowl to Suman's gentle gaze",
+   "staging": {
+    "people": {
+     "Horo-kaka": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Horo-kaka pointing an accusatory finger",
+    "Suman accepting the challenge with gentle confidence",
+    "Sayan clinging nervously to Suman's kurta",
+    "intrigued onlookers gathering around sweet stall"
+   ],
+   "variant": 57,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "tense",
+   "camera": "medium low-angle shot focusing on the three plates on display",
+   "staging": {
+    "people": {
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "three ornate plates holding different dark narus",
+    "stiff dry texture of Horo-kaka's jaggery sweets",
+    "Sayan pointing at the lack of gloss on the sweets",
+    "Horo-kaka glaring angrily at young Sayan"
+   ],
+   "variant": 79,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "calm",
+   "camera": "medium shot centering on Morol-moshai at the judging table tasting the sweet",
+   "staging": {
+    "people": {
+     "Morol-moshai": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "stick"
+     },
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "venerable village Morol sitting at wooden judging table",
+    "three clay bowls filled with fresh water on table",
+    "Morol chewing Horo-kaka's sweet thoughtfully with furrowed brow",
+    "anxious crowd watching intently from borders"
+   ],
+   "variant": 46,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.2,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "intimate",
+   "camera": "close-up on the opening brass tiffin box with glowing aroma trails floating out",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Morol-moshai": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "vintage brass tiffin box pulled from Suman's cloth bag",
+    "warm golden shimmer and aromatic steam rising from box",
+    "glistening soft nolen gur naru cradled in Suman's palm",
+    "Sayan jumping excitedly pointing at the box",
+    "Horo-kaka sneering skeptically with folded arms"
+   ],
+   "variant": 60,
+   "angle": 5
+  },
+  {
+   "i": 6,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.5,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "comic",
+   "camera": "medium shot moving between ecstatic Morol-moshai and outraged Horo-kaka",
+   "staging": {
+    "people": {
+     "Morol-moshai": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Morol-moshai smiling blissfully with eyes closed after a bite",
+    "a visual motif of warm golden winter morning sunlight glowing around him",
+    "villagers clapping and cheering in delight",
+    "Horo-kaka shouting in disbelief and shaking his fists"
+   ],
+   "variant": 2,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.8,
+   "weather": "clear",
+   "setpiece": "grocery",
+   "shot_style": "comic",
+   "camera": "dynamic tilt tracking Horo-kaka tripping and tumbling headfirst toward flour sacks",
+   "staging": {
+    "people": {
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "run",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Horo-kaka charging forward clumsily with arms outstretched",
+    "his foot catching on a heavy jute sugar sack on the dirt floor",
+    "a huge open basin and sacks of white flour ahead",
+    "Sayan gasping and grabbing his father's arm"
+   ],
+   "variant": 56,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "grocery",
+   "shot_style": "comic",
+   "camera": "wide shot showing comical flour-covered Horo-kaka surrounded by laughing fairgoers",
+   "staging": {
+    "people": {
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Horo-kaka sitting on ground coated entirely in white powdery flour",
+    "flour puffing in clouds around his mustache and eyebrows",
+    "villagers and children holding bellies laughing aloud",
+    "Suman extending a polite helping hand towards Horo-kaka"
+   ],
+   "variant": 71,
+   "angle": 2
+  },
+  {
+   "i": 9,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "intimate",
+   "camera": "close-up of Horo-kaka taking the naru from Suman's hand, expression softening",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Suman offering a glistening nolen gur naru on a green sal leaf",
+    "Horo-kaka biting into the naru with tearful humbled eyes",
+    "soft emotional smile returning to Horo-kaka's floury face",
+    "Sayan smiling up at Suman with eager eyes"
+   ],
+   "variant": 17,
+   "angle": 3
+  },
+  {
+   "i": 10,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 13.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "wide lively shot capturing the joyful communal feast across the sunlit clearing",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Horo-kaka": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "open brass tiffin box magically overflowing with endless golden narus",
+    "villagers of all ages happily receiving sweets on banana leaves",
+    "Horo-kaka dusting off flour and happily eating alongside others",
+    "Sayan cheerfully handing narus to village children"
+   ],
+   "variant": 82,
+   "angle": 4
+  },
+  {
+   "i": 11,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "gentle tracking wide shot following father and son walking home under the starlit sky",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "lantern"
+     },
+     "Sayan": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "purple dusk sky twinkling with the first evening stars",
+    "distant fair lights shimmering faintly behind bamboo silhouettes",
+    "Suman carrying empty brass tiffin box walking beside Sayan",
+    "winter mist rising softly over harvested paddy fields",
+    "warm lantern glow in distant village huts"
+   ],
+   "variant": 86,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "a2593bb28d130cab"
+}

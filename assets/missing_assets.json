@@ -1,9 +1,38 @@
 {
+ "starry night sky": {
+  "n": 3,
+  "examples": [
+   "2a882bda67511e25: starry night sky",
+   "556baa17fa850d22: starry night sky",
+   "556baa17fa850d22: starry night sky"
+  ]
+ },
  "thick red razai quilts": {
   "n": 2,
   "examples": [
    "8288177879c4809d: thick red razai quilts",
    "8288177879c4809d: thick red razai quilts"
+  ]
+ },
+ "glowing embers": {
+  "n": 2,
+  "examples": [
+   "2a882bda67511e25: glowing embers",
+   "556baa17fa850d22: glowing embers"
+  ]
+ },
+ "temple courtyard": {
+  "n": 2,
+  "examples": [
+   "2a882bda67511e25: temple courtyard",
+   "556baa17fa850d22: temple courtyard"
+  ]
+ },
+ "dust": {
+  "n": 2,
+  "examples": [
+   "556baa17fa850d22: dust",
+   "556baa17fa850d22: dust"
   ]
  },
  "ancient carved wooden chest": {
@@ -180,12 +209,6 @@
    "2a882bda67511e25: hut doorway"
   ]
  },
- "glowing embers": {
-  "n": 1,
-  "examples": [
-   "2a882bda67511e25: glowing embers"
-  ]
- },
  "dark silhouette of the boy": {
   "n": 1,
   "examples": [
@@ -288,12 +311,6 @@
    "2a882bda67511e25: morning sun rays"
   ]
  },
- "temple courtyard": {
-  "n": 1,
-  "examples": [
-   "2a882bda67511e25: temple courtyard"
-  ]
- },
  "banyan branches": {
   "n": 1,
   "examples": [
@@ -352,12 +369,6 @@
   "n": 1,
   "examples": [
    "2a882bda67511e25: gurus pointing toward temple"
-  ]
- },
- "starry night sky": {
-  "n": 1,
-  "examples": [
-   "2a882bda67511e25: starry night sky"
   ]
  },
  "path leading to temple": {
@@ -814,6 +825,426 @@
   "n": 1,
   "examples": [
    "03e15789696a3814: Bama gazing peacefully towards the sanctum"
+  ]
+ },
+ "colorful bunting flags fluttering in": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: colorful bunting flags fluttering in winter breeze"
+  ]
+ },
+ "villagers hurrying away from a": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: villagers hurrying away from a sweet stall"
+  ]
+ },
+ "horo kaka shouting angrily in": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka shouting angrily in background"
+  ]
+ },
+ "suman holding sayan s hand": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Suman holding Sayan's hand entering fair"
+  ]
+ },
+ "brass trays stacked with hard": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: brass trays stacked with hard round coconut narus"
+  ]
+ },
+ "horo kaka thumping his chest": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka thumping his chest boastfully"
+  ]
+ },
+ "suman greeting with folded hands": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Suman greeting with folded hands and a calm smile"
+  ]
+ },
+ "horo kaka pointing an accusatory": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka pointing an accusatory finger"
+  ]
+ },
+ "suman accepting the challenge with": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Suman accepting the challenge with gentle confidence"
+  ]
+ },
+ "sayan clinging nervously to suman": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Sayan clinging nervously to Suman's kurta"
+  ]
+ },
+ "intrigued onlookers gathering around sweet": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: intrigued onlookers gathering around sweet stall"
+  ]
+ },
+ "three ornate plates holding different": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: three ornate plates holding different dark narus"
+  ]
+ },
+ "horo kaka glaring angrily at": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka glaring angrily at young Sayan"
+  ]
+ },
+ "morol chewing horo kaka s": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Morol chewing Horo-kaka's sweet thoughtfully with furrowed brow"
+  ]
+ },
+ "anxious crowd watching intently from": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: anxious crowd watching intently from borders"
+  ]
+ },
+ "glistening soft nolen gur naru": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: glistening soft nolen gur naru cradled in Suman's palm"
+  ]
+ },
+ "horo kaka sneering skeptically with": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka sneering skeptically with folded arms"
+  ]
+ },
+ "morol moshai smiling blissfully with": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Morol-moshai smiling blissfully with eyes closed after a bite"
+  ]
+ },
+ "a visual motif of warm": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: a visual motif of warm golden winter morning sunlight glowing around him"
+  ]
+ },
+ "villagers clapping and cheering in": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: villagers clapping and cheering in delight"
+  ]
+ },
+ "horo kaka shouting in disbelief": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka shouting in disbelief and shaking his fists"
+  ]
+ },
+ "horo kaka charging forward clumsily": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka charging forward clumsily with arms outstretched"
+  ]
+ },
+ "his foot catching on a": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: his foot catching on a heavy jute sugar sack on the dirt floor"
+  ]
+ },
+ "a huge open basin and": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: a huge open basin and sacks of white flour ahead"
+  ]
+ },
+ "sayan gasping and grabbing his": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Sayan gasping and grabbing his father's arm"
+  ]
+ },
+ "horo kaka sitting on ground": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka sitting on ground coated entirely in white powdery flour"
+  ]
+ },
+ "flour puffing in clouds around": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: flour puffing in clouds around his mustache and eyebrows"
+  ]
+ },
+ "villagers and children holding bellies": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: villagers and children holding bellies laughing aloud"
+  ]
+ },
+ "suman extending a polite helping": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Suman extending a polite helping hand towards Horo-kaka"
+  ]
+ },
+ "suman offering a glistening nolen": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Suman offering a glistening nolen gur naru on a green sal leaf"
+  ]
+ },
+ "horo kaka biting into the": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka biting into the naru with tearful humbled eyes"
+  ]
+ },
+ "soft emotional smile returning to": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: soft emotional smile returning to Horo-kaka's floury face"
+  ]
+ },
+ "sayan smiling up at suman": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Sayan smiling up at Suman with eager eyes"
+  ]
+ },
+ "horo kaka dusting off flour": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Horo-kaka dusting off flour and happily eating alongside others"
+  ]
+ },
+ "sayan cheerfully handing narus to": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: Sayan cheerfully handing narus to village children"
+  ]
+ },
+ "purple dusk sky twinkling with": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: purple dusk sky twinkling with the first evening stars"
+  ]
+ },
+ "winter mist rising softly over": {
+  "n": 1,
+  "examples": [
+   "a2593bb28d130cab: winter mist rising softly over harvested paddy fields"
+  ]
+ },
+ "dark river dwarka": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: dark river Dwarka"
+  ]
+ },
+ "ash smeared sadhu": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: ash-smeared sadhu"
+  ]
+ },
+ "soft moonlight": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: soft moonlight"
+  ]
+ },
+ "dark river water": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: dark river water"
+  ]
+ },
+ "stray dogs": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: stray dogs"
+  ]
+ },
+ "cool night wind": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: cool night wind"
+  ]
+ },
+ "tangled hair of sadhu": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: tangled hair of sadhu"
+  ]
+ },
+ "stray jackals and cats": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: stray jackals and cats"
+  ]
+ },
+ "cremation ground dust": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: cremation ground dust"
+  ]
+ },
+ "night sky": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: night sky"
+  ]
+ },
+ "ashy ground": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: ashy ground"
+  ]
+ },
+ "cremation ground path": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: cremation ground path"
+  ]
+ },
+ "barefoot sadhu": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: barefoot sadhu"
+  ]
+ },
+ "moonlit path": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: moonlit path"
+  ]
+ },
+ "ancient temple spire": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: ancient temple spire"
+  ]
+ },
+ "temple steps": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: temple steps"
+  ]
+ },
+ "devotees crowd": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: devotees crowd"
+  ]
+ },
+ "temple entrance": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: temple entrance"
+  ]
+ },
+ "temple outer wall": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: temple outer wall"
+  ]
+ },
+ "scared villagers whispering": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: scared villagers whispering"
+  ]
+ },
+ "mud ground": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: mud ground"
+  ]
+ },
+ "temple porch": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: temple porch"
+  ]
+ },
+ "elderly priest with sacred thread": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: elderly priest with sacred thread"
+  ]
+ },
+ "stone floor": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: stone floor"
+  ]
+ },
+ "temple stone pillars": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: temple stone pillars"
+  ]
+ },
+ "arches": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: arches"
+  ]
+ },
+ "mud path through paddy fields": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: mud path through paddy fields"
+  ]
+ },
+ "villagers talking": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: villagers talking"
+  ]
+ },
+ "thatched huts": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: thatched huts"
+  ]
+ },
+ "shmashan dust": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: shmashan dust"
+  ]
+ },
+ "devotees bowing": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: devotees bowing"
+  ]
+ },
+ "mystical divine glow": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: mystical divine glow"
+  ]
+ },
+ "river dwarka": {
+  "n": 1,
+  "examples": [
+   "556baa17fa850d22: river Dwarka"
   ]
  }
 }

@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 12,
+   "used": 13,
    "score": 4.8,
-   "last_used": "2026-12-19@7"
+   "last_used": "2026-12-22@13"
   },
   {
    "id": "1fe1ab7b70",
@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 12,
+   "used": 13,
    "score": 4.8,
-   "last_used": "2026-12-19@7"
+   "last_used": "2026-12-22@13"
   },
   {
    "id": "39e19ec446",
@@ -39,7 +39,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 7,
-   "score": 2.6,
+   "score": 3.6,
    "last_used": "2026-12-20@13"
   },
   {
@@ -52,9 +52,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 4,
+   "used": 5,
    "score": 1.6,
-   "last_used": "2026-12-19@7"
+   "last_used": "2026-12-22@13"
   },
   {
    "id": "4d50c305b2",
@@ -66,9 +66,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 4,
+   "used": 5,
    "score": 2.6,
-   "last_used": "2026-12-18@13"
+   "last_used": "2026-12-22@7"
   },
   {
    "id": "b421253e40",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 18,
-   "score": 10.2,
-   "last_used": "2026-12-21@13"
+   "used": 20,
+   "score": 12.2,
+   "last_used": "2026-12-22@13"
   },
   {
    "id": "cfe29132bc",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 11,
-   "score": 7.0,
-   "last_used": "2026-12-21@13"
+   "used": 12,
+   "score": 9.0,
+   "last_used": "2026-12-22@7"
   },
   {
    "id": "e49d7eb49e",
@@ -151,7 +151,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 2,
-   "score": 1.0,
+   "score": 2.0,
    "last_used": "2026-12-20@13"
   },
   {
@@ -178,9 +178,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 1,
-   "score": 0.0,
-   "last_used": "2026-12-20@7"
+   "used": 2,
+   "score": 1.0,
+   "last_used": "2026-12-22@7"
   },
   {
    "id": "dcf34ac690",
@@ -193,7 +193,7 @@
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
    "used": 1,
-   "score": 0.0,
+   "score": 1.0,
    "last_used": "2026-12-20@7"
   },
   {
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 4,
-   "score": 0.0,
-   "last_used": "2026-12-21@13"
+   "used": 6,
+   "score": 2.0,
+   "last_used": "2026-12-22@13"
   }
  ],
  "days": {
@@ -284,6 +284,12 @@
   },
   "2026-12-21": {
    "sources": [],
+   "new": 0
+  },
+  "2026-12-22": {
+   "sources": [
+    "wikipedia"
+   ],
    "new": 0
   }
  },
@@ -424,6 +430,20 @@
    "c825eae158",
    "4f5d32ebb6",
    "a57c31926b"
+  ],
+  "2026-12-22@7": [
+   "9a7bb2cd19",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "4d50c305b2"
+  ],
+  "2026-12-22@13": [
+   "c9d8fcb9e0",
+   "b421253e40",
+   "c825eae158",
+   "1fe1ab7b70",
+   "91fefaadeb"
   ]
  },
  "credited": [
@@ -444,7 +464,9 @@
   "2026-12-18@13",
   "2026-12-18@7",
   "2026-12-19@13",
-  "2026-12-19@7"
+  "2026-12-19@7",
+  "2026-12-20@13",
+  "2026-12-20@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -460,6 +482,8 @@
   "writer:Aesop's fables",
   "wiki:Picture book",
   "wiki:Rule of three (writing)",
-  "writer:Upendrakishore Ray Chowdhury (Tuntunir Boi)"
+  "writer:Upendrakishore Ray Chowdhury (Tuntunir Boi)",
+  "writer:Dakshinaranjan Mitra Majumdar (Thakurmar Jhuli)",
+  "wiki:Thakurmar Jhuli"
  ]
 }

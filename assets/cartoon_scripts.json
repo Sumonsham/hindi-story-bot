@@ -11284,5 +11284,5929 @@
   "voted": null,
   "weekday": 0,
   "creator": {}
+ },
+ "2026-12-22@7": {
+  "lang": "bn",
+  "category": "kahani",
+  "continues": false,
+  "episode": null,
+  "festival": null,
+  "part": 0,
+  "prev": null,
+  "series_id": null,
+  "slot_hour": 7,
+  "story": {
+   "title": "নলেন গুড়ের ম্যাজিক | শীতে সবার মন জয়! ❄️🍯",
+   "quiz": {
+    "question": "সুমনের জাদুকরী বক্সের মিষ্টিগুলো কেমন ছিল?",
+    "options": [
+     "শেষ হয়ে গেল",
+     "কখনোই শেষ হলো না",
+     "খুব তেতো ছিল"
+    ],
+    "answer": 1
+   },
+   "tagline": "শেষে কী হলো? জাদুকরী নারুর রহস্য!",
+   "title_b": "হরো-কাকার অহংকার ও জাদুকরী নারু! 😱✨",
+   "thumbnail_text": "অহংকারের শাস্তি?",
+   "description": "শীতের মেলায় হরো-কাকার অহংকার আর সুমনের জাদুকরী নারুর লড়াই! শেষে কী হলো? পুরো গল্পটি দেখুন।",
+   "hashtags": [
+    "#বাংলাগল্প",
+    "#নলেনগুড়",
+    "#শীতেরগল্প",
+    "#গোপালভাঁড়",
+    "#BanglaCartoon",
+    "#FamilyStory",
+    "#MoralStory",
+    "#SumonSayan",
+    "#BengaliStory",
+    "#WinterSpecial",
+    "#KidsCartoon",
+    "#MagicStory"
+   ],
+   "setting": "A vibrant, sunny winter village fair in Bengal with traditional stalls, colorful buntings, and a central clearing for the competition.",
+   "characters": [
+    {
+     "name": "Sumon",
+     "gender": "male",
+     "age": "adult",
+     "kind": "human",
+     "look": "Friendly calm clever Bengali young man about 32, soft oval face, gentle smile, brown eyes behind rectangular black-framed glasses, short thick black hair brushed forward, maroon kurta with small gold buttons, cream dhoti, cream shawl with gold border, small brown shoulder bag, brown nagra shoes.",
+     "behaviour": "Moves with a calm and confident grace. Stands tall, smiles warmly when speaking, and uses gentle hand gestures while explaining things to Sayan."
+    },
+    {
+     "name": "Sayan",
+     "gender": "male",
+     "age": "child",
+     "kind": "human",
+     "look": "Slim, sweet Bengali boy of 8, short thick dark-brown hair swept to one side, round dark-brown eyes, light wheat-brown skin, light-pink polo T-shirt with zip collar, black cargo trousers, grey-and-white sneakers, thin red thread on right wrist.",
+     "behaviour": "Energetic and curious. Often tugs at Sumon's kurta, points excitedly at things, and jumps slightly when surprised or happy."
+    },
+    {
+     "name": "Horo-kaka",
+     "gender": "male",
+     "age": "old",
+     "kind": "human",
+     "look": "Elderly man, stout build, grey stubble, wearing a faded yellow dhoti and a brown vest, always carries a wooden ladle.",
+     "behaviour": "Loud, boisterous, and prone to dramatic gestures. Walks with a stomp, waves his hands aggressively when angry."
+    },
+    {
+     "name": "Headman",
+     "gender": "male",
+     "age": "old",
+     "kind": "human",
+     "look": "Tall and thin, white hair, spectacles on nose tip, wearing a crisp white dhoti and a blue silk shawl.",
+     "behaviour": "Calm and authoritative. Walks slowly, strokes his chin thoughtfully when judging."
+    }
+   ],
+   "source": "Original story",
+   "episode_name": "নলেন গুড়ের ম্যাজিক",
+   "thumbnail_image": {
+    "hero": "Sumon",
+    "hero_action": "holding up a glowing golden naru with a gentle, confident smile",
+    "second": "Horo-kaka",
+    "second_action": "staring in shock, mouth open, holding a wooden ladle",
+    "place": "Village fairground with colorful stalls in the background",
+    "moment": "Sumon reveals the magical naru while Horo-kaka looks on in disbelief"
+   },
+   "scenes": [
+    {
+     "chapter": "মেলার রহস্য",
+     "characters": [
+      "Sumon",
+      "Sayan"
+     ],
+     "action": "Sumon and Sayan walk through the bustling winter fair, looking at sweets.",
+     "place": "Village fairground, morning sunlight.",
+     "nature": {
+      "time": "morning",
+      "weather": "sunny",
+      "wind": "breeze",
+      "sky": "clear blue sky",
+      "water": "none",
+      "trees": "mango trees with light leaves",
+      "moving": [
+       "smoke from a tea stall",
+       "colorful flags blowing"
+      ]
+     },
+     "blocking": "Sumon and Sayan enter from the left and walk towards the center.",
+     "mood": "happy",
+     "ambience": [
+      "busy village market",
+      "distant laughter"
+     ],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "শীতের রোদে গ্রামজুড়ে মেলা বসেছে, চারিদিকে নলেন গুড়ের মিষ্টি ঘ্রাণ আর মানুষের ভিড়। সুমন আর সায়ন মেলায় ঢুকছে, দেখছে সারি সারি মাটির পাত্র সাজানো।",
+       "en": "The fair is set up in the winter sun, the scent of nolen gur everywhere. Sumon and Sayan are entering, looking at rows of clay pots.",
+       "emotion": "normal",
+       "delivery": "warm, storytelling tone, inviting the audience",
+       "voice_text": "শীতের রোদে গ্রামজুড়ে মেলা বসেছে, চারিদিকে নলেন গুড়ের মিষ্টি ঘ্রাণ আর মানুষের ভিড়। সুমন আর সায়ন মেলায় ঢুকছে, দেখছে সারি সারি মাটির পাত্র সাজানো।",
+       "action": "Sumon and Sayan walk together",
+       "sfx": [
+        {
+         "sound": "crowd chatter",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Medium shot of Sumon and Sayan walking through a colorful winter fair, stalls with sweets on both sides, bright morning sunlight.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "walking",
+          "doing": "walking forward with a gentle smile",
+          "where": "left",
+          "feeling": "cheerful"
+         },
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "looking around excitedly",
+          "where": "right",
+          "feeling": "curious"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, দেখ দেখ! হরো-কাকা এত জোরে চিৎকার করছেন কেন? সবাই ওনার দোকানের সামনে থেকে কেন দৌড়ে পালাচ্ছে?",
+       "en": "Father, look! Why is Horo-kaka shouting so loud? Why is everyone running away from his shop?",
+       "emotion": "excited",
+       "delivery": "high-pitched, curious, fast",
+       "voice_text": "বাবা, দেখ দেখ! <gasp> হরো-কাকা এত জোরে চিৎকার করছেন কেন? সবাই ওনার দোকানের সামনে থেকে কেন দৌড়ে পালাচ্ছে?",
+       "action": "Sayan points towards a shop",
+       "sfx": [
+        {
+         "sound": "shouting",
+         "when": "before"
+        }
+       ],
+       "image": {
+        "prompt": "Sayan pointing towards a noisy shop, Sumon looking in the same direction, fairground blurred in background.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "pointing with right hand",
+          "where": "right",
+          "feeling": "surprised"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "looking at the shop",
+          "where": "left",
+          "feeling": "thoughtful"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "চলো সায়ন, দেখি তো কী এমন হয়েছে। মনে হয় হরো-কাকা আজ কাউকে আবার চ্যালেঞ্জ করেছেন।",
+       "en": "Let's go Sayan, let's see what happened. It seems Horo-kaka has challenged someone again today.",
+       "emotion": "calm",
+       "delivery": "gentle, reassuring, slow",
+       "voice_text": "চলো সায়ন, দেখি তো কী এমন হয়েছে। মনে হয় হরো-কাকা আজ কাউকে আবার চ্যালেঞ্জ করেছেন।",
+       "action": "Sumon pats Sayan's shoulder",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon smiling and patting Sayan's shoulder, they walk together towards the noisy shop.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "walking",
+          "doing": "patting Sayan's shoulder",
+          "where": "left",
+          "feeling": "gentle"
+         },
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "walking beside him",
+          "where": "right",
+          "feeling": "eager"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "উনি কি সবাইকে ভয় দেখাচ্ছেন? আমার খুব জানতে ইচ্ছে করছে কেন উনি এত রেগে আছেন!",
+       "en": "Is he scaring everyone? I really want to know why he is so angry!",
+       "emotion": "scared",
+       "delivery": "whispering, curious",
+       "voice_text": "উনি কি সবাইকে ভয় দেখাচ্ছেন? <whispers> আমার খুব জানতে ইচ্ছে করছে কেন উনি এত রেগে আছেন! ",
+       "action": "Sayan leans in close to Sumon",
+       "sfx": [],
+       "image": {
+        "prompt": "Close up of Sayan looking worried, Sumon listening intently, fairground in background.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "leaning in",
+          "where": "right",
+          "feeling": "worried"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "nodding",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "অহংকারী হরো-কাকা",
+     "characters": [
+      "Horo-kaka",
+      "Sumon",
+      "Sayan"
+     ],
+     "action": "Horo-kaka is shouting at his stall, Sumon and Sayan arrive.",
+     "place": "Horo-kaka's sweets stall.",
+     "nature": {
+      "time": "morning",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": [
+       "steam from a pan"
+      ]
+     },
+     "blocking": "Horo-kaka stands behind his stall, Sumon and Sayan stand in front.",
+     "mood": "funny",
+     "ambience": [
+      "clatter of pans"
+     ],
+     "lines": [
+      {
+       "speaker": "Horo-kaka",
+       "text": "এই মেলায় আমার হাতের তৈরি নারুর মতো স্বাদের মিষ্টি আর কারোর নেই! কেউ কি আছিস আমার সাথে টেক্কা দেওয়ার?",
+       "en": "No one in this fair has sweets as tasty as my handmade naru! Is there anyone here to challenge me?",
+       "emotion": "proud",
+       "delivery": "loud, boastful, fast",
+       "voice_text": "এই মেলায় আমার হাতের তৈরি নারুর মতো স্বাদের মিষ্টি আর কারোর নেই! কেউ কি আছিস আমার সাথে টেক্কা দেওয়ার?",
+       "action": "Horo-kaka waves his ladle",
+       "sfx": [
+        {
+         "sound": "clatter",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Horo-kaka standing behind a table full of sweets, waving a wooden ladle, looking arrogant.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "waving ladle",
+          "where": "middle",
+          "feeling": "arrogant"
+         }
+        ],
+        "characters": [
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "নমস্কার হরো-কাকা, আজ বড়ই আত্মবিশ্বাসী মনে হচ্ছে আপনাকে! চ্যালেঞ্জটা আসলে কীসের?",
+       "en": "Greetings Horo-kaka, you seem very confident today! What is the challenge actually about?",
+       "emotion": "calm",
+       "delivery": "polite, slightly teasing",
+       "voice_text": "নমস্কার হরো-কাকা, আজ বড়ই আত্মবিশ্বাসী মনে হচ্ছে আপনাকে! চ্যালেঞ্জটা আসলে কীসের?",
+       "action": "Sumon bows slightly",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon standing in front of Horo-kaka's stall, smiling politely.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "bowing slightly",
+          "where": "left",
+          "feeling": "polite"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "looking down at Sumon",
+          "where": "right",
+          "feeling": "haughty"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "আরে সুমন! তুই কি নারু বানাতে শিখলি নাকি? আমার এই নারুর কাছে তোর মতো সাধারণ মানুষের রান্না টিকবেই না।",
+       "en": "Oh Sumon! Have you learned to make naru? Ordinary people's cooking won't stand a chance against my naru.",
+       "emotion": "angry",
+       "delivery": "mocking, loud",
+       "voice_text": "আরে সুমন! তুই কি নারু বানাতে শিখলি নাকি? আমার এই নারুর কাছে তোর মতো সাধারণ মানুষের রান্না টিকবেই না।",
+       "action": "Horo-kaka points at Sumon",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka pointing at Sumon with a mocking expression, Sumon remains calm.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "pointing finger",
+          "where": "right",
+          "feeling": "mocking"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "listening",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, উনি খুব অহংকার করছেন। ওনার নারুগুলো কি সত্যিই এত ভালো? ওনার মুখে কোনো হাসি নেই কেন?",
+       "en": "Father, he is being very arrogant. Are his narus really that good? Why is there no smile on his face?",
+       "emotion": "confused",
+       "delivery": "whispering, observant",
+       "voice_text": "বাবা, উনি খুব অহংকার করছেন। ওনার নারুগুলো কি সত্যিই এত ভালো? ওনার মুখে কোনো হাসি নেই কেন?",
+       "action": "Sayan looks at the sweets",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan looking at the narus on the table, Horo-kaka looking away, Sumon looking at Sayan.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "looking at sweets",
+          "where": "left",
+          "feeling": "curious"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "patting head",
+          "where": "middle",
+          "feeling": "gentle"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "চ্যালেঞ্জ গ্রহণ",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Horo-kaka"
+     ],
+     "action": "Sumon accepts the challenge.",
+     "place": "Horo-kaka's sweets stall.",
+     "nature": {
+      "time": "morning",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Sumon stands tall, Horo-kaka looks surprised.",
+     "mood": "adventure",
+     "ambience": [
+      "market background"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "দেখুন কাকা, রান্নায় অহংকার থাকলে স্বাদ কমে যায়। আপনি চাইলে আমি আপনার সাথে এই চ্যালেঞ্জে নামতে পারি।",
+       "en": "Look uncle, if there is pride in cooking, the taste diminishes. If you want, I can join this challenge with you.",
+       "emotion": "proud",
+       "delivery": "firm, calm, confident",
+       "voice_text": "দেখুন কাকা, রান্নায় অহংকার থাকলে স্বাদ কমে যায়। আপনি চাইলে আমি আপনার সাথে এই চ্যালেঞ্জে নামতে পারি।",
+       "action": "Sumon stands tall",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon standing confidently, Horo-kaka looking surprised, Sayan peeking from behind.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "gesturing with hand",
+          "where": "left",
+          "feeling": "confident"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "looking shocked",
+          "where": "right",
+          "feeling": "surprised"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "তুই আমার সাথে লড়বি? ঠিক আছে! যদি হারিস, তবে সবাইকে বলবি যে আমার দোকানই সেরা!",
+       "en": "You will fight me? Okay! If you lose, you will tell everyone that my shop is the best!",
+       "emotion": "angry",
+       "delivery": "loud, challenging",
+       "voice_text": "তুই আমার সাথে লড়বি? ঠিক আছে! যদি হারিস, তবে সবাইকে বলবি যে আমার দোকানই সেরা!",
+       "action": "Horo-kaka claps hands",
+       "sfx": [
+        {
+         "sound": "clapping",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Horo-kaka clapping hands in challenge, Sumon nodding.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "clapping",
+          "where": "right",
+          "feeling": "determined"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "nodding",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, তুমি কি সত্যি প্রতিযোগিতায় জিততে পারবে? আমি তো খুব ভয় পাচ্ছি, যদি হরো-কাকা জিতে যান!",
+       "en": "Father, can you really win the competition? I am very scared, what if Horo-kaka wins!",
+       "emotion": "scared",
+       "delivery": "trembling, worried",
+       "voice_text": "বাবা, তুমি কি সত্যি প্রতিযোগিতায় জিততে পারবে? <gasp> আমি তো খুব ভয় পাচ্ছি, যদি হরো-কাকা জিতে যান!",
+       "action": "Sayan grabs Sumon's hand",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan grabbing Sumon's hand, looking worried, fairground in background.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "holding hand",
+          "where": "left",
+          "feeling": "worried"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "smiling down",
+          "where": "right",
+          "feeling": "reassuring"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "ভয় পেয়ো না সায়ন। রান্নার আসল জাদু তো মনে থাকে, আর আমার মনে তো ভালোবাসা আছে।",
+       "en": "Don't be afraid Sayan. The real magic of cooking is in the heart, and my heart has love.",
+       "emotion": "calm",
+       "delivery": "soft, warm, loving",
+       "voice_text": "ভয় পেয়ো না সায়ন। রান্নার আসল জাদু তো মনে থাকে, আর আমার মনে তো ভালোবাসা আছে।",
+       "action": "Sumon bends down to Sayan",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon bending down to talk to Sayan, gentle sunlight on their faces.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "bending",
+          "doing": "smiling",
+          "where": "right",
+          "feeling": "loving"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "looking up",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "প্রতিযোগিতার প্রস্তুতি",
+     "characters": [
+      "Horo-kaka",
+      "Sumon",
+      "Sayan"
+     ],
+     "action": "Horo-kaka shows his narus.",
+     "place": "Fairground clearing.",
+     "nature": {
+      "time": "noon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Horo-kaka shows three plates, Sumon observes.",
+     "mood": "adventure",
+     "ambience": [
+      "market noise"
+     ],
+     "lines": [
+      {
+       "speaker": "Horo-kaka",
+       "text": "আমি তিন রকম নারু সাজিয়েছি। বল সুমন, এর চেয়ে ভালো স্বাদ কি আর কারো পক্ষে বানানো সম্ভব?",
+       "en": "I have arranged three types of naru. Tell me Sumon, is it possible for anyone else to make a better taste than this?",
+       "emotion": "proud",
+       "delivery": "boastful, loud",
+       "voice_text": "আমি তিন রকম নারু সাজিয়েছি। বল সুমন, এর চেয়ে ভালো স্বাদ কি আর কারো পক্ষে বানানো সম্ভব?",
+       "action": "Horo-kaka points at plates",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka pointing at three plates of naru, Sumon looking at them.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "pointing",
+          "where": "right",
+          "feeling": "proud"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "observing",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "দেখতে তো দারুণ লাগছে কাকা। কিন্তু মিষ্টিতে যে প্রাণের ছোঁয়া দরকার, তা যেন আপনার নারুগুলোতে একটু কম আছে।",
+       "en": "They look great uncle. But the touch of life needed in sweets seems a bit lacking in your narus.",
+       "emotion": "calm",
+       "delivery": "thoughtful, honest",
+       "voice_text": "দেখতে তো দারুণ লাগছে কাকা। কিন্তু মিষ্টিতে যে প্রাণের ছোঁয়া দরকার, তা যেন আপনার নারুগুলোতে একটু কম আছে।",
+       "action": "Sumon picks up a naru",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon holding a naru, observing it, Horo-kaka looking annoyed.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "holding naru",
+          "where": "left",
+          "feeling": "observant"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "frowning",
+          "where": "right",
+          "feeling": "annoyed"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, এই নারুগুলো তো খুব শক্ত দেখাচ্ছে। এতে কি নলেন গুড় ঠিকমতো দেওয়া হয়েছে? কেন ওনার নারুগুলো এমন নিষ্প্রাণ?",
+       "en": "Father, these narus look very hard. Is nolen gur added properly? Why are his narus so lifeless?",
+       "emotion": "curious",
+       "delivery": "innocent, questioning",
+       "voice_text": "বাবা, এই নারুগুলো তো খুব শক্ত দেখাচ্ছে। এতে কি নলেন গুড় ঠিকমতো দেওয়া হয়েছে? কেন ওনার নারুগুলো এমন নিষ্প্রাণ?",
+       "action": "Sayan pokes a naru",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan poking a naru with his finger, Horo-kaka scolding.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "poking",
+          "where": "left",
+          "feeling": "curious"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "scolding",
+          "where": "right",
+          "feeling": "angry"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "তুই বাচ্চা ছেলে, বড়দের রান্নায় কথা বলবি না! আমার গুড়ই সেরা, তুই কি তার চেয়ে বেশি বুঝিস?",
+       "en": "You are a child, don't talk about adult's cooking! My gur is the best, do you understand more than that?",
+       "emotion": "angry",
+       "delivery": "sharp, rude",
+       "voice_text": "তুই বাচ্চা ছেলে, বড়দের রান্নায় কথা বলবি না! আমার গুড়ই সেরা, তুই কি তার চেয়ে বেশি বুঝিস?",
+       "action": "Horo-kaka waves hands",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka waving hands at Sayan, Sumon stepping in front of Sayan.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "waving",
+          "where": "right",
+          "feeling": "angry"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "protecting Sayan",
+          "where": "left",
+          "feeling": "serious"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan",
+         "Horo-kaka"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "মোড়লমশাইয়ের বিচার",
+     "characters": [
+      "Headman",
+      "Horo-kaka",
+      "Sumon"
+     ],
+     "action": "Headman arrives to judge.",
+     "place": "Fairground clearing, judge's table.",
+     "nature": {
+      "time": "noon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Headman sits, contestants stand.",
+     "mood": "calm",
+     "ambience": [
+      "crowd murmurs"
+     ],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "গ্রামের মোড়লমশাই এসে হাজির হলেন। টেবিলের ওপর তিনটি মাটির পাত্র রাখা, তাতে পরিষ্কার জল; সব কিছু প্রস্তুত প্রতিযোগিতার জন্য।",
+       "en": "The village headman arrived. Three clay pots are on the table with clean water; everything is ready for the competition.",
+       "emotion": "normal",
+       "delivery": "calm, narrative",
+       "voice_text": "গ্রামের মোড়লমশাই এসে হাজির হলেন। টেবিলের ওপর তিনটি মাটির পাত্র রাখা, তাতে পরিষ্কার জল; সব কিছু প্রস্তুত প্রতিযোগিতার জন্য।",
+       "action": "Headman sits at the table",
+       "sfx": [
+        {
+         "sound": "footsteps",
+         "when": "before"
+        }
+       ],
+       "image": {
+        "prompt": "Headman sitting at a wooden table with three clay pots, Sumon and Horo-kaka standing on either side.",
+        "people": [
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "inspecting pots",
+          "where": "middle",
+          "feeling": "thoughtful"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "waiting",
+          "where": "right",
+          "feeling": "anxious"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "waiting",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Headman",
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Headman",
+       "text": "আজ সুমন আর হরো-কাকার মধ্যে মিষ্টি তৈরির পরীক্ষা হবে। দেখা যাক কার হাতের নলেন গুড়ের নারু সেরা।",
+       "en": "Today, there will be a sweet-making test between Sumon and Horo-kaka. Let's see whose nolen gur naru is best.",
+       "emotion": "calm",
+       "delivery": "authoritative, slow",
+       "voice_text": "আজ সুমন আর হরো-কাকার মধ্যে মিষ্টি তৈরির পরীক্ষা হবে। দেখা যাক কার হাতের নলেন গুড়ের নারু সেরা।",
+       "action": "Headman gestures to contestants",
+       "sfx": [],
+       "image": {
+        "prompt": "Headman pointing to the plates, looking at both contestants.",
+        "people": [
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "pointing",
+          "where": "middle",
+          "feeling": "serious"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "nodding",
+          "where": "right",
+          "feeling": "eager"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "nodding",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Headman",
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "মোড়লমশাই, প্রথমে আমার নারু চেখে দেখুন। দেখুন কী অপূর্ব স্বাদ আর কী দারুণ এর গায়ের রং!",
+       "en": "Headman, taste my naru first. See what exquisite taste and what a great color it has!",
+       "emotion": "proud",
+       "delivery": "eager, loud",
+       "voice_text": "মোড়লমশাই, প্রথমে আমার নারু চেখে দেখুন। দেখুন কী অপূর্ব স্বাদ আর কী দারুণ এর গায়ের রং!",
+       "action": "Horo-kaka offers a plate",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka offering a plate to the Headman, Headman taking a piece.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "offering plate",
+          "where": "right",
+          "feeling": "proud"
+         },
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "taking naru",
+          "where": "middle",
+          "feeling": "neutral"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Headman"
+        ]
+       }
+      },
+      {
+       "speaker": "Headman",
+       "text": "বেশ, আমি খেয়ে দেখছি। হুম, মিষ্টি তো ঠিকই আছে, কিন্তু এর ভেতরে যেন সেই তৃপ্তির অভাব রয়েছে।",
+       "en": "Alright, I'll taste it. Hmm, the sweetness is fine, but it seems to lack that satisfaction inside.",
+       "emotion": "calm",
+       "delivery": "thoughtful, slow",
+       "voice_text": "বেশ, আমি খেয়ে দেখছি। হুম, মিষ্টি তো ঠিকই আছে, কিন্তু এর ভেতরে যেন সেই তৃপ্তির অভাব রয়েছে।",
+       "action": "Headman chews slowly",
+       "sfx": [],
+       "image": {
+        "prompt": "Headman chewing the naru, looking thoughtful, Horo-kaka looking disappointed.",
+        "people": [
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "chewing",
+          "where": "middle",
+          "feeling": "thoughtful"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "frowning",
+          "where": "right",
+          "feeling": "disappointed"
+         }
+        ],
+        "characters": [
+         "Headman",
+         "Horo-kaka"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "সুমনের জাদুকরী নারু",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Headman",
+      "Horo-kaka"
+     ],
+     "action": "Sumon presents his naru.",
+     "place": "Judge's table.",
+     "nature": {
+      "time": "noon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Sumon opens his bag.",
+     "mood": "adventure",
+     "ambience": [
+      "crowd murmurs"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "মোড়লমশাই, আমার ঝুলি থেকে এই নারুটি একটু খেয়ে দেখবেন কি? এতে আমি একটু বিশেষ ভালোবাসা মিশিয়েছি।",
+       "en": "Headman, would you taste this naru from my bag? I have mixed a little special love in it.",
+       "emotion": "calm",
+       "delivery": "warm, soft",
+       "voice_text": "মোড়লমশাই, আমার ঝুলি থেকে এই নারুটি একটু খেয়ে দেখবেন কি? এতে আমি একটু বিশেষ ভালোবাসা মিশিয়েছি।",
+       "action": "Sumon opens his shoulder bag",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon taking a naru from his bag, Headman looking interested.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "taking naru",
+          "where": "left",
+          "feeling": "warm"
+         },
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "watching",
+          "where": "middle",
+          "feeling": "interested"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Headman"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, তুমি কি দাদা-মনির সেই জাদুকরী টিফিন বক্স থেকে নলেন গুড়ের নারুটি বের করছ? ওটার ঘ্রাণ তো পুরো মেলায় ছড়িয়ে গেল!",
+       "en": "Father, are you taking out that nolen gur naru from Dada-Moni's magic tiffin box? Its scent has spread across the whole fair!",
+       "emotion": "excited",
+       "delivery": "happy, loud",
+       "voice_text": "বাবা, তুমি কি দাদা-মনির সেই জাদুকরী টিফিন বক্স থেকে নলেন গুড়ের নারুটি বের করছ? ওটার ঘ্রাণ তো পুরো মেলায় ছড়িয়ে গেল!",
+       "action": "Sayan jumps with joy",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan jumping with joy, pointing at the bag, fairground crowd looking over.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "jumping",
+          "where": "left",
+          "feeling": "excited"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "smiling",
+          "where": "middle",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "হ্যাঁ সায়ন, ঠিক ধরেছ। এই নারুর মাহাত্ম্য অন্যরকম, এটি খেলে মানুষের মনের অন্ধকার দূর হয়ে যায়।",
+       "en": "Yes Sayan, you guessed right. The greatness of this naru is different, eating it removes the darkness of people's minds.",
+       "emotion": "calm",
+       "delivery": "wise, soft",
+       "voice_text": "হ্যাঁ সায়ন, ঠিক ধরেছ। এই নারুর মাহাত্ম্য অন্যরকম, এটি খেলে মানুষের মনের অন্ধকার দূর হয়ে যায়।",
+       "action": "Sumon smiles at Sayan",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon smiling at Sayan, Headman looking at the naru in his hand.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "smiling",
+          "where": "left",
+          "feeling": "calm"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "listening",
+          "where": "middle",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "কী এমন বিশেষ নারু তোর ঝুলিতে? দেখি তো, নিশ্চয়ই সাধারণ কোনো মিষ্টি!",
+       "en": "What special naru is in your bag? Let me see, it must be some ordinary sweet!",
+       "emotion": "angry",
+       "delivery": "mocking, loud",
+       "voice_text": "কী এমন বিশেষ নারু তোর ঝুলিতে? দেখি তো, নিশ্চয়ই সাধারণ কোনো মিষ্টি!",
+       "action": "Horo-kaka leans forward",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka leaning forward, trying to look into Sumon's bag.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "leaning",
+          "where": "right",
+          "feeling": "suspicious"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "blocking view",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "স্বর্গীয় স্বাদ",
+     "characters": [
+      "Headman",
+      "Sayan",
+      "Horo-kaka",
+      "Sumon"
+     ],
+     "action": "Headman tastes the naru.",
+     "place": "Judge's table.",
+     "nature": {
+      "time": "noon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Headman eats and smiles.",
+     "mood": "happy",
+     "ambience": [
+      "crowd cheering"
+     ],
+     "lines": [
+      {
+       "speaker": "Headman",
+       "text": "একি! এই নারুর কামড় দিতেই আমার মনে হচ্ছে যেন শীতের ভোরের স্নিগ্ধ রোদ চারিদিকে ছড়িয়ে পড়ল। এমন স্বর্গীয় স্বাদ আমি আগে পাইনি!",
+       "en": "What! As I bit into this naru, it feels as if the gentle winter morning sun spread everywhere. I have never tasted such heavenly flavor!",
+       "emotion": "happy",
+       "delivery": "surprised, joyful, loud",
+       "voice_text": "একি! <gasp> এই নারুর কামড় দিতেই আমার মনে হচ্ছে যেন শীতের ভোরের স্নিগ্ধ রোদ চারিদিকে ছড়িয়ে পড়ল। এমন স্বর্গীয় স্বাদ আমি আগে পাইনি!",
+       "action": "Headman smiles broadly",
+       "sfx": [],
+       "image": {
+        "prompt": "Headman smiling broadly, holding the naru, look of pure joy on his face.",
+        "people": [
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "smiling",
+          "where": "middle",
+          "feeling": "joyful"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "smiling",
+          "where": "left",
+          "feeling": "proud"
+         }
+        ],
+        "characters": [
+         "Headman",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "দাদা-মনির বক্সের চমৎকার, নারু খেয়ে হবে সবার ভরপুর আবহার! বাবা, সবাই দেখো মোড়লমশাই কীভাবে হাসছেন!",
+       "en": "Dada-Moni's box is wonderful, eating the naru will make everyone full of joy! Father, everyone look at how the headman is smiling!",
+       "emotion": "happy",
+       "delivery": "rhythmic, excited",
+       "voice_text": "দাদা-মনির বক্সের চমৎকার, নারু খেয়ে হবে সবার ভরপুর আবহার! বাবা, সবাই দেখো মোড়লমশাই কীভাবে হাসছেন!",
+       "action": "Sayan claps",
+       "sfx": [
+        {
+         "sound": "clapping",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Sayan clapping, crowd in background cheering.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "clapping",
+          "where": "left",
+          "feeling": "happy"
+         },
+         {
+          "name": "Headman",
+          "pose": "sitting",
+          "doing": "laughing",
+          "where": "middle",
+          "feeling": "joyful"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Headman"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "এ অসম্ভব! আমার এত দামি গুড় থাকতে তোর নারুতে এমন স্বাদ এল কোথা থেকে? নিশ্চয়ই তুই কোনো মন্ত্র ব্যবহার করেছিস!",
+       "en": "This is impossible! With my expensive gur, how did your naru get such taste? You must have used some spell!",
+       "emotion": "scared",
+       "delivery": "shouting, trembling",
+       "voice_text": "এ অসম্ভব! আমার এত দামি গুড় থাকতে তোর নারুতে এমন স্বাদ এল কোথা থেকে? নিশ্চয়ই তুই কোনো মন্ত্র ব্যবহার করেছিস!",
+       "action": "Horo-kaka points at Sumon",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka pointing at Sumon, looking panicked.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "pointing",
+          "where": "right",
+          "feeling": "panicked"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "calmly listening",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "মন্ত্র নয় কাকা, এটি কেবলই ভালোবাসা আর দাদা-মনির আশীর্বাদ। আপনি কেন অন্যের সাফল্যে এত রেগে যাচ্ছেন?",
+       "en": "Not a spell uncle, it is just love and Dada-Moni's blessings. Why are you so angry at others' success?",
+       "emotion": "calm",
+       "delivery": "gentle, firm",
+       "voice_text": "মন্ত্র নয় কাকা, এটি কেবলই ভালোবাসা আর দাদা-মনির আশীর্বাদ। আপনি কেন অন্যের সাফল্যে এত রেগে যাচ্ছেন?",
+       "action": "Sumon looks at Horo-kaka",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon looking at Horo-kaka, calm expression, Horo-kaka looking ashamed.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "talking",
+          "where": "left",
+          "feeling": "calm"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "looking away",
+          "where": "right",
+          "feeling": "ashamed"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "হরো-কাকার পতন",
+     "characters": [
+      "Horo-kaka",
+      "Sumon",
+      "Sayan"
+     ],
+     "action": "Horo-kaka trips and falls.",
+     "place": "Fairground clearing.",
+     "nature": {
+      "time": "noon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Horo-kaka trips on a sugar sack.",
+     "mood": "funny",
+     "ambience": [
+      "crowd laughing"
+     ],
+     "lines": [
+      {
+       "speaker": "Horo-kaka",
+       "text": "আমি মানি না! আমি এখনই সব নারু কেড়ে নেব। তুই মোড়লকে ভুল বুঝিয়ে আমাকে অপমান করছিস!",
+       "en": "I don't accept it! I will snatch all the narus right now. You are insulting me by misleading the headman!",
+       "emotion": "angry",
+       "delivery": "screaming, aggressive",
+       "voice_text": "আমি মানি না! <scream> আমি এখনই সব নারু কেড়ে নেব। তুই মোড়লকে ভুল বুঝিয়ে আমাকে অপমান করছিস!",
+       "action": "Horo-kaka rushes towards Sumon",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka rushing towards Sumon, looking furious.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "running",
+          "doing": "rushing",
+          "where": "right",
+          "feeling": "furious"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "watching",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "রাগে অন্ধ হয়ে হরো-কাকা সুমনের দিকে তেড়ে এলেন, কিন্তু নিজের রাখা চিনির বস্তায় পা ঠেকে তিনি টাল সামলাতে পারলেন না।",
+       "en": "Blinded by rage, Horo-kaka rushed towards Sumon, but tripped over his own sugar sack and couldn't balance.",
+       "emotion": "normal",
+       "delivery": "narrative, fast",
+       "voice_text": "রাগে অন্ধ হয়ে হরো-কাকা সুমনের দিকে তেড়ে এলেন, কিন্তু নিজের রাখা চিনির বস্তায় পা ঠেকে তিনি টাল সামলাতে পারলেন না।",
+       "action": "Horo-kaka falls",
+       "sfx": [
+        {
+         "sound": "thud",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Horo-kaka falling into a flour/sugar pile, arms flailing.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "falling",
+          "doing": "tripping",
+          "where": "middle",
+          "feeling": "shocked"
+         }
+        ],
+        "characters": [
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, দেখ দেখ! হরো-কাকা তো হোঁচট খেয়ে একদম ময়দার গাদায় পড়ে গেলেন! উনি কেন এত অস্থির হয়ে পড়লেন?",
+       "en": "Father, look! Horo-kaka tripped and fell into the flour pile! Why did he get so restless?",
+       "emotion": "happy",
+       "delivery": "giggling, surprised",
+       "voice_text": "বাবা, দেখ দেখ! <giggle> হরো-কাকা তো হোঁচট খেয়ে একদম ময়দার গাদায় পড়ে গেলেন! উনি কেন এত অস্থির হয়ে পড়লেন?",
+       "action": "Sayan pointing and laughing",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan pointing at Horo-kaka covered in flour, Sumon looking concerned.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "pointing",
+          "where": "left",
+          "feeling": "giggling"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "looking concerned",
+          "where": "right",
+          "feeling": "serious"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "লোভ মানুষকে ঠিক এমনই অন্ধ করে দেয় সায়ন। কাকা, সাবধান!",
+       "en": "Greed makes people blind like this Sayan. Uncle, be careful!",
+       "emotion": "calm",
+       "delivery": "wise, serious",
+       "voice_text": "লোভ মানুষকে ঠিক এমনই অন্ধ করে দেয় সায়ন। কাকা, সাবধান!",
+       "action": "Sumon reaches out to help",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon reaching out to help Horo-kaka, Horo-kaka looking down in shame.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "reaching out",
+          "where": "left",
+          "feeling": "helpful"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "sitting",
+          "doing": "covered in flour",
+          "where": "right",
+          "feeling": "ashamed"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "লজ্জা ও অনুতাপ",
+     "characters": [
+      "Horo-kaka",
+      "Sumon"
+     ],
+     "action": "Horo-kaka feels ashamed.",
+     "place": "Fairground clearing.",
+     "nature": {
+      "time": "noon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Horo-kaka sits on the ground.",
+     "mood": "funny",
+     "ambience": [
+      "crowd laughing"
+     ],
+     "lines": [
+      {
+       "speaker": "Horo-kaka",
+       "text": "ধুর! আমার সব কাপড় ময়দায় মাখামাখি হয়ে গেল। সবাই আমার দিকে তাকিয়ে হাসছে কেন?",
+       "en": "Damn! All my clothes are covered in flour. Why is everyone looking at me and laughing?",
+       "emotion": "sad",
+       "delivery": "embarrassed, quiet",
+       "voice_text": "ধুর! আমার সব কাপড় ময়দায় মাখামাখি হয়ে গেল। সবাই আমার দিকে তাকিয়ে হাসছে কেন?",
+       "action": "Horo-kaka brushes off flour",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka brushing flour off his clothes, crowd in background laughing.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "sitting",
+          "doing": "brushing clothes",
+          "where": "middle",
+          "feeling": "embarrassed"
+         }
+        ],
+        "characters": [
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "মেলায় সমবেত গ্রামবাসীরা হরো-কাকার এই বেকুব কাণ্ড দেখে হাসিতে ফেটে পড়ল। হরো-কাকা লজ্জায় মুখ নিচু করে বসে রইলেন।",
+       "en": "The villagers gathered at the fair burst into laughter seeing Horo-kaka's foolish act. Horo-kaka sat with his head down in shame.",
+       "emotion": "funny",
+       "delivery": "narrative, light",
+       "voice_text": "মেলায় সমবেত গ্রামবাসীরা হরো-কাকার এই বেকুব কাণ্ড দেখে হাসিতে ফেটে পড়ল। হরো-কাকা লজ্জায় মুখ নিচু করে বসে রইলেন।",
+       "action": "Crowd laughs",
+       "sfx": [
+        {
+         "sound": "laughter",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Crowd laughing, Horo-kaka sitting with head down, covered in flour.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "sitting",
+          "doing": "head down",
+          "where": "middle",
+          "feeling": "ashamed"
+         }
+        ],
+        "characters": [
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "লজ্জা পাবেন না কাকা। আমরা সবাই এখানে এসেছি আনন্দ করতে, আপনার সাথে ঝগড়া করতে নয়।",
+       "en": "Don't be ashamed uncle. We have all come here to enjoy, not to fight with you.",
+       "emotion": "calm",
+       "delivery": "kind, warm",
+       "voice_text": "লজ্জা পাবেন না কাকা। আমরা সবাই এখানে এসেছি আনন্দ করতে, আপনার সাথে ঝগড়া করতে নয়।",
+       "action": "Sumon helps Horo-kaka up",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon helping Horo-kaka stand up, Horo-kaka looking relieved.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "helping up",
+          "where": "left",
+          "feeling": "kind"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "getting up",
+          "where": "right",
+          "feeling": "relieved"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "আমি বড় ভুল করেছি সুমন। আমার অহংকারই আমাকে আজ সবার সামনে ছোট করে দিল।",
+       "en": "I made a big mistake Sumon. My pride made me small in front of everyone today.",
+       "emotion": "sad",
+       "delivery": "regretful, slow",
+       "voice_text": "আমি বড় ভুল করেছি সুমন। আমার অহংকারই আমাকে আজ সবার সামনে ছোট করে দিল।",
+       "action": "Horo-kaka sighs",
+       "sfx": [
+        {
+         "sound": "sigh",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Horo-kaka sighing, looking apologetic, Sumon listening.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "sighing",
+          "where": "right",
+          "feeling": "regretful"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "listening",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "নতুন বন্ধু",
+     "characters": [
+      "Sumon",
+      "Horo-kaka",
+      "Sayan"
+     ],
+     "action": "Sumon shares his naru with Horo-kaka.",
+     "place": "Fairground clearing.",
+     "nature": {
+      "time": "afternoon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Sumon hands a naru to Horo-kaka.",
+     "mood": "happy",
+     "ambience": [
+      "market noise"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "এই নিন, আমার শেষ নারুটি আপনার জন্য। খেয়ে দেখুন, মন ভালো হয়ে যাবে। মানুষের সাথে মিষ্টি ভাগ করে নেওয়াই তো আসল কাজ।",
+       "en": "Take this, my last naru for you. Try it, your mind will feel better. Sharing sweets with people is the real job.",
+       "emotion": "happy",
+       "delivery": "warm, generous",
+       "voice_text": "এই নিন, আমার শেষ নারুটি আপনার জন্য। খেয়ে দেখুন, মন ভালো হয়ে যাবে। মানুষের সাথে মিষ্টি ভাগ করে নেওয়াই তো আসল কাজ।",
+       "action": "Sumon hands naru",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon handing a naru to Horo-kaka, Horo-kaka accepting it with a smile.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "handing naru",
+          "where": "left",
+          "feeling": "generous"
+         },
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "accepting",
+          "where": "right",
+          "feeling": "thankful"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Horo-kaka"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "সত্যি সুমন, এই নারুটি তো অসাধারণ! আমার মনের সব তিক্ততা যেন এক নিমেষে দূর হয়ে গেল।",
+       "en": "Truly Sumon, this naru is extraordinary! All the bitterness in my mind vanished in an instant.",
+       "emotion": "happy",
+       "delivery": "joyful, loud",
+       "voice_text": "সত্যি সুমন, এই নারুটি তো অসাধারণ! আমার মনের সব তিক্ততা যেন এক নিমেষে দূর হয়ে গেল।",
+       "action": "Horo-kaka eats the naru",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka eating, looking delighted, Sumon smiling.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "eating",
+          "where": "right",
+          "feeling": "delighted"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "smiling",
+          "where": "left",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Horo-kaka",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, সবাই আমাদের দিকে চেয়ে আছে। আমরা কি এই জাদুকরী বক্সের বাকি নারুগুলো সবাইকে বিলিয়ে দিতে পারি?",
+       "en": "Father, everyone is looking at us. Can we distribute the remaining narus from this magic box to everyone?",
+       "emotion": "happy",
+       "delivery": "excited, curious",
+       "voice_text": "বাবা, সবাই আমাদের দিকে চেয়ে আছে। আমরা কি এই জাদুকরী বক্সের বাকি নারুগুলো সবাইকে বিলিয়ে দিতে পারি?",
+       "action": "Sayan looks at the crowd",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan looking at the crowd, pointing to the bag, Sumon nodding.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "pointing",
+          "where": "left",
+          "feeling": "excited"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "nodding",
+          "where": "right",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "অবশ্যই সায়ন। আনন্দের জিনিস তো সবাইকে দিয়েই খেতে হয়, তাই না?",
+       "en": "Of course Sayan. Things of joy should be eaten by sharing with everyone, right?",
+       "emotion": "happy",
+       "delivery": "warm, gentle",
+       "voice_text": "অবশ্যই সায়ন। আনন্দের জিনিস তো সবাইকে দিয়েই খেতে হয়, তাই না?",
+       "action": "Sumon pats Sayan",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon patting Sayan's head, both smiling happily.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "patting head",
+          "where": "right",
+          "feeling": "happy"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "smiling",
+          "where": "left",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "আনন্দের মেলা",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Horo-kaka"
+     ],
+     "action": "Sumon distributes narus.",
+     "place": "Fairground clearing.",
+     "nature": {
+      "time": "afternoon",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "none",
+      "moving": []
+     },
+     "blocking": "Sumon opens the magic box.",
+     "mood": "happy",
+     "ambience": [
+      "cheering crowd"
+     ],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "সুমন আর সায়ন জাদুকরী বক্সের ডালা খুলে দিল। সেখান থেকে অগণিত নারু বেরিয়ে এল, যা দেখে গ্রামবাসীদের মুখে আনন্দের হাসি ফুটল।",
+       "en": "Sumon and Sayan opened the lid of the magic box. Countless narus came out, seeing which smiles of joy appeared on the villagers' faces.",
+       "emotion": "happy",
+       "delivery": "narrative, joyful",
+       "voice_text": "সুমন আর সায়ন জাদুকরী বক্সের ডালা খুলে দিল। সেখান থেকে অগণিত নারু বেরিয়ে এল, যা দেখে গ্রামবাসীদের মুখে আনন্দের হাসি ফুটল।",
+       "action": "Sumon opens the box",
+       "sfx": [
+        {
+         "sound": "glowing sound",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Sumon opening a magical glowing box, narus floating out, villagers looking amazed.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "opening box",
+          "where": "middle",
+          "feeling": "happy"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "watching",
+          "where": "left",
+          "feeling": "excited"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "কত নারু! দাদা-মণি সত্যি বলেছিলেন, এই বক্সের মিষ্টি শেষ হবে না। সবাই মিলে খাওয়ার আনন্দই আলাদা, তাই না বাবা?",
+       "en": "So many narus! Dada-Moni was right, the sweets in this box will never end. The joy of eating together is different, right father?",
+       "emotion": "happy",
+       "delivery": "excited, loud",
+       "voice_text": "কত নারু! দাদা-মণি সত্যি বলেছিলেন, এই বক্সের মিষ্টি শেষ হবে না। সবাই মিলে খাওয়ার আনন্দই আলাদা, তাই না বাবা?",
+       "action": "Sayan claps",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan clapping, villagers taking sweets, happy atmosphere.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "clapping",
+          "where": "left",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "একদম ঠিক বলেছ সায়ন। আজ সবাই এই শীতের সন্ধ্যায় একসাথে বসে নলেন গুড়ের মিষ্টি উপভোগ করছে।",
+       "en": "You are absolutely right Sayan. Today everyone is sitting together this winter evening enjoying nolen gur sweets.",
+       "emotion": "happy",
+       "delivery": "warm, gentle",
+       "voice_text": "একদম ঠিক বলেছ সায়ন। আজ সবাই এই শীতের সন্ধ্যায় একসাথে বসে নলেন গুড়ের মিষ্টি উপভোগ করছে।",
+       "action": "Sumon smiles at the crowd",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon looking at the crowd, smiling, warm golden light.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "smiling",
+          "where": "middle",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Horo-kaka",
+       "text": "আজ আমি বুঝতে পারলাম, সেরা হওয়ার চেয়ে ভালো মানুষ হওয়া অনেক বেশি গুরুত্বপূর্ণ।",
+       "en": "Today I understood that being a good person is much more important than being the best.",
+       "emotion": "happy",
+       "delivery": "regretful, wise",
+       "voice_text": "আজ আমি বুঝতে পারলাম, সেরা হওয়ার চেয়ে ভালো মানুষ হওয়া অনেক বেশি গুরুত্বপূর্ণ।",
+       "action": "Horo-kaka nods",
+       "sfx": [],
+       "image": {
+        "prompt": "Horo-kaka nodding, looking wise, happy fair scene.",
+        "people": [
+         {
+          "name": "Horo-kaka",
+          "pose": "standing",
+          "doing": "nodding",
+          "where": "right",
+          "feeling": "wise"
+         }
+        ],
+        "characters": [
+         "Horo-kaka"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "বিদায় বেলা",
+     "characters": [
+      "Sumon",
+      "Sayan"
+     ],
+     "action": "Sumon and Sayan walk home.",
+     "place": "Village path at dusk.",
+     "nature": {
+      "time": "evening",
+      "weather": "clear night",
+      "wind": "breeze",
+      "sky": "stars appearing",
+      "water": "none",
+      "trees": "silhouettes of trees",
+      "moving": [
+       "fireflies"
+      ]
+     },
+     "blocking": "Sumon and Sayan walk away.",
+     "mood": "calm",
+     "ambience": [
+      "crickets chirping"
+     ],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "মেলা শেষ হয়ে এল, আকাশ এখন তারার আলোয় ভরা। সুমন আর সায়ন বাড়ির দিকে হাঁটা দিল, তাদের মনে আজ এক অদ্ভুত তৃপ্তি।",
+       "en": "The fair came to an end, the sky is now filled with starlight. Sumon and Sayan walked towards home, there is a strange satisfaction in their minds today.",
+       "emotion": "calm",
+       "delivery": "narrative, slow",
+       "voice_text": "মেলা শেষ হয়ে এল, আকাশ এখন তারার আলোয় ভরা। সুমন আর সায়ন বাড়ির দিকে হাঁটা দিল, তাদের মনে আজ এক অদ্ভুত তৃপ্তি।",
+       "action": "Sumon and Sayan walk home",
+       "sfx": [
+        {
+         "sound": "footsteps",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Sumon and Sayan walking on a village path at dusk, stars in the sky.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "walking",
+          "doing": "walking",
+          "where": "left",
+          "feeling": "calm"
+         },
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "walking",
+          "where": "right",
+          "feeling": "peaceful"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, তোমার সেই কথাটি আজও সত্যি হলো—তৃপ্তি আসলে মনে থাকে। আমরা কি কাল আবার নতুন কিছু শিখব?",
+       "en": "Father, your words came true today—satisfaction is actually in the mind. Will we learn something new again tomorrow?",
+       "emotion": "happy",
+       "delivery": "curious, soft",
+       "voice_text": "বাবা, তোমার সেই কথাটি আজও সত্যি হলো—তৃপ্তি আসলে মনে থাকে। আমরা কি কাল আবার নতুন কিছু শিখব?",
+       "action": "Sayan looks at Sumon",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan looking at Sumon, starlit path.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "looking up",
+          "where": "right",
+          "feeling": "curious"
+         },
+         {
+          "name": "Sumon",
+          "pose": "walking",
+          "doing": "smiling",
+          "where": "left",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "অবশ্যই শিখব সায়ন। এখন চলো, অনেক রাত হয়েছে। শীতের রাতে এই মিষ্টি স্মৃতি নিয়েই বাড়ি ফেরা যাক।",
+       "en": "Of course we will learn Sayan. Now let's go, it's very late. Let's return home with these sweet memories on this winter night.",
+       "emotion": "calm",
+       "delivery": "warm, soft",
+       "voice_text": "অবশ্যই শিখব সায়ন। এখন চলো, অনেক রাত হয়েছে। শীতের রাতে এই মিষ্টি স্মৃতি নিয়েই বাড়ি ফেরা যাক।",
+       "action": "Sumon walks faster",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon and Sayan walking away into the distance.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "walking",
+          "doing": "walking",
+          "where": "left",
+          "feeling": "calm"
+         },
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "walking",
+          "where": "right",
+          "feeling": "peaceful"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "শীতে নলেন গুড়ের নারুর মতোই আমাদের জীবনটা মিষ্টি হোক! আজ খুব মজা হলো, তাই না বাবা?",
+       "en": "May our life be sweet just like the nolen gur naru in winter! Today was a lot of fun, wasn't it father?",
+       "emotion": "happy",
+       "delivery": "excited, loud",
+       "voice_text": "শীতে নলেন গুড়ের নারুর মতোই আমাদের জীবনটা মিষ্টি হোক! আজ খুব মজা হলো, তাই না বাবা?",
+       "action": "Sayan skips",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan skipping, Sumon smiling, beautiful night scene.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "skipping",
+          "where": "right",
+          "feeling": "happy"
+         },
+         {
+          "name": "Sumon",
+          "pose": "walking",
+          "doing": "smiling",
+          "where": "left",
+          "feeling": "happy"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "আজকের শব্দ: Love - মানে ভালোবাসা। রান্নায় ভালোবাসা থাকলে সবার মন জয় করা যায়, যেমনটা আমরা আজ করলাম।",
+       "en": "Today's word: Love - means bhalobasha. If there is love in cooking, you can win everyone's heart, just like we did today.",
+       "emotion": "calm",
+       "delivery": "wise, warm",
+       "voice_text": "আজকের শব্দ: Love - মানে ভালোবাসা। রান্নায় ভালোবাসা থাকলে সবার মন জয় করা যায়, যেমনটা আমরা আজ করলাম।",
+       "action": "Sumon waves goodbye",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon waving at the camera, night scene.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "waving",
+          "where": "middle",
+          "feeling": "warm"
+         }
+        ],
+        "characters": [
+         "Sumon"
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "moral": "অহংকার নয়, ভালোবাসা ও সততাই হলো জীবনের আসল স্বাদ।",
+   "ending_line": "পরের গল্পে আবার দেখা হবে, ভালো থাকবেন!",
+   "comment_question": "আপনার পছন্দের মিষ্টি কী? কমেন্টে জানান! 🍬",
+   "teaser_scene": 6,
+   "mithu_intro": "মিঠু টিয়া বলছে, আজ মেলায় নলেন গুড়ের জাদুকরী লড়াই হবে, সবাই তৈরি তো?",
+   "mithu_outro": "মিঠু টিয়া আবার আসবে, ততক্ষণে সবাই মিষ্টি মিষ্টি গল্প শুনুন!",
+   "english_words": [
+    {
+     "en": "Love",
+     "meaning": "ভালোবাসা"
+    },
+    {
+     "en": "Magic",
+     "meaning": "জাদু"
+    },
+    {
+     "en": "Winter",
+     "meaning": "শীত"
+    }
+   ],
+   "riddle": {
+    "q": "কোন জিনিস কাটলে আলাদা হয় না, বরং জোড়া লেগে যায়?",
+    "a": "নদী"
+   },
+   "_yt_model": {
+    "id": "BxVgenUED_c",
+    "title": "When Adhaiya Scrubbed Kanha Too Hard During Bath Time! 😱 | Krishna Leela | 3D Animation",
+    "views": 2185443
+   },
+   "_yt_sheet": [
+    {
+     "role": "Adhaiya (devotee)",
+     "gender": "male",
+     "age": 8,
+     "look": "Adhaiya (devotee); male; age 8; build: stout; height: short; skin: wheatish; hair: bald; face: round, expressive; clothes: orange dhoti, beads; accessories: beads; manner: energetic, naive, well-meaning",
+     "ghost_form": null
+    },
+    {
+     "role": "Krishna (deity)",
+     "gender": "male",
+     "age": 5,
+     "look": "Krishna (deity); male; age 5; build: slender; height: short; skin: blue; hair: black, curly; face: round, large eyes; clothes: yellow dhoti, jewelry; accessories: peacock feather; manner: gentle, suffering silently",
+     "ghost_form": null
+    },
+    {
+     "role": "Guruji",
+     "gender": "male",
+     "age": 70,
+     "look": "Guruji; male; age 70; build: thin; height: tall; skin: brown; hair: white, long; face: white beard, wise; clothes: orange robes; accessories: beads; manner: calm, authoritative",
+     "ghost_form": null
+    }
+   ],
+   "_yt_board": "REFERENCE BACKGROUNDS: Ashram: Sky, distant trees, temple structure, courtyard floor. | light Warm, golden hour sunlight. | moving Leaves blowing, dust motes.\nREFERENCE SHOT BOARD (how the much-watched video is filmed and acted - make ours at least as rich): close-up Ashram: Adhaiya brushes Krishna's cheek, Krishna looks sad. (still) / medium Ashram: Adhaiya continues brushing, bubbles float around. (still) / medium Inner sanctum: Guruji sleeps, a blue aura leaves him. (still) / close-up Dreamscape: Krishna sits in clouds, crying. (still) / medium Dreamscape: Guruji touches Krishna's cheek, asks about the wounds. (still) / close-up Dreamscape: Krishna explains the devotee rubbed him too hard. (still) / wide Ashram: Guruji walks, Adhaiya sweeps. (pan) / medium Room: Guruji wakes Adhaiya up. (still) / close-up Inner sanctum: Guruji cleans Krishna with a soft cloth. (still) / medium Inner sanctum: Guruji asks Adhaiya to turn on the heater. (still) / medium Inner sanctum: Guruji explains Krishna is alive. (still) / medium Inner sanctum: Guruji turns on the fan. (still) / medium Inner sanctum: Adhaiya admires Krishna. (still) / medium Inner sanctum: Adhaiya asks to serve Krishna. (still) / medium Ashram: Guruji reads a letter. (still) / medium Ashram: Guruji tells Adhaiya he is leaving. (still) / medium Inner sanctum: Guruji gives instructions. (still) / wide Ashram: Guruji leaves. (still) / medium Inner sanctum: Adhaiya promises to serve Krishna. (still) / medium Inner sanctum: Adhaiya sweeps. (still) / close-up Inner sanctum: Adhaiya notices dirt on Krishna. (still) / medium Inner sanctum: Adhaiya talks to Krishna. (still) / medium Ashram: Adhaiya prepares a bath. (still) / medium Ashram: Adhaiya shows soap to Krishna. (still) / medium Ashram: Adhaiya bathes Krishna. (still)",
+   "_preprod": {
+    "era": "contemporary rural Bengal",
+    "modern": true,
+    "scenes": [
+     {
+      "i": 0,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 9.0,
+      "weather": "clear",
+      "setpiece": "sweets",
+      "shot_style": "comic",
+      "camera": "wide establishing pan across sunny fairground clearing to Suman and Sayan walking in",
+      "staging": {
+       "people": {
+        "Suman": {
+         "where": "open_ground",
+         "posture": "walk",
+         "holds": "bag"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "walk",
+         "holds": "none"
+        },
+        "Horo-kaka": {
+         "where": "at_counter",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "colorful bunting flags fluttering in winter breeze",
+       "clay pots of date palm jaggery stacked neatly",
+       "villagers hurrying away from a sweet stall",
+       "Horo-kaka shouting angrily in background",
+       "Suman holding Sayan's hand entering fair"
+      ],
+      "variant": 38,
+      "angle": 0
+     },
+     {
+      "i": 1,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 9.5,
+      "weather": "clear",
+      "setpiece": "sweets",
+      "shot_style": "comic",
+      "camera": "medium shot framing Horo-kaka towering over his sweet counter facing Suman",
+      "staging": {
+       "people": {
+        "Horo-kaka": {
+         "where": "at_counter",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "bag"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "brass trays stacked with hard round coconut narus",
+       "Horo-kaka thumping his chest boastfully",
+       "Suman greeting with folded hands and a calm smile",
+       "Sayan looking suspiciously at the sweets",
+       "earthen handis of jaggery on shop bench"
+      ],
+      "variant": 67,
+      "angle": 1
+     },
+     {
+      "i": 2,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 10.0,
+      "weather": "clear",
+      "setpiece": "sweets",
+      "shot_style": "tense",
+      "camera": "close two-shot switching from Horo-kaka's scowl to Suman's gentle gaze",
+      "staging": {
+       "people": {
+        "Horo-kaka": {
+         "where": "at_counter",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "bag"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "Horo-kaka pointing an accusatory finger",
+       "Suman accepting the challenge with gentle confidence",
+       "Sayan clinging nervously to Suman's kurta",
+       "intrigued onlookers gathering around sweet stall"
+      ],
+      "variant": 57,
+      "angle": 2
+     },
+     {
+      "i": 3,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 10.5,
+      "weather": "clear",
+      "setpiece": "sweets",
+      "shot_style": "tense",
+      "camera": "medium low-angle shot focusing on the three plates on display",
+      "staging": {
+       "people": {
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "bag"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "three ornate plates holding different dark narus",
+       "stiff dry texture of Horo-kaka's jaggery sweets",
+       "Sayan pointing at the lack of gloss on the sweets",
+       "Horo-kaka glaring angrily at young Sayan"
+      ],
+      "variant": 79,
+      "angle": 3
+     },
+     {
+      "i": 4,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 11.0,
+      "weather": "clear",
+      "setpiece": "bench",
+      "shot_style": "calm",
+      "camera": "medium shot centering on Morol-moshai at the judging table tasting the sweet",
+      "staging": {
+       "people": {
+        "Morol-moshai": {
+         "where": "on_bench",
+         "posture": "sit",
+         "holds": "stick"
+        },
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "bag"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "venerable village Morol sitting at wooden judging table",
+       "three clay bowls filled with fresh water on table",
+       "Morol chewing Horo-kaka's sweet thoughtfully with furrowed brow",
+       "anxious crowd watching intently from borders"
+      ],
+      "variant": 46,
+      "angle": 4
+     },
+     {
+      "i": 5,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 11.2,
+      "weather": "clear",
+      "setpiece": "bench",
+      "shot_style": "intimate",
+      "camera": "close-up on the opening brass tiffin box with glowing aroma trails floating out",
+      "staging": {
+       "people": {
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "bag"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Morol-moshai": {
+         "where": "on_bench",
+         "posture": "sit",
+         "holds": "none"
+        },
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "vintage brass tiffin box pulled from Suman's cloth bag",
+       "warm golden shimmer and aromatic steam rising from box",
+       "glistening soft nolen gur naru cradled in Suman's palm",
+       "Sayan jumping excitedly pointing at the box",
+       "Horo-kaka sneering skeptically with folded arms"
+      ],
+      "variant": 60,
+      "angle": 5
+     },
+     {
+      "i": 6,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 11.5,
+      "weather": "clear",
+      "setpiece": "bench",
+      "shot_style": "comic",
+      "camera": "medium shot moving between ecstatic Morol-moshai and outraged Horo-kaka",
+      "staging": {
+       "people": {
+        "Morol-moshai": {
+         "where": "on_bench",
+         "posture": "sit",
+         "holds": "none"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "Morol-moshai smiling blissfully with eyes closed after a bite",
+       "a visual motif of warm golden winter morning sunlight glowing around him",
+       "villagers clapping and cheering in delight",
+       "Horo-kaka shouting in disbelief and shaking his fists"
+      ],
+      "variant": 2,
+      "angle": 0
+     },
+     {
+      "i": 7,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 11.8,
+      "weather": "clear",
+      "setpiece": "grocery",
+      "shot_style": "comic",
+      "camera": "dynamic tilt tracking Horo-kaka tripping and tumbling headfirst toward flour sacks",
+      "staging": {
+       "people": {
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "run",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "Horo-kaka charging forward clumsily with arms outstretched",
+       "his foot catching on a heavy jute sugar sack on the dirt floor",
+       "a huge open basin and sacks of white flour ahead",
+       "Sayan gasping and grabbing his father's arm"
+      ],
+      "variant": 56,
+      "angle": 1
+     },
+     {
+      "i": 8,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 12.0,
+      "weather": "clear",
+      "setpiece": "grocery",
+      "shot_style": "comic",
+      "camera": "wide shot showing comical flour-covered Horo-kaka surrounded by laughing fairgoers",
+      "staging": {
+       "people": {
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        },
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "Horo-kaka sitting on ground coated entirely in white powdery flour",
+       "flour puffing in clouds around his mustache and eyebrows",
+       "villagers and children holding bellies laughing aloud",
+       "Suman extending a polite helping hand towards Horo-kaka"
+      ],
+      "variant": 71,
+      "angle": 2
+     },
+     {
+      "i": 9,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 12.5,
+      "weather": "clear",
+      "setpiece": "sweets",
+      "shot_style": "intimate",
+      "camera": "close-up of Horo-kaka taking the naru from Suman's hand, expression softening",
+      "staging": {
+       "people": {
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "Suman offering a glistening nolen gur naru on a green sal leaf",
+       "Horo-kaka biting into the naru with tearful humbled eyes",
+       "soft emotional smile returning to Horo-kaka's floury face",
+       "Sayan smiling up at Suman with eager eyes"
+      ],
+      "variant": 17,
+      "angle": 3
+     },
+     {
+      "i": 10,
+      "world": "market",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 13.0,
+      "weather": "clear",
+      "setpiece": "sweets",
+      "shot_style": "comic",
+      "camera": "wide lively shot capturing the joyful communal feast across the sunlit clearing",
+      "staging": {
+       "people": {
+        "Suman": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "basket"
+        },
+        "Sayan": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "Horo-kaka": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "open brass tiffin box magically overflowing with endless golden narus",
+       "villagers of all ages happily receiving sweets on banana leaves",
+       "Horo-kaka dusting off flour and happily eating alongside others",
+       "Sayan cheerfully handing narus to village children"
+      ],
+      "variant": 82,
+      "angle": 4
+     },
+     {
+      "i": 11,
+      "world": "village_road",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 18.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "calm",
+      "camera": "gentle tracking wide shot following father and son walking home under the starlit sky",
+      "staging": {
+       "people": {
+        "Suman": {
+         "where": "roadside",
+         "posture": "walk",
+         "holds": "lantern"
+        },
+        "Sayan": {
+         "where": "roadside",
+         "posture": "walk",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "purple dusk sky twinkling with the first evening stars",
+       "distant fair lights shimmering faintly behind bamboo silhouettes",
+       "Suman carrying empty brass tiffin box walking beside Sayan",
+       "winter mist rising softly over harvested paddy fields",
+       "warm lantern glow in distant village huts"
+      ],
+      "variant": 86,
+      "angle": 0
+     }
+    ],
+    "by": "gemini",
+    "key": "a2593bb28d130cab"
+   }
+  },
+  "theme": [
+   "kahani",
+   "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)"
+  ],
+  "total": 2,
+  "vnames": [],
+  "vote_ideas": null,
+  "voted": null,
+  "weekday": 1,
+  "creator": {}
+ },
+ "2026-12-22@13": {
+  "lang": "bn",
+  "category": "kahani",
+  "continues": false,
+  "episode": null,
+  "festival": null,
+  "part": 0,
+  "prev": null,
+  "series_id": null,
+  "slot_hour": 13,
+  "story": {
+   "title": "কুয়াশা রাতে চতুর্থ ছায়া ও জাদুকরী সিন্দুক! 👻❄️",
+   "quiz": {
+    "question": "সায়ন বনের পথে হাঁটার সময় মাটিতে মোট কটি ছায়া দেখেছিল?",
+    "options": [
+     "তিনটি ছায়া",
+     "চারটি ছায়া",
+     "পাঁচটি ছায়া"
+    ],
+    "answer": "1"
+   },
+   "tagline": "তিনজন মানুষ কিন্তু ছায়া কেন চারটি? জানুন শেষে!",
+   "title_b": "বনপথের মায়াবী ভূত ও সুমনের বুদ্ধি 😱",
+   "thumbnail_text": "চারটি ছায়া কেন? 😱",
+   "description": "শীতের রাতে সুমন, সায়ন আর তাদের বন্ধু বিক্রম ফিরছিল বনের পথ দিয়ে। হঠাৎ সায়ন খেয়াল করল এক অদ্ভুত ব্যাপার! তাদের তিনজনের সাথে হাঁটছে আরও একজন। কে সেই মায়াবী রূপধারী? সুমন কি পারবে এই রহস্য ভেদ করতে? দেখুন এই রোমহর্ষক গল্পটি।",
+   "hashtags": [
+    "#বাংলাগল্প",
+    "#RupkotharGolpo",
+    "#BengaliStories",
+    "#SumonSayan",
+    "#GopalBharStyle",
+    "#BengaliCartoon",
+    "#WinterStories",
+    "#GhostStory",
+    "#MoralStories",
+    "#FamilyCartoon",
+    "#BengaliHorror"
+   ],
+   "setting": "A dense, misty Bengali forest at night during winter. Ancient banyan trees with hanging roots, patches of fog rolling over a narrow dirt path, and a distant owl hooting. The moonlight is dim and bluish.",
+   "characters": [
+    {
+     "name": "Sumon",
+     "gender": "male",
+     "age": "adult",
+     "kind": "human",
+     "look": "friendly calm clever Bengali young man about 32, soft oval face with slightly full cheeks, gentle confident smile, brown eyes behind rectangular black-framed glasses, thick straight black eyebrows, short thick black hair brushed forward with a soft fringe, clean-shaven (no moustache, no beard), wheat-brown skin, maroon kurta with small gold buttons, cream dhoti, cream shawl with a thin gold border over the left shoulder, small brown cloth shoulder bag, brown nagra shoes",
+     "behaviour": "Walks with a steady, confident pace. Often adjusts his glasses when thinking. He speaks calmly even in danger and uses his hands to explain logic."
+    },
+    {
+     "name": "Sayan",
+     "gender": "male",
+     "age": "child",
+     "kind": "human",
+     "look": "a slim, sweet Bengali boy of 8 in a cartoon style, short thick dark-brown hair neatly swept to one side with a soft fringe, big round dark-brown eyes, thick dark eyebrows, a small gentle smile, light wheat-brown skin, a light-pink polo T-shirt with a short zip at the collar and darker pink collar and sleeve edges, black cargo trousers with side pockets, grey-and-white sneakers, a thin red thread on his right wrist",
+     "behaviour": "Bouncy and energetic. He looks around constantly, points at things with excitement, and often tilts his head when asking 'Keno?' (Why?)."
+    },
+    {
+     "name": "Bikram",
+     "gender": "male",
+     "age": "adult",
+     "kind": "human",
+     "look": "Thin and slightly taller than Sumon, age 30, nervous expression, wheatish skin, messy black hair under a green monkey cap, wearing a yellow sweater over a checked shirt and brown trousers.",
+     "behaviour": "Walks with shaky steps, looks back frequently, and has a habit of his monkey cap sliding over his eyes whenever he gets scared."
+    },
+    {
+     "name": "Chhaya Manabi",
+     "gender": "female",
+     "age": "adult",
+     "kind": "human",
+     "look": "A mysterious figure in a tattered white saree, very long flowing black hair covering her face, pale greyish skin, and glowing red eyes that appear in the dark.",
+     "behaviour": "Floats slightly above the ground, moves silently, and can stretch her limbs to appear tall and menacing."
+    }
+   ],
+   "source": "Original story inspired by Bengali folk supernatural themes",
+   "episode_name": "চতুর্থ ছায়ার রহস্য",
+   "thumbnail_image": {
+    "hero": "Sayan",
+    "hero_action": "pointing at the ground with a terrified and shocked face, mouth wide open",
+    "second": "Sumon",
+    "second_action": "bending down to look at the shadows, holding a small lantern, looking curious and calm",
+    "place": "A dark, foggy forest path with three trees in the background",
+    "moment": "Sayan notices a fourth long, thin shadow following their three shadows on the moonlit path."
+   },
+   "scenes": [
+    {
+     "chapter": "রহস্যময় শুরু",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram"
+     ],
+     "action": "Sayan suddenly stops and points at the ground in the dark forest.",
+     "place": "Misty forest path at night",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "breeze",
+      "sky": "dim moonlight through fog",
+      "water": "none",
+      "trees": "Ancient banyan trees with long roots",
+      "moving": [
+       "drifting fog",
+       "swaying roots",
+       "shadows"
+      ]
+     },
+     "blocking": "Sayan is in the middle, Sumon on his right, and Bikram on the left. Sayan stops, forcing the others to stop.",
+     "mood": "scared",
+     "ambience": [
+      "crickets chirping",
+      "distant owl hoot"
+     ],
+     "lines": [
+      {
+       "speaker": "Sayan",
+       "text": "দাঁড়াও! নড়বে না একদম! বাবা, বিক্রম কাকু, একবার মাটির দিকে তাকাও তো!",
+       "en": "Stop! Don't move at all! Baba, Bikram Kaku, look at the ground once!",
+       "emotion": "scared",
+       "delivery": "High-pitched, sharp, and urgent whisper",
+       "voice_text": "<gasp> দাঁড়াও! নড়বে না একদম! <short pause> বাবা, বিক্রম কাকু, একবার মাটির দিকে তাকাও তো!",
+       "action": "points urgently at the ground",
+       "sfx": [
+        {
+         "sound": "footsteps stopping suddenly",
+         "when": "before"
+        }
+       ],
+       "image": {
+        "prompt": "Medium shot: Sayan stands between Sumon and Bikram on a foggy forest path, pointing with his right hand at the ground. Sumon and Bikram are looking down. Moonlight casts long shadows.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "standing",
+          "doing": "looking down with a worried face",
+          "where": "left",
+          "feeling": "anxious"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "pointing at the shadows on the ground",
+          "where": "middle",
+          "feeling": "terrified"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "adjusting his glasses while looking down",
+          "where": "right",
+          "feeling": "curious"
+         }
+        ],
+        "characters": [
+         "Bikram",
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Bikram",
+       "text": "কী হলো সায়ন? এই কনকনে শীতে আবার কী দেখলি? আমার তো এমনিতেই হাত-পা হিম হয়ে আসছে!",
+       "en": "What happened, Sayan? What did you see in this shivering cold? My hands and feet are already freezing!",
+       "emotion": "scared",
+       "delivery": "Trembling voice, teeth chattering slightly",
+       "voice_text": "কী হলো সায়ন? <short pause> এই কনকনে শীতে আবার কী দেখলি? আমার তো এমনিতেই হাত-পা হিম হয়ে আসছে!",
+       "action": "shivers and pulls his yellow sweater tight",
+       "sfx": [
+        {
+         "sound": "teeth chattering",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Close up: Bikram's face with his green monkey cap slightly lopsided. He is shivering and looking down at the shadows with wide eyes.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "standing",
+          "doing": "clasping his arms around his chest",
+          "where": "middle",
+          "feeling": "shivering with fear"
+         }
+        ],
+        "characters": [
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "শান্ত হও বিক্রম। সায়ন, কী দেখেছ বলো তো? তোমার চোখে তো কোনো কিছুই এড়ায় না।",
+       "en": "Calm down, Bikram. Sayan, what did you see? Nothing ever escapes your eyes.",
+       "emotion": "calm",
+       "delivery": "Warm, steady, and encouraging tone",
+       "voice_text": "শান্ত হও বিক্রম। <short pause> সায়ন, কী দেখেছ বলো তো? তোমার চোখে তো কোনো কিছুই এড়ায় না।",
+       "action": "places a hand on Sayan's shoulder",
+       "sfx": [],
+       "image": {
+        "prompt": "Medium shot: Sumon bends down slightly to be at Sayan's eye level. He is smiling gently while Bikram looks terrified in the background.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "looking at Sumon with big eyes",
+          "where": "left",
+          "feeling": "serious"
+         },
+         {
+          "name": "Sumon",
+          "pose": "bending",
+          "doing": "hand on Sayan's shoulder",
+          "where": "right",
+          "feeling": "calm and attentive"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, আমরা এখানে তিনজন আছি। কিন্তু মাটিতে দেখো, চারটে ছায়া দেখা যাচ্ছে! ওই দেখো লম্বা একটা ছায়া আমাদের পিছু নিচ্ছে!",
+       "en": "Baba, there are three of us here. But look at the ground, four shadows are visible! Look at that long shadow following us!",
+       "emotion": "excited",
+       "delivery": "Fast, breathless whisper full of mystery",
+       "voice_text": "বাবা, আমরা এখানে তিনজন আছি। <short pause> কিন্তু মাটিতে দেখো, চারটে ছায়া দেখা যাচ্ছে! ওই দেখো লম্বা একটা ছায়া আমাদের পিছু নিচ্ছে!",
+       "action": "points to a fourth, long shadow on the ground",
+       "sfx": [
+        {
+         "sound": "creepy low wind",
+         "when": "after"
+        }
+       ],
+       "image": {
+        "prompt": "Wide shot: The forest path. In the foreground, four shadows are clearly cast on the ground by the moonlight. One shadow is much longer and thinner than the others. Sayan's finger is pointing directly at it.",
+        "people": [],
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "ছায়ার রহস্য",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram"
+     ],
+     "action": "Sumon inspects the shadows while Bikram's monkey cap falls over his eyes.",
+     "place": "Foggy forest path near three large rocks",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "breeze",
+      "sky": "none",
+      "water": "none",
+      "trees": "bamboo thicket",
+      "moving": [
+       "leaves falling",
+       "mist"
+      ]
+     },
+     "blocking": "Sumon stands near the three rocks. Bikram trips over a root and his cap falls. Sayan looks at the camera.",
+     "mood": "funny",
+     "ambience": [
+      "rustling leaves"
+     ],
+     "lines": [
+      {
+       "speaker": "Bikram",
+       "text": "ওরে বাবা রে! চার নম্বর ছায়া মানেই তো বিপদ! নির্ঘাত কোনো ব্রহ্মদৈত্য আমাদের ঘাড় মটকাতে আসছে!",
+       "en": "Oh no! A fourth shadow means danger! Surely some ghost is coming to break our necks!",
+       "emotion": "scared",
+       "delivery": "Panic-stricken, high pitch, trembling",
+       "voice_text": "ওরে বাবা রে! <short pause> চার নম্বর ছায়া মানেই তো বিপদ! নির্ঘাত কোনো ব্রহ্মদৈত্য আমাদের ঘাড় মটকাতে আসছে!",
+       "action": "trips over a root and stumbles forward",
+       "sfx": [
+        {
+         "sound": "stumbling on dirt",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Bikram is stumbling forward after tripping over a root. His green monkey cap has slipped down, covering his eyes. Sumon is catching him by the arm.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "bending",
+          "doing": "stumbling, cap over eyes",
+          "where": "left",
+          "feeling": "clumsy and terrified"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "holding Bikram's arm to steady him",
+          "where": "middle",
+          "feeling": "amused"
+         }
+        ],
+        "characters": [
+         "Bikram",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "আরে বিক্রম, আগে টুপিটা ঠিক করো! ভূতের ভয়ে তো তুমি নিজেই নিজের পথ আটকাচ্ছ।",
+       "en": "Hey Bikram, fix your cap first! You are blocking your own path out of fear of ghosts.",
+       "emotion": "laughing",
+       "delivery": "Light-hearted, amused, and witty",
+       "voice_text": "আরে বিক্রম, আগে টুপিটা ঠিক করো! <laugh> ভূতের ভয়ে তো তুমি নিজেই নিজের পথ আটকাচ্ছ।",
+       "action": "helps Bikram adjust his cap",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon is smiling as he pulls the monkey cap back up on Bikram's head. Sayan is standing nearby, looking thoughtful.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "fixing Bikram's cap",
+          "where": "middle",
+          "feeling": "smiling"
+         },
+         {
+          "name": "Bikram",
+          "pose": "standing",
+          "doing": "hands on his chest, breathing hard",
+          "where": "left",
+          "feeling": "embarrassed"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বন্ধুরা, তোমরাও কি ওই চার নম্বর ছায়াটা দেখতে পাচ্ছ? দেখো তো ওটা কি সত্যি নড়ছে?",
+       "en": "Friends, can you also see that fourth shadow? Look, is it really moving?",
+       "emotion": "normal",
+       "delivery": "Direct address to audience, conspiratorial whisper",
+       "voice_text": "বন্ধুরা, তোমরাও কি ওই চার নম্বর ছায়াটা দেখতে পাচ্ছ? <short pause> দেখো তো ওটা কি সত্যি নড়ছে?",
+       "action": "looks directly into the camera and leans forward",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan is looking directly at the camera with a curious expression, one hand near his mouth as if telling a secret. Behind him, the dark forest and the extra shadow are visible.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "bending",
+          "doing": "looking at camera, finger on chin",
+          "where": "middle",
+          "feeling": "mischievous and curious"
+         }
+        ],
+        "characters": [
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "কান্নার শব্দ",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram"
+     ],
+     "action": "The group hears a woman crying and stops to listen.",
+     "place": "Under three large, old trees",
+     "nature": {
+      "time": "night",
+      "weather": "clear night",
+      "wind": "strong",
+      "sky": "moonlit",
+      "water": "none",
+      "trees": "banyan",
+      "moving": [
+       "shawl flapping",
+       "branches swaying"
+      ]
+     },
+     "blocking": "They are huddled together. Sumon holds Sayan's hand. Bikram looks behind a tree.",
+     "mood": "adventure",
+     "ambience": [
+      "eerie wind whistling"
+     ],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "হঠাৎ বনের নিস্তব্ধতা ভেঙে এক করুণ কান্নার শব্দ ভেসে এল। মনে হচ্ছিল কেউ খুব কষ্টে আছে।",
+       "en": "Suddenly, a pathetic sound of crying broke the silence of the forest. It felt like someone was in great pain.",
+       "emotion": "normal",
+       "delivery": "Mysterious, slow, and atmospheric",
+       "voice_text": "হঠাৎ বনের নিস্তব্ধতা ভেঙে এক করুণ কান্নার শব্দ ভেসে এল। <short pause> মনে হচ্ছিল কেউ খুব কষ্টে আছে।",
+       "action": "",
+       "sfx": [
+        {
+         "sound": "woman crying softly in distance",
+         "when": "before"
+        }
+       ],
+       "image": {
+        "prompt": "The group stands frozen. The trees around them look like three dark giants. Sayan is clutching Sumon's dhoti. Bikram is hiding his face behind his shawl.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "listening intently, head tilted",
+          "where": "middle",
+          "feeling": "concerned"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "holding Sumon's dhoti",
+          "where": "right",
+          "feeling": "scared"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, ওই শোনো! কেউ কাঁদছে! কিন্তু এই গভীর রাতে বনের মধ্যে কে থাকতে পারে?",
+       "en": "Baba, listen! Someone is crying! But who could be in the forest this late at night?",
+       "emotion": "scared",
+       "delivery": "Small, trembling voice, looking around",
+       "voice_text": "বাবা, ওই শোনো! <short pause> কেউ কাঁদছে! কিন্তু এই গভীর রাতে বনের মধ্যে কে থাকতে পারে?",
+       "action": "points toward a dense thicket",
+       "sfx": [],
+       "image": {
+        "prompt": "Close up: Sayan's face looking into the dark thicket. His big eyes are reflecting the dim moonlight. He looks brave but worried.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "pointing into the darkness",
+          "where": "middle",
+          "feeling": "fearful curiosity"
+         }
+        ],
+        "characters": [
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Bikram",
+       "text": "কে আবার থাকবে? পেত্নী! ও সুমন, আমরা তাড়াতাড়ি এখান থেকে চম্পট দিই চলো!",
+       "en": "Who else? A ghost! Oh Sumon, let's just run away from here quickly!",
+       "emotion": "angry",
+       "delivery": "Frantic, high-pitched, and shaky",
+       "voice_text": "কে আবার থাকবে? পেত্নী! <short pause> ও সুমন, আমরা তাড়াতাড়ি এখান থেকে চম্পট দিই চলো!",
+       "action": "grabs Sumon's shawl and pulls him",
+       "sfx": [
+        {
+         "sound": "rustling clothes",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Bikram is pulling at Sumon's cream shawl, his face distorted with panic. Sumon is standing firm, looking toward the sound.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "standing",
+          "doing": "pulling Sumon's shawl",
+          "where": "left",
+          "feeling": "terror"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "resisting the pull, looking calm",
+          "where": "right",
+          "feeling": "thoughtful"
+         }
+        ],
+        "characters": [
+         "Bikram",
+         "Sumon"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "গাছের ভূত",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram",
+      "Chhaya Manabi"
+     ],
+     "action": "They look up and see the ghost hanging from a tree branch.",
+     "place": "Deep forest under a massive tree",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "Ancient Banyan",
+      "moving": [
+       "swaying ghost",
+       "mist"
+      ]
+     },
+     "blocking": "They look up together. The ghost is hanging upside down from a branch above them.",
+     "mood": "sad",
+     "ambience": [
+      "creepy silence"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "ভয় পেও না। কান্নার শব্দটা ওই বড় বটগাছটার ওপর থেকে আসছে। ওই দেখো!",
+       "en": "Don't be afraid. The sound of crying is coming from that big banyan tree. Look there!",
+       "emotion": "calm",
+       "delivery": "Steady and pointing upward",
+       "voice_text": "ভয় পেও না। <short pause> কান্নার শব্দটা ওই বড় বটগাছটার ওপর থেকে আসছে। ওই দেখো!",
+       "action": "points up at a high branch",
+       "sfx": [],
+       "image": {
+        "prompt": "Low angle view looking up at a tree branch. A pale figure in a white saree is hanging upside down, long hair touching the ground. Sumon's finger is visible pointing at it.",
+        "people": [],
+        "characters": [
+         "Chhaya Manabi"
+        ]
+       }
+      },
+      {
+       "speaker": "Chhaya Manabi",
+       "text": "তোদের মধ্যে একজন আজ আমার সাথে এই অন্ধকার বনেই থেকে যাবি! তোরা কেউ ফিরতে পারবি না!",
+       "en": "One of you will stay with me in this dark forest today! None of you can return!",
+       "emotion": "scared",
+       "delivery": "Eerie, echoing, and high-pitched female voice",
+       "voice_text": "তোদের মধ্যে একজন আজ আমার সাথে এই অন্ধকার বনেই থেকে যাবি! <short pause> তোরা কেউ ফিরতে পারবি না!",
+       "action": "sways back and forth from the branch",
+       "sfx": [
+        {
+         "sound": "ghostly echo",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Close up of the ghost's face. Her eyes are glowing red, and she has a wicked, sharp-toothed grin. Her hair is messy and floating.",
+        "people": [
+         {
+          "name": "Chhaya Manabi",
+          "pose": "bending",
+          "doing": "hanging upside down, staring into the camera",
+          "where": "middle",
+          "feeling": "menacing"
+         }
+        ],
+        "characters": [
+         "Chhaya Manabi"
+        ]
+       }
+      },
+      {
+       "speaker": "Bikram",
+       "text": "ওরে বাবা রে! ধরল! ধরল! পালাও সুমন! পালাও সায়ন!",
+       "en": "Oh no! She caught us! Run, Sumon! Run, Sayan!",
+       "emotion": "scared",
+       "delivery": "Screaming with peak panic",
+       "voice_text": "<scream> ওরে বাবা রে! ধরল! ধরল! পালাও সুমন! পালাও সায়ন!",
+       "action": "turns and runs blindly into the fog",
+       "sfx": [
+        {
+         "sound": "running footsteps on leaves",
+         "when": "after"
+        }
+       ],
+       "image": {
+        "prompt": "Bikram is running away into the thick fog, his hands over his head. Sumon and Sayan are still standing there, looking surprised.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "running",
+          "doing": "running away from the tree",
+          "where": "left",
+          "feeling": "pure terror"
+         }
+        ],
+        "characters": [
+         "Bikram"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "বিপজ্জনক দৌড়",
+     "characters": [
+      "Sumon",
+      "Sayan"
+     ],
+     "action": "Sumon and Sayan run but lose Bikram in the fog.",
+     "place": "A crossroad of forest paths",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "strong",
+      "sky": "none",
+      "water": "none",
+      "trees": "palm trees",
+      "moving": [
+       "thick mist",
+       "swaying palms"
+      ]
+     },
+     "blocking": "Sumon and Sayan stop at the crossroad. They look left and right. Bikram is nowhere to be seen.",
+     "mood": "scared",
+     "ambience": [
+      "wind howling"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "বিক্রম! বিক্রম কোথায় গেলে? সায়ন, বিক্রম কাকু তো এই পথ দিয়েই গেল। হঠাৎ অদৃশ্য হয়ে গেল কীভাবে?",
+       "en": "Bikram! Where did you go? Sayan, Bikram Kaku went through this path. How did he disappear suddenly?",
+       "emotion": "excited",
+       "delivery": "Loud, worried, and calling out",
+       "voice_text": "বিক্রম! <short pause> বিক্রম কোথায় গেলে? সায়ন, বিক্রম কাকু তো এই পথ দিয়েই গেল। হঠাৎ অদৃশ্য হয়ে গেল কীভাবে?",
+       "action": "cups hands around mouth and calls out",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon is standing in a thick fog at a fork in the road. Sayan is looking around with a worried face. Three palm trees stand in the background.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "calling out with hands near mouth",
+          "where": "middle",
+          "feeling": "anxious"
+         },
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "looking behind them",
+          "where": "right",
+          "feeling": "scared"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, বিক্রম কাকুর টুপিটা দেখো! ওই তো মাটিতে পড়ে আছে! কাকু কি কোনো বিপদে পড়ল?",
+       "en": "Baba, look at Bikram Kaku's cap! It's lying there on the ground! Did he get into trouble?",
+       "emotion": "sad",
+       "delivery": "Sad, soft, and worried",
+       "voice_text": "বাবা, বিক্রম কাকুর টুপিটা দেখো! <short pause> ওই তো মাটিতে পড়ে আছে! কাকু কি কোনো বিপদে পড়ল?",
+       "action": "picks up the green monkey cap from the ground",
+       "sfx": [],
+       "image": {
+        "prompt": "Sayan is bending down and holding the green monkey cap. It is muddy. Sumon looks at it with deep concern.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "bending",
+          "doing": "holding the monkey cap",
+          "where": "left",
+          "feeling": "worried"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "looking at the cap",
+          "where": "right",
+          "feeling": "tense"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "হতে পারে না। কোনো মানুষ এত দ্রুত হাওয়া হয়ে যেতে পারে না। সায়ন, আমাদের খুব সাবধানে থাকতে হবে।",
+       "en": "It's not possible. A human can't just vanish so fast. Sayan, we must be very careful.",
+       "emotion": "normal",
+       "delivery": "Lower pitch, serious, and cautious",
+       "voice_text": "হতে পারে না। <short pause> কোনো মানুষ এত দ্রুত হাওয়া হয়ে যেতে পারে না। সায়ন, আমাদের খুব সাবধানে থাকতে হবে।",
+       "action": "looks around cautiously",
+       "sfx": [
+        {
+         "sound": "snapping twig",
+         "when": "after"
+        }
+       ],
+       "image": {
+        "prompt": "Sumon is holding Sayan's hand tightly. They are surrounded by thick white mist. Three stone markers are visible in the background.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "holding Sayan's hand",
+          "where": "middle",
+          "feeling": "protective"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "অদ্ভুত বিক্রম",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram"
+     ],
+     "action": "Bikram appears from the fog, but he acts strangely.",
+     "place": "A clearing in the forest",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "calm",
+      "sky": "none",
+      "water": "none",
+      "trees": "bamboo",
+      "moving": [
+       "fog swirling",
+       "shadows"
+      ]
+     },
+     "blocking": "Bikram walks in from the left slowly. Sumon and Sayan stand in the middle. Bikram has a weird smile.",
+     "mood": "scared",
+     "ambience": [
+      "eerie low hum"
+     ],
+     "lines": [
+      {
+       "speaker": "Sayan",
+       "text": "ওই তো বিক্রম কাকু! কিন্তু কাকু অমন অদ্ভুতভাবে হাসছে কেন? আর কাকুর চশমাটা কোথায় গেল?",
+       "en": "There is Bikram Kaku! But why is he smiling so strangely? And where did his glasses go?",
+       "emotion": "excited",
+       "delivery": "Whispering, suspicious, and observant",
+       "voice_text": "ওই তো বিক্রম কাকু! <short pause> কিন্তু কাকু অমন অদ্ভুতভাবে হাসছে কেন? আর কাকুর চশমাটা কোথায় গেল?",
+       "action": "points at Bikram who is walking slowly",
+       "sfx": [],
+       "image": {
+        "prompt": "Bikram is walking out of the fog. He is not wearing his monkey cap or glasses. His eyes are wide and he has a stiff, wide smile that looks unnatural.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "walking",
+          "doing": "walking with a stiff smile",
+          "where": "left",
+          "feeling": "creepy"
+         }
+        ],
+        "characters": [
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Bikram",
+       "text": "ভয় নেই সুমন! চলো, আমরা অন্য পথ দিয়ে ফিরি। আমি এক জাদুকরী সিন্দুক খুঁজে পেয়েছি!",
+       "en": "Don't fear, Sumon! Come, let's return through another path. I found a magical chest!",
+       "emotion": "happy",
+       "delivery": "Monotone, robotic, yet seemingly cheerful voice",
+       "voice_text": "ভয় নেই সুমন! <short pause> চলো, আমরা অন্য পথ দিয়ে ফিরি। আমি এক জাদুকরী সিন্দুক খুঁজে পেয়েছি!",
+       "action": "gestures with stiff hands towards the dark forest",
+       "sfx": [],
+       "image": {
+        "prompt": "Close up of 'Bikram's' face. His eyes don't blink. He is pointing into the dark forest. The moonlight makes his skin look very pale.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "standing",
+          "doing": "pointing with a stiff hand",
+          "where": "middle",
+          "feeling": "unnatural"
+         }
+        ],
+        "characters": [
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "সিন্দুক? কিন্তু তুমি তো ভূত দেখে পালালে! আর বিক্রমের গলার স্বর তো এমন নয়। সায়ন, পেছনে এসো!",
+       "en": "A chest? But you ran away seeing the ghost! And Bikram's voice isn't like this. Sayan, get behind me!",
+       "emotion": "scared",
+       "delivery": "Suspicious, low, and protective",
+       "voice_text": "সিন্দুক? <short pause> কিন্তু তুমি তো ভূত দেখে পালালে! আর বিক্রমের গলার স্বর তো এমন নয়। সায়ন, পেছনে এসো!",
+       "action": "pulls Sayan behind his back",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon is standing protectively in front of Sayan, looking suspiciously at the figure of Bikram. His hand is over Sayan's chest.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "protecting Sayan",
+          "where": "middle",
+          "feeling": "alert"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "আসল রূপ",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram",
+      "Chhaya Manabi"
+     ],
+     "action": "Sumon uses his cleverness and a special item to reveal the truth.",
+     "place": "Forest clearing near an old well",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "strong",
+      "sky": "none",
+      "water": "none",
+      "trees": "ancient banyan",
+      "moving": [
+       "leaves swirling",
+       "fog"
+      ]
+     },
+     "blocking": "Sumon takes a small golden box from his bag. The fake Bikram steps back. Chhaya Manabi appears behind the fake Bikram.",
+     "mood": "adventure",
+     "ambience": [
+      "wind howling through bamboo"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "তুমি বিক্রম নও! বিক্রমের ছায়া আছে, কিন্তু তোমার কোনো ছায়া নেই মাটিতে! তুমি ওই মায়াবী ছায়া মানবী!",
+       "en": "You are not Bikram! Bikram has a shadow, but you have no shadow on the ground! You are that illusory Shadow Woman!",
+       "emotion": "proud",
+       "delivery": "Strong, booming, and authoritative voice",
+       "voice_text": "তুমি বিক্রম নও! <short pause> বিক্রমের ছায়া আছে, কিন্তু তোমার কোনো ছায়া নেই মাটিতে! তুমি ওই মায়াবী ছায়া মানবী!",
+       "action": "points his finger at the fake Bikram's feet",
+       "sfx": [],
+       "image": {
+        "prompt": "Wide shot: Sumon pointing at the fake Bikram's feet. The ground is moonlit, and indeed, there is no shadow under the figure. Sayan is looking in awe.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "pointing at the ground",
+          "where": "right",
+          "feeling": "confident"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Sayan",
+       "text": "ঠিক বলেছ বাবা! আর দেখো, বিক্রম কাকু ওই জাদুকরী সিন্দুকে বন্দি হয়ে আছে! আমাদের বাঁচাতে হবে!",
+       "en": "You're right, Baba! And look, Bikram Kaku is trapped in that magical chest! We have to save him!",
+       "emotion": "excited",
+       "delivery": "Energetic, brave, and pointing",
+       "voice_text": "ঠিক বলেছ বাবা! <short pause> আর দেখো, বিক্রম কাকু ওই জাদুকরী সিন্দুকে বন্দি হয়ে আছে! আমাদের বাঁচাতে হবে!",
+       "action": "points to a small glowing box near the well",
+       "sfx": [
+        {
+         "sound": "magical chime",
+         "when": "after"
+        }
+       ],
+       "image": {
+        "prompt": "A small, ornate wooden box is glowing with a blue light near an old stone well. Sayan is pointing at it excitedly.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "standing",
+          "doing": "pointing at the glowing box",
+          "where": "left",
+          "feeling": "determined"
+         }
+        ],
+        "characters": [
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "ভয় নেই ছায়া মানবী! আমি জানি তুমি কেন এমন করছ। তুমি দাদামণির ম্যাজিক টিফিন বক্সের কথা জানো কি?",
+       "en": "Don't fear, Shadow Woman! I know why you do this. Do you know about Dada-moni's magic tiffin box?",
+       "emotion": "calm",
+       "delivery": "Gentle, wise, and mysterious",
+       "voice_text": "ভয় নেই ছায়া মানবী! <short pause> আমি জানি তুমি কেন এমন করছ। তুমি দাদামণির ম্যাজিক টিফিন বক্সের কথা জানো কি?",
+       "action": "takes out a small golden box from his bag",
+       "sfx": [],
+       "image": {
+        "prompt": "Sumon is holding a small, shiny golden tiffin box. The fake Bikram's form is starting to dissolve into smoke.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "holding the golden tiffin box",
+          "where": "middle",
+          "feeling": "kind"
+         }
+        ],
+        "characters": [
+         "Sumon"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "নলেন গুড়ের নারু",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Chhaya Manabi",
+      "Bikram"
+     ],
+     "action": "Sumon opens the box to reveal fresh narus. The ghost softens.",
+     "place": "Forest clearing",
+     "nature": {
+      "time": "night",
+      "weather": "fog",
+      "wind": "breeze",
+      "sky": "none",
+      "water": "none",
+      "trees": "Ancient Banyan",
+      "moving": [
+       "sweet aroma smoke",
+       "mist"
+      ]
+     },
+     "blocking": "Sumon stands in the center, opening the box. Chhaya Manabi transforms into a sad old lady figure. Bikram pops out of the chest.",
+     "mood": "happy",
+     "ambience": [
+      "soft magical music"
+     ],
+     "lines": [
+      {
+       "speaker": "Sumon",
+       "text": "এই দেখো! দাদামণির আশীর্বাদ। এই টিফিন বক্সে আছে অফুরন্ত নলেন গুড়ের নারু। তুমি তো আসলে খুব ক্ষুধার্ত!",
+       "en": "Look at this! Dada-moni's blessing. This tiffin box has endless Nolen Gur narus. You are actually very hungry!",
+       "emotion": "happy",
+       "delivery": "Warm and offering",
+       "voice_text": "এই দেখো! <short pause> দাদামণির আশীর্বাদ। এই টিফিন বক্সে আছে অফুরন্ত নলেন গুড়ের নারু। তুমি তো আসলে খুব ক্ষুধার্ত!",
+       "action": "holds out a naru toward the ghost",
+       "sfx": [
+        {
+         "sound": "magic sparkle",
+         "when": "before"
+        }
+       ],
+       "image": {
+        "prompt": "Close up: Sumon is holding out a round, brown naru. A warm, golden glow is coming from the tiffin box. The ghost is reaching out with a trembling hand.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "offering a naru",
+          "where": "middle",
+          "feeling": "kindness"
+         }
+        ],
+        "characters": [
+         "Sumon"
+        ]
+       }
+      },
+      {
+       "speaker": "Chhaya Manabi",
+       "text": "কত বছর কেউ আমাকে আদর করে কিছু দেয়নি! সবাই শুধু ভয় পায়। আমি সিন্দুক থেকে তোমাদের বন্ধুকে ছেড়ে দিচ্ছি।",
+       "en": "For so many years, no one has given me anything with love! Everyone is just afraid. I'm releasing your friend from the chest.",
+       "emotion": "sad",
+       "delivery": "Soft, emotional, and crying",
+       "voice_text": "কত বছর কেউ আমাকে আদর করে কিছু দেয়নি! <short pause> সবাই শুধু ভয় পায়। আমি সিন্দুক থেকে তোমাদের বন্ধুকে ছেড়ে দিচ্ছি।",
+       "action": "waves her hand and the glowing box opens",
+       "sfx": [
+        {
+         "sound": "wooden box popping open",
+         "when": "after"
+        }
+       ],
+       "image": {
+        "prompt": "The glowing chest opens. Bikram pops out like a jack-in-the-box, looking dizzy but safe. Chhaya Manabi looks like a harmless old woman now.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "sitting",
+          "doing": "climbing out of the box",
+          "where": "left",
+          "feeling": "dizzy and confused"
+         }
+        ],
+        "characters": [
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Bikram",
+       "text": "বাপরে! কী ঠান্ডা ওই বাক্সের ভেতর! সুমন, তুমি তো আমায় বাঁচালে। কিন্তু এই নারুগুলো কোথা থেকে এলে?",
+       "en": "Oh my! It was so cold inside that box! Sumon, you saved me. But where did these narus come from?",
+       "emotion": "happy",
+       "delivery": "Breathless and relieved",
+       "voice_text": "বাপরে! <short pause> কী ঠান্ডা ওই বাক্সের ভেতর! সুমন, তুমি তো আমায় বাঁচালে। কিন্তু এই নারুগুলো কোথা থেকে এলে?",
+       "action": "rubs his arms to get warm",
+       "sfx": [],
+       "image": {
+        "prompt": "Bikram is standing now, shivering and rubbing his arms. Sumon is smiling and sharing narus with everyone.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "standing",
+          "doing": "shivering",
+          "where": "left",
+          "feeling": "relieved"
+         },
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "giving a naru to Bikram",
+          "where": "middle",
+          "feeling": "smiling"
+         }
+        ],
+        "characters": [
+         "Bikram",
+         "Sumon"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "chapter": "শিক্ষণীয় শেষ",
+     "characters": [
+      "Sumon",
+      "Sayan",
+      "Bikram"
+     ],
+     "action": "The group walks out of the forest, the fourth shadow is gone.",
+     "place": "Edge of the forest at dawn",
+     "nature": {
+      "time": "morning",
+      "weather": "sunny",
+      "wind": "calm",
+      "sky": "pink and orange sunrise",
+      "water": "none",
+      "trees": "mustard fields nearby",
+      "moving": [
+       "birds flying",
+       "morning mist rising"
+      ]
+     },
+     "blocking": "They walk toward the camera into the sunlight. Three distinct shadows follow them.",
+     "mood": "happy",
+     "ambience": [
+      "birds chirping",
+      "morning village sounds"
+     ],
+     "lines": [
+      {
+       "speaker": "Sayan",
+       "text": "বাবা, দেখো! এবার কিন্তু তিনটেই ছায়া। চার নম্বরটা নারু খেয়ে খুশি হয়ে চলে গেছে!",
+       "en": "Baba, look! Now there are only three shadows. The fourth one went away happily after eating the narus!",
+       "emotion": "happy",
+       "delivery": "Cheerful, bright, and triumphant",
+       "voice_text": "বাবা, দেখো! <short pause> এবার কিন্তু তিনটেই ছায়া। চার নম্বরটা নারু খেয়ে খুশি হয়ে চলে গেছে!",
+       "action": "points to their three clear shadows on the ground",
+       "sfx": [
+        {
+         "sound": "birds chirping loudly",
+         "when": "before"
+        }
+       ],
+       "image": {
+        "prompt": "Three people walking on a path surrounded by yellow mustard fields. The sun is rising. Three clear shadows are cast ahead of them. Sayan is jumping with joy.",
+        "people": [
+         {
+          "name": "Sayan",
+          "pose": "walking",
+          "doing": "pointing at the shadows",
+          "where": "middle",
+          "feeling": "very happy"
+         }
+        ],
+        "characters": [
+         "Sayan",
+         "Sumon",
+         "Bikram"
+        ]
+       }
+      },
+      {
+       "speaker": "Sumon",
+       "text": "একেবারে ঠিক বলেছ সায়ন। অনেক সময় মানুষ বা আত্মা শুধু একটু ভালোবাসার জন্যই ভুল পথে চলে যায়।",
+       "en": "Exactly right, Sayan. Often people or spirits go the wrong way just for a little bit of love.",
+       "emotion": "calm",
+       "delivery": "Wise and thoughtful",
+       "voice_text": "একেবারে ঠিক বলেছ সায়ন। <short pause> অনেক সময় মানুষ বা আত্মা শুধু একটু ভালোবাসার জন্যই ভুল পথে চলে যায়।",
+       "action": "pats Sayan's head",
+       "sfx": [],
+       "image": {
+        "prompt": "Close up: Sumon looking at Sayan with a proud smile. The morning sun is highlighting their faces beautifully.",
+        "people": [
+         {
+          "name": "Sumon",
+          "pose": "standing",
+          "doing": "patting Sayan's head",
+          "where": "right",
+          "feeling": "proud"
+         }
+        ],
+        "characters": [
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      },
+      {
+       "speaker": "Bikram",
+       "text": "সব তো বুঝলাম, কিন্তু দাদামণির ওই ম্যাজিক টিফিন বক্সে আমার জন্য আর কটা নারু আছে?",
+       "en": "I understood everything, but how many narus are left for me in Dada-moni's magic tiffin box?",
+       "emotion": "laughing",
+       "delivery": "Funny, greedy, and light-hearted",
+       "voice_text": "সব তো বুঝলাম, <short pause> কিন্তু দাদামণির ওই ম্যাজিক টিফিন বক্সে আমার জন্য আর কটা নারু আছে? <laugh>",
+       "action": "reaches for Sumon's bag",
+       "sfx": [],
+       "image": {
+        "prompt": "Bikram is trying to peak into Sumon's brown bag while walking. Sayan is laughing and pointing at him.",
+        "people": [
+         {
+          "name": "Bikram",
+          "pose": "walking",
+          "doing": "looking into Sumon's bag",
+          "where": "left",
+          "feeling": "hungry and funny"
+         }
+        ],
+        "characters": [
+         "Bikram",
+         "Sumon",
+         "Sayan"
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "moral": "ভালোবাসা আর একটু সহমর্মিতা দিয়ে জয় করা যায় সবচেয়ে কঠিন বিপদকেও।",
+   "ending_line": "আজকের মতো এটুকুই, আবার দেখা হবে এক নতুন গল্পের সাথে!",
+   "comment_question": "তুমি যদি চার নম্বর ছায়াটা দেখতে, তবে কী করতে? কমেন্টে জানাও! 👇",
+   "teaser_scene": "4",
+   "mithu_intro": "আজ চারটে ছায়ার কান্ড দেখবে চলো! একদম ভয় পাবে না কিন্তু!",
+   "mithu_outro": "মিষ্টি খেলে ভূতেরাও বন্ধু হয়ে যায়! টা-টা বন্ধুরা!",
+   "english_words": [
+    {
+     "en": "Shadow",
+     "meaning": "ছায়া"
+    },
+    {
+     "en": "Misty",
+     "meaning": "কুয়াশাচ্ছন্ন"
+    },
+    {
+     "en": "Hungry",
+     "meaning": "ক্ষুধার্ত"
+    }
+   ],
+   "riddle": {
+    "q": "এক আঁটি ঘাস, যখন খুশি খাস। বল দেখি ওটা কী?",
+    "a": "ঝাঁটা"
+   },
+   "_shape": "secret",
+   "_yt_model": {
+    "id": "GdcGdnY6nUM",
+    "title": "जंगल की चुड़ैल | 😨 Bhoot Wala Cartoon | Bhutiya Cartoon | Horror Cartoon Story Hindi",
+    "views": 1580254
+   },
+   "_yt_sheet": [
+    {
+     "role": "protagonist (male)",
+     "gender": "male",
+     "age": 20,
+     "look": "protagonist (male); male; age 20; build: thin; height: average; skin: wheatish; hair: short black; face: round face, expressive eyes; clothes: blue t-shirt, brown trousers; accessories: none; manner: nervous, observant",
+     "ghost_form": null
+    },
+    {
+     "role": "friend (male)",
+     "gender": "male",
+     "age": 20,
+     "look": "friend (male); male; age 20; build: thin; height: average; skin: wheatish; hair: messy brown; face: glasses, wide eyes; clothes: orange shirt, white inner shirt, black pants; accessories: glasses; manner: anxious",
+     "ghost_form": null
+    },
+    {
+     "role": "friend (female)",
+     "gender": "female",
+     "age": 20,
+     "look": "friend (female); female; age 20; build: thin; height: average; skin: wheatish; hair: brown bun; face: round face, large eyes; clothes: pink kurta, white dupatta, pink pants; accessories: earrings; manner: calm, then sinister; ghost_form: eyes turn glowing red, mouth stretches wide with sharp, jagged teeth, skin becomes pale and cracked",
+     "ghost_form": "eyes turn glowing red, mouth stretches wide with sharp, jagged teeth, skin becomes pale and cracked"
+    }
+   ],
+   "_yt_board": "REFERENCE BACKGROUNDS: forest path: dark blue sky, black tree silhouettes, ground with subtle texture | light dim, moonlight-inspired blue glow | moving subtle swaying of tree branches\nREFERENCE SHOT BOARD (how the much-watched video is filmed and acted - make ours at least as rich): wide forest path: walking, shadows cast on ground (still) / medium forest path: walking, talking (tracking) / medium forest path: stopping to listen (still) / medium forest path: walking towards tree (tracking) / close-up tree: hanging upside down (tilt down) / close-up tree: speaking (still) / wide forest path: running away (tracking) / medium forest path: realizing one is missing (still) / medium forest path: holding hands, walking (tracking) / medium forest path: seeing friend (still) / close-up forest path: shaking, pointing (still) / medium forest path: looking at friend (still) / close-up forest path: feet turning, face changing (still) / close-up forest path: smiling with sharp teeth (still) / close-up forest path: blood dripping on face (still) / wide forest path: looking up at hanging bodies (still)",
+   "_preprod": {
+    "era": "old",
+    "modern": false,
+    "scenes": [
+     {
+      "i": 0,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "",
+      "show": [],
+      "variant": 80,
+      "angle": 0
+     },
+     {
+      "i": 1,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "comic",
+      "camera": "",
+      "show": [],
+      "variant": 24,
+      "angle": 1
+     },
+     {
+      "i": 2,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "",
+      "show": [],
+      "variant": 78,
+      "angle": 2
+     },
+     {
+      "i": 3,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "",
+      "show": [],
+      "variant": 60,
+      "angle": 3
+     },
+     {
+      "i": 4,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "",
+      "show": [],
+      "variant": 57,
+      "angle": 4
+     },
+     {
+      "i": 5,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "",
+      "show": [],
+      "variant": 79,
+      "angle": 5
+     },
+     {
+      "i": 6,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "",
+      "show": [],
+      "variant": 53,
+      "angle": 0
+     },
+     {
+      "i": 7,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "comic",
+      "camera": "",
+      "show": [],
+      "variant": 67,
+      "angle": 1
+     },
+     {
+      "i": 8,
+      "world": "bansh_bon",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": null,
+      "weather": "",
+      "setpiece": "",
+      "shot_style": "comic",
+      "camera": "",
+      "show": [],
+      "variant": 20,
+      "angle": 2
+     }
+    ],
+    "by": "rules",
+    "key": "84feda70332d8d75"
+   }
+  },
+  "theme": [
+   "kahani",
+   "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)"
+  ],
+  "total": 2,
+  "vnames": [],
+  "vote_ideas": null,
+  "voted": null,
+  "weekday": 1,
+  "creator": {}
+ },
+ "2026-12-22@19": {
+  "lang": "bn",
+  "category": "bamakhepa",
+  "continues": false,
+  "episode": 7,
+  "festival": null,
+  "part": 0,
+  "prev": null,
+  "series_id": null,
+  "slot_hour": 19,
+  "story": {
+   "title": "মহাশ্মশানের সাধক বামাখ্যাপা! 🕉️",
+   "quiz": {
+    "q": "বামাখ্যাপা কোথায় থাকতেন?",
+    "options": [
+     "মন্দিরের ভেতরে",
+     "মহাশ্মশানে",
+     "গাছের ডালে"
+    ],
+    "answer": 1
+   },
+   "tagline": "মহাশ্মশানের নিস্তব্ধতায় কার ডাক শুনলেন বামা?",
+   "title_b": "বামাখ্যাপা কেন মহাশ্মশানে থাকতেন? 🌺",
+   "thumbnail_text": "কেন মহাশ্মশানে বামা?",
+   "description": "তারাপীঠের মহাশ্মশানে বামাখ্যাপার অদ্ভুত জীবন ও মা তারার প্রতি তাঁর গভীর ভক্তির কাহিনী। কেন তিনি পোশাক ত্যাগ করেছিলেন? জানুন এই পর্বে।",
+   "hashtags": [
+    "#Bamakhepa",
+    "#Tarapith",
+    "#BengaliStory",
+    "#DevotionalStory",
+    "#সাধকবামাখ্যাপা",
+    "#তারাপীঠ",
+    "#মহাশ্মশান",
+    "#BanglaCartoon",
+    "#SpiritualStory",
+    "#FamilyStory"
+   ],
+   "setting": "Tarapith cremation ground at night, dark, eerie with old Shimul trees, river Dwarka nearby, and the temple in the background.",
+   "characters": [
+    {
+     "name": "bamakhepa",
+     "gender": "male",
+     "age": "adult",
+     "kind": "human",
+     "look": "Sadhak Bamakhepa (Bamacharan Chattopadhyay) as a grown man: a big, strong, heavy-set Bengali sadhak with dark brown skin, long black matted hair (jata) and a full black beard, large bright eyes full of feeling, bare upper body with a rudraksha mala, a plain red-ochre cloth wrapped at the waist, barefoot; childlike, loving and wild in his devotion",
+     "behaviour": "Walks with wide strides, looks up at the sky with deep devotion, gestures with hands as if talking to an invisible mother, expressive eyes."
+    },
+    {
+     "name": "priest",
+     "gender": "male",
+     "age": "old",
+     "kind": "human",
+     "look": "Elderly Brahmin priest, white dhoti, sacred thread, clean-shaven face with a tilak, spectacles hanging on a string, calm demeanor.",
+     "behaviour": "Stands with hands folded or on his waist, speaks with a stern but concerned tone, looks at Bamakhepa with curiosity."
+    },
+    {
+     "name": "villager",
+     "gender": "male",
+     "age": "adult",
+     "kind": "human",
+     "look": "Simple village man, white dhoti and shawl, humble expression, carries a small lamp.",
+     "behaviour": "Stands at a distance, gestures with hands while whispering, looks slightly afraid or surprised."
+    }
+   ],
+   "source": "Wikipedia and traditional stories of Sadhak Bamakhepa",
+   "episode_name": "মহাশ্মশানের সাধক",
+   "thumbnail_image": {
+    "hero": "bamakhepa",
+    "hero_action": "sitting under a large tree, looking up at the sky with tears of joy",
+    "second": "villager",
+    "second_action": "peering from behind a tree, looking confused",
+    "place": "Tarapith cremation ground at night with a glowing temple in the distance",
+    "moment": "Bamakhepa sits in deep meditation as the temple lights glow in the background"
+   },
+   "scenes": [
+    {
+     "chapter": "শ্মশানে বামা",
+     "characters": [
+      "bamakhepa"
+     ],
+     "action": "Bamakhepa sits under the Shimul tree, looking at the dark sky.",
+     "place": "Tarapith cremation ground at night",
+     "nature": {
+      "time": "night",
+      "weather": "clear night",
+      "wind": "breeze",
+      "sky": "starry night sky",
+      "water": "none",
+      "trees": "Shimul tree with moving leaves",
+      "moving": [
+       "leaves moving",
+       "fireflies"
+      ]
+     },
+     "blocking": "Bamakhepa sits in the middle under the tree.",
+     "mood": "calm",
+     "ambience": [
+      "crickets chirping",
+      "wind in trees"
+     ],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "রাতের মহাশ্মশানের চাদরে ঢাকা তারাপীঠের প্রাচীন শিমূল গাছের নিচে গভীর অন্ধকারে কে ওই প্রশ্ন তুললেন?",
+       "en": "Who asked that question under the ancient Shimul tree in the dark, covered by the shroud of the night cremation ground?",
+       "emotion": "calm",
+       "delivery": "slow, mysterious, deep voice",
+       "voice_text": "রাতের মহাশ্মশানের চাদরে ঢাকা তারাপীঠের প্রাচীন শিমূল গাছের নিচে গভীর অন্ধকারে কে ওই প্রশ্ন তুললেন?",
+       "action": "",
+       "sfx": [],
+       "image": {
+        "prompt": "Close up of Bamakhepa sitting under a dark, gnarled Shimul tree at night. The atmosphere is mystical and dark.",
+        "people": [
+         {
+          "name": "bamakhepa",
+          "pose": "sitting",
+          "doing": "looking upwards",
+          "where": "middle",
+          "feeling": "devotional"
+         }
+        ],
+        "characters": [
+         "bamakhepa"
+        ]
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "মা তারা, আমার এই বিশাল সংসারে তুমি ছাড়া তো আর কোনো আপনজন নেই গো মা!",
+       "en": "Ma Tara, apart from you, I have no one in this vast world, Mother!",
+       "emotion": "sad",
+       "delivery": "emotional, pleading, slightly high pitch",
+       "voice_text": "মা তারা, আমার এই বিশাল সংসারে তুমি ছাড়া তো আর কোনো আপনজন নেই গো মা!",
+       "action": "looks up with folded hands",
+       "sfx": [],
+       "image": {
+        "prompt": "Bamakhepa looking up at the sky with folded hands, tears in his eyes, under the Shimul tree.",
+        "people": [
+         {
+          "name": "bamakhepa",
+          "pose": "sitting",
+          "doing": "folding hands",
+          "where": "middle",
+          "feeling": "devotional"
+         }
+        ],
+        "characters": [
+         "bamakhepa"
+        ]
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "এই অন্ধকার মহাশ্মশানই যে আমার একমাত্র ঘর, যেখানে শুধু তুমি আর আমি আছি!",
+       "en": "This dark cremation ground is my only home, where only you and I exist!",
+       "emotion": "calm",
+       "delivery": "peaceful, warm",
+       "voice_text": "এই অন্ধকার মহাশ্মশানই যে আমার একমাত্র ঘর, যেখানে শুধু তুমি আর আমি আছি!",
+       "action": "points around the ground",
+       "sfx": [],
+       "image": {
+        "prompt": "Bamakhepa gesturing to the surrounding dark space of the cremation ground.",
+        "people": [
+         {
+          "name": "bamakhepa",
+          "pose": "sitting",
+          "doing": "pointing around",
+          "where": "middle",
+          "feeling": "serene"
+         }
+        ],
+        "characters": [
+         "bamakhepa"
+        ]
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "বলো মা, কেন তোমার এই পাগল ছেলেকে তুমি এমন অদ্ভুত টানে টেনে রেখেছ?",
+       "en": "Tell me Mother, why have you pulled your mad son with such a strange tug?",
+       "emotion": "excited",
+       "delivery": "curious, childlike, earnest",
+       "voice_text": "বলো মা, কেন তোমার এই পাগল ছেলেকে তুমি এমন অদ্ভুত টানে টেনে রেখেছ?",
+       "action": "leans forward",
+       "sfx": [],
+       "image": {
+        "prompt": "Bamakhepa leaning forward, eyes wide with devotion and curiosity.",
+        "people": [
+         {
+          "name": "bamakhepa",
+          "pose": "sitting",
+          "doing": "leaning forward",
+          "where": "middle",
+          "feeling": "earnest"
+         }
+        ],
+        "characters": [
+         "bamakhepa"
+        ]
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "তোমার চরণের একটুখানি ধুলো পাওয়ার জন্য এই জীবন তো আমি সঁপে দিয়েছি!",
+       "en": "I have surrendered this life just to get a little dust from your feet!",
+       "emotion": "proud",
+       "delivery": "firm, devoted, loud",
+       "voice_text": "তোমার চরণের একটুখানি ধুলো পাওয়ার জন্য এই জীবন তো আমি সঁপে দিয়েছি!",
+       "action": "bows head to the ground",
+       "sfx": [],
+       "image": {
+        "prompt": "Bamakhepa bowing his head towards the ground in deep reverence.",
+        "people": [
+         {
+          "name": "bamakhepa",
+          "pose": "bending",
+          "doing": "bowing head",
+          "where": "middle",
+          "feeling": "devotional"
+         }
+        ],
+        "characters": [
+         "bamakhepa"
+        ]
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "শিমূল গাছের পাতা নড়ে ওঠে মৃদু বাতাসে, আর বামার সেই আর্তনাদ মিলিয়ে যায় রাতের আকাশে।",
+       "en": "The Shimul tree leaves stir in the soft breeze, and Bama's cry fades into the night sky.",
+       "emotion": "calm",
+       "delivery": "slow, soothing",
+       "voice_text": "শিমূল গাছের পাতা নড়ে ওঠে মৃদু বাতাসে, আর বামার সেই আর্তনাদ মিলিয়ে যায় রাতের আকাশে।",
+       "action": "",
+       "sfx": [
+        {
+         "sound": "wind blowing",
+         "when": "during"
+        }
+       ],
+       "image": {
+        "prompt": "Wide shot of the Shimul tree at night with leaves rustling, Bamakhepa is a small silhouette.",
+        "people": [
+         {
+          "name": "bamakhepa",
+          "pose": "sitting",
+          "doing": "sitting quietly",
+          "where": "middle",
+          "feeling": "calm"
+         }
+        ],
+        "characters": [
+         "bamakhepa"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "action": "Near the dark waters of river Dwarka",
+     "place": "Near the dark waters of river Dwarka",
+     "mood": "Calm",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "অন্ধকার রাতে মহাশ্মশানের পাশ দিয়ে বয়ে চলা দ্বারকা নদী ধারার ধারে এসে দাঁড়ালেন বামা।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the dark waters of river Dwarka",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আয় রে আমার মায়ের বনের ঘরের ছোট্ট কুকুর ভাই, আয় রে আমার কাছে আয়!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the dark waters of river Dwarka",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "তোদের কোনো লুকোচুরি নেই, তোদের বুকভরা ভালোবাসাটাই যে আমার আসল সম্বল রে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the dark waters of river Dwarka",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "ও বামা ভাই, একা একা রাতে নদীর ধারে কি এত কথা বলছিস ওই পশুগুলোর সাথে?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the dark waters of river Dwarka",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "ওরা যে আমার মায়ের ঘরের ভাই রে, মানুষের মতো তো এরা বুকে হিংসা রাখে না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the dark waters of river Dwarka",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "নদীর জলের শীতল হাওয়া ছুঁয়ে যায় বামার জটপাকানো চুল, আর তিনি মগ্ন হন অন্য মনে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the dark waters of river Dwarka",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Under the shadows of old trees",
+     "place": "Under the shadows of old trees",
+     "mood": "Peaceful",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "মহাশ্মশানের শেয়াল আর বিড়ালেরা এসে বামা চরণের চারপাশ ঘিরে বসল গভীর রাতে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the shadows of old trees",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "ভয় কী রে ভাই? এ তো কোনো ভয়ংকর মহাশ্মশান নয়, এ তো স্বয়ং মায়ের কোল!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the shadows of old trees",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আয় শিয়াল ভাই, আমার পাশে এসে বস, মায়ের রূপের কথা তোদের শুনি একটু!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the shadows of old trees",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "এমন অদ্ভুত মানুষ দুনিয়ায় দুটো দেখিনি যে শেয়াল-কুকুরকে নিজের ভাই বলে ডাকে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the shadows of old trees",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "মানুষ তো শুধু ভেদাভেদ বোঝে ভাই, কিন্তু এরা বোঝে কেবল নিঃস্বার্থ ভালোবাসা!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the shadows of old trees",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "নিঃস্তব্ধ রাতে পশুপাখিরা শান্ত হয়ে বসে থাকে সেই পাগলা সাধকের পাশে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the shadows of old trees",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Beside the burning ghat",
+     "place": "Beside the burning ghat",
+     "mood": "Devotional",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "লোকমুখে শোনা যায়, মহাশ্মশানের সাধকদের মতো তিনিও ধুনির আগুনে মগ্ন থাকতেন।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Beside the burning ghat",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "এই ধুনির আগুন তো আমার মায়ের চরণের আলো, এর বাইরে আর কিছু জানি না রে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Beside the burning ghat",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "জ্বেলে দে মা তোর রূপের আগুন, যেন এই মন থেকে সব অন্ধকার চিরতরে মুছে যায়!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Beside the burning ghat",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "priest",
+       "text": "বামা, সারারাত এই আগুনের পাশে বসে একা একা কি মন্ত্র বিড়বিড় করিস বল তো?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Beside the burning ghat",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "মন্ত্র তো একটাই ঠাকুর, মায়ের নাম ছাড়া এই পাগলের মুখে আর কিচ্ছু রোচে না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Beside the burning ghat",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "ধুনির আগুনের উষ্ণ শিখা কেঁপে ওঠে বামার সেই গভীর ভক্তির জোয়ারে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Beside the burning ghat",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Path near the cremation ground",
+     "place": "Path near the cremation ground",
+     "mood": "Curious",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "পরনের বস্ত্র ত্যাগ করে বামা যখন শ্মশানে ঘুরতেন, তখন পথচলতি মানুষ অবাক হয়ে দেখত।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Path near the cremation ground",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "ও বামা ভাই, গায়ে কাপড় নেই কেন তোর? লোকে দেখলে কী বলবে বল তো?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Path near the cremation ground",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "লজ্জা তো তাদের থাকে রে ভাই, যাদের মনে পাপ আর মনে ময়লা জমে আছে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Path near the cremation ground",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "এভাবে গায়ে কাপড় ছাড়া ঘুরলে সমাজের মানুষেরা তো তোকে পাগল বলে হাসবে রে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Path near the cremation ground",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "সমাজ আমায় কি বলল তাতে এই বামার কিচ্ছু যায় আসে না ভাই!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Path near the cremation ground",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "পথের ধুলো গায়ে মেখে বামা তখন আপন মনে গেয়ে ওঠেন মায়ের জয়ের গান।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Path near the cremation ground",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Near the shimul tree",
+     "place": "Near the shimul tree",
+     "mood": "Philosophical",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "এই অদ্ভুত প্রশ্নের উত্তরে সাধক বামা নিজের মনের গভীর সত্য প্রকাশ করলেন সবার সামনে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "মহাদেব আর মা তারা তো দিগম্বর, তাঁরা তো এই পৃথিবীর গায়ে কোনো আবরণ রাখেন না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আমি তো আমার মায়ের কোলে এই মহাশ্মশানে বাস করি, তবে আমার লজ্জা কিসের?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "দেবদেবীর কথা আলাদা বামা, কিন্তু একজন সাধারণ মানুষের তো নিয়ম মেনে চলতে হয়!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আমার মা যখন আমায় কোনো কাপড় পরায়নি, তখন এই বেশেই আমি বেশ আছি রে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "বামার এই সরল অথচ অকাট্য কথায় নিস্তব্ধ হয়ে যায় চারপাশের মানুষেরা।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the shimul tree",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Deep inside the mahashmashan",
+     "place": "Deep inside the mahashmashan",
+     "mood": "Meditative",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "দূরের তারাপীঠ মন্দির থেকে ভেসে আসা সন্ধ্যার উলুধ্বনিতে শ্মশানের বাতাস ভারী হয়ে উঠল।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Deep inside the mahashmashan",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "ওই শোন, মন্দিরের ঘণ্টা বেজে উঠল, আমার মায়ের আরতি শুরু হয়ে গেল যে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Deep inside the mahashmashan",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আর দাঁড়িয়ে থাকার সময় নেই রে, আমার মা যে মন্দিরে ডাকছে এই পাগলটাকে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Deep inside the mahashmashan",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "দেখ দেখ, আবার কেমন উদভ্রান্তের মতো ছুটছে ওই পাগলা সাধকটা মন্দিরের দিকে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Deep inside the mahashmashan",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "তোরা বুঝবি না রে, ওই মন্দিরের গর্ভগৃহে যে আমার সব সুখ লুকিয়ে আছে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Deep inside the mahashmashan",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "সন্ধ্যার প্রথম প্রদীপের আলোয় ঝিলমিল করে ওঠে তারাপীঠের প্রাচীন মন্দিরের চূড়া।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Deep inside the mahashmashan",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Walking toward the temple",
+     "place": "Walking toward the temple",
+     "mood": "Eager",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "চোখে মুখে তীব্র ভালোবাসার দীপ্তি নিয়ে বামা দ্রুত পায়ে মন্দিরের দিকে এগিয়ে চললেন।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Walking toward the temple",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "মাগো, তোমার ওই করুণাময়ী রূপ দেখতে এই পাগল ছেলে ছুটে আসছে দ্বারে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Walking toward the temple",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "একটু পথ ছেড়ে দে ভাই, আমার মায়ের গর্ভগৃহের দরজা যে আজ আমায় ডাকছে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Walking toward the temple",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "আবার পাগলামি শুরু হলো রে মানুষটার, আজ মন্দিরে গিয়ে কি কাণ্ড করবে কে জানে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Walking toward the temple",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "পাগলামি তো তোরাই দেখছিস, কিন্তু মায়ের টানটা তোরা একটুও বুঝতে পারলি না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Walking toward the temple",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "ভক্তদের ভিড় ঠেলে বামা সোজা গিয়ে দাঁড়ান মন্দিরের সিঁড়ির ঠিক সামনে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Walking toward the temple",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Inside the temple courtyard",
+     "place": "Inside the temple courtyard",
+     "mood": "Emotional",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "মন্দিরের গর্ভগৃহের সামনে পৌঁছতেই বামার শক্তিশালী শরীর থরথর করে কেঁপে উঠল আনন্দে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Inside the temple courtyard",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "ও মা তারা, আমায় বুক জড়িয়ে ধরো, আর এক মুহূর্তের জন্যও দূরে সরিয়ে রেখো না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Inside the temple courtyard",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "কত খুঁজেছি তোকে এই মহাশ্মশানের প্রতিটি কোণায় কোণায়, আজ তুই ধরা দিলি!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Inside the temple courtyard",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "priest",
+       "text": "বামা, গর্ভগৃহের সামনে এভাবে চেঁচামেচি কোরো না, একটু শান্ত হয়ে দাঁড়াও দেখি!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Inside the temple courtyard",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "শান্ত আমি কি করে হব ঠাকুর, মায়ের সামনে এলে তো এই বুক ফেটে কান্না আসে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Inside the temple courtyard",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "ভক্তির অশ্রুতে ভিজে যায় বামার বিশাল বুক, আর গর্ভগৃহের আলো যেন আরও উজ্জ্বল হয়।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Inside the temple courtyard",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Temple entrance",
+     "place": "Temple entrance",
+     "mood": "Restless",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "মন্দিরের বাইরে দাঁড়িয়ে থাকা সাধারণ গ্রামবাসীর দল ফিসফিস করতে লাগল নিজেদের মধ্যে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Temple entrance",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "পাগল নাকি লোকটা? সবসময় মহাশ্মশানে এমন একা একা কী করে কে জানে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Temple entrance",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "পাগলই তো বটে, নইলে কেউ কি শীত-গ্রীষ্মে গায়ে কাপড় ছাড়া শ্মশানে পড়ে থাকে?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Temple entrance",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "তোরা আমায় পাগল বলিস বল, আমার মা তো জানে আমি কার পাগলামি করি!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Temple entrance",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "থাক বাবা, ওর সাথে কথা বাড়িয়ে লাভ নেই, ও এক্কেবারে মাথার গোলমাল করে ফেলেছে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Temple entrance",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "গ্রামের মানুষেরা ভয়ে ভয়ে একটু দূরে সরে যায় বামার সেই অদ্ভুত দীপ্ত মূর্তি দেখে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Temple entrance",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Near the temple steps",
+     "place": "Near the temple steps",
+     "mood": "Questioning",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "এক বয়স্ক পুরোহিত এগিয়ে এসে বামাকে এই অদ্ভুত জীবনযাত্রা নিয়ে প্রশ্ন করলেন সরাসরি।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the temple steps",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "priest",
+       "text": "বামা, সংসার ছেড়ে এভাবে শ্মশানে পড়ে থাকার কী এমন পাগলামি শুরু করেছ বল তো?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the temple steps",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "priest",
+       "text": "সবার মতো সাধারণ জীবন কাটিয়ে মায়ের পুজো করলে কি আর মায়ের কৃপা মিলত না?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the temple steps",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "সাধারণ জীবন তো সবাই কাটায় ঠাকুর, কিন্তু মায়ের বুকের কাছে কজন পৌঁছাতে পারে?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the temple steps",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "priest",
+       "text": "তা বলে কি সব নিয়মকানুন ছেড়ে এভাবে পশুপাখির মতো শ্মশানে পড়ে থাকতে হয় নাকি?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the temple steps",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "পুরোহিতের কথার জবাবে বামা শুধু মৃদু হাসেন, চোখে তাঁর অদ্ভুত এক দীপ্তি।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Near the temple steps",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Under the portico",
+     "place": "Under the portico",
+     "mood": "Childlike",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "পুরোহিতের কথার জবাবে বামা এক অদ্ভুত শিশুর মতো সারল্যভরা হাসি হেসে উঠলেন।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the portico",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "মায়ের কোলের চেয়ে সুন্দর ঘর এই দুনিয়ায় আর কোথায় আছে বলো তো ঠাকুর?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the portico",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আমার মা তো আমায় কোনো দিন বারণ করেনি এই মহাশ্মশানে এসে থাকতে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the portico",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "priest",
+       "text": "তোর এই পাগলামি একদিন তোকেই বিপদে ফেলবে বামা, একটু সংযত হতে শেখো।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the portico",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "বিপদ তো তাদের হয় ঠাকুর, যারা মায়ের বদলে দুনিয়ার ভয় বেশি করে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the portico",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "মন্দিরের খিলানগুলোর নিচে প্রতিধ্বনিত হয় বামার সেই নির্ভীক ও স্পষ্ট কণ্ঠস্বর।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the portico",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Village crossing",
+     "place": "Village crossing",
+     "mood": "Surprised",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "বামা চরণের এই উন্মাদ অথচ গভীর ভক্তির কথা ছড়িয়ে পড়ল চারপাশের সব গ্রামে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Village crossing",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "আজকাল আর কেউ ওকে বামা বলে ডাকে না, সবাই এখন আদর করে বলে বামাখ্যাপা!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Village crossing",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "ঠিকই তো নাম দিয়েছে লোকে, এমন পাগলের মতো ভক্তি কি আর কারও দেখা যায়?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Village crossing",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "খ্যাপা বলেই তো মা আমায় বেশি ভালোবাসে, তোদের ওই চালাকিভরা ভক্তি সে চায় না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Village crossing",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "যা খুশি বলুক লোকে, ওই পাগলামির ভেতরেই যে এক অদ্ভুত শক্তি লুকিয়ে আছে ভাই!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Village crossing",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "গ্রাম ছাড়িয়ে সেই খবর পৌঁছে যায় দূরের নানা শহরে আর ভক্তদের ঘরে ঘরে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Village crossing",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Back under the shimul tree",
+     "place": "Back under the shimul tree",
+     "mood": "Serene",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "লোকে যাই বলুক না কেন, বামা তাতে একটুও কর্ণপাত না করে নিজের মনে বসে রইলেন।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Back under the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "লোকে আমায় পাগল বলুক বা যা খুশি বলুক, আমার মা তো আমায় ঠিক চেনে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Back under the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "এই শিমূল গাছের ছায়া আর মহাশ্মশানের মাটিই যে আমার সবথেকে বড় রাজপ্রাসাদ!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Back under the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "passerby",
+       "text": "বামা ভাই, এত মানুষ তোকে নিয়ে কত কথা বলে, তোর একটুও রাগ হয় না রে?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Back under the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "যাদের মনে ভগবান নেই, তাদের কথায় রাগ করলে তো মায়ের অপমান করা হয় ভাই!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Back under the shimul tree",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "রাতের তারাভরা আকাশের নিচে ধুনির আলোয় শান্ত হয়ে বসে থাকেন সাধক বামা।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Back under the shimul tree",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Cremation ground at dusk",
+     "place": "Cremation ground at dusk",
+     "mood": "Reflective",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "ভক্তরা বিশ্বাস করেন, এই বাহ্যিক পাগলামির আড়ালে লুকিয়ে ছিল এক অসীম দিব্য প্রেম।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Cremation ground at dusk",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আমার পাগলামি যদি মায়ের টানে হয়, তবে এই পাগলামি কোটি জন্মেও ছাড়ব না!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Cremation ground at dusk",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "এই মহাশ্মশানের ধুলোই তো আমার কপালের একমাত্র শ্রেষ্ঠ চন্দন হয়ে থাকবে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Cremation ground at dusk",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "villager",
+       "text": "দূর থেকে প্রণাম করি তোমায় বামা দা, তোমার মনের জোর দেখে আজ আমরা অবাক!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Cremation ground at dusk",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "আমায় প্রণাম করিস না রে, ওই তারাপীঠের মাকেই মাথা নত করে প্রণাম কর গিয়ে!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Cremation ground at dusk",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "সন্ধ্যার নিস্তব্ধতায় মহাশ্মশানের মাটি ধন্য হয় এক মহান সাধকের পবিত্র স্পর্শে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Cremation ground at dusk",
+        "characters": []
+       }
+      }
+     ]
+    },
+    {
+     "action": "Under the starry sky",
+     "place": "Under the starry sky",
+     "mood": "Mysterious",
+     "characters": [],
+     "lines": [
+      {
+       "speaker": "narrator",
+       "text": "রাতের তারাপীঠের আকাশে মায়ের আশীর্বাদের এক অদ্ভুত নরম আলো ছড়িয়ে পড়তে লাগল ধীরে ধীরে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the starry sky",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "ও মা, তোমার এই অনন্ত মহাশ্মশানের টানে আগামী দিনে কোন গোপন লীলা অপেক্ষা করে আছে?",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the starry sky",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "তোমার ইচ্ছাতেই তো এই জীবন চলছে, যা করাবে তুমি আমি তাই তো করব মা!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the starry sky",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "bamakhepa",
+       "text": "এই পাগল ছেলেকে তুমি তোমার বুকে এভাবেই চিরকালের মতো আগলে রেখো গো!",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the starry sky",
+        "characters": []
+       }
+      },
+      {
+       "speaker": "narrator",
+       "text": "মহাশ্মশানের বুক চিরে ভেসে আসে এক অজানা শান্তির সুর, আর বামা মগ্ন হন ধ্যানে।",
+       "emotion": "normal",
+       "en": "",
+       "image": {
+        "prompt": "Under the starry sky",
+        "characters": []
+       }
+      }
+     ]
+    }
+   ],
+   "moral": "ভক্তি যেখানে অটল, সেখানে মহাশ্মশানও মায়ের কোল।",
+   "ending_line": "পরের পর্বে দেখুন বামার জীবনের নতুন এক অলৌকিক অধ্যায়।",
+   "comment_question": "আপনি কি কখনো তারাপীঠ গিয়েছেন? 🌺",
+   "teaser_scene": 1,
+   "mithu_intro": "",
+   "mithu_outro": "",
+   "english_words": [
+    {
+     "en": "Cremation",
+     "meaning": "শ্মশান"
+    },
+    {
+     "en": "Devotion",
+     "meaning": "ভক্তি"
+    },
+    {
+     "en": "Mother",
+     "meaning": "মা"
+    }
+   ],
+   "riddle": {
+    "q": "কোন জিনিস যত বাড়ে, তত কমে?",
+    "a": "বয়স"
+   },
+   "sources": [
+    {
+     "title": "Wikipedia (English): Bamakhepa",
+     "url": "https://en.wikipedia.org/wiki/Bamakhepa"
+    },
+    {
+     "title": "উইকিপিডিয়া (বাংলা): বামাখ্যাপা",
+     "url": "https://bn.wikipedia.org/wiki/বামাখ্যাপা"
+    },
+    {
+     "title": "Kali Mandir: Sri Bamakhepa of Tarapith",
+     "url": "https://kalimandir.org/post/sri-bamakhepa-of-tarapith"
+    },
+    {
+     "title": "jenafamily.blogspot.com: Bamakhepa",
+     "url": "https://jenafamily.blogspot.com/2014/11/bamakhepa.html"
+    }
+   ],
+   "_setting_hint": "1837-1911, rural Birbhum (Bengal) under British rule: NO electricity, no electric poles, no cars, buses, toto or tarmac roads - only mud paths, bullock carts, boats and palanquins. Atla: a small village of mud and thatch houses among paddy fields. Tarapith THEN: a lonely great cremation ground (mahashmashan) on the bank of the river Dwarka, a white shimul (silk-cotton) tree, a small old Tara temple beside it, jackals and dogs, a few huts of sadhus. The Maharani of Natore's palace: a rajbari of that time (hall, oil lamps, no chandelier bulbs).",
+   "_series_life": {
+    "note": "(18 Dec 2026) for DRAWING only - never told in the story: Bama's approximate age in each part (born 22 Feb 1837, passed at about 74) and how many years older each person is than Bama, so everyone ages together (logic.py R11)",
+    "hero": [
+     "bama",
+     "বামা",
+     "bamakhepa",
+     "bama_balak",
+     "বামাক্ষ্যাপা",
+     "bamacharan"
+    ],
+    "offsets": {
+     "rajkumari": 22,
+     "রাজকুমারী": 22,
+     "mother": 22,
+     "মা": 22,
+     "sarbananda": 30,
+     "সর্বানন্দ": 30,
+     "father": 30,
+     "বাবা": 30,
+     "elder sister": 6,
+     "দিদি": 6,
+     "ramcharan": -4,
+     "রামচরণ": -4,
+     "uncle": 28,
+     "কাকা": 28,
+     "মামা": 26,
+     "kailashpati": 40,
+     "কৈলাসপতি": 40,
+     "mokshadananda": 35,
+     "মোক্ষদানন্দ": 35
+    },
+    "id": "bamakhepa",
+    "hero_age": 22
+   },
+   "_preprod": {
+    "era": "1837-1911",
+    "modern": false,
+    "scenes": [
+     {
+      "i": 0,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 23.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "calm",
+      "camera": "wide shot of the dark Tarapith cremation ground with the old Shimul tree under moonlight",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "old Shimul tree branches",
+       "dark river Dwarka",
+       "ash-smeared sadhu",
+       "soft moonlight"
+      ],
+      "variant": 86,
+      "angle": 0
+     },
+     {
+      "i": 1,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 23.5,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "calm",
+      "camera": "medium shot of Bama talking to stray dogs near the riverbank",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "in_water_edge",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "dark river water",
+       "stray dogs",
+       "cool night wind",
+       "tangled hair of sadhu"
+      ],
+      "variant": 18,
+      "angle": 1
+     },
+     {
+      "i": 2,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 0.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "low angle shot of Bama surrounded by animals peacefully in the dark night",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "stray jackals and cats",
+       "cremation ground dust",
+       "night sky"
+      ],
+      "variant": 12,
+      "angle": 2
+     },
+     {
+      "i": 3,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 1.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "close up shot of Bama sitting beside a blazing dhuni fire in the cremation ground",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        },
+        "গ্রামবাসী": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "fire",
+       "shelter": false
+      },
+      "show": [
+       "dhuni fire flames",
+       "glowing embers",
+       "ashy ground"
+      ],
+      "variant": 94,
+      "angle": 3
+     },
+     {
+      "i": 4,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 2.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "comic",
+      "camera": "medium tracking shot of Bama walking without clothes through the shmashan path",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "roadside",
+         "posture": "walk",
+         "holds": "none"
+        },
+        "পথচলতি মানুষ": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "cremation ground path",
+       "dust",
+       "barefoot sadhu"
+      ],
+      "variant": 95,
+      "angle": 4
+     },
+     {
+      "i": 5,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 3.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "wide shot of Bama speaking near the shimul tree under the moon",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "shimul tree roots",
+       "dust",
+       "moonlit path"
+      ],
+      "variant": 73,
+      "angle": 5
+     },
+     {
+      "i": 6,
+      "world": "temple",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 18.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "wide establishing shot of Tarapith temple against the evening sky",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "lamp_post",
+       "shelter": false
+      },
+      "show": [
+       "ancient temple spire",
+       "evening oil lamps",
+       "distant temple bell"
+      ],
+      "variant": 88,
+      "angle": 0
+     },
+     {
+      "i": 7,
+      "world": "temple",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 18.5,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "medium shot of Bama rushing eagerly through the crowd toward the temple steps",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "roadside",
+         "posture": "walk",
+         "holds": "none"
+        },
+        "ভক্তরা": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "lamp_post",
+       "shelter": false
+      },
+      "show": [
+       "temple steps",
+       "devotees crowd",
+       "temple entrance"
+      ],
+      "variant": 33,
+      "angle": 1
+     },
+     {
+      "i": 8,
+      "world": "temple",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 19.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "intimate",
+      "camera": "close up shot of Bama with emotional tears standing in front of the sanctum",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "পুরোহিত": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "lamp_post",
+       "shelter": false
+      },
+      "show": [
+       "temple courtyard",
+       "inner sanctum doors",
+       "diya lights"
+      ],
+      "variant": 27,
+      "angle": 2
+     },
+     {
+      "i": 9,
+      "world": "temple",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 19.5,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "comic",
+      "camera": "medium shot of villagers whispering among themselves outside the temple gate",
+      "staging": {
+       "people": {
+        "গ্রামবাসীরা": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "lamp_post",
+       "shelter": false
+      },
+      "show": [
+       "temple outer wall",
+       "scared villagers whispering",
+       "mud ground"
+      ],
+      "variant": 77,
+      "angle": 3
+     },
+     {
+      "i": 10,
+      "world": "temple",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 20.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "two shot of an elderly priest questioning Bama near the temple steps",
+      "staging": {
+       "people": {
+        "পুরোহিত": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "বামা": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "lamp_post",
+       "shelter": false
+      },
+      "show": [
+       "temple porch",
+       "elderly priest with sacred thread",
+       "stone floor"
+      ],
+      "variant": 16,
+      "angle": 4
+     },
+     {
+      "i": 11,
+      "world": "temple",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 20.3,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "medium shot of Bama smiling like a child under the temple portico",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "veranda",
+         "posture": "stand",
+         "holds": "none"
+        },
+        "পুরোহিত": {
+         "where": "veranda",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "lamp_post",
+       "shelter": false
+      },
+      "show": [
+       "temple stone pillars",
+       "arches",
+       "evening lamps"
+      ],
+      "variant": 26,
+      "angle": 5
+     },
+     {
+      "i": 12,
+      "world": "village_road",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 15.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "calm",
+      "camera": "wide shot of a rural Bengal village path where villagers are discussing Bama",
+      "staging": {
+       "people": {
+        "গ্রামবাসীরা": {
+         "where": "roadside",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "mud path through paddy fields",
+       "villagers talking",
+       "thatched huts"
+      ],
+      "variant": 53,
+      "angle": 0
+     },
+     {
+      "i": 13,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 22.0,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "medium shot of Bama meditating peacefully under the shimul tree at night",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        }
+       },
+       "light": "fire",
+       "shelter": false
+      },
+      "show": [
+       "dhuni fire",
+       "shimul tree silhouette",
+       "starry night sky"
+      ],
+      "variant": 86,
+      "angle": 0
+     },
+     {
+      "i": 14,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 17.5,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "reverent",
+      "camera": "wide shot of devotees bowing from a distance to Bama in the cremation ground at dusk",
+      "staging": {
+       "people": {
+        "ভক্তরা": {
+         "where": "roadside",
+         "posture": "",
+         "holds": "none"
+        },
+        "বামা": {
+         "where": "open_ground",
+         "posture": "stand",
+         "holds": "none"
+        }
+       },
+       "light": "daylight",
+       "shelter": false
+      },
+      "show": [
+       "shmashan dust",
+       "distant burning pyre",
+       "devotees bowing"
+      ],
+      "variant": 18,
+      "angle": 1
+     },
+     {
+      "i": 15,
+      "world": "shmashan",
+      "room": "",
+      "exterior": "",
+      "establish": false,
+      "throne": false,
+      "hour": 23.8,
+      "weather": "clear",
+      "setpiece": "",
+      "shot_style": "epic",
+      "camera": "wide epic shot of the Tarapith cremation ground under a starry, glowing sky",
+      "staging": {
+       "people": {
+        "বামা": {
+         "where": "open_ground",
+         "posture": "sit",
+         "holds": "none"
+        }
+       },
+       "light": "moon",
+       "shelter": false
+      },
+      "show": [
+       "starry night sky",
+       "mystical divine glow",
+       "river Dwarka"
+      ],
+      "variant": 12,
+      "angle": 2
+     }
+    ],
+    "by": "gemini",
+    "key": "556baa17fa850d22"
+   }
+  },
+  "theme": [
+   "bamakhepa",
+   "life in the cremation ground of Tarapith"
+  ],
+  "total": 2,
+  "vnames": [],
+  "vote_ideas": null,
+  "voted": null,
+  "weekday": 1,
+  "creator": {}
  }
 }

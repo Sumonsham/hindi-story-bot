@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-17T01:42",
-  "kind": "children's cartoon",
-  "score": 8.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-17T04:30",
   "kind": "children's cartoon",
   "score": 8.0,
@@ -93,6 +86,17 @@
   },
   "notes": [
    "Blank brown frame with missing characters"
+  ]
+ },
+ {
+  "at": "2026-12-21T10:03",
+  "kind": "children's cartoon",
+  "score": 8.0,
+  "faults": {
+   "frame": 1
+  },
+  "notes": [
+   "character cut off at top showing only legs and basket"
   ]
  }
 ]

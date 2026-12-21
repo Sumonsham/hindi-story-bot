@@ -4800,7 +4800,7 @@
    "yt_views": 3,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.4,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -4850,7 +4850,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.6,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5186,10 +5186,10 @@
    "comments": 1,
    "views": 1,
    "length_s": 773,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-18T01:36+00:00"
+   "yt_views": 1,
+   "yt_avg_s": 1,
+   "yt_avg_pct": 0.2,
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5243,7 +5243,7 @@
    "yt_views": 2,
    "yt_avg_s": 10,
    "yt_avg_pct": 1.2,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5910,7 +5910,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5958,7 +5958,7 @@
    "yt_views": 1,
    "yt_avg_s": 26,
    "yt_avg_pct": 3.4,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6241,7 +6241,7 @@
    "yt_views": 1,
    "yt_avg_s": 22,
    "yt_avg_pct": 2.2,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6272,7 +6272,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-18T01:36+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   }
  },
  {
@@ -6786,12 +6786,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 67,
+   "views": 79,
    "length_s": 919,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-18T01:36+00:00"
+   "yt_views": 74,
+   "yt_avg_s": 133,
+   "yt_avg_pct": 14.3,
+   "yt_drop_at": 3,
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7022,7 +7023,7 @@
    "length_s": 880,
    "yt_views": 1,
    "yt_analytics_wait": true,
-   "checked": "2026-12-20T07:33+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7064,11 +7065,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 118,
+   "views": 147,
    "length_s": 885,
-   "yt_views": 118,
+   "yt_views": 147,
    "yt_analytics_wait": true,
-   "checked": "2026-12-20T07:33+00:00"
+   "checked": "2026-12-21T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7198,6 +7199,10 @@
    "yt_views": 72,
    "yt_analytics_wait": true,
    "checked": "2026-12-20T23:25+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 72
   }
  },
  {
@@ -7229,7 +7234,16 @@
   "youtube": "lnupJFul0-A",
   "fb_reel": "29127361543632728",
   "fb_story": "958848280528298",
-  "yt_short": "oeN8IPOvXNg"
+  "yt_short": "oeN8IPOvXNg",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 8,
+   "length_s": 458,
+   "yt_views": 8,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-21T07:33+00:00"
+  }
  },
  {
   "date": "2026-12-20T10:24+00:00",
@@ -7237,7 +7251,16 @@
   "kind": "compilation",
   "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
   "facebook": "1653541219146804",
-  "youtube": "zdcNSR1tJ40"
+  "youtube": "zdcNSR1tJ40",
+  "stats": {
+   "likes": 2,
+   "comments": 0,
+   "views": 57,
+   "length_s": 6184,
+   "yt_views": 57,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-21T07:33+00:00"
+  }
  },
  {
   "date": "2026-12-20T23:20+00:00",
@@ -7306,5 +7329,49 @@
   "fb_reel": "1500437048868025",
   "fb_story": "1004618692406028",
   "yt_short": "bXxtSUEaUgU"
+ },
+ {
+  "date": "2026-12-21T10:12+00:00",
+  "lang": "bn",
+  "slot": "2026-12-21@19",
+  "pending_comments": [
+   {
+    "id": "1079362167895923",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1467646245348846"
+   },
+   {
+    "id": "1467646245348846",
+    "text": "মায়ের প্রতি বামার এই নিষ্পাপ ও গভীর ভক্তি আপনার মন স্পর্শ করল কি? 🌺\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1079362167895923",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1467646245348846"
+   }
+  ],
+  "pub_off": 0,
+  "category": "bamakhepa",
+  "idea": "the mother's search and the flower-picking job",
+  "episode": 6,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৬: মা এলেন ছেলেকে ফেরাতে 🌺",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "ফুল তোলার কাজ"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "ভগবান ও শ্রীমায়ের প্রতি সরল, নিষ্কাম ও নিখাদ ভালোবাসাই সাধনার আসল ভিত্তি।",
+  "title_b": "বামার শ্মশান সাধনা ও মায়ের ব্যাকুল খোঁজ! 🌺",
+  "question_post": null,
+  "facebook": "1467646245348846",
+  "youtube": "xmYRefs75-s",
+  "fb_reel": "1079362167895923",
+  "fb_story": "1738834084330203",
+  "yt_short": "RLLoBPQoL_4"
  }
 ]

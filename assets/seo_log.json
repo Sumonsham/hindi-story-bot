@@ -1421,5 +1421,90 @@
    ]
   ],
   "at": "2026-12-21T21:09"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "কুয়াশা রাতে চতুর্থ ছায়া ও জাদুকরী সিন্দুক! 👻❄️",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-21T22:28"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 28,
+  "keywords": [
+   "কুয়াশা",
+   "কুয়াশা রাতে অজানা ভয়",
+   "কুয়াশা রাতে অজানা ভয় পাট ২",
+   "কুয়াশা রাতে মাছ ধরা",
+   "কুয়াশা রাতের আঁধার নাটক"
+  ],
+  "title": "কুয়াশা রাতে চতুর্থ ছায়া ও জাদুকরী সিন্দুক! 👻❄️ | Bangla moral story | Bangla Car",
+  "thumb_click": 8.4,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-21T22:29"
  }
 ]

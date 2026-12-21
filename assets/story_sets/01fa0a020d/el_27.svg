@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="paved-stone-border">
+    <!-- Ground patch around the well base -->
+    <path d="M 20 380 Q 200 350 380 380 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 50 385 Q 200 360 350 385 L 370 400 L 30 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Outer ring of flat grey stones -->
+    <path d="M 30 370 Q 200 300 370 370 L 380 400 L 20 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Individual paved stones arranged in a circular arc/apron around the well base -->
+    <!-- Stone 1 (Far Left) -->
+    <path d="M 30 370 L 70 365 L 75 395 L 20 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 45 375 L 65 373 L 68 390 L 35 393 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stone 2 -->
+    <path d="M 70 365 L 115 352 L 125 385 L 75 395 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 85 363 L 105 357 L 112 380 L 85 385 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stone 3 -->
+    <path d="M 115 352 L 160 345 L 175 380 L 125 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 130 351 L 150 347 L 160 375 L 135 378 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stone 4 (Center) -->
+    <path d="M 160 345 L 240 345 L 255 380 L 175 380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 180 348 L 220 348 L 230 375 L 190 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stone 5 -->
+    <path d="M 240 345 L 285 352 L 275 385 L 255 380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 250 349 L 270 353 L 260 378 L 245 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stone 6 -->
+    <path d="M 285 352 L 330 365 L 325 395 L 275 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 295 357 L 315 363 L 310 390 L 290 382 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stone 7 (Far Right) -->
+    <path d="M 330 365 L 370 370 L 380 400 L 325 395 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 335 370 L 355 373 L 365 393 L 335 392 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Inner Well Rim base hint / drainage ring -->
+    <path d="M 100 345 Q 200 320 300 345 L 290 355 Q 200 330 110 355 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Decorative moss/leaves growing around the stone border -->
+    <!-- Bush left -->
+    <circle cx="25" cy="370" r="18" fill="#004d26" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="15" cy="385" r="14" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="35" cy="390" r="12" fill="#004d26" stroke="#1b1410" stroke-width="4"/>
+    
+    <!-- Bush right -->
+    <circle cx="375" cy="370" r="18" fill="#004d26" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="385" cy="385" r="14" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="365" cy="390" r="12" fill="#004d26" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small moss patches on stones -->
+    <path d="M 65 373 C 65 365 75 365 80 373 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 215 348 C 215 340 230 340 235 348 Z" fill="#004d26" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 315 363 C 315 355 325 355 330 363 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Accent flower (vivid touch) -->
+    <circle cx="375" cy="355" r="6" fill="#FF4500" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="25" cy="355" r="6" fill="#FF4500" stroke="#1b1410" stroke-width="4"/>
+  </g>
+</svg>

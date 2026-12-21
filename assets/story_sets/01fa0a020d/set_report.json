@@ -1,0 +1,80 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Misty forest path at night",
+   "hour": 21.5,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Foggy forest path near three large rocks",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Under three large, old trees",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Deep forest under a massive tree",
+   "hour": 21.5,
+   "weather": "fog",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "A crossroad of forest paths",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "A clearing in the forest",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Forest clearing near an old well",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Forest clearing",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Edge of the forest at dawn",
+   "hour": 6.0,
+   "weather": "fog",
+   "file": "set_09.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 5,
+  "procedural": 31
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/01fa0a020d",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern"
+ ],
+ "reference": true
+}

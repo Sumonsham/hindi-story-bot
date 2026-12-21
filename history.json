@@ -6689,12 +6689,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 106,
+   "views": 153,
    "length_s": 898,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-17T22:34+00:00"
+   "yt_views": 127,
+   "yt_avg_s": 80,
+   "yt_avg_pct": 8.9,
+   "yt_drop_at": 3,
+   "checked": "2026-12-20T23:25+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6741,12 +6742,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 277,
+   "views": 487,
    "length_s": 1027,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-12-17T22:34+00:00"
+   "yt_views": 413,
+   "yt_avg_s": 117,
+   "yt_avg_pct": 11.5,
+   "yt_drop_at": 3,
+   "checked": "2026-12-20T23:25+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7152,6 +7154,10 @@
    "yt_views": 43,
    "yt_analytics_wait": true,
    "checked": "2026-12-20T19:35+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 44
   }
  },
  {
@@ -7183,7 +7189,16 @@
   "youtube": "GngraVSfkd4",
   "fb_reel": "29098660406482860",
   "fb_story": "1180153947930080",
-  "yt_short": "FEI33hQVNqk"
+  "yt_short": "FEI33hQVNqk",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 72,
+   "length_s": 711,
+   "yt_views": 72,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-20T23:25+00:00"
+  }
  },
  {
   "date": "2026-12-20T09:29+00:00",
@@ -7228,24 +7243,7 @@
   "date": "2026-12-20T23:20+00:00",
   "lang": "bn",
   "slot": "2026-12-21@7",
-  "pending_comments": [
-   {
-    "id": "2301757277422798",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4568261633413459"
-   },
-   {
-    "id": "1188106360336811",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4568261633413459"
-   },
-   {
-    "id": "4568261633413459",
-    "text": "রায়চৌধুরী জমিদারের জায়গায় তোমরা থাকলে অনীককে কী করতে বলতে? কমেন্টে জানাও! ❄️\n\n🏆 আগের গল্পের কুইজে ঠিক উত্তর: Little - দারুণ!\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "2301757277422798",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/4568261633413459"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "kahani",
   "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
@@ -7277,5 +7275,49 @@
    "q": "সকালে চার পায়ে চলে, দুপুরে দু পায়ে চলে, আর সন্ধ্যায় তিন পায়ে চলে। বলো তো আমি কে?",
    "a": "মানুষ (শিশুকালেই চার পা, যৌবনে দুই পা, বার্ধক্যে লাঠি সহ তিন পা)"
   }
+ },
+ {
+  "date": "2026-12-21T02:53+00:00",
+  "lang": "bn",
+  "slot": "2026-12-21@13",
+  "pending_comments": [
+   {
+    "id": "1500437048868025",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1631391855423070"
+   },
+   {
+    "id": "1631391855423070",
+    "text": "তোমরা হলে কি বিমল কাকাকে এত সহজে ক্ষমা করতে? কমেন্টে জানাও! ❄️\n\n🏆 আগের গল্পের কুইজে ঠিক উত্তর: Little - দারুণ!\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1500437048868025",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1631391855423070"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "জাদুকরী ট্রাঙ্ক ও কনকনে শীতের রহস্য! ❄️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "পায়েসের রেসিপির খাতা"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "ধনসম্পদের চেয়ে ভালোবাসা, সততা আর স্বজনপ্রীতিই মানুষের আসল সম্পত্তি।",
+  "title_b": "লোভী বিমলের শিক্ষা ও জাদুকরী সিন্দুক! ❄️",
+  "question_post": null,
+  "facebook": "1631391855423070",
+  "youtube": "l6BrcqO-UBk",
+  "fb_reel": "1500437048868025",
+  "fb_story": "1004618692406028",
+  "yt_short": "bXxtSUEaUgU"
  }
 ]

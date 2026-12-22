@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 20,
-   "score": 12.2,
-   "last_used": "2026-12-22@13"
+   "used": 22,
+   "score": 14.2,
+   "last_used": "2026-12-23@13"
   },
   {
    "id": "cfe29132bc",
@@ -95,7 +95,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 5,
-   "score": 4.0,
+   "score": 5.0,
    "last_used": "2026-12-21@7"
   },
   {
@@ -109,7 +109,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 4,
-   "score": 3.0,
+   "score": 4.0,
    "last_used": "2026-12-21@7"
   },
   {
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 12,
-   "score": 9.0,
-   "last_used": "2026-12-22@7"
+   "used": 14,
+   "score": 11.0,
+   "last_used": "2026-12-23@13"
   },
   {
    "id": "e49d7eb49e",
@@ -137,7 +137,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 3,
-   "score": 2.0,
+   "score": 3.0,
    "last_used": "2026-12-21@13"
   },
   {
@@ -150,9 +150,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 2,
+   "used": 3,
    "score": 2.0,
-   "last_used": "2026-12-20@13"
+   "last_used": "2026-12-23@7"
   },
   {
    "id": "a57c31926b",
@@ -164,9 +164,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 3,
-   "score": 2.0,
-   "last_used": "2026-12-21@13"
+   "used": 4,
+   "score": 3.0,
+   "last_used": "2026-12-23@13"
   },
   {
    "id": "9a7bb2cd19",
@@ -178,9 +178,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 2,
+   "used": 3,
    "score": 1.0,
-   "last_used": "2026-12-22@7"
+   "last_used": "2026-12-23@13"
   },
   {
    "id": "dcf34ac690",
@@ -192,9 +192,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 1,
+   "used": 2,
    "score": 1.0,
-   "last_used": "2026-12-20@7"
+   "last_used": "2026-12-23@7"
   },
   {
    "id": "c825eae158",
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 6,
-   "score": 2.0,
-   "last_used": "2026-12-22@13"
+   "used": 8,
+   "score": 4.0,
+   "last_used": "2026-12-23@13"
   }
  ],
  "days": {
@@ -290,6 +290,10 @@
    "sources": [
     "wikipedia"
    ],
+   "new": 0
+  },
+  "2026-12-23": {
+   "sources": [],
    "new": 0
   }
  },
@@ -444,6 +448,20 @@
    "c825eae158",
    "1fe1ab7b70",
    "91fefaadeb"
+  ],
+  "2026-12-23@7": [
+   "e4f6d1756e",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "dcf34ac690"
+  ],
+  "2026-12-23@13": [
+   "9a7bb2cd19",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "a57c31926b"
   ]
  },
  "credited": [
@@ -466,7 +484,9 @@
   "2026-12-19@13",
   "2026-12-19@7",
   "2026-12-20@13",
-  "2026-12-20@7"
+  "2026-12-20@7",
+  "2026-12-21@13",
+  "2026-12-21@7"
  ],
  "studied": [
   "wiki:Children's literature",

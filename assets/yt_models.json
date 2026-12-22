@@ -2680,6 +2680,624 @@
     "plot_two_lines": "three friends walking through a forest are haunted by a shape-shifting ghost. The ghost kills two of them and tricks the survivor by mimicking one of the friends.",
     "not_our_kind": false
    }
+  },
+  "2026-12-23@7": {
+   "id": "v_8KJX-xWNI",
+   "title": "\"নিজের বাড়ি\"। #bengalistory #2danimation #বাংলা_গল্প #বাংলাগল্প #emotionalstory",
+   "views": 1577998,
+   "day": "2026-12-22",
+   "blueprint": {
+    "premise_kind": "a multi-generational story about a woman's struggle for independence and the cycle of domestic expectations",
+    "structure": [
+     "childhood incident of drawing on the wall",
+     "mother's restrictive advice about 'her own home'",
+     "childhood dream of a yellow wall and jasmine plant",
+     "marriage and moving into the in-laws' house",
+     "attempt to paint the wall yellow and being scolded by the mother-in-law",
+     "realization of loss of personal space",
+     "mother-in-law's own suppressed dreams revealed",
+     "daughter's academic success and career",
+     "financial independence through savings",
+     "purchasing her own flat",
+     "reclaiming her identity and allowing her daughter to express herself"
+    ],
+    "hook": "a child drawing on a wall is immediately scolded by her mother, establishing a conflict between creativity and domestic rules",
+    "setting": "a middle-class home in a town, spanning several decades",
+    "era": "modern",
+    "mood": "sentimental, reflective, and empowering",
+    "pacing": "steady and narrative-driven",
+    "characters": [
+     {
+      "role": "Mitali (protagonist)",
+      "gender": "female",
+      "age": 24,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "long black",
+      "face": "expressive, oval",
+      "clothes": "red dress (child), pink saree (adult)",
+      "colours": [
+       "#FF0000",
+       "#FFC0CB"
+      ],
+      "accessories": "bindi",
+      "manner": "thoughtful, determined"
+     },
+     {
+      "role": "Mother",
+      "gender": "female",
+      "age": 50,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "grey bun",
+      "face": "stern but kind",
+      "clothes": "red blouse, white saree",
+      "colours": [
+       "#FF0000",
+       "#FFFFFF"
+      ],
+      "accessories": "bindi",
+      "manner": "traditional, authoritative"
+     },
+     {
+      "role": "Mother-in-law",
+      "gender": "female",
+      "age": 60,
+      "build": "thin",
+      "height": "average",
+      "skin": "brown",
+      "hair": "grey bun",
+      "face": "wrinkled, stern",
+      "clothes": "maroon blouse, grey saree",
+      "colours": [
+       "#800000",
+       "#808080"
+      ],
+      "accessories": "glasses",
+      "manner": "strict, traditional"
+     }
+    ],
+    "places": [
+     {
+      "name": "Living room",
+      "look": "minimalist, beige walls, framed pictures, calendar, simple furniture"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "crayon",
+      "look": "orange, standard size"
+     },
+     {
+      "name": "certificate",
+      "look": "white paper with formal text"
+     }
+    ],
+    "look": "2D vector animation, clean lines, flat colors, minimal shading",
+    "backgrounds": [
+     {
+      "place": "Living room",
+      "layers": "wall, floor, furniture",
+      "colours": [
+       "#F5F5DC"
+      ],
+      "light": "soft indoor light",
+      "moving": "none"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali draws a sun on the wall with a crayon",
+      "camera": "still"
+     },
+     {
+      "t": "0:04",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mother",
+      "action": "Mother enters and scolds Mitali",
+      "camera": "still"
+     },
+     {
+      "t": "0:08",
+      "shot": "close-up",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali looks confused",
+      "camera": "still"
+     },
+     {
+      "t": "0:12",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mother",
+      "action": "Mother explains marriage",
+      "camera": "still"
+     },
+     {
+      "t": "0:17",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali stands alone, thinking",
+      "camera": "still"
+     },
+     {
+      "t": "0:26",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali as an adult",
+      "camera": "still"
+     },
+     {
+      "t": "0:31",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali points to the wall",
+      "camera": "still"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mother-in-law",
+      "action": "Mother-in-law puts down tea cup",
+      "camera": "still"
+     },
+     {
+      "t": "0:44",
+      "shot": "close-up",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali looks sad",
+      "camera": "still"
+     },
+     {
+      "t": "0:49",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali visits her mother",
+      "camera": "still"
+     },
+     {
+      "t": "0:57",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Kakima",
+      "action": "Kakima asks when she is returning",
+      "camera": "still"
+     },
+     {
+      "t": "1:02",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali and Mother",
+      "action": "Mitali cries while talking to her mother",
+      "camera": "still"
+     },
+     {
+      "t": "1:11",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mother",
+      "action": "Mother comforts Mitali",
+      "camera": "still"
+     },
+     {
+      "t": "1:22",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mother",
+      "action": "Mother shows the certificate",
+      "camera": "still"
+     },
+     {
+      "t": "1:33",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali teaching",
+      "camera": "still"
+     },
+     {
+      "t": "1:36",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Arup",
+      "action": "Arup looks stern",
+      "camera": "still"
+     },
+     {
+      "t": "1:40",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali saving money",
+      "camera": "still"
+     },
+     {
+      "t": "1:48",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali",
+      "action": "Mitali holds the key",
+      "camera": "still"
+     },
+     {
+      "t": "1:55",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Arup",
+      "action": "Arup holds the deed",
+      "camera": "still"
+     },
+     {
+      "t": "2:01",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mitali and Arup",
+      "action": "Mitali smiles",
+      "camera": "still"
+     },
+     {
+      "t": "2:06",
+      "shot": "wide",
+      "place": "living room",
+      "who": "Mitali, Mother, Mother-in-law",
+      "action": "Housewarming",
+      "camera": "still"
+     },
+     {
+      "t": "2:10",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Mother-in-law",
+      "action": "Mother-in-law confesses",
+      "camera": "still"
+     },
+     {
+      "t": "2:21",
+      "shot": "close-up",
+      "place": "living room",
+      "who": "Mitali and Mother-in-law",
+      "action": "They hold hands",
+      "camera": "still"
+     },
+     {
+      "t": "2:27",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Titli",
+      "action": "Titli enters",
+      "camera": "still"
+     },
+     {
+      "t": "2:33",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Titli",
+      "action": "Titli draws on the wall",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "it resonates with the universal struggle of women balancing traditional expectations and personal aspirations",
+    "plot_two_lines": "Mitali, restricted by domestic norms, saves money from her job to buy her own flat. She eventually finds freedom and allows her daughter to express herself, breaking the cycle of suppression.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-23@13": {
+   "id": "zBcCqfNWyiU",
+   "title": "Four Kids' Unique DIY Hack! 😍 | Built Their Own Little Airplane | Hindi Animation",
+   "views": 1450495,
+   "day": "2026-12-22",
+   "blueprint": {
+    "premise_kind": "A group of children use their imagination and teamwork to build a large, functional-looking play structure from scrap materials.",
+    "structure": [
+     "Children are inspired by an airplane flying overhead.",
+     "They decide to build their own airplane out of mud and scrap.",
+     "They collect materials and start building the frame.",
+     "They refine the structure with wings, a cockpit, and windows.",
+     "They add details like wheels and a door.",
+     "They build interior seats and a control panel.",
+     "They decorate the interior with drawings and streamers.",
+     "They paint the exterior and name the plane 'Dosti Express'.",
+     "They establish a ticketing system for passengers.",
+     "They conduct a 'flight' with snacks and pretend play.",
+     "They add finishing touches like a bell and a decorative gate.",
+     "They take a group photo to commemorate their achievement."
+    ],
+    "hook": "The contrast between the real airplane in the sky and the children's immediate, enthusiastic reaction to build their own.",
+    "setting": "A rural village, late afternoon to dusk.",
+    "era": "Modern rural.",
+    "mood": "Whimsical, industrious, joyful, and nostalgic.",
+    "pacing": "Steady and rhythmic, focusing on the step-by-step construction process.",
+    "characters": [
+     {
+      "role": "Kabir (Pilot)",
+      "gender": "male",
+      "age": 10,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "round, expressive",
+      "clothes": "green shirt, brown shorts",
+      "colours": [
+       "#4CAF50",
+       "#795548"
+      ],
+      "accessories": "none",
+      "manner": "energetic, takes charge"
+     },
+     {
+      "role": "Girl (Passenger/Designer)",
+      "gender": "female",
+      "age": 10,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black, braided",
+      "face": "oval, bright",
+      "clothes": "pink salwar kameez",
+      "colours": [
+       "#E91E63"
+      ],
+      "accessories": "bangles",
+      "manner": "creative, organized"
+     }
+    ],
+    "places": [
+     {
+      "name": "Village clearing under a banyan tree",
+      "look": "Open dirt ground, large banyan tree with hanging roots, distant mud houses, lush green fields in the background."
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "Dosti Express (Mud Airplane)",
+      "look": "Large, hand-sculpted mud fuselage, cardboard wings, wooden wheels, painted blue and white with 'DOSTI EXPRESS' written on the side."
+     }
+    ],
+    "props": [
+     {
+      "name": "Cardboard boxes",
+      "look": "Brown, weathered, used for seats and structure."
+     },
+     {
+      "name": "Paint buckets",
+      "look": "Small, metal, containing blue and white paint."
+     }
+    ],
+    "look": "2D animation, clean bold outlines, vibrant flat colors with soft shading, detailed background art.",
+    "backgrounds": [
+     {
+      "place": "Village clearing",
+      "layers": "Sky, distant trees, mud houses, foreground dirt ground",
+      "colours": [
+       "#87CEEB",
+       "#4CAF50",
+       "#D2B48C"
+      ],
+      "light": "Golden hour sunlight",
+      "moving": "Birds flying, wind in trees"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "four children",
+      "action": "riding bicycles",
+      "camera": "still"
+     },
+     {
+      "t": "0:03",
+      "shot": "low angle",
+      "place": "clearing",
+      "who": "four children",
+      "action": "looking up at plane",
+      "camera": "pan"
+     },
+     {
+      "t": "0:10",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "drawing plane in dirt",
+      "camera": "still"
+     },
+     {
+      "t": "0:26",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "collecting mud",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "shaping mud frame",
+      "camera": "still"
+     },
+     {
+      "t": "0:56",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "adding wings",
+      "camera": "still"
+     },
+     {
+      "t": "1:06",
+      "shot": "close",
+      "place": "clearing",
+      "who": "two boys",
+      "action": "smoothing mud wings",
+      "camera": "still"
+     },
+     {
+      "t": "1:24",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "making windows",
+      "camera": "still"
+     },
+     {
+      "t": "1:33",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "attaching wheels",
+      "camera": "still"
+     },
+     {
+      "t": "1:43",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "opening door",
+      "camera": "still"
+     },
+     {
+      "t": "1:52",
+      "shot": "medium",
+      "place": "inside plane",
+      "who": "children",
+      "action": "entering plane",
+      "camera": "still"
+     },
+     {
+      "t": "2:01",
+      "shot": "medium",
+      "place": "inside plane",
+      "who": "children",
+      "action": "placing cardboard seats",
+      "camera": "still"
+     },
+     {
+      "t": "2:16",
+      "shot": "close",
+      "place": "inside plane",
+      "who": "boy",
+      "action": "installing control panel",
+      "camera": "still"
+     },
+     {
+      "t": "2:20",
+      "shot": "medium",
+      "place": "inside plane",
+      "who": "children",
+      "action": "decorating with streamers",
+      "camera": "still"
+     },
+     {
+      "t": "2:29",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "painting plane exterior",
+      "camera": "still"
+     },
+     {
+      "t": "2:39",
+      "shot": "close",
+      "place": "clearing",
+      "who": "children",
+      "action": "writing 'DOSTI EXPRESS'",
+      "camera": "still"
+     },
+     {
+      "t": "2:48",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "boarding plane",
+      "camera": "still"
+     },
+     {
+      "t": "2:57",
+      "shot": "medium",
+      "place": "inside plane",
+      "who": "children",
+      "action": "pretend eating snacks",
+      "camera": "still"
+     },
+     {
+      "t": "3:06",
+      "shot": "medium",
+      "place": "inside plane",
+      "who": "children",
+      "action": "looking out window",
+      "camera": "still"
+     },
+     {
+      "t": "3:16",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "adding storage box",
+      "camera": "still"
+     },
+     {
+      "t": "3:25",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "setting up ticket counter",
+      "camera": "still"
+     },
+     {
+      "t": "3:44",
+      "shot": "medium",
+      "place": "inside plane",
+      "who": "girl",
+      "action": "announcing flight",
+      "camera": "still"
+     },
+     {
+      "t": "4:02",
+      "shot": "medium",
+      "place": "clearing",
+      "who": "children",
+      "action": "attaching bell",
+      "camera": "still"
+     },
+     {
+      "t": "4:21",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "taking photo",
+      "camera": "still"
+     },
+     {
+      "t": "5:17",
+      "shot": "wide",
+      "place": "clearing",
+      "who": "children",
+      "action": "posing by plane",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "It taps into the universal childhood desire for creative, collaborative play and world-building.",
+    "plot_two_lines": "A group of village children are inspired by an airplane to build their own model out of mud and scrap. They work together to finish, decorate, and operate their 'Dosti Express' airplane.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -2691,6 +3309,8 @@
   "HYiwRHFsFdY",
   "LNUuyKG0-e8",
   "LOLWQNlXR-k",
-  "bWPjXORoZWs"
+  "bWPjXORoZWs",
+  "v_8KJX-xWNI",
+  "zBcCqfNWyiU"
  ]
 }

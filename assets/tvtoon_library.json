@@ -14208,6 +14208,522 @@
     ],
     "unlike_others": 2
    }
+  },
+  "lib_k_maya_56d21": {
+   "spec": {
+    "name_bn": "Maya",
+    "name_en": "lib_k_maya_56d21",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.862,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.835,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.081,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "round",
+     "nose_size": 1.09,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.594,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.0,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#8a5a32",
+     "saree": "#f48fb1",
+     "border": "#f9c02a",
+     "blouse": "#7a1a2a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings",
+     "glasses_round"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Maya"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "young Bengali female artisan, age 24, average build, brown skin, long black hair tied in a loose braid, expressive oval face, wearing pink cotton saree with yellow border, red bindi, thoughtful and determined gaze | Mother-in-law; female; age 60; build: thin; height: average; skin: brown; hair: grey bun; face: wrinkled, stern; clothes: maroon blouse, grey saree; accessories: glasses; manner: strict, traditional",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "হলুদ দেওয়ালের গোপন রহস্য 🎨 | Yellow Wall Mystery | Bangla Cartoon Golpo 2026",
+   "key": "",
+   "made": "2026-12-22T17:34+00:00",
+   "check": {
+    "front_side_pixels": [
+     61525,
+     29305
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_malati_be983": {
+   "spec": {
+    "name_bn": "Malati",
+    "name_en": "lib_k_malati_be983",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.794,
+    "heads": 4.3,
+    "head": {
+     "shape": "square",
+     "w": 0.784,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.061,
+     "eye_spacing": 0.4,
+     "iris": "#3a2a1a",
+     "nose": "button",
+     "nose_size": 1.1,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.558,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#c8c8c0",
+     "saree": "#8a8a84",
+     "border": "#8a8a84",
+     "blouse": "#7a1a2a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [
+     "glasses_round"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Malati"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "elderly aunt, age 60, thin build, brown skin, grey hair in a neat bun, wrinkled stern face, wearing maroon blouse and grey saree, round wire spectacles, traditional manner | Mother-in-law; female; age 60; build: thin; height: average; skin: brown; hair: grey bun; face: wrinkled, stern; clothes: maroon blouse, grey saree; accessories: glasses; manner: strict, traditional",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "হলুদ দেওয়ালের গোপন রহস্য 🎨 | Yellow Wall Mystery | Bangla Cartoon Golpo 2026",
+   "key": "",
+   "made": "2026-12-22T17:34+00:00",
+   "check": {
+    "front_side_pixels": [
+     50779,
+     26416
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_harinath_ede70": {
+   "spec": {
+    "name_bn": "Harinath",
+    "name_en": "lib_k_harinath_ede70",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.976,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.973,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 1.14,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.25,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#c8c8c0",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Harinath"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "greedy village landlord, age 55, stout build, balding grey hair, narrow greedy eyes, wearing white kurta, dark brown vest, heavy gold ring on index finger",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "হলুদ দেওয়ালের গোপন রহস্য 🎨 | Yellow Wall Mystery | Bangla Cartoon Golpo 2026",
+   "key": "",
+   "made": "2026-12-22T17:34+00:00",
+   "check": {
+    "front_side_pixels": [
+     74215,
+     41445
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bhimchandra_da403": {
+   "spec": {
+    "name_bn": "Bhimchandra",
+    "name_en": "lib_k_bhimchandra_da403",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.955,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.883,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.99,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a1a10",
+     "kurta": "#1e5aa8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#e8e8e0"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Bhimchandra"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "a proud wealthy village merchant about 50, heavy build, dark skin, thick grey moustache, wearing a glossy dark blue silk kurta, heavy gold chain around neck, white dhoti, dark brown sandals",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "নলেন গুড় এক্সপ্রেস | Winter Magic Train Mystery! 🚂❄️ | Bangla Cartoon Golpo 2026",
+   "key": "",
+   "made": "2026-12-22T18:08+00:00",
+   "check": {
+    "front_side_pixels": [
+     72549,
+     40342
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_tutu_99ab6": {
+   "spec": {
+    "name_bn": "Tutu",
+    "name_en": "lib_k_tutu_99ab6",
+    "category": "boy",
+    "sample": false,
+    "age": 9,
+    "personality": "a naughty, curious boy who loves football and mangoes; brave in daylight, scared at night",
+    "voice": "boy",
+    "height": 0.564,
+    "heads": 3.3,
+    "head": {
+     "shape": "long",
+     "w": 0.937,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.096,
+     "eye_spacing": 0.42,
+     "iris": "#3a2412",
+     "nose": "long",
+     "nose_size": 0.91,
+     "mouth_w": 0.95,
+     "brow_thick": 1.0,
+     "eye_y": 0.46,
+     "child": 1,
+     "mouth_y": 0.18
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.558,
+     "chest": 0.6,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.38,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "sandal",
+     "foot": 1.1,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "tshirt": "#f9c02a",
+     "stripe": "#f4f1de",
+     "shorts": "#1e5aa8",
+     "shoe": "#333344",
+     "lip": "#9a5040"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Tutu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "an energetic Bengali boy of 9, short spiky black hair, mischievous grin, wheatish skin, bright yellow half-sleeved t-shirt, dark blue shorts, blue canvas sneakers | Girl (Passenger/Designer); female; age 10; build: thin; height: average; skin: wheatish; hair: long black, braided; face: oval, bright; clothes: pink salwar kameez; accessories: bangles; manner: creative, organized",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "নলেন গুড় এক্সপ্রেস | Winter Magic Train Mystery! 🚂❄️ | Bangla Cartoon Golpo 2026",
+   "key": "",
+   "made": "2026-12-22T18:08+00:00",
+   "check": {
+    "front_side_pixels": [
+     31380,
+     17784
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_tara_497b4": {
+   "spec": {
+    "name_bn": "tara",
+    "name_en": "lib_k_tara_497b4",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.882,
+    "heads": 5.0,
+    "head": {
+     "shape": "square",
+     "w": 0.905,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.077,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "long",
+     "nose_size": 1.03,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "braid_long"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a2a2a",
+     "saree": "#e0b030",
+     "border": "#c62828",
+     "blouse": "#e0b030",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings",
+     "crown"
+    ],
+    "sample": false
+   },
+   "names": [
+    "tara"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Ma Tara of Tarapith as Bama saw her: a goddess with a deep-blue body, four arms, long open black hair, a golden crown, a red saree with a gold border, gold ornaments, a sword and a blue lotus in her hands, a fierce yet motherly face with her tongue out (lolling) whenever she is silent, a soft divine glow",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা - পর্ব ৮: কৌশিকী অমাবস্যার রাতে মা তারার দর্শন 🌺",
+   "key": "",
+   "made": "2026-12-22T18:25+00:00",
+   "check": {
+    "front_side_pixels": [
+     70985,
+     34144
+    ],
+    "unlike_others": 2
+   }
   }
  }
 }

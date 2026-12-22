@@ -1,25 +1,24 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-20T07:34+00:00",
+  "made": "2026-12-22T19:32+00:00",
   "lessons": [
-   "Focus heavily on traditional moral stories, folk tales, and regional legends like 'লোভী স্যাকরা' and winter-themed fables, as they achieve significantly higher view counts than mythologies.",
-   "Keep standard narrative pacing tight because viewers frequently drop off around chapter 3, requiring faster conflict setups and earlier hooks.",
-   "Target runtime lengths around 8 to 12 minutes based on audience retention patterns for top-performing daily uploads.",
-   "Include relatable common characters like greedy merchants, clever craftsmen, and simple villagers who face instant poetic justice.",
-   "Design satisfying, clear moral endings that resolve all tension quickly to prevent late-video drop-offs."
+   "Prioritize 'Kahani' (standalone moral stories) over long-form series, as they consistently generate higher views and retention.",
+   "Ensure the first 30 seconds (the 'hook') contain immediate conflict or a mystery, as most viewers drop off at the 3% mark.",
+   "Keep story pacing tight; the highest-performing videos (e.g., 'Greedy Metalsmith') maintain interest by resolving small sub-plots quickly.",
+   "Use relatable, everyday settings (winter, village fairs, kitchens) mixed with a single 'magical' element to increase engagement.",
+   "End episodes with a clear, open-ended question or a moral dilemma to encourage the comment section activity that drives algorithm reach."
   ],
   "titles": [
-   "Titles that emphasize direct consequences, punishment, or greed (e.g., 'লোভী সেকরার সাজা!') generate higher curiosity clicks.",
-   "Using bright, highly emotional emojis (🪙, 😱, ❄️) combined with a high-stakes local mystery drastically improves title click-throughs.",
-   "Keeping titles concise and focused on a single striking object or twist (like 'জাদুকরী লেপ' or 'সোনালী গুড়') performs much better than long, convoluted descriptions."
+   "Use high-contrast emotional triggers like 'Greedy', 'Mystery', or 'Punishment' to drive clicks.",
+   "Include specific, intriguing nouns (e.g., 'Magic Mirror', 'Golden Jaggery', 'Mysterious Trunk') rather than generic series labels.",
+   "Keep titles under 60 characters to ensure they are fully readable on mobile devices, where most viewers consume the content."
   ],
   "requests": [
-   "Stories featuring hot winter tea and cozy family moments",
-   "Tales about honesty and receiving unexpected gifts",
-   "Accounts of simple, unwavering devotion and pure faith like young Bama",
-   "Interactive moral choices or quiz scenarios about what the viewer would do in the protagonist's place",
-   "Mysteries involving hidden boxes, secret vaults, and magical items",
-   "Discussions and tales involving local fortune tellers and astrology warnings"
+   "Viewers enjoy interactive quizzes related to the story's moral dilemmas.",
+   "Audience interest in spiritual and historical locations like 'Tarapith' is high.",
+   "Viewers want to discuss character motivations (e.g., 'Would you forgive the greedy character?').",
+   "There is a preference for stories involving food-based magic or winter-themed mysteries.",
+   "Audience likes to share personal experiences related to the story's setting or theme."
   ]
  }
 }

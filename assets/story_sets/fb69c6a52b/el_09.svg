@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Style Wooden Potter Wheel (Chak) -->
+  
+  <!-- Ground Patch / Mud floor under the wheel -->
+  <path d="M40,360 C120,340 280,340 360,360 C390,370 400,390 400,400 L0,400 C0,390 10,370 40,360 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M70,375 C150,365 250,365 330,375 C350,380 370,390 380,400 L20,400 C30,390 50,380 70,375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Grass tufts near the base (Leaf green #228B22 & #4f7a4a) -->
+  <g stroke="#1b1410" stroke-width="4" stroke-linejoin="round">
+    <path d="M35,400 L30,375 L45,390 Z" fill="#228B22"/>
+    <path d="M42,400 L50,370 L55,395 Z" fill="#4f7a4a"/>
+    <path d="M360,400 L370,370 L355,390 Z" fill="#228B22"/>
+    <path d="M350,400 L340,375 L345,395 Z" fill="#4f7a4a"/>
+  </g>
+
+  <!-- Heavy Circular Stone/Wood Bottom Base (Pivot block) -->
+  <ellipse cx="200" cy="355" rx="130" ry="35" fill="#6e5440" stroke="#1b1410" stroke-width="6"/>
+  <ellipse cx="200" cy="345" rx="120" ry="28" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="200" cy="340" rx="100" ry="20" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Wooden Support Struts & Axle housing -->
+  <path d="M170,345 L150,385 L180,390 L190,350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M230,345 L250,385 L220,390 L210,350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  
+  <!-- Central Pivot Spindle (Vertical Axis) -->
+  <rect x="188" y="160" width="24" height="190" fill="#8e5e44" stroke="#1b1410" stroke-width="5" rx="4"/>
+  <rect x="194" y="160" width="12" height="190" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- THE MAIN HEAVY TURNING WHEEL (Disk) - Angled Perspective -->
+  <!-- Wheel Outer Rim (Thickness) -->
+  <ellipse cx="200" cy="225" rx="150" ry="45" fill="#6e5440" stroke="#1b1410" stroke-width="6"/>
+  
+  <!-- Wheel Top Flat Surface (Heavy Stone & Wood Composite) -->
+  <ellipse cx="200" cy="215" rx="145" ry="40" fill="#cdb592" stroke="#1b1410" stroke-width="6"/>
+  
+  <!-- Inner Wood Texture Planks / Segments on the wheel -->
+  <path d="M70,215 C70,195 330,195 330,215 C330,235 70,235 70,215 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  <path d="M90,200 C130,185 270,185 310,200 C270,215 130,215 90,200 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Heavy Stone Weight Segments embedded in rim (Darker cel-shade) -->
+  <ellipse cx="200" cy="235" rx="120" ry="25" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="200" cy="230" rx="110" ry="20" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Momentum / Spin Pegs (Handles on the wheel edge used to spin it) -->
+  <circle cx="65" cy="215" r="10" fill="#FFA500" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="335" cy="215" r="10" fill="#FFA500" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="65" cy="215" r="4" fill="#6e5440" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="335" cy="215" r="4" fill="#6e5440" stroke="#1b1410" stroke-width="3"/>
+
+  <!-- Center Hub of the Wheel -->
+  <ellipse cx="200" cy="215" rx="25" ry="12" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="200" cy="212" rx="18" ry="8" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Wet Clay Lump on the Center (Ready for shaping, vibrant terracotta/orange tone #FFA500) -->
+  <path d="M175,210 C170,170 230,170 225,210 C235,220 165,220 175,210 Z" fill="#FFA500" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Clay highlight / cel shade -->
+  <path d="M185,195 C190,185 210,185 215,195 C210,200 190,200 185,195 Z" fill="#cdb592" stroke="#1b1410" stroke-width="3"/>
+
+  <!-- Decorative traditional Bengali floral/dot motifs on the wheel body (Yellow-Orange & Green accents) -->
+  <circle cx="120" cy="225" r="4" fill="#FFA500" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="150" cy="230" r="4" fill="#228B22" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="250" cy="230" r="4" fill="#228B22" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="280" cy="225" r="4" fill="#FFA500" stroke="#1b1410" stroke-width="3"/>
+
+</svg>

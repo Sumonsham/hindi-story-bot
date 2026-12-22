@@ -5086,7 +5086,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5136,7 +5136,7 @@
    "yt_views": 3,
    "yt_avg_s": 23,
    "yt_avg_pct": 2.9,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5387,7 +5387,7 @@
    "yt_views": 5,
    "yt_avg_s": 8,
    "yt_avg_pct": 0.9,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5429,13 +5429,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 135,
+   "views": 136,
    "length_s": 839,
    "yt_views": 135,
    "yt_avg_s": 85,
    "yt_avg_pct": 10.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5771,7 +5771,7 @@
    "yt_avg_s": 22,
    "yt_avg_pct": 3.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6102,11 +6102,11 @@
    "comments": 1,
    "views": 78,
    "length_s": 705,
-   "yt_views": 77,
-   "yt_avg_s": 71,
-   "yt_avg_pct": 10,
+   "yt_views": 78,
+   "yt_avg_s": 72,
+   "yt_avg_pct": 10.1,
    "yt_drop_at": 3,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6548,13 +6548,13 @@
   "stats": {
    "likes": 5,
    "comments": 1,
-   "views": 137,
+   "views": 142,
    "length_s": 1137,
-   "yt_views": 113,
-   "yt_avg_s": 62,
-   "yt_avg_pct": 5.5,
+   "yt_views": 139,
+   "yt_avg_s": 61,
+   "yt_avg_pct": 5.4,
    "yt_drop_at": 3,
-   "checked": "2026-12-19T15:44+00:00"
+   "checked": "2026-12-22T19:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7083,7 +7083,8 @@
   "title_test": {
    "result": "kept",
    "views": 112
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-19T18:33+00:00",
@@ -7411,6 +7412,10 @@
    "yt_views": 44,
    "yt_analytics_wait": true,
    "checked": "2026-12-22T07:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 119
   }
  },
  {
@@ -7448,6 +7453,15 @@
   "riddle": {
    "q": "কোন জিনিস কাটলে আলাদা হয় না, বরং জোড়া লেগে যায়?",
    "a": "নদী"
+  },
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 110,
+   "length_s": 521,
+   "yt_views": 110,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-22T19:34+00:00"
   }
  },
  {
@@ -7478,7 +7492,16 @@
   "facebook": "1616389737173920",
   "youtube": "ufjgEElSsbY",
   "fb_reel": "1209105701791922",
-  "fb_story": "1857187175506694"
+  "fb_story": "1857187175506694",
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 40,
+   "length_s": 332,
+   "yt_views": 40,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-22T19:34+00:00"
+  }
  },
  {
   "date": "2026-12-22T09:27+00:00",
@@ -7507,5 +7530,55 @@
   "fb_reel": "2133108477367478",
   "fb_story": "1694275552168059",
   "yt_short": "q01_PO_K0IM"
+ },
+ {
+  "date": "2026-12-22T21:31+00:00",
+  "lang": "bn",
+  "slot": "2026-12-23@7",
+  "pending_comments": [
+   {
+    "id": "2911309645919165",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1932486668167283"
+   },
+   {
+    "id": "1160690726321494",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1932486668167283"
+   },
+   {
+    "id": "1932486668167283",
+    "text": "নিজের স্বপ্ন বাঁচাতে গিয়ে তোমরা কী করতে, কমেন্টে জানাও! 🎨\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2911309645919165",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1932486668167283"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "হলুদ দেওয়ালের গোপন রহস্য 🎨 | Yellow Wall Mystery | Bangla Cartoon Golpo ২০২৬",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "হলুদ থামের পেছনে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "সততা ও বুদ্ধির জোর থাকলে কোনো চক্রান্তই সত্যকে ঢাকতে পারে না।",
+  "title_b": "কারখানার আসল রহস্য! 🎨 | Bangla Golpo 2026",
+  "question_post": null,
+  "facebook": "1932486668167283",
+  "youtube": "bVTDhbankng",
+  "fb_reel": "2911309645919165",
+  "fb_story": "3875789399251543",
+  "fb_reel2": "1160690726321494",
+  "coloring": "122143762604735948",
+  "yt_short": "gkxnFUYL4Dc"
  }
 ]

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="vibrant-yellow-wall">
+    <!-- Base wall: Bright yellow lime wall -->
+    <rect x="20" y="80" width="360" height="320" fill="#FFD700" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Wall cel-shade shadow -->
+    <path d="M355 80 L380 80 L380 400 L355 400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Painted Folk Art: Blue Bird 1 (Left) -->
+    <path d="M70 180 C80 160 110 160 120 180 C125 190 120 205 100 210 L75 205 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+    <circle cx="110" cy="175" r="4" fill="#FFD700" stroke="#1b1410" stroke-width="3" />
+    <path d="M65 185 L50 180 L60 192 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+    <path d="M90 210 L85 230 L95 220 L105 230 L100 210 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Painted Folk Art: Blue Bird 2 (Center-Right) -->
+    <path d="M240 260 C250 240 280 240 290 260 C295 270 290 285 270 290 L245 285 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+    <circle cx="280" cy="255" r="4" fill="#FFD700" stroke="#1b1410" stroke-width="3" />
+    <path d="M235 265 L220 260 L230 272 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+    <path d="M260 290 L255 310 L265 300 L275 310 L270 290 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Painted Folk Art: Blue Bird 3 (Upper Right) -->
+    <path d="M300 120 C310 100 340 100 350 120 C355 130 350 145 330 150 L305 145 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+    <circle cx="340" cy="115" r="4" fill="#FFD700" stroke="#1b1410" stroke-width="3" />
+    <path d="M295 125 L280 120 L290 132 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Architectural base plinth (Brown base) -->
+    <path d="M10 370 L390 370 L390 400 L10 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+    <path d="M10 370 L390 370 L390 380 L10 380 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wall cracks and aging details (distinct shapes) -->
+    <path d="M150 80 L145 110 L155 130 L150 150" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M145 110 L135 120" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M280 300 L295 330 L285 350" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wooden framed window embedded in the wall -->
+    <rect x="160" y="160" width="80" height="120" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <rect x="170" y="170" width="60" height="100" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <!-- Window pane dividers -->
+    <line x1="200" y1="170" x2="200" y2="270" stroke="#1b1410" stroke-width="5" />
+    <line x1="170" y1="220" x2="230" y2="220" stroke="#1b1410" stroke-width="5" />
+    <!-- Window sill -->
+    <path d="M150 280 L250 280 L260 290 L140 290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+  </g>
+</svg>

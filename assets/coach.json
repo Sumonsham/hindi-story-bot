@@ -1,5 +1,5 @@
 {
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -160,6 +160,10 @@
   "2026-12-22": {
    "yt": 16,
    "fb": 211
+  },
+  "2026-12-23": {
+   "yt": 18,
+   "fb": 211
   }
  },
  "openings": {},
@@ -168,11 +172,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 16 subscriber (+0 আজ, +5 এই সপ্তাহে)",
+   "▶️ YouTube: 18 subscriber (+2 আজ, +6 এই সপ্তাহে)",
    "📘 Facebook: 211 follower (+0 আজ, +8 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 3% দেখা হচ্ছে",
+   "📺 গড়ে ভিডিওর 5% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
-   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 137)"
+   "🏆 সেরা: শীতের হাটে জাদুকরী কাঠ ও মন্ত্রীর জব্দ! 😂 গোপাল ভা (👁 440)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -180,32 +184,33 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "rows": 20,
   "rules": [
-   "Keep story intros under 15 seconds; start with a conflict or a question immediately.",
-   "Reduce video length to 5-8 minutes to improve retention rates.",
-   "Create unique, high-contrast thumbnails for every video instead of using repetitive templates.",
-   "Vary the story themes; stop posting back-to-back episodes of the same series in a single day."
+   "Cut video duration down to 6-8 minutes to improve average view percentage and pacing.",
+   "Replace slow sound/voice atmospheric intros with an immediate 5-second hook dialogue or high-stakes action scene.",
+   "Stop repetitive keywords like 'নলেন গুড়', 'কুয়াশা', or duplicate 'সাইকেল মিস্ত্রি' plots across consecutive uploads.",
+   "Diversify content by introducing classic folk and witty humor instead of endless multi-part biographical episodes."
   ],
   "more": [
-   "moral",
+   "gopal",
    "funny",
-   "fairy",
-   "bedtime"
+   "panchatantra",
+   "witty"
   ],
   "fewer": [
    "bamakhepa",
    "kahani"
   ],
   "diagnosis_bn": [
-   "ভিউয়াররা ভিডিওর শুরুতে বেশিক্ষণ থাকছেন না (avg_pct মাত্র ৫-১৪%), যার মানে গল্পের শুরুটা আকর্ষণীয় নয়।",
-   "একই ধরনের 'kahani' এবং 'bamakhepa' সিরিজ বারবার আপলোড করায় দর্শকদের আগ্রহ কমে যাচ্ছে।",
-   "ভিডিওর দৈর্ঘ্য ১৫-১৮ মিনিট বাচ্চাদের জন্য খুব বেশি, তাই মাঝপথেই তারা ভিডিও ছেড়ে চলে যাচ্ছে।"
+   "দর্শকরা ভিডিওর শুরুতেই ছেড়ে চলে যাচ্ছে; রিপোর্ট করা প্রায় সব ভিডিওতেই yt_drop_at_pct মাত্র ৩%, অর্থাৎ শুরুর কয়েক সেকেন্ডেই অডিয়েন্স ড্রপ হচ্ছে।",
+   "ভিডিওর গড় দেখার হার (yt_avg_pct) খুব কম (৮.৯% থেকে ১৭.৩%), ১৫-১৭ মিনিটের দীর্ঘ ভিডিওতে গড়ে দর্শকরা মাত্র দেড় থেকে দুই মিনিট থাকছে।",
+   "বামাক্ষ্যাপা সিরিজের ভিউ পর্ব ১-এ ১৫৩ ও পর্ব ৩-এ ৩১৮ থাকলেও পর্ব ৫-এ ৩০ ও পর্ব ৬-এ ৪৪-এ নেমে এসেছে, যা দেখাচ্ছে পর্বভিত্তিক ধারাবাহিক গল্প দর্শক ধরে রাখতে পারছে না।",
+   "চ্যানেলে কেবল দুটি ধরন (bamakhepa এবং kahani) বারবার দেওয়া হচ্ছে এবং নলেন গুড়, কুয়াশা ও মায়াবী ট্রাঙ্ক নিয়ে শিরোনাম পুনরাবৃত্তি হচ্ছে, যার ফলে নতুন দর্শক আকৃষ্ট হচ্ছে না।"
   ],
   "policy_bn": [
-   "একই ধরনের কন্টেন্ট বারবার আপলোড করলে ইউটিউব 'Repetitive Content' হিসেবে চিহ্নিত করতে পারে।",
-   "ভিডিওর শুরুতে আকর্ষণ না থাকলে 'Low-effort content' হিসেবে ফেসবুকের মনিটাইজেশন বাধাগ্রস্ত হতে পারে।"
+   "একই বিষয়বস্তু ও একই ধরনের টাইটেল বারবার ব্যবহার করায় YouTube-এর 'repetitive or mass-produced content' নীতি লঙ্ঘনের ঝুঁকি রয়েছে।",
+   "বাচ্চাদের উপযোগী কার্টুনে 'ভণ্ড জ্যোতিষী' বা 'শ্মশান' জাতীয় বিষয়বস্তু সঠিক 'Made for Kids' রেটিংয়ের বিভ্রান্তি তৈরি করতে পারে।"
   ],
   "data_enough": true
  }

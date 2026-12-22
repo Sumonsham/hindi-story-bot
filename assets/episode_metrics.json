@@ -1271,5 +1271,85 @@
    }
   },
   "facebook": {}
+ },
+ "mCFwphxIXEM": {
+  "title": "লোভী কুমোর ও মায়াবী উনুন",
+  "date": "2026-12-19T02:11",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 1,
+   "watch_min": 0,
+   "avg_s": 0,
+   "avg_pct": 0.0,
+   "subs": 0,
+   "sources": {
+    "NO_LINK_OTHER": 100.0
+   }
+  },
+  "facebook": {}
+ },
+ "D6YUb7TlRmQ": {
+  "title": "ভণ্ড জ্যোতিষীর রাশিফাঁদ! 😱🔮 | Bhuter Cartoon Style Golpo",
+  "date": "2026-12-19T04:45",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 127,
+   "watch_min": 194,
+   "avg_s": 90,
+   "avg_pct": 10.3,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 90.6,
+    "SUBSCRIBER": 4.7,
+    "YT_OTHER_PAGE": 3.9,
+    "YT_SEARCH": 0.8,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 9.7,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 8.9
+   }
+  },
+  "facebook": {}
+ },
+ "M8-lAMNBKwY": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৪: সাধক মা তারা বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে 🌺",
+  "date": "2026-12-19T18:33",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 44,
+   "watch_min": 32,
+   "avg_s": 42,
+   "avg_pct": 6.6,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 93.2,
+    "SUBSCRIBER": 2.3,
+    "YT_CHANNEL": 2.3,
+    "YT_SEARCH": 2.3,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 95,
+   "at_25pct": 5.0,
+   "biggest_drop": {
+    "at_pct": 11,
+    "lost_pct": 7.5
+   }
+  },
+  "facebook": {}
  }
 }

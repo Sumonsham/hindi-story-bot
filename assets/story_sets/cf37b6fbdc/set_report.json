@@ -1,0 +1,135 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Tarapith cremation ground at night",
+   "hour": 23.0,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Near the dark waters of river Dwarka",
+   "hour": 23.5,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Under the shadows of old trees",
+   "hour": 0.0,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Beside the burning ghat",
+   "hour": 1.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Path near the cremation ground",
+   "hour": 2.0,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Near the shimul tree",
+   "hour": 3.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Deep inside the mahashmashan",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Walking toward the temple",
+   "hour": 18.5,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Inside the temple courtyard",
+   "hour": 19.0,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Temple entrance",
+   "hour": 19.5,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Near the temple steps",
+   "hour": 20.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Under the portico",
+   "hour": 20.3,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Village crossing",
+   "hour": 15.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Back under the shimul tree",
+   "hour": 22.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Cremation ground at dusk",
+   "hour": 17.5,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "Under the starry sky",
+   "hour": 23.8,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 24,
+  "procedural": 44
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/cf37b6fbdc",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "clay oil lamp",
+  "brass bell",
+  "copper incense holder",
+  "wooden log",
+  "earthen pitcher",
+  "wicker flower basket"
+ ],
+ "reference": false
+}

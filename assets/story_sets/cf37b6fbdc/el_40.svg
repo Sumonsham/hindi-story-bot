@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Temple Gateway (Night Scene) -->
+  
+  <!-- Outer Arch Structure / Base -->
+  <path d="M 60 400 L 60 170 C 60 90, 120 50, 200 50 C 280 50, 340 90, 340 170 L 340 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+  
+  <!-- Inner Cutout (Gateway Opening) - Night Sky & Foliage visible inside -->
+  <path d="M 120 400 L 120 190 C 120 130, 155 100, 200 100 C 245 100, 280 130, 280 190 L 280 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  
+  <!-- Terracotta Plaque Frieze - Left Pillar -->
+  <rect x="75" y="190" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  <rect x="75" y="240" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  <rect x="75" y="290" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  <rect x="75" y="340" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  
+  <!-- Terracotta Plaque Frieze - Right Pillar -->
+  <rect x="295" y="190" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  <rect x="295" y="240" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  <rect x="295" y="290" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+  <rect x="295" y="340" width="30" height="40" fill="#e67e22" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Shadow overlays for cel-shading (Right side) -->
+  <path d="M 200 50 C 280 50, 340 90, 340 170 L 340 400 L 280 400 L 280 190 C 280 130, 245 100, 200 100 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Terracotta Arch Carvings (Top Curve) -->
+  <path d="M 85 170 C 85 105, 135 70, 200 70 C 265 70, 315 105, 315 170 Z" fill="none" stroke="#1b1410" stroke-width="5" />
+  <path d="M 100 170 C 100 115, 145 85, 200 85 C 255 85, 300 115, 300 170 Z" fill="#e67e22" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Decorative Terracotta Motifs along Arch -->
+  <circle cx="200" cy="80" r="10" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <circle cx="160" cy="85" r="8" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <circle cx="240" cy="85" r="8" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <circle cx="120" cy="105" r="8" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <circle cx="280" cy="105" r="8" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Base platform steps -->
+  <rect x="40" y="380" width="320" height="20" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+  <rect x="20" y="390" width="360" height="10" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Overgrown Foliage (Bengali Tropical Style) -->
+  <path d="M 40 400 L 40 330 C 50 320, 70 330, 80 310 C 90 290, 80 270, 100 250 L 120 400 Z" fill="#229954" stroke="#1b1410" stroke-width="5" />
+  <path d="M 360 400 L 360 340 C 350 330, 330 335, 320 315 C 310 295, 325 275, 305 260 L 280 400 Z" fill="#229954" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Individual Leaf Shapes for Richness -->
+  <path d="M 70 350 C 40 340, 20 370, 50 390 Z" fill="#229954" stroke="#1b1410" stroke-width="4" />
+  <path d="M 90 310 C 60 300, 50 330, 75 350 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 330 350 C 360 340, 380 370, 350 390 Z" fill="#229954" stroke="#1b1410" stroke-width="4" />
+  <path d="M 310 320 C 340 310, 350 330, 325 350 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Hanging Vines / Roots -->
+  <path d="M 85 170 C 80 200, 95 220, 85 250" fill="none" stroke="#1b1410" stroke-width="5" />
+  <path d="M 315 170 C 320 200, 305 230, 315 260" fill="none" stroke="#1b1410" stroke-width="5" />
+  <circle cx="85" cy="255" r="4" fill="#229954" stroke="#1b1410" stroke-width="4" />
+  <circle cx="315" cy="265" r="4" fill="#229954" stroke="#1b1410" stroke-width="4" />
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bg-ground">
+    <!-- Ground / Earth at the bottom -->
+    <path d="M 0,330 Q 150,310 400,330 L 400,400 L 0,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 0,350 Q 200,340 400,360 L 400,400 L 0,400 Z" fill="#1b2410" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+  <g id="mud-pitcher-ghata">
+    <!-- Shadow beneath pitcher -->
+    <ellipse cx="200" cy="380" rx="70" ry="15" fill="#1b2410" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Pitcher Base / Lower Body -->
+    <path d="M 140,310 C 110,310 110,370 200,370 C 290,370 290,310 260,310 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 140,310 C 110,310 110,370 200,370 C 200,370 170,330 150,310 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Pitcher Widest Belly -->
+    <path d="M 125,240 C 90,270 110,320 140,310 C 170,300 170,260 125,240 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 275,240 C 310,270 290,320 260,310 C 230,300 230,260 275,240 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 125,240 C 100,210 300,210 275,240 C 250,270 230,310 200,310 C 170,310 150,270 125,240 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Belly cel-shade / highlight side -->
+    <path d="M 200,220 C 250,220 270,250 275,240 C 250,270 230,310 200,310 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Traditional Painted Motif on Ghata (Red stripe/symbol) -->
+    <path d="M 155,255 Q 200,285 245,255 Q 200,270 155,255 Z" fill="#e74c3c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 165,245 Q 200,275 235,245 Q 200,260 165,245 Z" fill="#e74c3c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Pitcher Shoulder & Neck -->
+    <path d="M 155,200 C 140,220 260,220 245,200 C 230,180 170,180 155,200 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 170,160 C 160,180 240,180 230,160 C 220,140 180,140 170,160 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Pitcher Rim -->
+    <path d="M 165,135 C 150,145 250,145 235,135 C 220,125 180,125 165,135 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Rim opening (dark inside) -->
+    <ellipse cx="200" cy="135" rx="35" ry="10" fill="#1b2410" stroke="#1b1410" stroke-width="5"/>
+  </g>
+
+  <g id="mango-leaves-atop-ghata">
+    <!-- Mango leaves sticking out of the pitcher neck -->
+    <!-- Leaf 1 (Left) -->
+    <path d="M 180,135 C 140,110 110,60 120,40 C 130,50 150,90 185,130 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 178,125 C 145,100 125,65 120,40 C 140,70 160,105 183,125 Z" fill="#5a4232" opacity="0" stroke="#1b1410" stroke-width="0"/>
+
+    <!-- Leaf 2 (Center Left) -->
+    <path d="M 190,130 C 170,80 160,30 175,10 C 185,25 195,70 200,125 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Leaf 3 (Center Right) -->
+    <path d="M 210,130 C 215,80 230,30 225,10 C 215,25 205,70 200,125 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Leaf 4 (Right) -->
+    <path d="M 220,135 C 260,110 290,60 280,40 C 270,50 250,90 215,130 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Leaf 5 (Back/Extra) -->
+    <path d="M 200,130 C 210,90 240,50 260,35 C 245,45 220,70 205,125 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

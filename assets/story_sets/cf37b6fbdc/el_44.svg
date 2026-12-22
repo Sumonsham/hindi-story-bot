@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style: Temple Porch Pillars at Night -->
+  <g id="temple_porch">
+    
+    <!-- Roof Structure / Overhang -->
+    <!-- Roof shadow/underside -->
+    <path d="M 20,120 L 380,120 L 360,80 L 40,80 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Main Roof Eaves (Layered terracotta/stone tiles) -->
+    <path d="M 10,120 L 390,120 L 370,70 L 30,70 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 30,120 L 370,120 L 350,95 L 50,95 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Decorative Cornice / Trim -->
+    <path d="M 40,120 L 360,120 L 350,135 L 50,135 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cornice carvings (stylized blocks) -->
+    <rect x="70" y="123" width="30" height="9" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <rect x="130" y="123" width="30" height="9" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <rect x="190" y="123" width="30" height="9" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <rect x="250" y="123" width="30" height="9" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <rect x="310" y="123" width="30" height="9" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Left Pillar Base & Shaft -->
+    <!-- Base Plinth -->
+    <path d="M 50,400 L 130,400 L 125,365 L 55,365 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 60,365 L 120,365 L 115,350 L 65,350 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Capital Top -->
+    <path d="M 60,150 L 120,150 L 125,135 L 55,135 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 65,170 L 115,170 L 120,150 L 60,150 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Main Column Shaft -->
+    <path d="M 70,350 L 110,350 L 110,170 L 70,170 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade split on left pillar shaft -->
+    <path d="M 90,350 L 110,350 L 110,170 L 90,170 Z" fill="#3d2b1f" stroke="#1b1410" stroke-width="4"/>
+    <!-- Fluting / Groove lines on left pillar -->
+    <line x1="80" y1="175" x2="80" y2="345" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="100" y1="175" x2="100" y2="345" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+
+    <!-- Right Pillar Base & Shaft -->
+    <!-- Base Plinth -->
+    <path d="M 270,400 L 350,400 L 345,365 L 275,365 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 280,365 L 340,365 L 335,350 L 285,350 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Capital Top -->
+    <path d="M 280,150 L 340,150 L 345,135 L 275,135 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 285,170 L 335,170 L 340,150 L 280,150 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Main Column Shaft -->
+    <path d="M 290,350 L 330,350 L 330,170 L 290,170 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade split on right pillar shaft -->
+    <path d="M 310,350 L 330,350 L 330,170 L 310,170 Z" fill="#3d2b1f" stroke="#1b1410" stroke-width="4"/>
+    <!-- Fluting / Groove lines on right pillar -->
+    <line x1="300" y1="175" x2="300" y2="345" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="320" y1="175" x2="320" y2="345" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+
+    <!-- Center/Back Wall Accent (Porch background depth) -->
+    <path d="M 120,350 L 280,350 L 280,160 L 120,160 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Wall shadow detail -->
+    <path d="M 240,350 L 280,350 L 280,160 L 240,160 Z" fill="#1e8449" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Terracotta Arch Frame on the back wall -->
+    <path d="M 160,350 L 160,220 C 160,190 240,190 240,220 L 240,350 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 175,350 L 175,225 C 175,205 225,205 225,225 L 225,350 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+
+    <!-- Hanging Terracotta Oil Lamp (Diya) for Night Atmosphere -->
+    <!-- Suspension Chains -->
+    <line x1="200" y1="120" x2="200" y2="155" stroke="#1b1410" stroke-width="4"/>
+    <!-- Lamp Bowl -->
+    <path d="M 180,155 L 220,155 C 220,175 180,175 180,155 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Flame (Bright Yellow) -->
+    <path d="M 195,150 C 190,135 200,120 200,120 C 200,120 210,135 205,150 Z" fill="#f1c40f" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+
+    <!-- Foreground Overgrown Foliage (Vivid Bengali tropical leaf clumps) -->
+    <!-- Bottom Left Leaf Cluster -->
+    <path d="M 0,400 C 10,370 40,360 60,390 C 40,410 10,410 0,400 Z" fill="#1e8449" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 30,400 C 45,350 75,350 90,390 C 70,410 45,410 30,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0,375 C 25,360 40,340 50,370 C 30,380 15,385 0,375 Z" fill="#1e8449" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Bottom Right Leaf Cluster -->
+    <path d="M 400,400 C 390,370 360,360 340,390 C 360,410 390,410 400,400 Z" fill="#1e8449" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 370,400 C 355,350 325,350 310,390 C 330,410 355,410 370,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 400,375 C 375,360 360,340 350,370 C 370,380 385,385 400,375 Z" fill="#1e8449" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  </g>
+</svg>

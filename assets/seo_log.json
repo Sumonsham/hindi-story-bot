@@ -1506,5 +1506,142 @@
    ]
   ],
   "at": "2026-12-21T22:29"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৭: মহাশ্মশানের সাধক বামাখ্যাপা! 🕉️",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-22T09:25"
+ },
+ {
+  "platform": "youtube",
+  "score": 84,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 28,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৭: মহাশ্মশানের সাধক বামাখ্যাপা! 🕉️ | Bangla moral story |",
+  "thumb_click": 8.5,
+  "checklist_score": 79,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-22T09:26"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৭: মহাশ্মশানের সাধক বামাখ্যাপা! 🕉️ #Shorts | Bangla Carto",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-22T09:27"
  }
 ]

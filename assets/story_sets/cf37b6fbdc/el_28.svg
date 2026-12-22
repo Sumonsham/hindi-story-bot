@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Tarapith temple spire (Chala style with curved roof and terracotta tones) -->
+  <g id="tarapith-temple">
+    <!-- Base structure / Wall -->
+    <path d="M 120,400 L 120,290 L 280,290 L 280,400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 120,340 L 280,340" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Wall shading -->
+    <path d="M 200,290 L 280,290 L 280,400 L 200,400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Terracotta door/alcove -->
+    <path d="M 170,400 L 170,330 C 170,315 230,315 230,330 L 230,400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Lower Chala Roof Tier -->
+    <path d="M 90,290 Q 200,250 310,290 Q 320,310 305,315 Q 200,275 95,315 Q 80,310 90,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Lower roof shading -->
+    <path d="M 200,270 Q 310,290 310,290 Q 320,310 305,315 Q 200,275 200,270 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Middle Chala Roof Tier -->
+    <path d="M 110,225 Q 200,185 290,225 Q 300,245 285,250 Q 200,210 115,250 Q 100,245 110,225 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Middle roof shading -->
+    <path d="M 200,205 Q 290,225 290,225 Q 300,245 285,250 Q 200,210 200,205 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Upper Chala Roof Tier -->
+    <path d="M 135,160 Q 200,125 265,160 Q 275,180 260,185 Q 200,150 140,185 Q 125,180 135,160 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Upper roof shading -->
+    <path d="M 200,143 Q 265,160 265,160 Q 275,180 260,185 Q 200,150 200,143 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Spire Peak / Pinnacle (Amalaka & Kalasha) -->
+    <path d="M 185,125 L 215,125 L 210,160 L 190,160 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Kalasha base/bulb -->
+    <circle cx="200" cy="100" r="18" fill="#f39c12" stroke="#1b1410" stroke-width="5" />
+    <circle cx="200" cy="100" r="8" fill="#7c5640" stroke="#1b1410" stroke-width="3" />
+    <!-- Spire top finial (Trishul/Metal spike) -->
+    <path d="M 197,82 L 203,82 L 201,50 L 200,40 L 199,50 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 190,65 Q 200,55 210,65" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Terracotta Plaque Details (Decorative panels on walls) -->
+    <rect x="135" y="300" width="25" height="30" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <rect x="240" y="300" width="25" height="30" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <circle cx="147.5" cy="315" r="6" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+    <circle cx="252.5" cy="315" r="6" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Foreground Foliage (Stylized Bengali tropical leaves framing the base) -->
+    <path d="M 0,400 Q 30,340 70,360 Q 90,390 60,400 Z" fill="#143820" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 20,400 Q 50,350 40,390" fill="none" stroke="#3e5a42" stroke-width="4" />
+    
+    <path d="M 400,400 Q 370,330 320,355 Q 300,385 340,400 Z" fill="#143820" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 380,400 Q 350,345 360,380" fill="none" stroke="#3e5a42" stroke-width="4" />
+  </g>
+</svg>

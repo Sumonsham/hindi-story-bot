@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="scattered-funeral-pyres">
+    <!-- Ground / Field base -->
+    <path d="M0 320 Q 150 290, 400 315 L 400 400 L 0 400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Ground cel-shade/texture plane -->
+    <path d="M0 350 Q 200 330, 400 355 L 400 400 L 0 400 Z" fill="#2d422f" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- PYRE 1 (Right foreground - large, active warm ash & charred wood) -->
+    <!-- Base mound of ash -->
+    <ellipse cx="290" cy="360" rx="70" ry="25" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="290" cy="365" rx="50" ry="15" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <!-- Glowing/warm ash core -->
+    <ellipse cx="290" cy="358" rx="30" ry="10" fill="#eb984e" stroke="#1b1410" stroke-width="4"/>
+    <!-- Scattered unburnt log ends & charcoals -->
+    <path d="M240 365 L 270 350 L 280 358 L 245 372 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4"/>
+    <path d="M260 345 L 295 340 L 305 348 L 265 352 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <path d="M310 350 L 345 365 L 335 375 L 300 360 Z" fill="#1b4f72" stroke="#1b1410" stroke-width="4"/> <!-- charred dark blue wood -->
+    <path d="M320 360 L 350 355 L 355 363 L 325 368 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4"/>
+    <path d="M280 375 L 310 370 L 315 378 L 285 383 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <!-- Loose embers / warm ash dots -->
+    <circle cx="265" cy="370" r="4" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="315" cy="355" r="5" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="295" cy="345" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="275" cy="355" r="4" fill="#b0906c" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- PYRE 2 (Left midground - medium, cold grey-brown ash with charred logs) -->
+    <ellipse cx="110" cy="340" rx="55" ry="20" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="110" cy="343" rx="35" ry="11" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+    <!-- Diagonal burnt logs -->
+    <path d="M70 345 L 120 330 L 125 338 L 75 353 Z" fill="#1b4f72" stroke="#1b1410" stroke-width="4"/>
+    <path d="M100 330 L 140 345 L 135 352 L 95 338 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <path d="M85 335 L 115 350 L 110 356 L 80 341 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4"/>
+    <!-- Ash heaps overlapping -->
+    <path d="M90 350 Q 110 335, 130 350 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="120" cy="342" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="95" cy="345" r="4" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- PYRE 3 (Center background - smaller, scattered cold ash pile) -->
+    <ellipse cx="210" cy="310" rx="40" ry="15" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="210" cy="312" rx="25" ry="9" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+    <path d="M185 312 L 220 305 L 223 311 L 188 318 Z" fill="#1b4f72" stroke="#1b1410" stroke-width="4"/>
+    <path d="M205 305 L 235 315 L 230 320 L 200 310 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="215" cy="312" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- PYRE 4 (Far left, subtle scattered ash) -->
+    <ellipse cx="35" cy="375" rx="35" ry="12" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="35" cy="376" rx="20" ry="7" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <path d="M15 378 L 45 370 L 48 375 L 18 383 Z" fill="#1b4f72" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="30" cy="374" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- PYRE 5 (Far right edge, small warm pile) -->
+    <ellipse cx="370" cy="335" rx="30" ry="12" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="370" cy="336" rx="18" ry="7" fill="#eb984e" stroke="#1b1410" stroke-width="4"/>
+    <path d="M355 338 L 380 330 L 383 335 L 358 343 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Scattered individual burnt wood fragments and ash clumps across the field -->
+    <path d="M155 350 L 175 355 L 172 360 L 152 355 Z" fill="#1b4f72" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="165" cy="357" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+
+    <path d="M225 375 L 245 370 L 248 375 L 228 380 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="230" cy="378" rx="8" ry="4" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M140 315 L 160 320 L 158 325 L 138 320 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="150" cy="320" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+
+    <ellipse cx="180" cy="335" rx="12" ry="5" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+    <path d="M175 333 L 188 333 L 186 338 L 173 338 Z" fill="#1b4f72" stroke="#1b1410" stroke-width="4"/>
+
+    <ellipse cx="330" cy="320" rx="15" ry="6" fill="#5e4636" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="330" cy="319" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Additional tiny embers spread on ground -->
+    <circle cx="195" cy="350" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="210" cy="365" r="4" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="250" cy="330" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="75" cy="325" r="3" fill="#eb984e" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

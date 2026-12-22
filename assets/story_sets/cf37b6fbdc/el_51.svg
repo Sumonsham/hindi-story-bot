@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g>
+    <!-- Base stone floor fill / main background plane -->
+    <polygon points="0,220 400,220 400,400 0,400" fill="#5a4232" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Large Stone Slabs (perspective grid) -->
+    <!-- Slab Row 1 (Back) -->
+    <polygon points="0,220 130,220 110,270 0,270" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <polygon points="130,220 270,220 250,270 110,270" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <polygon points="270,220 400,220 400,270 250,270" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Slab Row 2 (Middle) -->
+    <polygon points="0,270 110,270 90,330 0,330" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <polygon points="110,270 250,270 230,330 90,330" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <polygon points="250,270 400,270 400,330 230,330" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Slab Row 3 (Front) -->
+    <polygon points="0,330 90,330 70,400 0,400" fill="#7a6650" stroke="#1b1410" stroke-width="6"/>
+    <polygon points="90,330 230,330 210,400 70,400" fill="#64483a" stroke="#1b1410" stroke-width="6"/>
+    <polygon points="230,330 400,330 400,400 210,400" fill="#7a6650" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Cel-shading / Polish highlights and cracks for cartoon depth -->
+    <!-- Row 1 shading -->
+    <polygon points="0,220 130,220 120,240 0,240" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="130,220 270,220 260,240 120,240" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="270,220 400,220 400,240 260,240" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 2 shading -->
+    <polygon points="0,270 110,270 100,295 0,295" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="110,270 250,270 240,295 100,295" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="250,270 400,270 400,295 240,295" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 3 shading -->
+    <polygon points="0,330 90,330 80,360 0,360" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="90,330 230,330 220,360 80,360" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="230,330 400,330 400,360 220,360" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Ambient night moonlight reflections on polished stone (warm/cool accents using palette) -->
+    <ellipse cx="70" cy="245" rx="15" ry="6" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="200" cy="245" rx="25" ry="8" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="320" cy="245" rx="18" ry="6" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+
+    <ellipse cx="50" cy="300" rx="20" ry="7" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="170" cy="300" rx="30" ry="9" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="310" cy="300" rx="22" ry="7" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+
+    <ellipse cx="40" cy="365" rx="25" ry="8" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="150" cy="365" rx="35" ry="10" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="300" cy="365" rx="28" ry="9" fill="#f39c12" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Portico Pillars Bases resting on the floor -->
+    <!-- Left Pillar Base -->
+    <polygon points="20,200 80,200 90,230 10,230" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <polygon points="30,180 70,180 80,200 20,200" fill="#145a32" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Right Pillar Base -->
+    <polygon points="320,200 380,200 390,230 310,230" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <polygon points="330,180 370,180 380,200 320,200" fill="#145a32" stroke="#1b1410" stroke-width="5"/>
+  </g>
+</svg>

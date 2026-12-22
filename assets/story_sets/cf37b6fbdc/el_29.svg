@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="cremation_pillars">
+    <!-- Base mound 1 (background) -->
+    <path d="M40 400 C 60 330, 140 330, 180 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M70 380 C 85 350, 135 350, 150 380 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Base mound 2 (foreground center/right) -->
+    <path d="M120 400 C 150 290, 310 290, 360 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M160 375 C 190 320, 280 320, 320 375 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Overgrown grass tufts on mounds -->
+    <path d="M 90 365 L 85 340 L 95 355 L 102 335 L 110 360 Z" fill="#143820" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 280 355 L 285 330 L 295 348 L 305 325 L 312 352 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 145 385 L 140 362 L 150 375 L 158 358 L 165 382 Z" fill="#143820" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Pillar 1: Small Memorial Pillar (Left) -->
+    <path d="M 95 355 L 95 240 L 125 240 L 125 355 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Pillar 1 Shadow/Cel-shade -->
+    <path d="M 95 355 L 95 240 L 108 240 L 108 355 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <!-- Pillar 1 Base platform -->
+    <path d="M 85 355 L 135 355 L 140 370 L 80 370 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 80 370 L 140 370 L 143 376 L 77 376 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <!-- Pillar 1 Capital / Dome -->
+    <path d="M 92 240 L 128 240 L 125 225 L 95 225 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 98 225 C 98 200, 122 200, 122 225 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110 200 L 110 190" fill="none" stroke="#1b1410" stroke-width="4" />
+    <circle cx="110" cy="187" r="5" fill="#f39c12" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pillar 2: Main Tall Memorial Pillar (Right-Center) -->
+    <path d="M 205 340 L 200 160 L 250 160 L 245 340 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Pillar 2 Cel-shade side -->
+    <path d="M 205 340 L 200 160 L 218 160 L 220 340 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <!-- Pillar 2 Brick/Stone accent lines -->
+    <line x1="202" y1="200" x2="247" y2="200" stroke="#1b1410" stroke-width="4" />
+    <line x1="201" y1="250" x2="248" y2="250" stroke="#1b1410" stroke-width="4" />
+    <line x1="202" y1="300" x2="246" y2="300" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Pillar 2 Base platform steps -->
+    <path d="M 190 340 L 260 340 L 266 358 L 184 358 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 184 358 L 266 358 L 272 375 L 178 375 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Pillar 2 Recessed niche/panel (Traditional memorial element) -->
+    <path d="M 215 210 L 235 210 L 235 270 L 215 270 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 220 220 L 230 220 L 230 260 L 220 260 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <!-- Symbolic flame inside niche -->
+    <path d="M 225 250 C 220 240, 230 230, 225 225 C 220 230, 230 240, 225 250 Z" fill="#f39c12" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Pillar 2 Top dome / Shikhara-style cap -->
+    <path d="M 195 160 L 255 160 L 245 135 L 205 135 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 210 135 C 210 100, 240 100, 240 135 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 225 135 C 225 110, 235 110, 235 135 Z" fill="#7c5640" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+    <!-- Finial top -->
+    <line x1="225" y1="100" x2="225" y2="85" stroke="#1b1410" stroke-width="5" />
+    <circle cx="225" cy="80" r="7" fill="#f39c12" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Marigold Garland (Gamchha/Flower tribute draped on tall pillar) -->
+    <path d="M 203 180 Q 225 205 246 180" fill="none" stroke="#1b1410" stroke-width="4" />
+    <circle cx="212" cy="190" r="5" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+    <circle cx="225" cy="197" r="5" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+    <circle cx="238" cy="190" r="5" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Foreground weeds and fallen leaves near bases -->
+    <path d="M 170 375 L 165 355 L 175 368 L 182 350 L 190 372 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 255 375 L 260 355 L 250 368 L 242 350 L 235 372 Z" fill="#143820" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    
+    <circle cx="195" cy="380" r="4" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+    <circle cx="210" cy="385" r="5" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+    <circle cx="120" cy="390" r="4" fill="#f39c12" stroke="#1b1410" stroke-width="3" />
+  </g>
+</svg>

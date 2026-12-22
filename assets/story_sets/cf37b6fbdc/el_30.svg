@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Miniature pointed stone brick altars (Bengali rural style) for 2D cartoon background -->
+  
+  <g id="shrine-element" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- === BACKGROUND FOLIAGE BEHIND SHRINES === -->
+    <!-- Deep green background bushes -->
+    <path d="M 40,400 L 40,320 C 30,300 45,280 65,290 C 85,270 115,280 120,310 C 140,290 170,310 165,340 L 165,400 Z" fill="#143820" />
+    <path d="M 70,290 C 90,260 130,265 140,300" fill="none" stroke="#1b1410" stroke-width="5" />
+    
+    <path d="M 230,400 L 230,310 C 240,290 260,285 275,305 C 295,285 325,295 330,325 C 350,315 375,335 370,370 L 370,400 Z" fill="#143820" />
+    <path d="M 275,305 C 290,280 320,285 330,315" fill="none" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Secondary lighter green foliage tone -->
+    <path d="M 45,400 L 45,340 C 55,325 70,320 80,335 C 95,320 110,330 115,360 L 115,400 Z" fill="#3e5a42" />
+    <path d="M 245,400 L 245,335 C 260,320 280,320 295,345 L 295,400 Z" fill="#3e5a42" />
+
+
+    <!-- === MAIN SHRINE (LEFT - TALLER POINTED ALTAR) === -->
+    
+    <!-- Base platform/steps -->
+    <polygon points="50,400 50,380 190,380 190,400" fill="#7c5640" />
+    <polygon points="65,380 65,365 175,365 175,380" fill="#b0906c" />
+    <!-- Cel-shade step left -->
+    <polygon points="65,380 65,365 95,365 95,380" fill="#7c5640" />
+
+    <!-- Shrine Main Body (Stone Brick Tower) -->
+    <path d="M 80,365 L 85,200 C 85,185 95,175 110,175 L 130,175 C 145,175 155,185 155,200 L 160,365 Z" fill="#5e4636" />
+    <!-- Body cel-shade (right side shadow) -->
+    <path d="M 125,365 L 130,195 C 130,190 135,185 140,185 L 155,185 L 160,365 Z" fill="#3e5a42" />
+
+    <!-- Horizontal Brick Lines -->
+    <line x1="82" y1="345" x2="158" y2="345" />
+    <line x1="83" y1="325" x2="157" y2="325" />
+    <line x1="84" y1="305" x2="156" y2="305" />
+    <line x1="84" y1="285" x2="156" y2="285" />
+    <line x1="84.5" y1="265" x2="155.5" y2="265" />
+    <line x1="85" y1="245" x2="155" y2="245" />
+    <line x1="85" y1="225" x2="155" y2="225" />
+    <line x1="85" y1="205" x2="155" y2="205" />
+
+    <!-- Vertical Brick Stagger Lines -->
+    <line x1="120" y1="365" x2="120" y2="345" />
+    <line x1="100" y1="345" x2="100" y2="325" />
+    <line x1="140" y1="345" x2="140" y2="325" />
+    <line x1="115" y1="325" x2="115" y2="305" />
+    <line x1="135" y1="305" x2="135" y2="285" />
+    <line x1="105" y1="285" x2="105" y2="265" />
+    <line x1="125" y1="265" x2="125" y2="245" />
+    <line x1="95" y1="245" x2="95" y2="225" />
+    <line x1="145" y1="225" x2="145" y2="205" />
+
+    <!-- Altar Niche / Recess (Corbelled Arch) -->
+    <path d="M 100,365 L 100,310 C 100,295 110,290 120,290 C 130,290 140,295 140,310 L 140,365 Z" fill="#143820" />
+    <!-- Niche inner shadow -->
+    <path d="M 125,365 L 125,315 C 125,310 130,305 135,305 L 140,305 L 140,365 Z" fill="#3e5a42" />
+
+    <!-- Holy Offering / Vermilion Mark / Flame inside Niche -->
+    <circle cx="120" cy="335" r="10" fill="#f39c12" />
+    <path d="M 120,320 C 115,335 125,335 120,350 C 125,335 135,335 120,320 Z" fill="#f39c12" />
+
+    <!-- Pointed Corbelled Roof (Shikhara style) -->
+    <path d="M 70,175 L 120,110 L 170,175 Z" fill="#7c5640" />
+    <!-- Roof right side cel-shade -->
+    <path d="M 120,110 L 170,175 L 145,175 L 120,130 Z" fill="#5e4636" />
+    <!-- Roof rib lines -->
+    <line x1="120" y1="110" x2="120" y2="175" />
+
+    <!-- Amalaka / Round crowning stone -->
+    <ellipse cx="120" cy="103" rx="14" ry="8" fill="#b0906c" />
+    <path d="M 120,95 C 128,95 134,99 134,103 C 134,107 128,111 120,111 Z" fill="#7c5640" /> <!-- shadow -->
+    <!-- Kalasha / Pinnacle on top -->
+    <circle cx="120" cy="85" r="7" fill="#f39c12" />
+    <path d="M 120,85 C 123,85 125,87 125,90 C 125,93 120,95 120,95 C 120,95 115,93 115,90 C 115,87 117,85 120,85 Z" fill="#b0906c" />
+
+
+    <!-- === SECOND SHRINE (RIGHT - SHORTER ROUNDED ALTAR) === -->
+    
+    <!-- Base platform -->
+    <polygon points="200,400 200,385 340,385 340,400" fill="#7c5640" />
+    <polygon points="215,385 215,370 325,370 325,385" fill="#b0906c" />
+    <polygon points="215,385 215,370 245,370 245,385" fill="#7c5640" />
+
+    <!-- Shrine Main Body -->
+    <path d="M 230,370 L 235,230 C 235,215 245,205 260,205 L 280,205 C 295,205 305,215 305,230 L 310,370 Z" fill="#5e4636" />
+    <!-- Body cel-shade -->
+    <path d="M 275,370 L 280,215 C 280,210 285,205 290,205 L 305,205 L 310,370 Z" fill="#3e5a42" />
+
+    <!-- Horizontal Brick Lines -->
+    <line x1="232" y1="350" x2="308" y2="350" />
+    <line x1="233" y1="330" x2="307" y2="330" />
+    <line x1="234" y1="310" x2="306" y2="310" />
+    <line x1="234" y1="290" x2="306" y2="290" />
+    <line x1="234.5" y1="270" x2="305.5" y2="270" />
+    <line x1="235" y1="250" x2="305" y2="250" />
+    <line x1="235" y1="230" x2="305" y2="230" />
+
+    <!-- Vertical Staggered Brick Lines -->
+    <line x1="270" y1="370" x2="270" y2="350" />
+    <line x1="250" y1="350" x2="250" y2="330" />
+    <line x1="290" y1="350" x2="290" y2="330" />
+    <line x1="265" y1="330" x2="265" y2="310" />
+    <line x1="285" y1="310" x2="285" y2="290" />
+    <line x1="255" y1="290" x2="255" y2="270" />
+    <line x1="275" y1="270" x2="275" y2="250" />
+    <line x1="295" y1="250" x2="295" y2="230" />
+
+    <!-- Small Niche -->
+    <path d="M 255,370 L 255,325 C 255,315 262,310 270,310 C 278,310 285,315 285,325 L 285,370 Z" fill="#143820" />
+    <path d="M 272,370 L 272,330 C 272,325 278,320 282,320 L 285,320 L 285,370 Z" fill="#3e5a42" />
+
+    <!-- Sacred Stone / Pindika inside small niche -->
+    <ellipse cx="270" cy="350" rx="8" ry="6" fill="#f39c12" />
+    <path d="M 270,338 C 265,348 275,348 270,358 C 275,348 280,348 270,338 Z" fill="#f39c12" />
+
+    <!-- Curved Dome Roof (Chala style miniature) -->
+    <path d="M 220,205 C 220,170 240,150 270,150 C 300,150 320,170 320,205 Z" fill="#7c5640" />
+    <!-- Dome Right Shadow -->
+    <path d="M 270,150 C 300,150 320,170 320,205 C 320,205 290,205 270,180 Z" fill="#5e4636" />
+
+    <!-- Dome Pinnacle / Amalaka -->
+    <ellipse cx="270" cy="144" rx="12" ry="6" fill="#b0906c" />
+    <circle cx="270" cy="132" r="6" fill="#f39c12" />
+
+
+    <!-- === FOREGROUND DETAILS (OVERGROWN CREEPERS & MOSS) === -->
+    
+    <!-- Moss clumps on base -->
+    <path d="M 50,400 C 55,390 65,390 70,400 Z" fill="#143820" />
+    <path d="M 170,400 C 175,388 185,390 190,400 Z" fill="#143820" />
+    <path d="M 210,400 C 215,392 225,392 230,400 Z" fill="#143820" />
+    <path d="M 320,400 C 328,388 335,392 340,400 Z" fill="#143820" />
+
+    <!-- Climbing Vines on Main Shrine -->
+    <path d="M 85,340 C 75,320 90,300 82,280 C 92,260 80,240 85,220" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Vine Leaves (Left Shrine) -->
+    <path d="M 85,335 C 70,345 70,325 85,340" fill="#3e5a42" />
+    <path d="M 82,285 C 68,280 72,265 82,280" fill="#3e5a42" />
+    <path d="M 85,225 C 72,215 78,205 85,225" fill="#3e5a42" />
+    
+    <!-- Vine on Right Shrine -->
+    <path d="M 305,350 C 315,330 300,310 310,290 C 300,270 312,250 308,230" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Vine Leaves (Right Shrine) -->
+    <path d="M 305,335 C 320,340 320,325 305,330" fill="#3e5a42" />
+    <path d="M 310,290 C 325,285 320,275 310,290" fill="#3e5a42" />
+
+    <!-- Marigold garland hanging on left shrine -->
+    <path d="M 100,210 C 120,230 140,230 160,210" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Garland flowers (Marigold yellow-orange dots) -->
+    <circle cx="110" cy="216" r="5" fill="#f39c12" />
+    <circle cx="120" cy="222" r="5" fill="#f39c12" />
+    <circle cx="130" cy="224" r="5" fill="#f39c12" />
+    <circle cx="140" cy="222" r="5" fill="#f39c12" />
+    <circle cx="150" cy="216" r="5" fill="#f39c12" />
+
+  </g>
+</svg>

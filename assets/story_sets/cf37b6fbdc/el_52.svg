@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="village-shop">
+    <!-- Ground / Base -->
+    <path d="M 0 370 L 400 370 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 0 380 Q 200 365 400 385 L 400 400 L 0 400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Left Hut - Back/Shadow Wall -->
+    <path d="M 20 220 L 170 210 L 170 380 L 20 380 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Left Hut - Mud Wall Front -->
+    <path d="M 30 230 L 160 220 L 160 375 L 30 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Wall texture / mud patches -->
+    <path d="M 40 250 L 70 245 L 65 270 L 35 275 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 100 300 L 140 290 L 145 330 L 105 340 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 50 330 L 80 325 L 85 360 L 55 365 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Right Hut (Main Shop) - Mud Wall -->
+    <path d="M 170 190 L 380 210 L 380 375 L 170 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Wall texture -->
+    <path d="M 200 240 L 250 235 L 245 270 L 195 275 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 280 310 L 340 305 L 335 350 L 275 355 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Open Shop Front (Dark interior recess) -->
+    <path d="M 210 240 L 350 250 L 350 375 L 210 375 Z" fill="#422e1b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Wooden Counter inside shop -->
+    <path d="M 220 310 L 340 320 L 340 375 L 220 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <line x1="280" y1="315" x2="280" y2="375" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Goods / Clay pots & sacks on counter (Vivid Saturated Colours) -->
+    <circle cx="250" cy="295" r="18" fill="#f39c12" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 235 295 Q 250 280 265 295" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    
+    <circle cx="310" cy="290" r="15" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 295 285 L 325 285" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <polygon points="270,315 295,315 290,290 275,290" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Hanging Jute Sacks / Produce outside -->
+    <ellipse cx="190" cy="250" rx="14" ry="18" fill="#f39c12" stroke="#1b1410" stroke-width="5"/>
+    <line x1="190" y1="232" x2="190" y2="220" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Bamboo Poles / Frame Structure -->
+    <line x1="170" y1="210" x2="170" y2="375" stroke="#8e5e44" stroke-width="6" stroke-linecap="round"/>
+    <line x1="350" y1="220" x2="350" y2="375" stroke="#8e5e44" stroke-width="6" stroke-linecap="round"/>
+    <line x1="210" y1="240" x2="210" y2="375" stroke="#8e5e44" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Left Hut Thatched Roof -->
+    <path d="M 10 130 Q 95 100 180 130 L 195 210 L 5 210 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Thatch layers (separate drawn elements for rich look) -->
+    <path d="M 5 150 Q 95 125 185 150 L 180 130 Q 95 100 10 130 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 10 180 Q 95 155 190 180 L 185 150 Q 95 125 5 150 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 15 210 Q 95 185 195 210 L 190 180 Q 95 155 10 180 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Right Hut Thatched Roof (Large) -->
+    <path d="M 150 110 Q 280 60 400 110 L 390 220 L 160 210 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Thatch layers - Right Roof -->
+    <path d="M 155 135 Q 280 85 395 135 L 400 110 Q 280 60 150 110 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 158 165 Q 280 115 393 165 L 395 135 Q 280 85 155 135 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 160 190 Q 280 140 391 190 L 393 165 Q 280 115 158 165 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 160 215 Q 280 165 390 215 L 391 190 Q 280 140 160 190 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Roof Ridge / Overhang Detail -->
+    <path d="M 145 115 L 160 210 L 150 210 L 135 115 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Foreground Details: Wooden Crates / Baskets -->
+    <rect x="140" y="340" width="35" height="35" rx="4" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="140" y1="357" x2="175" y2="357" stroke="#1b1410" stroke-width="4"/>
+    <line x1="157" y1="340" x2="157" y2="375" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Banana Tree Leaves peeking from behind (Vivid Leaf Greens) -->
+    <path d="M 15 100 Q -10 60 30 20 Q 50 60 25 110 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 30 20 Q 70 0 90 40 Q 60 50 30 20 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <path d="M 380 90 Q 410 50 370 20 Q 350 60 375 100 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 370 20 Q 320 0 300 40 Q 330 50 370 20 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Ground bush / foliage clumps -->
+    <path d="M 0 380 Q 15 350 40 375 Q 60 350 85 380 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 350 375 Q 365 350 385 375 Q 400 360 400 380 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="hanging-brass-lamps">
+    <!-- Ceiling beam and anchor points -->
+    <path d="M 40,0 L 360,0 L 360,35 L 40,35 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 40,25 L 360,25 L 360,35 L 40,35 Z" fill="#145a32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Iron hooks in ceiling -->
+    <path d="M 100,35 L 100,55" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 200,35 L 200,55" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 300,35 L 300,55" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Left Lamp (shorter chain) -->
+    <g id="lamp-left">
+      <!-- Chain -->
+      <path d="M 100,55 L 100,140" fill="none" stroke="#1b1410" stroke-width="5"/>
+      <path d="M 95,65 L 105,65 M 95,80 L 105,80 M 95,95 L 105,95 M 95,110 L 105,110 M 95,125 L 105,125" fill="none" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Hanging Bowl / Dhuchi style brass lamp -->
+      <path d="M 70,150 C 70,140 130,140 130,150 C 130,175 70,175 70,150 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 80,150 C 80,145 120,145 120,150 C 120,160 80,160 80,150 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+      <!-- Rim -->
+      <path d="M 60,145 L 140,145 L 135,152 L 65,152 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Base knob -->
+      <circle cx="100" cy="180" r="8" fill="#f39c12" stroke="#1b1410" stroke-width="5"/>
+      <!-- Flame & Glow -->
+      <path d="M 100,135 C 105,125 108,115 100,105 C 92,115 95,125 100,135 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 100,128 C 102,122 104,118 100,112 C 96,118 98,122 100,128 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="3"/>
+    </g>
+
+    <!-- Center Lamp (longest chain, main focal point) -->
+    <g id="lamp-center">
+      <!-- Chain -->
+      <path d="M 200,55 L 200,210" fill="none" stroke="#1b1410" stroke-width="5"/>
+      <path d="M 195,70 L 205,70 M 195,90 L 205,90 M 195,110 L 205,110 M 195,130 L 205,130 M 195,150 L 205,150 M 195,170 L 205,170 M 195,190 L 205,190" fill="none" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Multi-tier hanging brass chandelier (Pradip/Kuthil) -->
+      <!-- Top Tier Bowl -->
+      <path d="M 160,220 C 160,210 240,210 240,220 C 240,240 160,240 160,220 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 150,215 L 250,215 L 245,223 L 155,223 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 175,220 C 175,216 225,216 225,220 C 225,227 175,227 175,220 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Connecting stem -->
+      <path d="M 195,240 L 205,240 L 205,275 L 195,275 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      
+      <!-- Bottom Larger Tier Bowl -->
+      <path d="M 130,285 C 130,270 270,270 270,285 C 270,320 130,320 130,285 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 115,278 L 285,278 L 275,289 L 125,289 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 145,285 C 145,278 255,278 255,285 C 255,298 145,298 145,285 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Bottom bell / pendant -->
+      <path d="M 185,320 L 215,320 L 225,350 L 175,350 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="200" cy="358" r="8" fill="#f39c12" stroke="#1b1410" stroke-width="5"/>
+
+      <!-- Flames on center lamp -->
+      <!-- Top flames -->
+      <path d="M 160,208 C 164,200 168,193 160,185 C 152,193 156,200 160,208 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 240,208 C 244,200 248,193 240,185 C 232,193 236,200 240,208 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      
+      <!-- Bottom flames -->
+      <path d="M 130,270 C 135,260 138,252 130,245 C 122,252 125,260 130,270 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 270,270 C 275,260 278,252 270,245 C 262,252 265,260 270,270 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 200,268 C 205,258 208,250 200,242 C 192,250 195,258 200,268 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      
+      <!-- Inner bright part of center flame -->
+      <path d="M 200,261 C 202,255 204,250 200,245 C 196,250 198,255 200,261 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="3"/>
+    </g>
+
+    <!-- Right Lamp (medium chain) -->
+    <g id="lamp-right">
+      <!-- Chain -->
+      <path d="M 300,55 L 300,170" fill="none" stroke="#1b1410" stroke-width="5"/>
+      <path d="M 295,65 L 305,65 M 295,85 L 305,85 M 295,105 L 305,105 M 295,125 L 305,125 M 295,145 L 305,145" fill="none" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Hanging Bowl -->
+      <path d="M 270,180 C 270,170 330,170 330,180 C 330,205 270,205 270,180 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 260,175 L 340,175 L 335,182 L 265,182 Z" fill="#f39c12" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 280,180 C 280,176 320,176 320,180 C 320,187 280,187 280,180 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+      <!-- Base knob -->
+      <circle cx="300" cy="210" r="7" fill="#f39c12" stroke="#1b1410" stroke-width="5"/>
+      <!-- Flame -->
+      <path d="M 300,165 C 304,155 307,148 300,140 C 293,148 296,155 300,165 Z" fill="#f39c12" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 300,159 C 302,153 304,149 300,144 C 296,149 298,153 300,159 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="3"/>
+    </g>
+
+    <!-- Background architectural hints (traditional Bengali terracotta / lime-wash wall top curve) -->
+    <path d="M 0,385 Q 200,365 400,385 L 400,400 L 0,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0,392 Q 200,375 400,392 L 400,400 L 0,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

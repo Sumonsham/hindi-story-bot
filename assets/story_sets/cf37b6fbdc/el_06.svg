@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- River Bank Ground -->
+  <path d="M 0 350 Q 150 340 400 360 L 400 400 L 0 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+  <path d="M 0 370 Q 200 360 400 375 L 400 400 L 0 400 Z" fill="#3498db" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Background Reeds (Darker) -->
+  <path d="M 40 360 Q 30 200 15 100 Q 12 150 25 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+  <path d="M 90 365 Q 85 220 70 80 Q 75 160 80 365 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+  <path d="M 160 360 Q 170 210 185 90 Q 175 180 155 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+  <path d="M 230 360 Q 220 190 205 70 Q 215 170 225 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+  <path d="M 290 365 Q 310 220 330 110 Q 310 210 285 365 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+  <path d="M 350 360 Q 365 200 385 90 Q 370 190 345 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Foreground Reeds (Main vibrant night-greens, swaying shapes) -->
+  <path d="M 20 360 Q 5 180 -10 60 Q 15 180 30 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 60 365 Q 45 160 30 40 Q 55 180 70 365 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 110 360 Q 125 150 145 30 Q 130 170 100 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 140 365 Q 130 190 120 70 Q 135 200 150 365 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 190 360 Q 210 160 235 50 Q 215 180 180 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 250 365 Q 235 170 215 55 Q 240 190 260 365 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 310 360 Q 330 180 355 70 Q 330 200 300 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 370 365 Q 385 190 405 80 Q 380 200 360 365 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Reed Highlights / Cel Shading (Secondary tones) -->
+  <path d="M 30 300 Q 20 200 10 100 Q 12 105 20 200 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+  <path d="M 65 250 Q 55 160 45 80 Q 50 140 60 250 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <path d="M 125 280 Q 135 180 150 90 Q 140 180 115 280 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 210 260 Q 225 160 245 80 Q 230 170 200 260 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+  <path d="M 325 270 Q 340 170 360 90 Q 340 180 315 270 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Additional individual swaying blades -->
+  <path d="M 80 365 Q 95 240 115 120 L 110 120 Q 90 240 75 365 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 175 360 Q 165 220 150 100 L 155 100 Q 170 220 185 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="5" />
+  <path d="M 275 365 Q 260 230 240 110 L 245 110 Q 265 230 285 365 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Ground Detail Tufts / Grass Clumps -->
+  <path d="M 10 360 Q 15 340 25 355 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 50 365 Q 60 335 75 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="4" />
+  <path d="M 130 360 Q 140 340 155 362 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 195 362 Q 210 330 225 360 Z" fill="#0f2618" stroke="#1b1410" stroke-width="4" />
+  <path d="M 280 365 Q 295 338 310 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 345 360 Q 360 335 375 362 Z" fill="#0f2618" stroke="#1b1410" stroke-width="4" />
+</svg>

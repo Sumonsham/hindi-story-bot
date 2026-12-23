@@ -14724,6 +14724,524 @@
     ],
     "unlike_others": 2
    }
+  },
+  "lib_k_haradhan_d961c": {
+   "spec": {
+    "name_bn": "Haradhan",
+    "name_en": "lib_k_haradhan_d961c",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.842,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.925,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.068,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 0.99,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "kurta": "#2e7d32",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "beard": "#2a1a10"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Haradhan"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "ENGLISH, lean Bengali cook about 42, sharp features, wheatish skin, short messy black hair, thin beard, wearing a green cotton kurta, white pajama, carrying a small cloth spice pouch.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "ভুতুড়ে ধাবা ও জাদুকরী টিফিন বাক্স ❄️👻 | Episode 145",
+   "key": "",
+   "made": "2026-12-23T16:23+00:00",
+   "check": {
+    "front_side_pixels": [
+     56679,
+     29961
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_kalu_dakat_dff99": {
+   "spec": {
+    "name_bn": "Kalu Dakat",
+    "name_en": "lib_k_kalu_dakat_dff99",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.903,
+    "heads": 5.0,
+    "head": {
+     "shape": "oval",
+     "w": 0.809,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.066,
+     "eye_spacing": 0.43,
+     "iris": "#c62828",
+     "nose": "round",
+     "nose_size": 1.09,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3,
+     "beard": 1.0,
+     "glow": "#ff6a5a"
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#1e1410",
+     "shirt": "#f2f0e8",
+     "trousers": "#6a6a2a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "beard": "#2a2a2a"
+    },
+    "accessories": [
+     "glasses_round"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Kalu Dakat"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "ENGLISH, slender scammer about 30, dark beard, short black wig, glowing red plastic glasses effect, wearing a white shirt, black vest, black bowtie, carrying a serving tray. | creepy waiter / scammer; male; age 30; build: slender; height: average; skin: wheatish; hair: short black wig; face: dark beard, glowing red eyes effect; clothes: white shirt, black vest, black bowtie; accessories: bowtie, serving tray; manner: creepy, mechanical movements",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "ভুতুড়ে ধাবা ও জাদুকরী টিফিন বাক্স ❄️👻 | Episode 145",
+   "key": "",
+   "made": "2026-12-23T16:23+00:00",
+   "check": {
+    "front_side_pixels": [
+     58144,
+     27333
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_haradhan_bf039": {
+   "spec": {
+    "name_bn": "Haradhan",
+    "name_en": "lib_k_haradhan_bf039",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.966,
+    "heads": 4.8,
+    "head": {
+     "shape": "egg",
+     "w": 0.799,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.071,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 0.89,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#1e5aa8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Haradhan"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Train driver of 60, average build, fair skin, spiky white hair, round expressive face with wide nervous eyes, wearing a blue shirt under a white coat and dark blue trousers | Train driver; male; age 60; build: average; height: average; skin: fair; hair: white spiky hair; face: round face with wide eyes and open mouth; clothes: white lab coat over blue shirt and blue trousers; accessories: none; manner: talkative and expressive, often panicking",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨",
+   "key": "",
+   "made": "2026-12-23T16:52+00:00",
+   "check": {
+    "front_side_pixels": [
+     66778,
+     34366
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_chhayadevi_0a5f0": {
+   "spec": {
+    "name_bn": "Chhayadevi",
+    "name_en": "lib_k_chhayadevi_0a5f0",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.836,
+    "heads": 4.3,
+    "head": {
+     "shape": "round",
+     "w": 0.866,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.067,
+     "eye_spacing": 0.4,
+     "iris": "#f9c02a",
+     "nose": "button",
+     "nose_size": 0.89,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true,
+     "glow": "#ff6a5a",
+     "ghost_eyes": true
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.558,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#5a4a6a",
+     "hair": "#2a2a2a",
+     "saree": "#c62828",
+     "border": "#c62828",
+     "blouse": "#2a1a3a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [
+     "bangles",
+     "earrings"
+    ],
+    "sample": false,
+    "ghost": {
+     "float": 0.06,
+     "alpha": 0.93,
+     "tint": "#c8b0ff"
+    }
+   },
+   "names": [
+    "Chhayadevi"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Thin tall witch ghost, pale grey glowing skin, yellow glowing eyes, messy long black hair, wearing a vibrant red saree with gold floral embroidery and big round golden earrings | Witch ghost; female; age 100; build: thin; height: tall; skin: pale grey; hair: long black messy hair; face: glowing yellow eyes, wide mouth with sharp teeth; clothes: red saree with golden floral embroidery; accessories: large golden earrings and bangles; manner: creepy laughter, jerky movements; ghost_form: glowing yellow eyes, wide demonic grin, pale wrinkled skin",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨",
+   "key": "",
+   "made": "2026-12-23T16:52+00:00",
+   "check": {
+    "front_side_pixels": [
+     56779,
+     30047
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_devotee1_02f16": {
+   "spec": {
+    "name_bn": "devotee1",
+    "name_en": "lib_k_devotee1_02f16",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.907,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.85,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 1.09,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#120e0c",
+     "kurta": "#5a3a2a",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "gamchha_shoulder": "#c8342c"
+    },
+    "accessories": [
+     "shawl",
+     "gamchha_shoulder"
+    ],
+    "sample": false
+   },
+   "names": [
+    "devotee1"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A humble middle-aged Bengali villager in a plain white dhoti and light green shawl, bare feet, folded hands.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "তারাপীঠের প্রধান সাধক 🌺",
+   "key": "",
+   "made": "2026-12-23T17:01+00:00",
+   "check": {
+    "front_side_pixels": [
+     65272,
+     35742
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_devotee2_ae531": {
+   "spec": {
+    "name_bn": "devotee2",
+    "name_en": "lib_k_devotee2_ae531",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.917,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.957,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.078,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 0.9,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#1e1410",
+     "kurta": "#4d5a2c",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "gamchha_head": "#b8312f"
+    },
+    "accessories": [
+     "shawl",
+     "gamchha_head"
+    ],
+    "sample": false
+   },
+   "names": [
+    "devotee2"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A worried villager suffering from illness, wearing a faded white dhoti and dark brown shawl, pale face.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "তারাপীঠের প্রধান সাধক 🌺",
+   "key": "",
+   "made": "2026-12-23T17:01+00:00",
+   "check": {
+    "front_side_pixels": [
+     67268,
+     37490
+    ],
+    "unlike_others": 2
+   }
   }
  }
 }

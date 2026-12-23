@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 44
+  "stories": 48
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 29
+  "stories": 33
  },
  "mithu": {
   "motif": "low cello drone",
@@ -173,7 +173,7 @@
  },
  "bhola": {
   "motif": "distant temple bell",
-  "stories": 1
+  "stories": 2
  },
  "krishna": {
   "motif": "gentle santoor melody",
@@ -313,7 +313,7 @@
  },
  "chhanda": {
   "motif": "eerie flute melody",
-  "stories": 4
+  "stories": 5
  },
  "gopal me": {
   "motif": "bansuri flute soft",
@@ -453,7 +453,7 @@
  },
  "vishnu": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "kartikeya": {
   "motif": "single piano note reverb",
@@ -541,7 +541,7 @@
  },
  "haradhan": {
   "motif": "soft ghostly choir",
-  "stories": 2
+  "stories": 5
  },
  "shopper1": {
   "motif": "dark sitar drone",
@@ -757,15 +757,15 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 4
+  "stories": 5
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
-  "stories": 2
+  "stories": 3
  },
  "mokshadananda": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "anik": {
   "motif": "eerie flute melody",
@@ -833,7 +833,7 @@
  },
  "villager": {
   "motif": "soft eerie music box melody",
-  "stories": 1
+  "stories": 2
  },
  "maya": {
   "motif": "low cello drone",
@@ -861,6 +861,42 @@
  },
  "tara": {
   "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "dada-moni": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "ganesh": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "chowkidar": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "police": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "kalu dakat": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "rangabati": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "chhayadevi": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "devotee1": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "devotee2": {
+  "motif": "soft ghostly choir",
   "stories": 1
  }
 }

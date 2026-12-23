@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Back / Interior Shadow of Canopy -->
+  <path d="M 50 170 L 195 90 L 350 165 L 320 220 L 200 210 L 70 220 Z" fill="#2d221c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Back Support Pole (Charred) -->
+  <path d="M 193 90 L 207 90 L 205 270 L 195 270 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 197 100 L 205 100 L 203 160 L 196 160 Z" fill="#3a2a20" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Burnt Wooden Support Frame & Uprights (Base touches y=400) -->
+  <!-- Left Pole -->
+  <path d="M 60 170 L 76 165 L 85 400 L 68 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Left Pole Shadow Side -->
+  <path d="M 72 166 L 76 165 L 85 400 L 80 400 Z" fill="#3a2a20" stroke="#1b1410" stroke-width="4"/>
+  <!-- Left Pole Charred Marks -->
+  <path d="M 64 240 Q 75 235 77 255 Q 68 265 64 240 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 70 330 Q 82 320 81 345 Q 73 355 70 330 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Right Pole -->
+  <path d="M 324 165 L 340 170 L 332 400 L 315 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Right Pole Shadow Side -->
+  <path d="M 315 167 L 322 166 L 319 400 L 315 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  <!-- Right Pole Charred Marks -->
+  <path d="M 322 210 Q 335 215 330 235 Q 320 230 322 210 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 320 290 Q 332 300 327 320 Q 317 310 320 290 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Wooden Crossbeam -->
+  <path d="M 55 180 L 345 175 L 342 193 L 57 198 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 57 190 L 343 185 L 342 193 L 57 198 Z" fill="#3a2a20" stroke="#1b1410" stroke-width="4"/>
+  <!-- Charred Section on Beam -->
+  <path d="M 120 179 L 160 178 L 158 196 L 118 197 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Bamboo Support Rafters -->
+  <path d="M 197 70 L 62 175 L 68 183 L 203 76 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 203 72 L 338 170 L 332 178 L 197 78 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Main Scorched Canvas Canopy - Roof Panels -->
+  <!-- Left Main Tent Pitch -->
+  <path d="M 200 65 L 45 165 L 85 195 L 200 175 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Left Panel Green Cloth Stripes / Patches (Bengali village stall style) -->
+  <path d="M 150 97 L 110 125 L 125 187 L 160 181 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Cel shade / Burnt darkening on Left Side -->
+  <path d="M 85 137 L 45 165 L 85 195 L 105 191 L 75 145 Z" fill="#49583a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Severe Burnt/Scorched Large Area Left -->
+  <path d="M 110 125 L 140 103 L 130 145 L 85 160 Z" fill="#3a2a20" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 105 135 L 128 115 L 120 145 L 95 152 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Right Main Tent Pitch -->
+  <path d="M 200 65 L 355 160 L 315 190 L 200 175 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Right Panel Green Cloth Stripe -->
+  <path d="M 245 95 L 285 120 L 270 183 L 235 178 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Cel Shade on Right Edge -->
+  <path d="M 315 138 L 355 160 L 315 190 L 295 186 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Burnt Out Hole in Canvas (Showing dark interior & charred borders) -->
+  <path d="M 230 115 Q 265 105 270 135 Q 275 160 250 165 Q 220 155 230 115 Z" fill="#1b1410" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Ash / Singed Edge around the Hole -->
+  <path d="M 223 112 Q 240 102 265 100 Q 282 115 278 140 Q 280 168 252 172 Q 225 170 215 145 Q 212 125 223 112 Z" fill="none" stroke="#adb5bd" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Charred Ridge Cap along Tent Peak -->
+  <path d="M 193 62 L 207 62 L 204 177 L 196 177 Z" fill="#1b1410" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Burnt Ragged Awning Flaps / Frills (Overhanging Edge) -->
+  <!-- Flap 1 -->
+  <path d="M 45 165 L 75 195 L 70 230 L 50 205 Z" fill="#49583a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 48 190 L 72 205 L 68 230 L 50 205 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Flap 2 (Torn & Scorched) -->
+  <path d="M 75 195 L 120 190 L 125 235 L 105 215 L 95 240 L 70 230 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 90 205 L 122 202 L 125 235 L 105 215 L 95 240 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 100 220 L 125 235 L 105 215 L 95 240 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Flap 3 (Center-Left Green, Singed Borders) -->
+  <path d="M 120 190 L 165 183 L 170 225 L 150 240 L 140 215 L 125 235 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 145 205 L 168 200 L 170 225 L 150 240 L 140 215 Z" fill="#3a2a20" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Ash tip -->
+  <path d="M 148 230 L 150 240 L 140 215 Z" fill="#adb5bd" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Flap 4 (Center-Right Charred & Missing Chunks) -->
+  <path d="M 165 183 L 210 177 L 220 220 L 205 205 L 190 235 L 170 225 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 185 195 L 210 177 L 220 220 L 205 205 L 190 235 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Flap 5 (Green Charred) -->
+  <path d="M 210 177 L 260 180 L 255 225 L 240 210 L 230 230 L 220 220 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 225 205 L 258 195 L 255 225 L 240 210 L 230 230 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Flap 6 -->
+  <path d="M 260 180 L 315 190 L 305 235 L 285 215 L 275 230 L 255 225 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 280 200 L 315 190 L 305 235 L 285 215 L 275 230 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 295 210 L 305 235 L 285 215 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Flap 7 (Right Outer Singed Flap) -->
+  <path d="M 315 190 L 355 160 L 345 210 L 325 205 L 305 235 Z" fill="#49583a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 325 185 L 355 160 L 345 210 L 325 205 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Ash & Smudge Details on Roof Surfaces -->
+  <!-- Ash Deposit Patches -->
+  <polygon points="170,110 185,100 190,120 175,130" fill="#adb5bd" stroke="#1b1410" stroke-width="4"/>
+  <polygon points="80,165 95,155 100,170 85,175" fill="#adb5bd" stroke="#1b1410" stroke-width="4"/>
+  <polygon points="280,145 300,135 305,150 285,160" fill="#adb5bd" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Floating Ash Flakes / Embers (Burn residue) -->
+  <circle cx="135" cy="75" r="4" fill="#1b1410" stroke="#1b1410" stroke-width="2"/>
+  <circle cx="265" cy="80" r="5" fill="#1b1410" stroke="#1b1410" stroke-width="2"/>
+  <circle cx="95" cy="110" r="4" fill="#adb5bd" stroke="#1b1410" stroke-width="2"/>
+  <circle cx="295" cy="115" r="3" fill="#1b1410" stroke="#1b1410" stroke-width="2"/>
+  <circle cx="175" cy="155" r="5" fill="#1b1410" stroke="#1b1410" stroke-width="2"/>
+
+  <!-- Charred Ropes tied to posts -->
+  <path d="M 68 180 Q 50 200 48 230" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 72 188 Q 58 205 56 225" fill="none" stroke="#8e5e44" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 333 178 Q 350 195 352 225" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 328 185 Q 342 200 344 220" fill="none" stroke="#6e5440" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Bottom Charcoal Rubble at Base (Touches y=400) -->
+  <path d="M 55 400 L 70 380 L 95 400 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 85 400 L 100 385 L 115 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 300 400 L 315 382 L 330 400 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 325 400 L 340 388 L 350 400 Z" fill="#49583a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+</svg>

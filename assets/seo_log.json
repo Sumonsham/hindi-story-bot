@@ -1,14 +1,5 @@
 [
  {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ১: সাধক আটলা গ্রামের বামা 🌺",
-  "at": "2026-12-16T15:34"
- },
- {
   "platform": "youtube",
   "score": 92,
   "notes": [
@@ -1892,5 +1883,143 @@
    ]
   ],
   "at": "2026-12-22T21:30"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "নলেন গুড় এক্সপ্রেস | Winter Magic Train Mystery! 🚂❄️ | Bangla Cartoon Golpo ২০২৬",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-23T00:23"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 30,
+  "keywords": [
+   "নলেন গুড়",
+   "মনোপলি",
+   "গুরুদেব এক্সপ্রেস",
+   "নলেন গুড়ের পায়েস",
+   "নলেন গুড়ের কেক"
+  ],
+  "title": "নলেন গুড় এক্সপ্রেস | Winter Magic Train Mystery! 🚂❄️ | Bangla Cartoon Golpo ২০২৬",
+  "thumb_click": 7.8,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-23T00:26"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 26,
+  "keywords": [
+   "নলেন গুড়",
+   "মনোপলি",
+   "গুরুদেব এক্সপ্রেস",
+   "নলেন গুড়ের পায়েস",
+   "নলেন গুড়ের কেক"
+  ],
+  "title": "নলেন গুড় এক্সপ্রেস | Winter Magic Train Mystery! 🚂❄️ | Bangla Cartoon Golpo ২০২৬",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-23T00:27"
  }
 ]

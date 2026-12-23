@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="patted-straw-bedding">
+    <!-- Base under-layer / shadow depth of the mat -->
+    <path d="M 30,355 Q 200,340 370,355 L 390,400 L 10,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 40,365 Q 200,350 360,365 L 375,400 L 25,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Main dense golden straw mat body (Patted layer) -->
+    <path d="M 20,330 Q 200,305 380,330 L 395,400 L 5,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Cel-shade shadow layer on the mat -->
+    <path d="M 20,330 Q 200,305 380,330 L 390,360 Q 200,340 10,360 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Highlight / bright straw segments -->
+    <path d="M 40,345 Q 200,325 360,345 L 370,370 Q 200,350 30,370 Z" fill="#ffb703" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Woven texture and individual patted straw strands (Middle & Foreground) -->
+    <!-- Row 1 -->
+    <path d="M 45,355 L 85,395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 75,350 L 115,395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 105,348 L 145,398" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 135,346 L 175,400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 165,346 L 205,400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 195,346 L 235,400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 225,346 L 265,400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 255,348 L 295,398" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 285,350 L 325,395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 315,355 L 355,395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Row 2 - Cross weave details (Golden & Brown strokes) -->
+    <path d="M 30,375 Q 110,370 190,375" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+    <path d="M 210,375 Q 290,370 370,375" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+    <path d="M 50,388 Q 130,383 210,388" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" />
+    <path d="M 190,388 Q 270,383 350,388" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Loose dry straw bits poking out (Rich detail) -->
+    <path d="M 20,330 L 5,315" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 12,324 L 2,310" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+    
+    <path d="M 60,317 L 50,295" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 56,312 L 47,293" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 110,312 L 105,285" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 106,308 L 101,283" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 160,309 L 165,280" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 163,305 L 167,281" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 220,308 L 225,283" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 217,305 L 221,284" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 280,311 L 290,290" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 276,307 L 285,289" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 340,316 L 360,298" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 336,313 L 354,297" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 380,330 L 398,315" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 383,326 L 395,313" fill="none" stroke="#ffb703" stroke-width="4" stroke-linecap="round" />
+
+    <!-- A few stray green grass/leaves mixed into the dry straw (Bengali rural touch) -->
+    <path d="M 85,315 Q 92,290 80,270 L 72,275 Q 82,295 78,313 Z" fill="#606c38" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 85,315 Q 92,290 80,270" fill="none" stroke="#4f7a4a" stroke-width="3" stroke-linecap="round" />
+
+    <path d="M 255,310 Q 245,285 258,265 L 265,270 Q 253,288 250,308 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 255,310 Q 245,285 258,265" fill="none" stroke="#606c38" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Thick bottom foreground border edge -->
+    <path d="M 5,400 L 395,400" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,134 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Village banyan tree under dense winter morning fog",
+   "hour": 6.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Village pathway near banyan tree under cool night shadows",
+   "hour": 21.0,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Courtyard outside Sumon's house lit warm by oil lamps",
+   "hour": 18.0,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Foggy open field under morning sun glow",
+   "hour": 7.5,
+   "weather": "fog",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Construction spot on field under morning light",
+   "hour": 8.5,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Open field field corner under sunny skies",
+   "hour": 9.5,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Sumon's cowshed with warm golden sunlight streams",
+   "hour": 10.0,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Sunny field clearing under bright morning sky",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Side of completed Nolen Gur Express cart on sunny ground",
+   "hour": 11.5,
+   "weather": "rain",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Winter Pithe Fair ground at midday under festive sunshine",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "In front of Bhimchandra's metal machine stall",
+   "hour": 13.5,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "In front of Bhimchandra's ruined machine covered in soot smoke",
+   "hour": 14.0,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "In front of Nolen Gur Express stall under crowd cheer",
+   "hour": 14.5,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "In front of Nolen Gur Express ticket counter",
+   "hour": 15.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Fairground at golden sunset glow",
+   "hour": 17.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 14,
+  "procedural": 46
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/dbd973cf71",
+ "vehicles": [
+  "bullock cart",
+  "Dosti Express (Mud Airplane)",
+  "Nolen Gur Express train cart",
+  "Bhimchandra's steam machine cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "Cardboard boxes",
+  "Paint buckets",
+  "wooden stool",
+  "brass steam boiler",
+  "iron gear wheels",
+  "clay cooking pots",
+  "bamboo poles",
+  "tickets and money box",
+  "sweet jaggery pots"
+ ],
+ "reference": true
+}

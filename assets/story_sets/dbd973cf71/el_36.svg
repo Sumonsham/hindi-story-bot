@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Mela Tents Background Element (Bright Red & Yellow Striped Festival Stalls) -->
+  <g id="mela-stalls" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- Ground Base -->
+    <path d="M 0 360 Q 100 350, 200 355 Q 300 350, 400 360 L 400 400 L 0 400 Z" fill="#6e5440" />
+    <path d="M 0 360 Q 100 350, 200 355 Q 300 350, 400 360 L 400 375 Q 300 365, 200 370 Q 100 365, 0 375 Z" fill="#4f7a4a" />
+
+    <!-- Back Tent 1 (Left, Red & Yellow) -->
+    <path d="M 40 400 L 40 240 L 110 180 L 180 240 L 180 400 Z" fill="#fff1c1" />
+    <!-- Stripes Back Tent 1 -->
+    <path d="M 75 210 L 95 195 L 95 400 L 75 400 Z" fill="#e76f51" />
+    <path d="M 110 180 L 130 195 L 130 400 L 110 400 Z" fill="#e76f51" />
+    <path d="M 145 210 L 165 225 L 165 400 L 145 400 Z" fill="#e76f51" />
+    <path d="M 55 225 L 75 210 L 75 400 L 55 400 Z" fill="#e76f51" />
+    <!-- Back Tent 1 Opening -->
+    <path d="M 90 400 L 90 280 Q 110 270, 130 280 L 130 400 Z" fill="#6e5440" />
+    <!-- Back Tent 1 Pole / Flag -->
+    <line x1="110" y1="180" x2="110" y2="150" stroke="#1b1410" stroke-width="5" />
+    <polygon points="110,150 135,160 110,170" fill="#2a9d8f" />
+
+    <!-- Back Tent 2 (Right, Red & Yellow) -->
+    <path d="M 230 400 L 230 230 L 300 160 L 370 230 L 370 400 Z" fill="#fff1c1" />
+    <!-- Stripes Back Tent 2 -->
+    <path d="M 265 195 L 285 175 L 285 400 L 265 400 Z" fill="#e76f51" />
+    <path d="M 300 160 L 320 180 L 320 400 L 300 400 Z" fill="#e76f51" />
+    <path d="M 335 195 L 355 215 L 355 400 L 335 400 Z" fill="#e76f51" />
+    <path d="M 245 215 L 265 195 L 265 400 L 245 400 Z" fill="#e76f51" />
+    <!-- Back Tent 2 Opening -->
+    <path d="M 280 400 L 280 270 Q 300 260, 320 270 L 320 400 Z" fill="#6e5440" />
+    <!-- Back Tent 2 Pole / Flag -->
+    <line x1="300" y1="160" x2="300" y2="130" stroke="#1b1410" stroke-width="5" />
+    <polygon points="300,130 325,140 300,150" fill="#e76f51" />
+
+    <!-- Main Foreground Large Tent (Center-Right overlapping, Vibrant Red & Yellow) -->
+    <path d="M 110 400 L 110 200 L 210 110 L 310 200 L 310 400 Z" fill="#fff1c1" />
+    
+    <!-- Red Stripes on Main Tent -->
+    <path d="M 150 165 L 175 142 L 175 400 L 150 400 Z" fill="#e76f51" />
+    <path d="M 200 120 L 220 120 L 220 400 L 200 400 Z" fill="#e76f51" />
+    <path d="M 245 142 L 270 165 L 270 400 L 245 400 Z" fill="#e76f51" />
+    <path d="M 125 188 L 150 165 L 150 400 L 125 400 Z" fill="#e76f51" />
+    <path d="M 270 165 L 295 188 L 295 400 L 270 400 Z" fill="#e76f51" />
+
+    <!-- Main Tent Valance / Awning Flaps -->
+    <path d="M 110 200 Q 130 220, 150 200 Q 170 220, 190 200 Q 210 220, 230 200 Q 250 220, 270 200 Q 290 220, 310 200 L 310 200 L 110 200 Z" fill="#2a9d8f" />
+    
+    <!-- Main Tent Grand Entrance (Open Stall Front) -->
+    <path d="M 170 400 L 170 260 Q 210 240, 250 260 L 250 400 Z" fill="#3d2817" />
+    <!-- Inner stall shadow / shelf indication -->
+    <rect x="185" y="320" width="50" height="15" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <line x1="185" y1="335" x2="235" y2="335" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Main Tent Center Pole & Pennant Flags -->
+    <line x1="210" y1="110" x2="210" y2="70" stroke="#1b1410" stroke-width="6" />
+    <!-- Multi-colored festoon flags on top -->
+    <polygon points="210,70 240,80 210,90" fill="#e76f51" />
+    <polygon points="210,85 180,95 210,105" fill="#2a9d8f" />
+    <polygon points="160,145 185,130 175,160" fill="#fff1c1" />
+    <polygon points="260,145 235,130 245,160" fill="#4f7a4a" />
+
+    <!-- Festive Bunting Garlands hung across tents -->
+    <path d="M 40 240 Q 110 290, 170 260" fill="none" stroke="#1b1410" stroke-width="3" />
+    <polygon points="90,268 100,285 110,268" fill="#e76f51" />
+    <polygon points="110,268 120,285 130,268" fill="#fff1c1" />
+    <polygon points="70,258 80,275 90,258" fill="#2a9d8f" />
+
+    <path d="M 250 260 Q 310 290, 370 230" fill="none" stroke="#1b1410" stroke-width="3" />
+    <polygon points="290,268 300,285 310,268" fill="#2a9d8f" />
+    <polygon points="310,268 320,285 330,268" fill="#e76f51" />
+    <polygon points="330,258 340,275 350,258" fill="#fff1c1" />
+
+    <!-- Wooden Support Pillars (Foreground details) -->
+    <rect x="166" y="255" width="8" height="145" fill="#8e5e44" />
+    <rect x="246" y="255" width="8" height="145" fill="#8e5e44" />
+
+  </g>
+</svg>

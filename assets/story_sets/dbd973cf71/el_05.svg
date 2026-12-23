@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Low weathered mud brick wall for a Bengali village night scene -->
+  <g id="mud_boundary_wall">
+    
+    <!-- Base wall structure (Main mud body) -->
+    <path d="M 20,400 L 20,240 Q 60,230 110,245 T 210,235 Q 280,240 380,230 L 380,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Cel-shade shadow on the wall (Lower right section depth) -->
+    <path d="M 20,400 L 380,400 L 380,310 Q 280,320 210,315 T 110,325 Q 60,310 20,320 Z" fill="#3d2a1d" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Individual weathered mud bricks / patches (Rich texture, distinct shapes) -->
+    <path d="M 35,260 Q 65,255 85,275 Q 65,295 35,280 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+    <path d="M 120,250 Q 160,245 180,265 Q 150,285 125,270 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220,245 Q 260,240 290,260 Q 260,285 230,265 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+    <path d="M 310,255 Q 340,250 365,270 Q 345,290 315,280 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    
+    <path d="M 50,310 Q 90,305 110,325 Q 90,345 60,330 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 140,300 Q 180,295 200,315 Q 180,335 150,320 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+    <path d="M 240,315 Q 280,305 310,325 Q 280,345 250,330 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M 30,360 Q 70,350 90,370 Q 70,390 40,375 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+    <path d="M 160,355 Q 200,345 225,365 Q 200,385 170,370 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 290,350 Q 330,345 360,365 Q 330,385 300,370 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Cracks and weathered crevices -->
+    <path d="M 95,246 Q 102,280 90,320" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 195,240 Q 185,270 205,300" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 295,236 Q 305,270 290,310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Night moonlight hit on top rim (Vivid contrast #ffb703) -->
+    <path d="M 20,240 Q 60,230 110,245 T 210,235 Q 280,240 380,230 L 380,236 Q 280,246 210,241 T 110,251 Q 60,236 20,246 Z" fill="#ffb703" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Night foliage and bushes creeping over the wall (Bengali village vibe) -->
+    <!-- Bush 1 (Left) -->
+    <path d="M 10,260 Q 25,220 50,235 Q 75,210 100,240 Q 120,225 130,260 Z" fill="#1b4332" stroke="#1b1410" stroke-width="5" />
+    <path d="M 25,250 Q 40,230 55,245 Q 70,230 85,250 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="45" cy="245" r="10" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="85" cy="240" r="12" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Bush 2 (Center) -->
+    <path d="M 150,250 Q 170,210 200,230 Q 230,205 250,240 Q 275,225 290,260 Z" fill="#1b4332" stroke="#1b1410" stroke-width="5" />
+    <path d="M 170,240 Q 195,220 215,235 Q 235,220 260,245 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="190" cy="235" r="14" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="240" cy="230" r="12" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Bush 3 (Right) -->
+    <path d="M 310,250 Q 330,215 355,235 Q 380,215 395,245 Z" fill="#1b4332" stroke="#1b1410" stroke-width="5" />
+    <circle cx="340" cy="235" r="12" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Overgrown base weeds & grass along the bottom -->
+    <polygon points="15,400 25,360 35,400" fill="#1b4332" stroke="#1b1410" stroke-width="4" />
+    <polygon points="30,400 45,350 55,400" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="90,400 105,355 115,400" fill="#1b4332" stroke="#1b1410" stroke-width="4" />
+    <polygon points="105,400 120,345 135,400" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="180,400 195,350 210,400" fill="#1b4332" stroke="#1b1410" stroke-width="4" />
+    <polygon points="200,400 215,340 230,400" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="270,400 285,355 295,400" fill="#1b4332" stroke="#1b1410" stroke-width="4" />
+    <polygon points="340,400 355,350 370,400" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

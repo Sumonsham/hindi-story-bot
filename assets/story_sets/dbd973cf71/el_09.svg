@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali Rural Porch (Verandah) - Day -->
+  <g id="verandah-bg">
+    
+    <!-- Floor base (Mud plastered verandah platform) -->
+    <!-- Front step / plinth face -->
+    <polygon points="20,340 380,340 395,400 5,400" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="20,340 380,340 395,400 5,400" fill="#7c5640" stroke="none" opacity="0.25"/>
+    
+    <!-- Step top surface -->
+    <polygon points="40,290 360,290 380,340 20,340" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Floor cow-dung plaster texture highlights (flat cartoon style patches) -->
+    <path d="M60,310 Q100,305 140,320 T240,315 T340,320" fill="none" stroke="#7c5640" stroke-width="4" stroke-linecap="round"/>
+    <path d="M80,325 Q150,335 220,325 T320,330" fill="none" stroke="#7c5640" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Inner Wall (Mud plastered wall behind pillars) -->
+    <polygon points="60,130 340,130 360,290 40,290" fill="#7c5640" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Wall shade / cel tone -->
+    <polygon points="60,130 340,130 340,150 60,150" fill="#5e4636" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Traditional Bengali Wall Niches (Alna / Gawraksh / Display recess) -->
+    <rect x="160,170" y="80" width="80" height="110" rx="10" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <rect x="170,180" y="90" width="60" height="90" rx="6" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+    <!-- Clay pitcher inside niche (Ghot / Kolshi) -->
+    <circle cx="200" cy="140" r="18" fill="#f4a261" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="200" cy="120" rx="8" ry="4" fill="#f4a261" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Wooden Pillars supporting the roof -->
+    <!-- Left Pillar -->
+    <g id="left-pillar">
+      <rect x="75,120" y="40" width="35" height="255" rx="4" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+      <rect x="80,120" y="40" width="12" height="255" fill="#5e4636" stroke="none"/>
+      <!-- Pillar base block -->
+      <path d="M65,300 L120,300 L115,275 L70,275 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Pillar top bracket -->
+      <path d="M65,55 L120,55 L110,80 L75,80 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Right Pillar -->
+    <g id="right-pillar">
+      <rect x="290,120" y="35" width="35" height="260" rx="4" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+      <rect x="295,120" y="12" width="12" height="260" fill="#5e4636" stroke="none"/>
+      <!-- Pillar base block -->
+      <path d="M280,305 L335,305 L330,280 L285,280 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Pillar top bracket -->
+      <path d="M280,50 L335,50 L325,75 L290,75 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Roof Eaves / Thatch Overhang (Chala) -->
+    <!-- Main triangular thatch slope -->
+    <polygon points="10,60 200,-5 390,60" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Thatch texture / layered straw tufts -->
+    <path d="M10,60 Q50,75 90,60 T170,60 T250,60 T330,60 T390,60" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M30,50 Q70,62 110,50 T190,50 T270,50 T350,50" fill="none" stroke="#7c5640" stroke-width="5"/>
+    <path d="M50,40 Q90,52 130,40 T210,40 T290,40 T370,40" fill="none" stroke="#7c5640" stroke-width="5"/>
+    <path d="M70,30 Q110,42 150,30 T230,30 T310,30" fill="none" stroke="#7c5640" stroke-width="5"/>
+    <path d="M90,20 Q130,32 170,20 T250,20 T330,20" fill="none" stroke="#7c5640" stroke-width="5"/>
+
+    <!-- Overhanging thatch edge (bottom lips) -->
+    <polygon points="5,60 395,60 380,85 20,85" fill="#7c5640" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Thatch fringe details -->
+    <path d="M20,85 L25,95 L35,85 L45,98 L55,85 L68,96 L75,85 L85,98 L95,85 L108,95 L115,85 L125,97 L135,85 L148,95 L155,85 L165,98 L175,85 L188,96 L195,85 L205,98 L215,85 L228,95 L235,85 L245,97 L255,85 L268,95 L275,85 L285,98 L295,85 L308,96 L315,85 L325,98 L335,85 L348,95 L360,85" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Hanging Earthen Pot (Mangal Kalash / Handi) on verandah -->
+    <g id="hanging-pot">
+      <!-- Rope -->
+      <line x1="200" y1="20" x2="200" y2="70" stroke="#1b1410" stroke-width="4"/>
+      <!-- Pot body -->
+      <circle cx="200" cy="90" r="18" fill="#f4a261" stroke="#1b1410" stroke-width="5"/>
+      <ellipse cx="200" cy="74" rx="8" ry="4" fill="#f4a261" stroke="#1b1410" stroke-width="4"/>
+      <!-- Cel shade on pot -->
+      <path d="M192,78 Q208,78 208,96 Q192,96 192,78" fill="#e76f51" stroke="#1b1410" stroke-width="3"/>
+    </g>
+
+    <!-- Foreground Foliage / Bush (Vivid Bengali rural green bush) -->
+    <g id="bush-left" transform="translate(-10, 310)">
+      <circle cx="35" cy="50" r="30" fill="#38b000" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="60" cy="35" r="25" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="20" cy="70" r="25" fill="#38b000" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="50" cy="75" r="28" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    </g>
+
+    <g id="bush-right" transform="translate(310, 320)">
+      <circle cx="40" cy="45" r="28" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="65" cy="65" r="25" fill="#38b000" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="20" cy="60" r="25" fill="#38b000" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="45" cy="75" r="22" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    </g>
+
+  </g>
+</svg>

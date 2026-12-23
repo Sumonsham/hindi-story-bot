@@ -1,0 +1,65 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "dark misty highway at night",
+   "hour": 21.5,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "rustic village tea stall at dusk",
+   "hour": 18.2,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "exterior of a creepy roadside dhaba at night",
+   "hour": 21.5,
+   "weather": "fog",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "dhaba outdoor courtyard at morning",
+   "hour": 9.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "dhaba sunny outdoor courtyard",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "sunny morning highway surrounded by green fields",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 8,
+  "procedural": 16
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/a6b4247bd6",
+ "vehicles": [
+  "vintage black Ambassador car",
+  "police jeep",
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "brass sweet tub",
+  "magic tiffin box",
+  "spicy red chilli powder pouch",
+  "brass brass cooking pot"
+ ],
+ "reference": true
+}

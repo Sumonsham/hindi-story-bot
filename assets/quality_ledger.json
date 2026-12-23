@@ -114,5 +114,17 @@
   },
   "vs_last": -6.0,
   "best10": 10.0
+ },
+ {
+  "at": "2026-12-23T21:36",
+  "kind": "children's cartoon",
+  "score": 4.0,
+  "severe": 0.25,
+  "faults": {
+   "story": 4,
+   "weather": 1
+  },
+  "vs_last": 1.0,
+  "best10": 10.0
  }
 ]

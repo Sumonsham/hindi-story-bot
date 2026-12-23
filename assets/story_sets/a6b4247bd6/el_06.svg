@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Hanging Bright Iron Lanterns (Bengali 2D TV Cartoon Style) -->
+  <g id="lantern-element">
+    
+    <!-- Top Beam / Support Structure -->
+    <rect x="50" y="20" width="300" height="25" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <path d="M 60 45 L 80 80 L 100 45 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <path d="M 300 45 L 320 80 L 340 45 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Suspension Ropes/Chains -->
+    <!-- Left Lantern Chain -->
+    <line x1="120" y1="45" x2="120" y2="140" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <line x1="120" y1="50" x2="120" y2="135" stroke="#7c5640" stroke-width="2" />
+
+    <!-- Center Lantern Chain (Longer) -->
+    <line x1="200" y1="45" x2="200" y2="110" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <line x1="200" y1="50" x2="200" y2="105" stroke="#7c5640" stroke-width="2" />
+
+    <!-- Right Lantern Chain -->
+    <line x1="280" y1="45" x2="280" y2="130" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <line x1="280" y1="50" x2="280" y2="125" stroke="#7c5640" stroke-width="2" />
+
+
+    <!-- ==================== LEFT LANTERN (Medium) ==================== -->
+    <g id="left-lantern">
+      <!-- Top Ring & Cap -->
+      <circle cx="120" cy="135" r="8" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+      <path d="M 100 142 L 140 142 L 132 160 L 108 160 Z" fill="#33691E" stroke="#1b1410" stroke-width="5" />
+      <!-- Cap Cel-shade -->
+      <path d="M 120 142 L 140 142 L 132 160 L 120 160 Z" fill="#3e5a42" />
+
+      <!-- Upper Rim -->
+      <rect x="100" y="160" width="40" height="10" rx="3" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+
+      <!-- Glass Chamber & Glow -->
+      <path d="M 102 170 C 92 200, 92 250, 102 280 L 138 280 C 148 250, 148 200, 138 170 Z" fill="#FFC107" stroke="#1b1410" stroke-width="5" />
+      <!-- Glass Highlight/Shadow -->
+      <path d="M 120 170 C 120 200, 120 250, 120 280 L 138 280 C 148 250, 148 200, 138 170 Z" fill="#b0906c" opacity="0.4" />
+      <!-- Burner / Wick inside -->
+      <ellipse cx="120" cy="225" rx="8" ry="5" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+      <line x1="120" y1="220" x2="120" y2="210" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Protective Wire Guards -->
+      <path d="M 105 170 Q 98 225, 105 280" fill="none" stroke="#1b1410" stroke-width="4" />
+      <path d="M 135 170 Q 142 225, 135 280" fill="none" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Lower Rim & Base -->
+      <rect x="100" y="280" width="40" height="12" rx="3" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+      <path d="M 108 292 L 132 292 L 126 308 L 114 308 Z" fill="#33691E" stroke="#1b1410" stroke-width="5" />
+      <circle cx="120" cy="312" r="5" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+
+    <!-- ==================== CENTER LANTERN (Large & Bright) ==================== -->
+    <g id="center-lantern">
+      <!-- Top Ring & Cap -->
+      <circle cx="200" cy="105" r="10" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+      <path d="M 175 115 L 225 115 L 215 140 L 185 140 Z" fill="#33691E" stroke="#1b1410" stroke-width="5" />
+      <!-- Cap Cel-shade -->
+      <path d="M 200 115 L 225 115 L 215 140 L 200 140 Z" fill="#3e5a42" />
+
+      <!-- Upper Rim -->
+      <rect x="175" y="140" width="50" height="12" rx="3" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+
+      <!-- Glass Chamber & Glow -->
+      <path d="M 178 152 C 162 190, 162 260, 178 300 L 222 300 C 238 260, 238 190, 222 152 Z" fill="#FFC107" stroke="#1b1410" stroke-width="6" />
+      <!-- Glass Highlight/Shadow -->
+      <path d="M 200 152 C 200 190, 200 260, 200 300 L 222 300 C 238 260, 238 190, 222 152 Z" fill="#b0906c" opacity="0.4" />
+      
+      <!-- Burner / Wick inside -->
+      <ellipse cx="200" cy="235" rx="12" ry="7" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+      <path d="M 196 228 Q 200 215, 204 228 Z" fill="#FFC107" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Protective Wire Guards -->
+      <path d="M 182 152 Q 170 226, 182 300" fill="none" stroke="#1b1410" stroke-width="5" />
+      <path d="M 218 152 Q 230 226, 218 300" fill="none" stroke="#1b1410" stroke-width="5" />
+      <line x1="175" y1="226" x2="225" y2="226" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Lower Rim & Base -->
+      <rect x="175" y="300" width="50" height="15" rx="3" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+      <path d="M 185 315 L 215 315 L 208 335 L 192 335 Z" fill="#33691E" stroke="#1b1410" stroke-width="5" />
+      <circle cx="200" cy="340" r="6" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    </g>
+
+
+    <!-- ==================== RIGHT LANTERN (Medium-Small) ==================== -->
+    <g id="right-lantern">
+      <!-- Top Ring & Cap -->
+      <circle cx="280" cy="125" r="8" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+      <path d="M 260 132 L 300 132 L 292 150 L 268 150 Z" fill="#33691E" stroke="#1b1410" stroke-width="5" />
+      <!-- Cap Cel-shade -->
+      <path d="M 280 132 L 300 132 L 292 150 L 280 150 Z" fill="#3e5a42" />
+
+      <!-- Upper Rim -->
+      <rect x="260" y="150" width="40" height="10" rx="3" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+
+      <!-- Glass Chamber & Glow -->
+      <path d="M 262 160 C 252 190, 252 240, 262 270 L 298 270 C 308 240, 308 190, 298 160 Z" fill="#FFC107" stroke="#1b1410" stroke-width="5" />
+      <!-- Glass Highlight/Shadow -->
+      <path d="M 280 160 C 280 190, 280 240, 280 270 L 298 270 C 308 240, 308 190, 298 160 Z" fill="#b0906c" opacity="0.4" />
+      
+      <!-- Burner / Wick inside -->
+      <ellipse cx="280" cy="215" rx="8" ry="5" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+      <line x1="280" y1="210" x2="280" y2="200" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Protective Wire Guards -->
+      <path d="M 265 160 Q 258 215, 265 270" fill="none" stroke="#1b1410" stroke-width="4" />
+      <path d="M 295 160 Q 302 215, 295 270" fill="none" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Lower Rim & Base -->
+      <rect x="260" y="270" width="40" height="12" rx="3" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+      <path d="M 268 282 L 292 282 L 286 298 L 274 298 Z" fill="#33691E" stroke="#1b1410" stroke-width="5" />
+      <circle cx="280" cy="302" r="5" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+  </g>
+</svg>

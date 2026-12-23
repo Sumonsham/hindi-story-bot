@@ -1,5 +1,5 @@
 {
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -164,6 +164,10 @@
   "2026-12-23": {
    "yt": 18,
    "fb": 211
+  },
+  "2026-12-24": {
+   "yt": 18,
+   "fb": 211
   }
  },
  "openings": {},
@@ -172,11 +176,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 18 subscriber (+2 আজ, +6 এই সপ্তাহে)",
+   "▶️ YouTube: 18 subscriber (+0 আজ, +4 এই সপ্তাহে)",
    "📘 Facebook: 211 follower (+0 আজ, +8 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 5% দেখা হচ্ছে",
+   "📺 গড়ে ভিডিওর 6% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
-   "🏆 সেরা: শীতের হাটে জাদুকরী কাঠ ও মন্ত্রীর জব্দ! 😂 গোপাল ভা (👁 440)"
+   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 142)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -184,33 +188,35 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "rows": 20,
   "rules": [
-   "Cut video duration down to 6-8 minutes to improve average view percentage and pacing.",
-   "Replace slow sound/voice atmospheric intros with an immediate 5-second hook dialogue or high-stakes action scene.",
-   "Stop repetitive keywords like 'নলেন গুড়', 'কুয়াশা', or duplicate 'সাইকেল মিস্ত্রি' plots across consecutive uploads.",
-   "Diversify content by introducing classic folk and witty humor instead of endless multi-part biographical episodes."
+   "Cut video length to 4 to 6 minutes until average retention percentage exceeds 35%.",
+   "Hook the viewer in the first 8 seconds with immediate action or character dialogue; eliminate slow music-only intros.",
+   "Reduce upload frequency from 3 videos a day to 1 high-quality video per day.",
+   "Stop repeating keywords like 'নলেন গুড়', 'কুয়াশা', or 'সিন্দুক' across consecutive titles.",
+   "Diversify story formats by testing popular kid-friendly standalone genres instead of dragging multi-part series."
   ],
   "more": [
    "gopal",
+   "moral",
    "funny",
-   "panchatantra",
-   "witty"
+   "panchatantra"
   ],
   "fewer": [
    "bamakhepa",
    "kahani"
   ],
   "diagnosis_bn": [
-   "দর্শকরা ভিডিওর শুরুতেই ছেড়ে চলে যাচ্ছে; রিপোর্ট করা প্রায় সব ভিডিওতেই yt_drop_at_pct মাত্র ৩%, অর্থাৎ শুরুর কয়েক সেকেন্ডেই অডিয়েন্স ড্রপ হচ্ছে।",
-   "ভিডিওর গড় দেখার হার (yt_avg_pct) খুব কম (৮.৯% থেকে ১৭.৩%), ১৫-১৭ মিনিটের দীর্ঘ ভিডিওতে গড়ে দর্শকরা মাত্র দেড় থেকে দুই মিনিট থাকছে।",
-   "বামাক্ষ্যাপা সিরিজের ভিউ পর্ব ১-এ ১৫৩ ও পর্ব ৩-এ ৩১৮ থাকলেও পর্ব ৫-এ ৩০ ও পর্ব ৬-এ ৪৪-এ নেমে এসেছে, যা দেখাচ্ছে পর্বভিত্তিক ধারাবাহিক গল্প দর্শক ধরে রাখতে পারছে না।",
-   "চ্যানেলে কেবল দুটি ধরন (bamakhepa এবং kahani) বারবার দেওয়া হচ্ছে এবং নলেন গুড়, কুয়াশা ও মায়াবী ট্রাঙ্ক নিয়ে শিরোনাম পুনরাবৃত্তি হচ্ছে, যার ফলে নতুন দর্শক আকৃষ্ট হচ্ছে না।"
+   "দর্শকরা ভিডিওর শুরুতেই ছেড়ে চলে যাচ্ছে: প্রায় প্রতিটি ভিডিওতেই প্রথম ৩% সময়েই (২০-২৫ সেকেন্ডে) মারাত্মক ড্রপ দেখা যাচ্ছে (yt_drop_at_pct: ৩%)।",
+   "ভিডিও অনেক বড় কিন্তু গড় দেখার সময় খুবই কম: ১০-১৭ মিনিটের ভিডিওতে গড় ওয়াচ টাইম মাত্র ৬০-১২০ সেকেন্ড (yt_avg_pct মাত্র ৮%-১৭%)।",
+   "একই সিরিজের প্রতি দর্শকের আগ্রহ কমেছে: বামাক্ষ্যাপা পর্ব ৩-এ ৩১৮ ভিউ হলেও পর্ব ৭-এ তা নেমে মাত্র ১৫ ভিউতে ঠেকেছে।",
+   "অতিরিক্ত ভিডিও আপলোড: দিনে ৩টি করে ভিডিও দেওয়া সত্ত্বেও ১৮ জন সাবস্ক্রাইবার নিয়ে চ্যানেলের ইমপ্রেশন ও গ্রোথ আটকে আছে।",
+   "কন্টেন্টে বৈচিত্র্যের অভাব: ৫০টি অপশন থাকা সত্ত্বেও শুধু 'kahani' ও 'bamakhepa'-র মধ্যেই ঘুরপাক খাচ্ছে এবং শীত/কুয়াশা/নলেন গুড় বারবার পুনরাবৃত্তি হচ্ছে।"
   ],
   "policy_bn": [
-   "একই বিষয়বস্তু ও একই ধরনের টাইটেল বারবার ব্যবহার করায় YouTube-এর 'repetitive or mass-produced content' নীতি লঙ্ঘনের ঝুঁকি রয়েছে।",
-   "বাচ্চাদের উপযোগী কার্টুনে 'ভণ্ড জ্যোতিষী' বা 'শ্মশান' জাতীয় বিষয়বস্তু সঠিক 'Made for Kids' রেটিংয়ের বিভ্রান্তি তৈরি করতে পারে।"
+   "দিনে ৩টি করে একই ধাঁচের ভিডিও দেওয়া ইউটিউবের 'Repetitive or mass-produced content' নীতির আওতায় পড়ার ঝুঁকি তৈরি করে।",
+   "বাচ্চাদের কার্টুন হিসেবে ট্যাগ করে 'মহাশ্মশান' বা 'ভুতের ভয়' দেখালে মেড-ফর-কিডস নীতি লঙ্ঘন হতে পারে।"
   ],
   "data_enough": true
  }

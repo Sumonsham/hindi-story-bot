@@ -1351,5 +1351,113 @@
    }
   },
   "facebook": {}
+ },
+ "cLtfu9LjZf4": {
+  "title": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️",
+  "date": "2026-12-19T21:53",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 50,
+   "watch_min": 31,
+   "avg_s": 27,
+   "avg_pct": 3.7,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 92.0,
+    "SUBSCRIBER": 6.0,
+    "YT_SEARCH": 2.0,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 88,
+   "at_25pct": 2.3,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 4.6
+   }
+  },
+  "facebook": {}
+ },
+ "GngraVSfkd4": {
+  "title": "সায়নের অদ্ভুত প্রশ্ন ও শীতের ট্রেনের রহস্য! 🚂✨ | আনন্দ কি বাক্সে ধরে?",
+  "date": "2026-12-20T01:38",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 79,
+   "watch_min": 95,
+   "avg_s": 65,
+   "avg_pct": 9.2,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 93.7,
+    "SUBSCRIBER": 5.1,
+    "NO_LINK_OTHER": 1.3
+   },
+   "curve_points": 100,
+   "at_25pct": 11.9,
+   "biggest_drop": {
+    "at_pct": 9,
+    "lost_pct": 6.0
+   }
+  },
+  "facebook": {}
+ },
+ "lnupJFul0-A": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৫: গুরু কৈলাসপতি বাবা 🌺",
+  "date": "2026-12-20T09:29",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 12,
+   "watch_min": 3,
+   "avg_s": 21,
+   "avg_pct": 4.7,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 83.3,
+    "NO_LINK_OTHER": 8.3,
+    "YT_SEARCH": 8.3
+   },
+   "curve_points": 33,
+   "at_25pct": 9.1,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 9.1
+   }
+  },
+  "facebook": {}
+ },
+ "zdcNSR1tJ40": {
+  "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
+  "date": "2026-12-20T10:24",
+  "age_days": 3,
+  "kind": "compilation",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 65,
+   "watch_min": 33,
+   "avg_s": 31,
+   "avg_pct": 0.5,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 93.8,
+    "YT_OTHER_PAGE": 4.6,
+    "SUBSCRIBER": 1.5,
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
  }
 }

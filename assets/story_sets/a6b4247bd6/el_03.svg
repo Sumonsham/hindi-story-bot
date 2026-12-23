@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="scattered-pebbles-highway-edge">
+    <!-- Base Highway Edge / Dirt Strip (Dark Night Palette) -->
+    <path d="M0,320 C120,310 280,330 400,315 L400,400 L0,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M0,350 C150,340 300,360 400,345 L400,400 L0,400 Z" fill="#1B5E20" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Moonlight pool on the ground -->
+    <ellipse cx="200" cy="370" rx="120" ry="20" fill="#FFF59D" opacity="0.3"/>
+
+    <!-- Small Grass Tufts at the edge -->
+    <path d="M40,350 L35,310 L45,315 L50,352 Z" fill="#1B5E20" stroke="#1b1410" stroke-width="4"/>
+    <path d="M43,351 L55,318 L58,325 L48,353 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M140,355 L130,320 L138,322 L145,357 Z" fill="#1B5E20" stroke="#1b1410" stroke-width="4"/>
+    <path d="M143,356 L152,325 L158,332 L148,358 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M280,360 L275,325 L283,328 L288,362 Z" fill="#1B5E20" stroke="#1b1410" stroke-width="4"/>
+    <path d="M285,361 L295,330 L300,337 L290,363 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M350,365 L345,335 L352,338 L356,366 Z" fill="#1B5E20" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- SCATTERED STONES / PEBBLES (Distinct shapes, warm browns and greys, cel-shaded) -->
+
+    <!-- Pebble 1 (Large left) -->
+    <path d="M50,370 C40,355 70,345 90,360 C105,372 80,395 55,390 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M60,360 C70,355 85,365 75,380 C65,385 55,375 60,360 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Pebble 2 (Medium lower left-center) -->
+    <path d="M100,380 C90,365 120,355 135,375 C145,390 115,405 100,380 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M110,370 C120,370 125,380 115,390 C105,390 105,375 110,370 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Pebble 3 (Small cluster left) -->
+    <path d="M25,385 C20,375 35,370 45,380 C50,390 30,395 25,385 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <path d="M30,380 C35,378 40,383 35,388 C30,388 28,382 30,380 Z" fill="#7a6650" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Pebble 4 (Large central stone) -->
+    <path d="M170,355 C160,330 200,320 225,340 C245,355 235,385 205,390 C175,395 180,370 170,355 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6"/>
+    <path d="M185,340 C200,335 220,345 215,365 C210,380 190,380 185,365 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <!-- Moonlight highlight on main stone -->
+    <path d="M190,345 C200,342 210,348 208,358 C206,362 195,362 190,355 Z" fill="#FFF59D" opacity="0.4" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Pebble 5 (Medium right-center) -->
+    <path d="M255,365 C245,350 280,345 295,360 C310,375 285,395 260,390 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M265,358 C275,355 285,365 280,378 C270,382 260,370 265,358 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Pebble 6 (Small flat stone foreground center) -->
+    <path d="M145,390 C135,382 165,380 175,390 C185,400 155,405 145,390 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Pebble 7 (Small sharp stone right) -->
+    <path d="M320,380 C315,370 335,365 345,375 C355,385 330,400 320,380 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M328,375 C335,373 340,380 335,388 C328,388 325,380 328,375 Z" fill="#5a4232" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Pebble 8 (Far right edge) -->
+    <path d="M370,365 C360,350 390,345 400,360 L400,395 C390,390 380,380 370,365 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M375,360 C385,358 392,368 385,378 C378,380 372,370 375,360 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Pebble 9 (Tiny stray pebbles for scatter detail) -->
+    <circle cx="130" cy="350" r="6" fill="#5a4232" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="235" cy="350" r="7" fill="#7a6650" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="245" cy="335" r="5" fill="#64483a" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="310" cy="360" r="5" fill="#5a4232" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="85" cy="395" r="4" fill="#7a6650" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="340" cy="355" r="6" fill="#64483a" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

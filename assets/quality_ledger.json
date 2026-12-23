@@ -101,5 +101,18 @@
   "faults": {},
   "vs_last": 0.0,
   "best10": 10.0
+ },
+ {
+  "at": "2026-12-23T10:01",
+  "kind": "children's cartoon",
+  "score": 3.0,
+  "severe": 0.69,
+  "faults": {
+   "story": 11,
+   "scale": 1,
+   "weather": 1
+  },
+  "vs_last": -6.0,
+  "best10": 10.0
  }
 ]

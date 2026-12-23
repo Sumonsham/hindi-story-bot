@@ -1,49 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "title over 70 letters: the end is hidden in search"
-  ],
-  "added_hashtags": [],
-  "tags": 28,
-  "keywords": [
-   "সাধক বামাক্ষ্যাপা",
-   "সাধক বামাক্ষ্যাপা সিরিয়াল",
-   "সাধক বামাক্ষ্যাপা বই",
-   "সাধক বামাক্ষ্যাপা মুভি",
-   "সাধক বামাক্ষ্যাপা গান"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ১: সাধক আটলা গ্রামের বামা 🌺 | bangla bhuter cartoon",
-  "thumb_click": 8.6,
-  "at": "2026-12-16T15:39"
- },
- {
-  "platform": "facebook",
-  "score": 95,
-  "notes": [],
-  "title": "মিথ্যে গুড়ের লোভ ❄️🍯",
-  "at": "2026-12-17T01:43"
- },
- {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [],
-  "tags": 19,
-  "keywords": [
-   "মিথ্যে প্রেমের গল্প",
-   "মিথ্যা",
-   "mittha bola baron natok"
-  ],
-  "title": "মিথ্যে গুড়ের লোভ ❄️🍯 | bangla cartoon golpo",
-  "thumb_click": 7.5,
-  "at": "2026-12-17T01:45"
- },
- {
-  "platform": "youtube",
   "score": 100,
   "notes": [],
   "added_hashtags": [],
@@ -2021,5 +1978,143 @@
    ]
   ],
   "at": "2026-12-23T00:27"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৮: কৌশিকী অমাবস্যার রাতে মা তারার দর্শন 🌺",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-23T10:01"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 28,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৮: কৌশিকী অমাবস্যার রাতে মা তারার দর্শন 🌺 | bangla moral ",
+  "thumb_click": 7.8,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-23T10:04"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 26,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৮: কৌশিকী অমাবস্যার রাতে মা তারার দর্শন 🌺 #Shorts | Bangl",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-23T10:04"
  }
 ]

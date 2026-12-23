@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Mahashmashan of Tarapith under white shimul tree",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Mahashmashan of Tarapith",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Tarapith Temple area in vision glow",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Mahashmashan of Tarapith",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 8,
+  "procedural": 13
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/a8aba2b0d9",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "brass ritual lamp",
+  "clay oil lamps",
+  "copper incense burner",
+  "brass bell",
+  "offering basket"
+ ],
+ "reference": false
+}

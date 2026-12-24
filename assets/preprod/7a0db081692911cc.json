@@ -1,0 +1,585 @@
+{
+ "era": "Rural Bengal, 19th Century",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "calm",
+   "camera": "wide tracking shot following Sayan and his father near the glowing dhuni fire",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "glowing lanterns on stalls",
+    "dhuni fire in the centre",
+    "soft evening winter fog",
+    "golden trophy on display"
+   ],
+   "variant": 96,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.5,
+   "weather": "fog",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot focusing on Manikbabu's arrogant posture and Bablu's fallen box",
+   "staging": {
+    "people": {
+     "মানিকবাবু": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "golden fringed expensive shoes",
+    "broken wooden shoeshine box",
+    "dust on the ground",
+    "silk decorated trader stall"
+   ],
+   "variant": 60,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.0,
+   "weather": "fog",
+   "setpiece": "cart",
+   "shot_style": "calm",
+   "camera": "medium two shot of Sayan and Bablu discussing plans near the fair corner",
+   "staging": {
+    "people": {
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "torn cotton clothes",
+    "shoes cleaning cloth",
+    "three wooden planks in corner"
+   ],
+   "variant": 2,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.3,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "medium shot panning across Sanatan Kaku's carpentry corner",
+   "staging": {
+    "people": {
+     "সনাতন কাকু": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "three freshly carved wood planks",
+    "carpenter tools",
+    "wood shavings on the floor"
+   ],
+   "variant": 24,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.6,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "medium close up on Chandi Pisi's clay pottery collection",
+   "staging": {
+    "people": {
+     "চণ্ডী পিসি": {
+      "where": "at_counter",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "shiny clay pots",
+    "fresh pond clay bowls",
+    "pottery wheel"
+   ],
+   "variant": 85,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "pukur_ghat",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide establishing shot of the banyan tree beside the pond under moonlight",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "under_roof",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "under_roof",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "banyan tree roots",
+    "coconut sweet tiffin box",
+    "soft pond clay lump"
+   ],
+   "variant": 10,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.3,
+   "weather": "clear",
+   "setpiece": "cart",
+   "shot_style": "calm",
+   "camera": "medium dynamic shot of Sayan and Bablu crafting the clay cottage",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "red shoe polish brush",
+    "mud walls of small cottage",
+    "tiny windows on clay house"
+   ],
+   "variant": 96,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium comedic shot of Manikbabu sneezing from his own heavy perfume spray",
+   "staging": {
+    "people": {
+     "মানিকবাবু": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "expensive foreign perfume bottle",
+    "spraying mist",
+    "sneezing reaction"
+   ],
+   "variant": 60,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.7,
+   "weather": "wind",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot showing golden dust flying and covering Manikbabu's face",
+   "staging": {
+    "people": {
+     "মানিকবাবু": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "golden dust blowing in wind",
+    "dust sticking to mustache",
+    "shiny silk shoes"
+   ],
+   "variant": 2,
+   "angle": 2
+  },
+  {
+   "i": 9,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.0,
+   "weather": "wind",
+   "setpiece": "shop",
+   "shot_style": "tense",
+   "camera": "medium close up shot of Bablu wiping dust off Manikbabu's fallen shoes",
+   "staging": {
+    "people": {
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "মানিকবাবু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "broken glass casket",
+    "ruined silk shoes in dust",
+    "clean shoe cloth"
+   ],
+   "variant": 24,
+   "angle": 3
+  },
+  {
+   "i": 10,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.2,
+   "weather": "clear",
+   "setpiece": "cart",
+   "shot_style": "calm",
+   "camera": "close up shot of the decorated clay cottage glowing with internal light",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "colorful glass pieces",
+    "red and green christmas tree drawing",
+    "glowing small earthen lamp inside cottage"
+   ],
+   "variant": 85,
+   "angle": 4
+  },
+  {
+   "i": 11,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.4,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "medium group shot of judges examining Bablu's illuminated cottage",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মানিকবাবু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "judges holding scorecards",
+    "glowing clay Christmas cottage",
+    "ornamented stall counter"
+   ],
+   "variant": 67,
+   "angle": 5
+  },
+  {
+   "i": 12,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.6,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "wide stage shot showing Bablu receiving his prize jacket and box",
+   "staging": {
+    "people": {
+     "বাবলু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "illuminated fair stage",
+    "warm woolen winter jacket",
+    "brand new wooden shoeshine box"
+   ],
+   "variant": 89,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.8,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "medium emotional two shot between Manikbabu and Bablu",
+   "staging": {
+    "people": {
+     "মানিকবাবু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "woolen jacket on Bablu",
+    "repentant expression on Manikbabu",
+    "new shoe brush"
+   ],
+   "variant": 47,
+   "angle": 1
+  },
+  {
+   "i": 14,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "calm",
+   "camera": "wide sweeping drone-style shot of the whole brightly lit Christmas fair ground",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "বাবলু": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "colorful hanging lanterns across the fair",
+    "sweet coconut laddoos in basket",
+    "happy smiling villagers"
+   ],
+   "variant": 64,
+   "angle": 2
+  }
+ ],
+ "by": "gemini",
+ "key": "7a0db081692911cc"
+}

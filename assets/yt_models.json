@@ -4082,6 +4082,730 @@
     "plot_two_lines": "A spooky witch in a red saree takes over a train engine and captures the driver. Meanwhile, a family races in an auto-rickshaw to catch the same train.",
     "not_our_kind": false
    }
+  },
+  "2026-12-25@7": {
+   "id": "Culq_tBjoI8",
+   "title": "The In-laws Who Use Their Daughter-in-Law's Long Hair as a Blanket in Winter | Cartoon Video",
+   "views": 3792769,
+   "day": "2026-12-24",
+   "blueprint": {
+    "premise_kind": "a family in a severe winter tries to buy blankets and quilts, but a helpful daughter-in-law uses her extraordinarily long hair to keep them warm",
+    "structure": [
+     "extreme winter arrives in the village and people struggle to stay warm",
+     "poor family members cannot afford warm blankets from the shop",
+     "daughter-in-law kaveri has magical, extraordinarily long hair",
+     "kaveri washes her hair with rice water and herbs to keep it healthy",
+     "winter cold increases and nights become unbearable for the elders",
+     "kaveri spreads her long hair over the family members like a giant warm blanket",
+     "neighbours notice and gossip, but kaveri ignores them",
+     "the family sleeps peacefully and warmly every night thanks to kaveri's hair"
+    ],
+    "hook": "a family is sleeping in a row covered entirely under a giant blanket of human hair while a woman cooks nearby",
+    "setting": "rural village, mud houses, winter season, day and night",
+    "era": "timeless traditional village",
+    "mood": "warm, empathetic, domestic, slightly magical",
+    "pacing": "steady, narrative-driven",
+    "characters": [
+     {
+      "role": "kaveri (daughter-in-law)",
+      "gender": "female",
+      "age": 25,
+      "build": "slender",
+      "height": "average",
+      "skin": "fair",
+      "hair": "extremely long, thick black hair reaching the ground",
+      "face": "round face, calm expression",
+      "clothes": "red cardigan, blue and white saree",
+      "colours": [
+       "#b83232",
+       "#1e3799"
+      ],
+      "accessories": "gold necklace, earrings, red bindi",
+      "manner": "caring, quiet, confident",
+      "ghost_form": null
+     },
+     {
+      "role": "ramlal (father-in-law)",
+      "gender": "male",
+      "age": 55,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "grey hair, side-parted",
+      "face": "round face with mustache and glasses",
+      "clothes": "blue kurta with white collar, white pyjama",
+      "colours": [
+       "#0984e3",
+       "#f5f6fa"
+      ],
+      "accessories": "round spectacles",
+      "manner": "frail, shivering in winter",
+      "ghost_form": null
+     },
+     {
+      "role": "kaushalya (mother-in-law)",
+      "gender": "female",
+      "age": 50,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "grey bun",
+      "face": "caring motherly face",
+      "clothes": "pink cardigan, green saree",
+      "colours": [
+       "#ff7675",
+       "#00b894"
+      ],
+      "accessories": "gold mangalsutra, earrings",
+      "manner": "worried about family, affectionate",
+      "ghost_form": null
+     },
+     {
+      "role": "mohan (husband)",
+      "gender": "male",
+      "age": 28,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "thin mustache, worried look",
+      "clothes": "blue sweater, brown trousers",
+      "colours": [
+       "#6c5ce7",
+       "#b2bec3"
+      ],
+      "accessories": "none",
+      "manner": "hardworking, stressed about poverty",
+      "ghost_form": null
+     },
+     {
+      "role": "rani (sister-in-law)",
+      "gender": "female",
+      "age": 22,
+      "build": "slender",
+      "height": "average",
+      "skin": "fair",
+      "hair": "black braid",
+      "face": "youthful round face",
+      "clothes": "floral printed jacket, blue salwar kameez",
+      "colours": [
+       "#00b894",
+       "#0984e3"
+      ],
+      "accessories": "pearl necklace",
+      "manner": "curious, cheerful",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "village courtyard",
+      "look": "mud floor, wooden fence, handpump, flowering shrubs, thatched roof huts in background"
+     },
+     {
+      "name": "mud house interior",
+      "look": "brown mud walls with cracks, metal trunk box, wall calendar, clay chulha, wooden shelf with brass utensils"
+     },
+     {
+      "name": "blanket shop",
+      "look": "shelters filled with colorful folded quilts and blankets, counter desk, electric heater"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "electric heater",
+      "look": "rectangular metal body with glowing orange heating rods"
+     },
+     {
+      "name": "metal trunk",
+      "look": "silver steel storage trunk with lock"
+     },
+     {
+      "name": "clay chulha",
+      "look": "traditional mud stove with burning wood and smoke"
+     }
+    ],
+    "look": "bright digital 2D animation, clean black outlines, soft cell shading, detailed traditional Indian village backgrounds",
+    "backgrounds": [
+     {
+      "place": "village at night",
+      "layers": "dark blue night sky with moon and stars / distant green hill silhouettes / thatched roof mud houses / wooden fence",
+      "colours": [
+       "#192a56",
+       "#273c75",
+       "#718093"
+      ],
+      "light": "moonlight and cold blue ambient",
+      "moving": "wind wisps and floating snow particles"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "indoor room",
+      "who": "family members",
+      "action": "family sleeping under a giant blanket made of hair while woman cooks",
+      "camera": "still"
+     },
+     {
+      "t": "0:04",
+      "shot": "wide",
+      "place": "market street",
+      "who": "villagers",
+      "action": "people walking wrapped in winter shawls and sweaters in freezing fog",
+      "camera": "pan"
+     },
+     {
+      "t": "0:16",
+      "shot": "medium",
+      "place": "blanket shop exterior",
+      "who": "shop exterior",
+      "action": "large colorful quilts displayed outside a shop with striped awning",
+      "camera": "still"
+     },
+     {
+      "t": "0:19",
+      "shot": "medium",
+      "place": "blanket shop interior",
+      "who": "shopkeeper and kaveri",
+      "action": "shopkeeper stands by heater as kaveri enters wearing shawl over saree",
+      "camera": "still"
+     },
+     {
+      "t": "0:24",
+      "shot": "close",
+      "place": "blanket shop interior",
+      "who": "kaveri",
+      "action": "kaveri asks price of red quilt pointing with hand",
+      "camera": "still"
+     },
+     {
+      "t": "0:30",
+      "shot": "medium",
+      "place": "blanket shop interior",
+      "who": "shopkeeper",
+      "action": "shopkeeper explains quilt quality and price",
+      "camera": "still"
+     },
+     {
+      "t": "0:56",
+      "shot": "medium",
+      "place": "blanket shop interior",
+      "who": "kaveri",
+      "action": "kaveri pays money and carries wrapped quilt away",
+      "camera": "still"
+     },
+     {
+      "t": "1:01",
+      "shot": "medium",
+      "place": "blanket shop interior",
+      "who": "mohan",
+      "action": "mohan enters shivering in thin torn sweater",
+      "camera": "still"
+     },
+     {
+      "t": "1:22",
+      "shot": "medium",
+      "place": "blanket shop interior",
+      "who": "shopkeeper",
+      "action": "shopkeeper quotes price for thin blanket",
+      "camera": "still"
+     },
+     {
+      "t": "1:39",
+      "shot": "medium",
+      "place": "blanket shop interior",
+      "who": "shopkeeper and mohan",
+      "action": "shopkeeper refuses cheap offer and tells mohan to leave",
+      "camera": "still"
+     },
+     {
+      "t": "2:09",
+      "shot": "wide",
+      "place": "mud house interior",
+      "who": "mohan",
+      "action": "mohan returns home cold, knocks on door",
+      "camera": "still"
+     },
+     {
+      "t": "2:14",
+      "shot": "medium",
+      "place": "mud house interior",
+      "who": "kaveri",
+      "action": "kaveri opens door with extremely long braid touching ground",
+      "camera": "still"
+     },
+     {
+      "t": "2:20",
+      "shot": "medium",
+      "place": "mud house interior",
+      "who": "ramlal and kaushalya",
+      "action": "ramlal shivers under thin blanket on cot with kaushalya beside him",
+      "camera": "still"
+     },
+     {
+      "t": "2:26",
+      "shot": "close",
+      "place": "mud house interior",
+      "who": "kaveri",
+      "action": "kaveri talks to mother-in-law about being unable to buy blanket",
+      "camera": "still"
+     },
+     {
+      "t": "3:15",
+      "shot": "title card",
+      "place": "flashback",
+      "who": "none",
+      "action": "flashback title appears on screen",
+      "camera": "still"
+     },
+     {
+      "t": "3:18",
+      "shot": "wide",
+      "place": "mud house interior",
+      "who": "family",
+      "action": "flashback of family sleeping under thin sheet on cold night",
+      "camera": "still"
+     },
+     {
+      "t": "4:14",
+      "shot": "medium",
+      "place": "hospital",
+      "who": "doctor and ramlal",
+      "action": "doctor checks ramlal in hospital bed",
+      "camera": "still"
+     },
+     {
+      "t": "4:38",
+      "shot": "wide",
+      "place": "mud house interior",
+      "who": "ramlal and mohan",
+      "action": "mohan holds ailing father's hand on cot",
+      "camera": "still"
+     },
+     {
+      "t": "5:20",
+      "shot": "medium",
+      "place": "mud house interior",
+      "who": "kaveri",
+      "action": "kaveri brings tray with hot tea cups for family",
+      "camera": "still"
+     },
+     {
+      "t": "5:36",
+      "shot": "wide",
+      "place": "village courtyard",
+      "who": "kaveri",
+      "action": "kaveri sits by handpump washing her hair with herbal water",
+      "camera": "still"
+     },
+     {
+      "t": "5:55",
+      "shot": "medium",
+      "place": "village courtyard",
+      "who": "rani and kaveri",
+      "action": "rani expresses shock seeing kaveri wash hair in extreme cold",
+      "camera": "still"
+     },
+     {
+      "t": "7:08",
+      "shot": "medium",
+      "place": "village courtyard",
+      "who": "kaushalya and kaveri",
+      "action": "kaushalya tells kaveri to dry her hair in sun",
+      "camera": "still"
+     },
+     {
+      "t": "8:11",
+      "shot": "wide",
+      "place": "mud house interior",
+      "who": "ramlal",
+      "action": "ramlal coughs intensely as cold wind blows through window cracks",
+      "camera": "still"
+     },
+     {
+      "t": "9:35",
+      "shot": "wide",
+      "place": "wood factory",
+      "who": "mohan and factory owner",
+      "action": "mohan begs wood factory owner for advance money",
+      "camera": "still"
+     },
+     {
+      "t": "10:49",
+      "shot": "wide",
+      "place": "village courtyard",
+      "who": "kaveri",
+      "action": "kaveri sweeps courtyard with long braid sweeping ground",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "unique emotional family drama combined with a bizarre magical hair premise",
+    "plot_two_lines": "a poor family cannot afford winter blankets, so the daughter-in-law uses her magical long hair to keep them warm. eventually neighbours mock them until she turns hair into quilts.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-25@13": {
+   "id": "rM7ixpfaiN0",
+   "title": "When Kids Built a Beautiful Mud House During the Holidays 😍 | Hindi Cartoon Story",
+   "views": 1671696,
+   "day": "2026-12-24",
+   "blueprint": {
+    "premise_kind": "a family project where children and elders collaborate to build a miniature clay house in their garden",
+    "structure": [
+     "family gathers to build a small clay house",
+     "children and parents plan the construction",
+     "the family goes to a pond to collect clay",
+     "the grandfather helps transport the clay",
+     "the family prepares the clay mixture",
+     "the family builds the foundation and walls",
+     "the family adds windows and a door",
+     "the family adds a roof",
+     "the house is left to dry",
+     "the family paints the house",
+     "the family decorates the surroundings with flowers and stones",
+     "the family celebrates the completion with sweets"
+    ],
+    "hook": "the warm, inviting visual of a multi-generational family working together in a lush, vibrant garden",
+    "setting": "a rural village home with a large garden, daytime",
+    "era": "modern",
+    "mood": "heartwarming, collaborative, joyful",
+    "pacing": "leisurely and gentle",
+    "characters": [
+     {
+      "role": "father",
+      "gender": "male",
+      "age": 40,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "thin moustache",
+      "clothes": "light-colored shirt and trousers",
+      "colours": [
+       "#f5f5dc",
+       "#d2b48c"
+      ],
+      "accessories": "wristwatch",
+      "manner": "active, encouraging, helpful"
+     },
+     {
+      "role": "mother",
+      "gender": "female",
+      "age": 35,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black, tied back",
+      "face": "round, gentle",
+      "clothes": "salwar kameez",
+      "colours": [
+       "#90ee90",
+       "#f0fff0"
+      ],
+      "accessories": "bindi",
+      "manner": "nurturing, creative"
+     },
+     {
+      "role": "grandmother",
+      "gender": "female",
+      "age": 65,
+      "build": "thin",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "white bun",
+      "face": "wrinkled, smiling",
+      "clothes": "sari",
+      "colours": [
+       "#ffffff",
+       "#8b0000"
+      ],
+      "accessories": "glasses",
+      "manner": "wise, supportive"
+     },
+     {
+      "role": "grandfather",
+      "gender": "male",
+      "age": 70,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "white, short",
+      "face": "white beard",
+      "clothes": "kurta and dhoti",
+      "colours": [
+       "#ffffff",
+       "#ff4500"
+      ],
+      "accessories": "none",
+      "manner": "kind, helpful"
+     },
+     {
+      "role": "children",
+      "gender": "mixed",
+      "age": 8,
+      "build": "slender",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "short/braided black",
+      "face": "expressive",
+      "clothes": "casual shirts and shorts/dresses",
+      "colours": [
+       "#add8e6",
+       "#ff69b4"
+      ],
+      "accessories": "none",
+      "manner": "energetic, curious"
+     }
+    ],
+    "places": [
+     {
+      "name": "garden",
+      "look": "lush green grass, large mango tree, blooming rose bushes, marigold flowers, stone path"
+     },
+     {
+      "name": "pond side",
+      "look": "calm water, lotus flowers, muddy banks, tall trees in the background"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "wooden cart",
+      "look": "simple, two-wheeled, wooden construction, used for transporting materials"
+     }
+    ],
+    "props": [
+     {
+      "name": "clay pots",
+      "look": "terracotta, various sizes"
+     },
+     {
+      "name": "paint brushes",
+      "look": "wooden handles, colorful bristles"
+     }
+    ],
+    "look": "bright, saturated colors, clean lines, soft shading, detailed background",
+    "backgrounds": [
+     {
+      "place": "garden",
+      "layers": "sky, trees, flowers, house structure",
+      "colours": [
+       "#87ceeb",
+       "#228b22",
+       "#ffc0cb"
+      ],
+      "light": "bright daylight",
+      "moving": "leaves swaying, birds flying"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "garden",
+      "who": "entire family",
+      "action": "family building clay house",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "medium",
+      "place": "garden",
+      "who": "grandfather and father",
+      "action": "placing roof",
+      "camera": "still"
+     },
+     {
+      "t": "0:07",
+      "shot": "medium",
+      "place": "garden",
+      "who": "mother and children",
+      "action": "painting",
+      "camera": "still"
+     },
+     {
+      "t": "0:12",
+      "shot": "close",
+      "place": "garden",
+      "who": "two girls",
+      "action": "painting flowers",
+      "camera": "still"
+     },
+     {
+      "t": "0:21",
+      "shot": "wide",
+      "place": "road",
+      "who": "family",
+      "action": "driving in car",
+      "camera": "still"
+     },
+     {
+      "t": "0:24",
+      "shot": "medium",
+      "place": "car interior",
+      "who": "family",
+      "action": "talking",
+      "camera": "still"
+     },
+     {
+      "t": "0:30",
+      "shot": "medium",
+      "place": "car",
+      "who": "children",
+      "action": "pointing at trees",
+      "camera": "still"
+     },
+     {
+      "t": "0:33",
+      "shot": "wide",
+      "place": "village house",
+      "who": "family",
+      "action": "arriving",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "medium",
+      "place": "house entrance",
+      "who": "family and grandmother",
+      "action": "greeting",
+      "camera": "still"
+     },
+     {
+      "t": "0:49",
+      "shot": "wide",
+      "place": "courtyard",
+      "who": "family",
+      "action": "walking",
+      "camera": "still"
+     },
+     {
+      "t": "0:59",
+      "shot": "wide",
+      "place": "garden",
+      "who": "family",
+      "action": "walking",
+      "camera": "still"
+     },
+     {
+      "t": "1:09",
+      "shot": "medium",
+      "place": "garden",
+      "who": "children",
+      "action": "looking at flowers",
+      "camera": "still"
+     },
+     {
+      "t": "1:18",
+      "shot": "medium",
+      "place": "garden",
+      "who": "children",
+      "action": "discussing house",
+      "camera": "still"
+     },
+     {
+      "t": "1:33",
+      "shot": "medium",
+      "place": "garden",
+      "who": "children and father",
+      "action": "talking",
+      "camera": "still"
+     },
+     {
+      "t": "1:46",
+      "shot": "medium",
+      "place": "garden",
+      "who": "father",
+      "action": "drawing layout",
+      "camera": "still"
+     },
+     {
+      "t": "1:55",
+      "shot": "wide",
+      "place": "garden",
+      "who": "family",
+      "action": "planning",
+      "camera": "still"
+     },
+     {
+      "t": "2:04",
+      "shot": "wide",
+      "place": "garden",
+      "who": "family",
+      "action": "walking",
+      "camera": "still"
+     },
+     {
+      "t": "2:13",
+      "shot": "medium",
+      "place": "garden",
+      "who": "narrator and family",
+      "action": "introducing project",
+      "camera": "still"
+     },
+     {
+      "t": "2:23",
+      "shot": "wide",
+      "place": "pond",
+      "who": "family",
+      "action": "walking",
+      "camera": "still"
+     },
+     {
+      "t": "2:31",
+      "shot": "close",
+      "place": "pond",
+      "who": "father",
+      "action": "collecting clay",
+      "camera": "still"
+     },
+     {
+      "t": "2:41",
+      "shot": "medium",
+      "place": "pond",
+      "who": "father and mother",
+      "action": "mixing clay",
+      "camera": "still"
+     },
+     {
+      "t": "2:51",
+      "shot": "medium",
+      "place": "pond",
+      "who": "family and grandfather",
+      "action": "talking",
+      "camera": "still"
+     },
+     {
+      "t": "3:01",
+      "shot": "wide",
+      "place": "pond",
+      "who": "grandfather",
+      "action": "loading cart",
+      "camera": "still"
+     },
+     {
+      "t": "3:11",
+      "shot": "wide",
+      "place": "pond",
+      "who": "family",
+      "action": "returning",
+      "camera": "still"
+     },
+     {
+      "t": "3:21",
+      "shot": "medium",
+      "place": "garden",
+      "who": "family",
+      "action": "unloading clay",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "it depicts a wholesome, creative, and collaborative family activity that resonates with viewers",
+    "plot_two_lines": "a family works together to build a miniature clay house in their garden. They collect materials, construct the house, and decorate it with paint and flowers.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -4089,6 +4813,7 @@
   "2mUj7x6TqbM",
   "6Ih2sM2Rb24",
   "BxVgenUED_c",
+  "Culq_tBjoI8",
   "DYCx9julXKc",
   "GdcGdnY6nUM",
   "HYiwRHFsFdY",
@@ -4096,6 +4821,7 @@
   "LOLWQNlXR-k",
   "VBwNlD16Crw",
   "bWPjXORoZWs",
+  "rM7ixpfaiN0",
   "v_8KJX-xWNI",
   "zBcCqfNWyiU"
  ]

@@ -1,24 +1,24 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-22T19:32+00:00",
+  "made": "2026-12-25T01:30+00:00",
   "lessons": [
-   "Prioritize 'Kahani' (standalone moral stories) over long-form series, as they consistently generate higher views and retention.",
-   "Ensure the first 30 seconds (the 'hook') contain immediate conflict or a mystery, as most viewers drop off at the 3% mark.",
-   "Keep story pacing tight; the highest-performing videos (e.g., 'Greedy Metalsmith') maintain interest by resolving small sub-plots quickly.",
-   "Use relatable, everyday settings (winter, village fairs, kitchens) mixed with a single 'magical' element to increase engagement.",
-   "End episodes with a clear, open-ended question or a moral dilemma to encourage the comment section activity that drives algorithm reach."
+   "Keep the opening hook fast and dramatic within the first 3 percent, as drop-off spikes early across story types.",
+   "Focus on moral or greedy-character lessons (like greedy smiths or sweet-makers), which consistently drive higher view counts.",
+   "Maintain moderate length for mythological or biographical series like Sadhak Bamakhepa to keep audience retention stable.",
+   "Use familiar cultural touchstones such as winter sweets (nolen gur) and local folklore to immediately ground the audience.",
+   "Conclude stories with clear emotional resolutions or divine interventions that match viewer expectations in the comments."
   ],
   "titles": [
-   "Use high-contrast emotional triggers like 'Greedy', 'Mystery', or 'Punishment' to drive clicks.",
-   "Include specific, intriguing nouns (e.g., 'Magic Mirror', 'Golden Jaggery', 'Mysterious Trunk') rather than generic series labels.",
-   "Keep titles under 60 characters to ensure they are fully readable on mobile devices, where most viewers consume the content."
+   "Titles featuring direct questions or high-stakes words like 'mysterious' and 'punishment' get stronger click-through rates.",
+   "Adding recognizable seasonal emojis (❄️, 🍯) to winter-themed titles successfully captures casual scrollers' attention.",
+   "Swapping underperforming titles for sharper character-focused hooks helps revive viewer interest quickly."
   ],
   "requests": [
-   "Viewers enjoy interactive quizzes related to the story's moral dilemmas.",
-   "Audience interest in spiritual and historical locations like 'Tarapith' is high.",
-   "Viewers want to discuss character motivations (e.g., 'Would you forgive the greedy character?').",
-   "There is a preference for stories involving food-based magic or winter-themed mysteries.",
-   "Audience likes to share personal experiences related to the story's setting or theme."
+   "Visits to Tarapith and deeper stories about Maa Tara",
+   "Creative toy-making and crafting using discarded materials",
+   "Ghostly and paranormal experiences",
+   "Real-life stories of solving difficult dangers using cleverness",
+   "Discussions on pure child-like devotion and faith"
   ]
  }
 }

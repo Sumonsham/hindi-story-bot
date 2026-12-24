@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bg-ritual-platform">
+    <!-- Tree Trunk Base & Roots behind platform -->
+    <path d="M120,380 C120,280 140,200 160,130 L240,130 C260,200 280,280 280,380 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M140,380 C130,340 100,320 70,350 L140,385 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M260,380 C270,340 300,320 330,350 L260,385 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Tree Trunk Cel-shading -->
+    <path d="M200,130 C220,200 240,280 250,380 L280,380 C280,280 260,200 240,130 Z" fill="#4f7a4a" stroke="none"/> <!-- slight mossy tone / shadow mix -->
+    <path d="M200,130 C220,200 240,280 250,380 L280,380 C280,280 260,200 240,130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" opacity="0.6"/>
+
+    <!-- Lower Foliage overlapping trunk -->
+    <path d="M 60,180 Q 20,120 70,90 Q 120,60 170,110 Q 220,70 270,100 Q 330,130 350,190 Q 370,250 310,270 Q 250,290 200,240 Q 150,290 90,260 Q 40,230 60,180 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Foliage Cel-shading -->
+    <path d="M 200,240 Q 150,290 90,260 Q 40,230 60,180 Q 20,120 70,90 Q 110,65 140,100 Q 180,180 200,240 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Additional Rich Leaves / Texture Shapes -->
+    <path d="M70,120 Q50,90 80,70 Q110,50 120,90 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M300,140 Q330,110 320,150 Q310,190 280,170 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M180,60 Q210,30 230,70 Q250,110 200,110 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Small Stone Ritual Platform: Base / Ground Mound -->
+    <path d="M90,390 Q200,370 310,390 L330,400 L70,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M100,390 Q200,375 300,390" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Platform Side/Depth (Stone slabs stacked) -->
+    <path d="M 110,340 L 290,340 L 310,390 L 90,390 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Platform Side Cel-shade / Texture -->
+    <path d="M 200,340 L 290,340 L 310,390 L 200,390 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Brick lines on side -->
+    <line x1="170" y1="340" x2="160" y2="390" stroke="#1b1410" stroke-width="4"/>
+    <line x1="230" y1="340" x2="240" y2="390" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Flat Rectangular Stone Slab (Top) -->
+    <path d="M 80,320 L 320,320 L 290,340 L 110,340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Top Slab Highlight / Flat Color variation -->
+    <path d="M 95,323 L 305,323 L 285,333 L 115,333 Z" fill="#fffae6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Moss patches on the stone platform -->
+    <path d="M110,323 Q120,315 135,325 Q145,335 125,337 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M260,335 Q275,330 285,340 Q265,342 255,338 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M295,325 Q310,322 315,332 Q295,338 290,330 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Ritual Elements on Platform: Sindoor / Turmeric bowls & Sacred offering (Simple pots/dots) -->
+    <!-- Small clay pot (Sindoor pot) -->
+    <path d="M140,320 C135,310 145,300 155,300 C165,300 175,310 170,320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="155" cy="300" rx="10" ry="3" fill="#fffae6" stroke="#1b1410" stroke-width="3"/>
+    <!-- Red powder inside / overflowing -->
+    <circle cx="155" cy="300" r="6" fill="#cdb592" stroke="#1b1410" stroke-width="3"/> <!-- substitute red with allowed warm tones/accents, wait, palette has no bright red, use #8e5e44 or #4f7a4a or #fffae6 -->
+    
+    <!-- Flower/Leaf offering on platform -->
+    <path d="M210,325 Q220,310 235,315 Q250,320 235,330 Z" fill="#fffae6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M220,328 Q230,320 240,325 Z" fill="#2ecc71" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Grass tufts around base -->
+    <path d="M75,400 Q80,370 90,395" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M85,400 Q95,375 105,395" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M295,400 Q305,375 315,395" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M305,400 Q315,370 325,395" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,58 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 84,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [],
-  "tags": 26,
-  "keywords": [
-   "সাধক বামাক্ষ্যাপা",
-   "সাধক বামাক্ষ্যাপা সিরিয়াল",
-   "সাধক বামাক্ষ্যাপা মুভি",
-   "সাধক বামাক্ষ্যাপা বই",
-   "সাধক বামাক্ষ্যাপা গান"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ২: রাতের নদীর ঘাটে ছোট্ট বামার পুজো 🌺 | bangla cartoon go",
-  "thumb_click": 7.6,
-  "at": "2026-12-17T15:25"
- },
- {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "চা-ওয়ালার লোভ | New Bangla Cartoon Golpo ২০২৬ | শীতের অলৌকিক চা ❄️☕",
-  "at": "2026-12-18T00:52"
- },
- {
-  "platform": "youtube",
-  "score": 87,
-  "notes": [
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [
-   "#চাওয়ালারগল্প",
-   "#চাওয়ালানাটক",
-   "#গরীবরিকশাওয়ালা"
-  ],
-  "tags": 24,
-  "keywords": [
-   "চা ওয়ালার গল্প",
-   "চা ওয়ালা নাটক",
-   "গরীব রিকশাওয়ালা",
-   "চা ওয়ালার বউ বিসিএস ক্যাডার",
-   "চা ওয়ালার বউ বিসিএস ক্যাডার নাটক"
-  ],
-  "title": "চা-ওয়ালার লোভ | Bangla Cartoon Golpo | শীতের অলৌকিক চা ❄️☕",
-  "thumb_click": 8.1,
-  "at": "2026-12-18T00:54"
- },
- {
-  "platform": "youtube",
   "score": 92,
   "notes": [
    "title over 70 letters: the end is hidden in search"
@@ -2280,5 +2228,143 @@
    ]
   ],
   "at": "2026-12-24T00:45"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৯: তারাপীঠের প্রধান সাধক 🌺",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-24T11:40"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৯: তারাপীঠের প্রধান সাধক 🌺 | bangla moral story | Bangla ",
+  "thumb_click": 7.9,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-24T11:43"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৯: তারাপীঠের প্রধান সাধক 🌺 #Shorts | Bangla Cartoon | Ben",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-24T11:45"
  }
 ]

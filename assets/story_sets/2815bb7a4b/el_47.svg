@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="diya-row-scene">
+    <!-- Mud Ledge / Base Structure -->
+    <!-- Main mud wall background behind ledge -->
+    <path d="M 0,250 L 400,250 L 400,400 L 0,400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Ledge top surface -->
+    <path d="M 0,250 Q 200,240 400,250 L 400,280 Q 200,270 0,280 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade for ledge top -->
+    <path d="M 0,265 Q 200,255 400,265 L 400,280 Q 200,270 0,280 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Front face of the mud ledge -->
+    <path d="M 0,280 Q 200,270 400,280 L 400,400 L 0,400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <!-- Mud texture details / patches on front face -->
+    <path d="M 40,320 Q 60,310 80,330 Q 60,350 40,320 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M 180,350 Q 210,340 230,365 Q 190,380 180,350 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M 310,310 Q 330,300 350,320 Q 330,340 310,310 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M 100,290 Q 120,285 130,305 Q 110,315 100,290 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+    <path d="M 270,300 Q 290,295 300,315 Q 280,325 270,300 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Foliage / Greenery growing behind the ledge -->
+    <path d="M 0,250 Q 20,210 50,250 Z" fill="#1c351e" stroke="#1b1410" stroke-width="5" />
+    <path d="M 35,250 Q 60,200 90,250 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <path d="M 80,250 Q 110,210 140,250 Z" fill="#1c351e" stroke="#1b1410" stroke-width="5" />
+    <path d="M 130,250 Q 160,190 190,250 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <path d="M 180,250 Q 210,215 240,250 Z" fill="#1c351e" stroke="#1b1410" stroke-width="5" />
+    <path d="M 230,250 Q 260,195 290,250 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <path d="M 280,250 Q 310,210 340,250 Z" fill="#1c351e" stroke="#1b1410" stroke-width="5" />
+    <path d="M 330,250 Q 365,200 400,250 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Diya 1 (Left) -->
+    <g id="diya-1">
+      <ellipse cx="65" cy="245" rx="22" ry="8" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+      <path d="M 43,245 C 43,262 87,262 87,245 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+      <path d="M 60,245 C 60,258 80,258 85,245 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="65" cy="246" rx="16" ry="5" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame 1 -->
+      <path d="M 65,240 Q 60,220 65,200 Q 75,220 65,240 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="4" />
+      <path d="M 65,236 Q 62,225 65,212 Q 70,225 65,236 Z" fill="#ffff00" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Diya 2 (Mid-Left) -->
+    <g id="diya-2">
+      <ellipse cx="145" cy="243" rx="24" ry="9" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+      <path d="M 121,243 C 121,262 169,262 169,243 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+      <path d="M 140,243 C 140,258 160,258 166,243 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="145" cy="244" rx="18" ry="6" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame 2 -->
+      <path d="M 145,237 Q 139,215 145,193 Q 155,215 145,237 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="4" />
+      <path d="M 145,233 Q 141,220 145,205 Q 150,220 145,233 Z" fill="#ffff00" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Diya 3 (Center) -->
+    <g id="diya-3">
+      <ellipse cx="230" cy="245" rx="26" ry="10" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+      <path d="M 204,245 C 204,266 256,266 256,245 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+      <path d="M 223,245 C 223,261 245,261 252,245 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="230" cy="246" rx="20" ry="7" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame 3 -->
+      <path d="M 230,238 Q 223,215 230,190 Q 240,215 230,238 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="5" />
+      <path d="M 230,233 Q 226,220 230,202 Q 235,220 230,233 Z" fill="#ffff00" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Diya 4 (Mid-Right) -->
+    <g id="diya-4">
+      <ellipse cx="310" cy="243" rx="22" ry="8" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+      <path d="M 288,243 C 288,261 332,261 332,243 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+      <path d="M 305,243 C 305,257 325,257 330,243 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="310" cy="244" rx="16" ry="5" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame 4 -->
+      <path d="M 310,237 Q 304,217 310,195 Q 318,217 310,237 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="4" />
+      <path d="M 310,233 Q 306,221 310,206 K 315,221 310,233 Z" fill="#ffff00" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+  </g>
+</svg>

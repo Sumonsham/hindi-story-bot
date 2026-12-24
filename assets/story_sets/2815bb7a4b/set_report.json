@@ -1,0 +1,148 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Tarapith cremation ground under the sacred banyan tree",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Panchamundi seat under the banyan tree",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Tarapith cremation ground near the riverbank",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Tarapith cremation ground near the old dhuni hearth",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Tarapith cremation ground near the ancient banyan tree",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "The wooden holy seat of Panchamundi platform",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Platform of Panchamundi in Tarapith",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Panchamundi altar under the banyan tree",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Path leading away from Tarapith cremation ground",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Tarapith cremation ground under sunset glow",
+   "hour": 18.2,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Mouliksha temple courtyard with red sandstone deity shrine",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Steps of Mouliksha temple",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Village dusty crossroad near a big banyan tree outside Tarapith",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Tarapith cremation ground under banyan tree",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Under banyan tree in Tarapith cremation ground",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "Tarapith cremation ground courtyard",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  },
+  {
+   "scene": 17,
+   "place": "Dusty floor under the banyan tree of Tarapith cremation ground",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_17.jpg"
+  },
+  {
+   "scene": 18,
+   "place": "Tarapith cremation ground at night under starry sky",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_18.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 32,
+  "procedural": 58
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/2815bb7a4b",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "brass ritual bell",
+  "clay water pitcher",
+  "palm leaf manuscript bundle",
+  "conch shell",
+  "iron fire tong"
+ ],
+ "reference": false
+}

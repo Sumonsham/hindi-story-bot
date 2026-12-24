@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style Wooden Fence & Path -->
+  <g id="wooden-fence-background">
+    
+    <!-- Path Ground / Base -->
+    <path d="M 0 340 Q 200 320 400 340 L 400 400 L 0 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Path inner shadow/cel-shade -->
+    <path d="M 0 355 Q 200 335 400 355 L 400 370 Q 200 350 0 370 Z" fill="#bfa37d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Horizontal Rails (Back) -->
+    <rect x="0" y="180" width="400" height="20" fill="#6e5440" stroke="#1b1410" stroke-width="5" rx="3"/>
+    <rect x="0" y="270" width="400" height="20" fill="#6e5440" stroke="#1b1410" stroke-width="5" rx="3"/>
+    
+    <!-- Horizontal Rails Cel-Shade -->
+    <path d="M 0 195 L 400 195 L 400 200 L 0 200 Z" fill="#584232" stroke="none"/>
+    <path d="M 0 285 L 400 285 L 400 290 L 0 290 Z" fill="#584232" stroke="none"/>
+
+    <!-- Vertical Fence Posts (Sticks) -->
+    <!-- Post 1 -->
+    <g>
+      <path d="M 20 120 L 40 120 L 45 380 L 15 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 32 120 L 40 120 L 45 380 L 37 380 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 2 -->
+    <g>
+      <path d="M 65 140 L 85 140 L 88 375 L 62 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 77 140 L 85 140 L 88 375 L 80 375 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 3 -->
+    <g>
+      <path d="M 110 110 L 130 110 L 135 385 L 105 385 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 122 110 L 130 110 L 135 385 L 127 385 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 4 -->
+    <g>
+      <path d="M 155 130 L 173 130 L 177 380 L 151 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 166 130 L 173 130 L 177 380 L 170 380 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 5 -->
+    <g>
+      <path d="M 198 125 L 218 125 L 222 382 L 194 382 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 211 125 L 218 125 L 222 382 L 215 382 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 6 -->
+    <g>
+      <path d="M 243 145 L 261 145 L 265 375 L 239 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 254 145 L 261 145 L 265 375 L 258 375 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 7 -->
+    <g>
+      <path d="M 288 115 L 308 115 L 312 385 L 284 385 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 301 115 L 308 115 L 312 385 L 305 385 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 8 -->
+    <g>
+      <path d="M 333 135 L 351 135 L 355 380 L 329 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 344 135 L 351 135 L 355 380 L 348 380 Z" fill="#6e5440" stroke="none"/>
+    </g>
+    <!-- Post 9 -->
+    <g>
+      <path d="M 375 120 L 393 120 L 397 380 L 371 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 385 120 L 393 120 L 397 380 L 389 380 Z" fill="#6e5440" stroke="none"/>
+    </g>
+
+    <!-- Foliage / Bushes Overgrowing the Fence (Bengali Village Style) -->
+    <!-- Bush Clump 1 -->
+    <path d="M -10 220 Q 20 160 60 190 Q 90 140 130 170 Q 160 120 200 160 L 180 300 L -10 300 Z" fill="#388e3c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 25 190 Q 40 170 60 190 Q 80 160 100 180 Q 130 140 160 170 L 150 250 L 20 250 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Bush Clump 2 (Right side) -->
+    <path d="M 210 210 Q 240 150 280 180 Q 310 130 350 160 Q 380 120 420 170 L 410 320 L 210 320 Z" fill="#388e3c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 245 180 Q 270 150 290 180 Q 320 140 350 170 Q 380 140 400 180 L 390 260 L 230 260 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Individual Leafy Overhangs (Rich Cartoon Details) -->
+    <path d="M 40 130 Q 55 100 70 130 Q 55 150 40 130 Z" fill="#388e3c" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 120 100 Q 135 70 150 100 Q 135 120 120 100 Z" fill="#388e3c" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 290 105 Q 310 75 325 105 Q 310 125 290 105 Z" fill="#388e3c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Day Highlights / Yellowish Tropical Flowers / Accents -->
+    <circle cx="50" cy="180" r="7" fill="#ffbb55" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="115" cy="160" r="8" fill="#ffbb55" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="170" cy="190" r="6" fill="#ffbb55" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="260" cy="170" r="7" fill="#ffbb55" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="330" cy="150" r="8" fill="#ffbb55" stroke="#1b1410" stroke-width="4"/>
+    
+    <!-- Grass Tufts at the Base of Fence -->
+    <path d="M 15 380 L 10 350 L 25 365 L 35 345 L 45 375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 60 375 L 65 350 L 75 365 L 85 340 L 95 375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 105 380 L 115 355 L 125 370 L 135 345 L 145 380" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 195 380 L 205 350 L 215 365 L 225 345 L 235 380" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 285 380 L 295 355 L 305 370 L 315 345 L 325 380" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 370 380 L 380 350 L 390 365 L 400 345" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>
+</svg>

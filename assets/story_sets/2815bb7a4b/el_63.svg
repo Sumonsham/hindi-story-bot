@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="roadside-milestone">
+    <!-- Ground patch / base dirt -->
+    <path d="M 40,400 L 360,400 C 340,360 280,350 200,360 C 120,350 60,360 40,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Grass tufts around the base -->
+    <path d="M 60,400 L 75,370 L 85,395 L 95,365 L 105,400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 60,400 L 70,380 L 68,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <path d="M 300,400 L 310,365 L 320,390 L 332,360 L 340,400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 330,400 L 338,375 L 345,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Main Milestone Structure (Rounded top, slightly tapered body) -->
+    <!-- Cel-shade shadow on the right half of the stone -->
+    <path d="M 200,120 C 240,120 250,180 250,260 L 250,385 C 250,385 200,390 200,390 L 200,120 Z" fill="#b89e7a" stroke="#1b1410" stroke-width="0" />
+
+    <!-- Main stone body -->
+    <path d="M 200,120 C 160,120 150,180 150,260 L 150,385 C 150,385 200,390 250,385 L 250,260 C 250,180 240,120 200,120 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Stone bottom base line / plinth edge -->
+    <path d="M 142,385 L 258,385 L 255,400 L 145,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Plinth shadow / inner detail -->
+    <path d="M 145,392 L 255,392" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Painted top section (White panel typical of milestone markers) -->
+    <path d="M 162,150 C 180,145 220,145 238,150 L 241,210 C 220,215 180,215 159,210 Z" fill="#fffff0" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Cel-shade on white panel right side -->
+    <path d="M 200,146 C 220,146 238,150 241,210 L 200,212 Z" fill="#e0e0d1" stroke="#1b1410" stroke-width="0" />
+    <path d="M 200,146 C 220,146 238,150 241,210 L 200,212" stroke="#1b1410" stroke-width="5" fill="none" stroke-linejoin="round" />
+
+    <!-- Painted bottom section (Green panel typical of milestone markers) -->
+    <path d="M 157,225 C 180,220 220,220 243,225 L 247,295 C 220,300 180,300 153,295 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Cel-shade on green panel right side -->
+    <path d="M 200,221 C 220,221 243,225 247,295 L 200,300 Z" fill="#1b6e1b" stroke="#1b1410" stroke-width="0" />
+    <path d="M 200,221 C 220,221 243,225 247,295 L 200,300" stroke="#1b1410" stroke-width="5" fill="none" stroke-linejoin="round" />
+
+    <!-- Cracks and texture details on the clay stone -->
+    <path d="M 170,330 L 180,345 L 175,355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 225,180 L 232,190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Foreground Bush / Shrubs hugging the milestone base -->
+    <!-- Left Bush -->
+    <path d="M 130,400 C 110,400 100,370 120,350 C 130,340 150,345 160,365 C 170,385 150,400 130,400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 120,400 C 105,400 95,380 110,365 C 120,355 135,365 140,380 C 145,395 130,400 120,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Right Bush -->
+    <path d="M 270,400 C 290,400 300,365 280,345 C 270,335 250,340 240,360 C 230,380 250,400 270,400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 280,400 C 295,400 305,375 290,360 C 280,350 265,360 260,375 C 255,390 270,400 280,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Extra individual leaf shapes for rich cartoon foliage -->
+    <path d="M 145,355 C 150,330 170,335 165,355 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 250,350 C 245,325 225,330 235,355 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

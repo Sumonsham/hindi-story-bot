@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="shrine">
+    <!-- Base Platform / Steps -->
+    <path d="M40 400 L360 400 L350 365 L50 365 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M60 365 L340 365 L330 335 L70 335 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M70 365 L100 335 M140 365 L160 335 M200 365 L200 335 M260 365 L240 335 M330 365 L300 335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Main Temple Body (Red Sandstone / Terracotta) -->
+    <path d="M90 335 L310 335 L310 180 L90 180 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cel-shade shadow on body right side -->
+    <path d="M240 335 L310 335 L310 180 L240 180 Z" fill="#6e5440" stroke="none"/>
+    <path d="M240 335 L310 335 L310 180 L240 180 Z" fill="none" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Traditional Terracotta Brick/Relief Patterns -->
+    <path d="M100 200 L300 200 M100 220 L300 220 M100 240 L300 240 M100 260 L300 260 M100 280 L300 280 M100 300 L300 300 M100 320 L300 320" fill="none" stroke="#6e5440" stroke-width="4"/>
+    <path d="M130 180 L130 335 M170 180 L170 335 M230 180 L230 335 M270 180 L270 335" fill="none" stroke="#6e5440" stroke-width="4"/>
+
+    <!-- Arched Sanctum (Garbhagriha entrance) -->
+    <path d="M160 335 L160 230 C160 195 240 195 240 230 L240 335 Z" fill="#1b1410" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Interior Sanctum Glow & Deity Base -->
+    <path d="M168 335 L168 233 C168 203 232 203 232 233 L232 335 Z" fill="#fffde7" stroke="#1b1410" stroke-width="4"/>
+    <path d="M180 335 L220 335 L215 315 L185 315 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Abstract Terracotta Deity (Stylized Ghat/Shivalinga shape) -->
+    <circle cx="200" cy="290" r="14" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <path d="M193 290 C193 270 207 270 207 290 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <path d="M190 305 L210 305 L205 295 L195 295 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Curved Bengali Chala Roof (Traditional Thatched/Tile Curved Style) -->
+    <path d="M70 180 C70 140 120 120 200 120 C280 120 330 140 330 180 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Roof Cel-shade -->
+    <path d="M200 120 C280 120 330 140 330 180 L200 180 Z" fill="#6e5440" stroke="none"/>
+    <path d="M70 180 C70 140 120 120 200 120 C280 120 330 140 330 180 Z" fill="none" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Roof Ridge and Terracotta Ribs -->
+    <path d="M85 170 C120 145 280 145 315 170" fill="none" stroke="#6e5440" stroke-width="5"/>
+    <path d="M110 162 L95 180 M140 152 L130 180 M170 145 L165 180 M200 142 L200 180 M230 145 L235 180 M260 152 L270 180 M290 162 L305 180" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Temple Pinnacle (Kalash / Amalaka) -->
+    <circle cx="200" cy="100" r="14" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M192 114 L208 114 L205 125 L195 125 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M200 86 L200 70 M194 76 L206 76" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Foreground Foliage (Vivid Bengali Village Greenery overlapping base) -->
+    <!-- Left Bush Layer 1 -->
+    <path d="M10 400 L10 350 C10 330 30 320 50 335 C70 320 90 335 90 355 L90 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Left Bush Cel-shade -->
+    <path d="M50 335 C70 320 90 335 90 355 L90 400 L50 400 Z" fill="#4f7a4a" stroke="none"/>
+    <path d="M10 400 L10 350 C10 330 30 320 50 335 C70 320 90 335 90 355 L90 400 Z" fill="none" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Right Bush Layer 1 -->
+    <path d="M390 400 L390 340 C390 320 360 315 345 330 C330 310 305 320 305 345 L305 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Right Bush Cel-shade -->
+    <path d="M305 345 C305 320 330 310 345 330 L305 400 Z" fill="#4f7a4a" stroke="none"/>
+    <path d="M390 400 L390 340 C390 320 360 315 345 330 C330 310 305 320 305 345 L305 400 Z" fill="none" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Additional Separate Leaf/Plant Shapes for Richness -->
+    <path d="M70 400 L60 360 L80 375 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M320 400 L335 365 L310 375 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M40 400 C30 375 20 370 25 360 C35 375 45 390 50 400" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M360 400 C370 375 380 370 375 360 C365 375 355 390 350 400" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bg-element-brass-bell">
+    <!-- Drop Shadow / Ambient Ground Shadow -->
+    <ellipse cx="200" cy="385" rx="130" ry="15" fill="#1c351e" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Flat Stone Platform (Base) -->
+    <path d="M 50 360 L 350 360 L 370 400 L 30 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <!-- Stone Top Face / Highlight plane -->
+    <path d="M 60 360 L 340 360 L 330 375 L 70 375 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+    <!-- Stone Cel-shade details -->
+    <path d="M 30 400 L 370 400 L 370 380 L 30 380 Z" fill="#3e5a42" opacity="0.3"/>
+    <line x1="120" y1="360" x2="100" y2="400" stroke="#1b1410" stroke-width="4"/>
+    <line x1="280" y1="360" x2="300" y2="400" stroke="#1b1410" stroke-width="4"/>
+    
+    <!-- Moss patches on stone (Bengali cartoon vibe) -->
+    <path d="M 50 400 L 90 400 C 95 385, 75 380, 65 390 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 310 400 L 350 400 C 355 385, 335 380, 325 390 Z" fill="#1c351e" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Handheld Brass Bell (Ghonṭā) -->
+    
+    <!-- 1. Handle Top Sphere (Kala) -->
+    <circle cx="200" cy="65" r="22" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <circle cx="193" cy="58" r="6" fill="#ff7a00" opacity="0.6" stroke="none"/> <!-- highlight -->
+
+    <!-- 2. Handle Stem -->
+    <path d="M 188 85 L 212 85 L 215 170 L 185 170 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <!-- Stem shading (cel-shading right half) -->
+    <path d="M 200 85 L 212 85 L 215 170 L 200 170 Z" fill="#7c5640" stroke="none"/>
+    <path d="M 200 85 L 212 85 L 215 170 L 200 170 Z" fill="none" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Handle Collar Rings / Decorative nodes -->
+    <path d="M 182 120 L 218 120 L 216 135 L 184 135 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 180 155 L 220 155 L 218 170 L 182 170 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- 3. Bell Dome (Main Body) -->
+    <path d="M 185 170 C 185 170, 150 250, 110 320 C 100 338, 115 350, 130 350 L 270 350 C 285 350, 300 338, 290 320 C 250 250, 215 170, 215 170 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Bell Dome Cel-Shading (Right side shadow split) -->
+    <path d="M 200 170 C 200 170, 225 250, 255 320 C 265 338, 275 350, 270 350 L 270 350 C 285 350, 300 338, 290 320 C 250 250, 215 170, 215 170 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- 4. Bell Rim (Flared bottom lip) -->
+    <path d="M 120 345 C 120 340, 280 340, 280 345 C 280 362, 120 362, 120 345 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="5"/>
+    <!-- Rim edge highlight/shadow split -->
+    <path d="M 200 343 C 240 343, 275 345, 278 353 C 240 357, 200 357, 200 343 Z" fill="#b0906c" stroke="none"/>
+    <path d="M 200 343 C 240 343, 275 345, 278 353 C 240 357, 200 357, 200 343 Z" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- 5. Embossed Motif on Bell Body (Traditional Bengali floral/paisley stylized line art) -->
+    <path d="M 200 220 C 190 240, 190 270, 200 290 C 210 270, 210 240, 200 220 Z" fill="#ff7a00" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="200" cy="255" r="5" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 165 240 C 155 255, 155 275, 165 290" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 235 240 C 245 255, 245 275, 235 290" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- 6. Clapper (Inside hanging ball visible at bottom) -->
+    <circle cx="200" cy="352" r="14" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bg-element">
+    <!-- Ground / Earth Base -->
+    <path d="M 0 350 Q 150 330 400 350 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 370 Q 200 350 400 370 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Background Stones / Hearth base -->
+    <!-- Stone 1 (Right back) -->
+    <path d="M 230 350 Q 240 310 280 320 Q 320 330 310 370 Q 230 380 230 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 260 330 Q 280 325 300 340 Q 290 360 260 360 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 2 (Left back) -->
+    <path d="M 90 360 Q 80 320 120 310 Q 160 300 170 350 Q 130 390 90 360 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110 325 Q 135 320 145 340 Q 130 365 110 350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foreground Ash and Embers -->
+    <ellipse cx="180" cy="380" rx="60" ry="15" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 150 380 Q 170 370 200 385 Q 160 395 150 380 Z" fill="#ff5500" stroke="#1b1410" stroke-width="4" />
+    <path d="M 180 375 Q 190 370 210 380 Q 190 390 180 375 Z" fill="#ff5500" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Front Large Stone -->
+    <path d="M 120 385 Q 130 340 180 335 Q 230 330 250 370 Q 270 410 190 410 Q 110 410 120 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 150 350 Q 180 345 220 360 Q 230 380 200 395 Q 150 400 140 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Traditional Rusted Metal Chimta (Fire Tong) Leaning -->
+    <!-- The Chimta is rendered as two long joined metallic arms leaning from bottom right to top left -->
+    
+    <!-- Left Arm of Chimta -->
+    <path d="M 135 50 Q 130 150 160 250 L 220 385 L 200 395 L 145 260 Q 115 150 120 50 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Right Arm of Chimta -->
+    <path d="M 145 50 Q 140 150 170 250 L 235 380 L 215 390 L 155 260 Q 125 150 130 50 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Chimta Ring / Fastener near top -->
+    <rect x="126" y="110" width="24" height="12" rx="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <rect x="128" y="180" width="22" height="10" rx="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Chimta Curved Grips / Tips (Top) -->
+    <path d="M 135 50 Q 110 30 135 15 Q 150 30 135 50 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 130 50 Q 155 30 130 15 Q 115 30 130 50 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Rust Patches on Chimta for Bengali cartoon texture -->
+    <circle cx="140" cy="220" r="6" fill="#ff5500" stroke="#1b1410" stroke-width="3" />
+    <circle cx="150" cy="280" r="5" fill="#ff5500" stroke="#1b1410" stroke-width="3" />
+    <circle cx="135" cy="140" r="4" fill="#ff5500" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Foliage / Bushes around the base to ground it -->
+    <path d="M 30 400 Q 20 360 50 350 Q 80 340 90 380 Z" fill="#1e3f20" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 60 400 Q 50 330 90 335 Q 120 340 110 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 320 400 Q 300 350 340 340 Q 380 330 385 400 Z" fill="#1e3f20" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 340 400 Q 360 360 390 370 Q 400 390 400 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  </g>
+</svg>

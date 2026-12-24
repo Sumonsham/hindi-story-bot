@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="stone-altar-pillar">
+    <!-- Ground / Moss base backdrop -->
+    <path d="M 120 400 L 140 370 L 260 370 L 280 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 100 400 L 130 380 L 270 380 L 300 400 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Pillar Base Plinth (Bottom) -->
+    <path d="M 115 400 L 125 350 L 275 350 L 285 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Plinth Shadow / Cel-shade -->
+    <path d="M 120 400 L 125 350 L 170 350 L 155 400 Z" fill="#423125" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Main Pillar Shaft -->
+    <path d="M 135 350 L 145 110 L 255 110 L 265 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Shaft Left Cel-Shade (Shadow side) -->
+    <path d="M 135 350 L 145 110 L 175 110 L 165 350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Carved Architectural Bands & Details on Shaft -->
+    <!-- Band 1 (Lower) -->
+    <path d="M 141 290 L 259 290 L 257 310 L 143 310 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 160 295 L 170 305 L 180 295 L 190 305 L 200 295 L 210 305 L 220 295 L 230 305 L 240 295" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Band 2 (Middle) -->
+    <path d="M 143 210 L 257 210 L 255 230 L 145 230 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <circle cx="170" cy="220" r="6" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="200" cy="220" r="6" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="230" cy="220" r="6" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Band 3 (Upper) -->
+    <path d="M 144 130 L 256 130 L 254 150 L 146 150 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Vermilion (Sindoor) Smear in the center of the shaft -->
+    <path d="M 175 175 Q 185 160 200 170 Q 225 160 220 190 Q 230 220 200 230 Q 170 235 175 200 Z" fill="#ff4d4d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Bright highlight on vermilion -->
+    <path d="M 190 185 Q 200 180 205 195 Q 190 200 190 185 Z" fill="#ffeb99" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Pillar Capital (Top ornamentation) -->
+    <path d="M 130 110 L 145 70 L 255 70 L 270 110 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Capital Shadow -->
+    <path d="M 130 110 L 145 70 L 175 70 L 160 110 Z" fill="#423125" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Abacus / Top Slab -->
+    <path d="M 120 70 L 130 40 L 270 40 L 280 70 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 120 70 L 130 40 L 160 40 L 150 70 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Moss and Foliage creeping on the base -->
+    <path d="M 115 400 Q 110 380 125 375 Q 135 370 140 385 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 285 400 Q 295 380 275 370 Q 265 365 260 385 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 125 355 Q 115 345 130 335 Q 140 345 135 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 275 355 Q 285 345 270 335 Q 260 345 265 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Additional carved floral/geometric motifs (Lotus petal design) -->
+    <path d="M 170 330 L 180 315 L 190 330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 195 330 L 205 315 L 215 330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 220 330 L 230 315 L 240 330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

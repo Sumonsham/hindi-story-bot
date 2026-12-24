@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Panchamundi Stone Platform for Bengali 2D Cartoon -->
+  <g id="panchamundi-platform">
+    
+    <!-- Base Ground / Platform Foundation -->
+    <path d="M 30,400 L 370,400 L 350,330 L 50,330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 50,330 L 350,330 L 340,315 L 60,315 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Foundation stone block details -->
+    <line x1="120" y1="330" x2="110" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="200" y1="330" x2="200" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="280" y1="330" x2="290" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Main Altar Body (Raised Square Stone Structure) -->
+    <path d="M 70,315 L 330,315 L 310,180 L 90,180 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cel-shading on the right side of the altar block -->
+    <path d="M 230,315 L 330,315 L 310,180 L 250,180 Z" fill="#bfa37d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Altar Top Tier / Overhang -->
+    <path d="M 60,180 L 340,180 L 320,150 L 80,150 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 220,150 L 340,180 L 320,150 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Flat Top Surface of Altar -->
+    <path d="M 90,150 L 310,150 L 290,130 L 110,130 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Mystical Carved Symbols & Niches on Front Face -->
+    <!-- Center Skull / Yantra Niche -->
+    <path d="M 175,225 Q 175,210 200,210 Q 225,210 225,225 Q 225,245 200,260 Q 175,245 175,225 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <circle cx="192" cy="223" r="4" fill="#ffaa33" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="208" cy="223" r="4" fill="#ffaa33" stroke="#1b1410" stroke-width="3"/>
+    <path d="M 196,238 L 204,238 L 200,244 Z" fill="#ffaa33" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Left Side Carved Symbol (Trishul/Geometric) -->
+    <path d="M 125,215 L 135,215 L 130,250 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+    <line x1="122" y1="225" x2="138" y2="225" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="130" cy="205" r="5" fill="#ffaa33" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Right Side Carved Symbol -->
+    <path d="M 275,215 L 265,215 L 270,250 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+    <line x1="262" y1="225" x2="278" y2="225" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="270" cy="205" r="5" fill="#ffaa33" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Additional Ancient Engraved Lines -->
+    <line x1="105" y1="280" x2="155" y2="280" stroke="#8e5e44" stroke-width="4" stroke-linecap="round"/>
+    <line x1="245" y1="280" x2="295" y2="280" stroke="#8e5e44" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Moss and Foliage Overgrowing the Platform (Bengali rural vibe) -->
+    <!-- Moss on Top Rim -->
+    <path d="M 80,150 Q 88,142 95,150 Q 105,140 115,150 Q 125,142 135,150 Q 145,143 155,150" fill="none" stroke="#1b4d2e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 245,150 Q 255,142 265,150 Q 275,143 285,150 Q 295,141 305,150 Q 315,143 325,150" fill="none" stroke="#1b4d2e" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Hanging Vines / Leaves on Left Side -->
+    <path d="M 85,180 Q 75,210 90,240 Q 80,270 95,300" fill="none" stroke="#1b4d2e" stroke-width="5" stroke-linecap="round"/>
+    <!-- Separate Leaf Shapes (Left) -->
+    <path d="M 85,195 Q 65,190 75,205 Q 85,200 85,195 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 90,225 Q 110,230 100,245 Q 90,240 90,225 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 82,270 Q 62,275 75,290 Q 85,285 82,270 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Hanging Vines / Leaves on Right Side -->
+    <path d="M 325,180 Q 335,210 320,240 Q 335,270 315,310" fill="none" stroke="#1b4d2e" stroke-width="5" stroke-linecap="round"/>
+    <!-- Separate Leaf Shapes (Right) -->
+    <path d="M 325,195 Q 345,190 335,205 Q 325,200 325,195 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 320,235 Q 300,240 310,255 Q 320,250 320,235 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 322,285 Q 342,290 330,305 Q 320,300 322,285 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Base Bush / Grass Clumps (Touching y=400) -->
+    <path d="M 20,400 Q 30,360 45,400 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 35,400 Q 50,350 70,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 55,400 Q 70,370 90,400 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <path d="M 380,400 Q 370,365 355,400 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 350,400 Q 335,355 315,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 325,400 Q 310,375 295,400 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  </g>
+</svg>

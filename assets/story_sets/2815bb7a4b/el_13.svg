@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bengali-cartoon-river-stones">
+    <!-- Muddy/Sandy Riverbank Base -->
+    <path d="M 0,330 Q 80,310 200,320 Q 320,330 400,310 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Sandy bank highlight layer -->
+    <path d="M 0,350 Q 120,340 230,345 Q 330,350 400,340 L 400,400 L 0,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Small Moss/Grass Tufts on Bank -->
+    <path d="M 30,340 Q 35,320 40,340 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 35,338 Q 42,322 48,341 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    
+    <path d="M 280,345 Q 285,325 292,347 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 288,346 Q 295,328 302,348 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Large Background Stone 1 (Left) -->
+    <path d="M 40,360 Q 30,260 110,250 Q 180,240 190,320 Q 200,380 90,380 Q 50,380 40,360 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade 1 -->
+    <path d="M 110,250 Q 180,240 190,320 Q 140,320 110,250 Z" fill="#523d2e" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Large Background Stone 2 (Right) -->
+    <path d="M 210,370 Q 200,270 290,260 Q 370,250 380,330 Q 390,390 280,390 Q 230,390 210,370 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade 2 -->
+    <path d="M 290,260 Q 370,250 380,330 Q 330,330 290,260 Z" fill="#a8916d" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Medium Foreground Stone 1 (Center-Left) -->
+    <path d="M 90,395 Q 80,310 160,305 Q 240,300 250,370 Q 260,400 150,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade MS1 -->
+    <path d="M 160,305 Q 240,300 250,370 Q 200,370 160,305 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Medium Foreground Stone 2 (Far Right) -->
+    <path d="M 310,400 Q 300,330 360,320 Q 410,310 410,380 L 310,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade MS2 -->
+    <path d="M 360,320 Q 410,310 410,380 Q 360,380 360,320 Z" fill="#523d2e" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small Pebble 1 (Top Left) -->
+    <path d="M 130,290 Q 120,250 160,245 Q 200,240 205,275 Q 210,310 160,310 Q 135,310 130,290 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 160,245 Q 200,240 205,275 Q 180,270 160,245 Z" fill="#a8916d" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small Pebble 2 (Center) -->
+    <path d="M 210,335 Q 205,295 245,290 Q 285,285 290,320 Q 295,355 250,360 Q 220,360 210,335 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 245,290 Q 285,285 290,320 Q 265,320 245,290 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small Pebble 3 (Foreground Right) -->
+    <path d="M 250,395 Q 240,365 270,360 Q 300,355 315,380 Q 330,405 280,405 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 270,360 Q 300,355 315,380 Q 290,380 270,360 Z" fill="#a8916d" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Tiny Accents / Pebbles -->
+    <path d="M 70,385 Q 65,365 90,362 Q 115,360 120,380 Q 125,400 95,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 15,380 Q 10,360 30,358 Q 50,355 55,375 Q 60,395 35,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Water Splash / Sunlight highlight touches (Yellow #ffcc44 for iconic cartoon pop) -->
+    <path d="M 185,315 Q 195,305 205,315 Q 195,325 185,315 Z" fill="#ffcc44" stroke="#1b1410" stroke-width="3"/>
+    <path d="M 275,275 Q 282,268 290,275 Q 282,282 275,275 Z" fill="#ffcc44" stroke="#1b1410" stroke-width="3"/>
+    <path d="M 85,265 Q 92,258 100,265 Q 92,272 85,265 Z" fill="#ffcc44" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Moss patches on stones (Rich Bengali green #2d6a4f and #4f7a4a) -->
+    <path d="M 50,290 Q 70,270 90,295 Q 70,310 50,290 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 225,305 Q 240,290 260,315 Q 240,325 225,305 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 330,335 Q 350,320 370,340 Q 350,355 330,335 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

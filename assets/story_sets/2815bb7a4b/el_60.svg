@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Bengali 2D Cartoon Village Cottages -->
+  <g id="village-cottages">
+    
+    <!-- Background greenery/bushes -->
+    <path d="M 0 320 Q 30 290 70 310 Q 110 280 150 310 Q 200 280 250 310 Q 300 285 350 310 Q 380 295 400 320 L 400 400 L 0 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 40 330 Q 70 305 100 330 Q 140 300 180 330 Q 240 300 290 330 Q 340 310 380 330 L 380 400 L 40 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Cottage 1: Left background mud house -->
+    <!-- Mud walls -->
+    <path d="M 45 270 L 145 270 L 145 375 L 45 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 120 270 L 145 270 L 145 375 L 120 375 Z" fill="#bfa37c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Cel-shade -->
+    <!-- Wooden door -->
+    <path d="M 75 315 L 105 315 L 105 375 L 75 375 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Thatch roof -->
+    <path d="M 30 275 L 160 275 L 140 205 L 50 205 Z" fill="#fffff0" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 125 275 L 160 275 L 140 205 L 125 205 Z" fill="#e5e5d8" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Cel-shade -->
+    <!-- Thatch texture lines -->
+    <path d="M 50 220 L 58 270" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 70 215 L 80 272" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 90 215 L 102 272" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 110 215 L 124 272" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 130 220 L 142 270" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Cottage 2: Right foreground main mud house -->
+    <!-- Mud walls -->
+    <path d="M 160 230 L 330 230 L 340 395 L 150 395 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Wall shadow / cel-shade -->
+    <path d="M 290 230 L 330 230 L 340 395 L 305 395 Z" fill="#bfa37c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Plinth (Leepha / Base mud floor line typical in Bengali homes) -->
+    <path d="M 135 395 L 365 395 L 375 400 L 125 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Wooden Window -->
+    <path d="M 180 270 L 225 270 L 225 320 L 180 320 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 202 270 L 202 320" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 180 295 L 225 295" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Main Wooden Door -->
+    <path d="M 260 300 L 310 300 L 310 395 L 260 395 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 285 300 L 285 395" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="275" cy="350" r="4" fill="#1b1410"/>
+    <circle cx="295" cy="350" r="4" fill="#1b1410"/>
+
+    <!-- Thatch Roof (Large, overlapping layers common in rural Bengal) -->
+    <!-- Lower roof overhang shadow/back -->
+    <path d="M 130 240 L 360 240 L 345 200 L 145 200 Z" fill="#d9d9cb" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Main gable straw roof -->
+    <path d="M 120 235 L 370 235 L 245 130 Z" fill="#fffff0" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Roof right side cel-shade -->
+    <path d="M 245 130 L 370 235 L 340 235 L 245 155 Z" fill="#e5e5d8" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Detailed thatch texture strokes for main roof -->
+    <path d="M 150 215 L 165 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 175 200 L 195 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 200 185 L 220 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 225 170 L 245 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 255 170 L 275 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 280 185 L 300 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 305 200 L 325 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 330 215 L 345 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Roof Ridge (Chala top binding, typically neatened with extra straw/rope) -->
+    <path d="M 233 133 L 257 133 L 250 123 L 240 123 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Foreground foliage/bush framing the scene -->
+    <path d="M -10 410 Q 30 350 70 380 Q 110 340 145 410 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 25 385 Q 50 360 75 390" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    
+  </g>
+</svg>

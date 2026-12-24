@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Distant Cremation Smoke Plumes - Bengali 2D TV Cartoon Style -->
+  <g id="cremation-smoke-background">
+    
+    <!-- Base distant ground / riverbank -->
+    <path d="M0,350 Q100,340 200,345 T400,350 L400,400 L0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade for ground -->
+    <path d="M0,370 Q100,360 200,365 T400,370 L400,400 L0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Distant foliage layer (Deep green background) -->
+    <path d="M-20,360 L-20,280 Q10,260 40,275 Q70,250 110,270 Q150,240 200,265 Q250,235 290,260 Q330,245 370,265 Q390,255 420,275 L420,360 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Foreground foliage layer (Bright leaf greens) -->
+    <path d="M0,350 L0,290 Q30,270 60,290 Q90,265 130,285 Q170,260 210,285 Q260,260 300,285 Q340,270 380,290 Q395,285 410,295 L410,350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade foliage details -->
+    <path d="M0,350 L0,320 Q30,300 60,320 Q90,295 130,315 Q170,290 210,315 Q260,290 300,315 Q340,300 380,320 L410,330 L410,350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Individual tree canopy clumps / leaf shapes for rich texture -->
+    <path d="M30,295 Q45,270 70,285 Q95,265 115,290 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M120,285 Q145,260 170,280 Q195,260 215,285 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M230,290 Q255,265 280,285 Q310,265 330,290 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M40,320 Q55,300 75,315 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M150,310 Q175,290 195,315 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M270,315 Q295,295 315,320 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Cremation pyre embers/base glow area on the ground -->
+    <ellipse cx="210" cy="345" rx="30" ry="12" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="210" cy="345" rx="18" ry="7" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+    <!-- Wood logs structure -->
+    <path d="M185,348 L235,342" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M190,342 L230,348" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M200,345 L220,340" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Thin White Smoke Plume 1 (Center-Left) -->
+    <path d="M 200,340 
+             Q 190,300 215,260 
+             Q 235,220 205,180 
+             Q 180,140 210,100 
+             Q 230,70  200,30" 
+          fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 200,340 
+             Q 190,300 215,260 
+             Q 235,220 205,180 
+             Q 180,140 210,100 
+             Q 230,70  200,30" 
+          fill="none" stroke="#fff5cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Smoke Puffs (overlapping circles/blobs for cartoon shape) -->
+    <path d="M195,270 Q180,250 195,235 Q210,220 220,240 Q235,255 220,270 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M210,190 Q190,170 205,150 Q225,130 240,150 Q255,175 235,190 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M195,110 Q175,90 195,70 Q215,55 225,75 Q240,95 215,110 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M205,50 Q190,35 205,20 Q220,10 230,25 Q240,40 225,50 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Thin White Smoke Plume 2 (Secondary, slightly offset) -->
+    <path d="M 220,342 
+             Q 235,310 210,270 
+             Q 190,230 225,190 
+             Q 245,150 215,110 
+             Q 195,80  220,40" 
+          fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 220,342 
+             Q 235,310 210,270 
+             Q 190,230 225,190 
+             Q 245,150 215,110 
+             Q 195,80  220,40" 
+          fill="none" stroke="#fff5cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Secondary Smoke Puffs -->
+    <path d="M225,280 Q240,265 230,250 Q220,235 205,250 Q190,265 205,280 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M220,200 Q235,185 225,170 Q210,155 195,170 Q180,185 195,200 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M210,120 Q225,105 215,90 Q200,75 185,90 Q170,105 185,120 Z" fill="#fff5cc" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  </g>
+</svg>

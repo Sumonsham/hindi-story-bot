@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="wet-river-clay">
+    <!-- Base water edge / deep wet mud bank background -->
+    <path d="M 0,280 Q 120,260 220,290 T 400,270 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 0,280 Q 120,260 220,290 T 400,270 L 400,290 Q 220,310 0,295 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Layer 1: Dark damp soil patches and wet clay mounds -->
+    <path d="M 30,400 L 30,340 Q 60,320 100,350 T 180,360 L 180,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30,400 L 30,340 Q 60,320 100,350 L 80,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <path d="M 220,400 L 210,330 Q 260,310 310,340 T 370,320 L 390,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 220,400 L 210,330 Q 260,310 310,340 L 290,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Layer 2: Glossy wet mud depressions and cracked clay details -->
+    <ellipse cx="140" cy="370" rx="35" ry="18" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="140" cy="370" rx="22" ry="10" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <ellipse cx="300" cy="365" rx="45" ry="20" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="295" cy="365" rx="30" ry="12" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Central foreground wet clay slope -->
+    <path d="M 120,400 Q 150,310 200,320 Q 250,330 260,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 150,400 Q 170,330 200,340 Q 230,350 240,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Glossy wet patches (highlights) -->
+    <path d="M 160,370 Q 180,360 200,375 Q 180,385 160,370 Z" fill="#ffcc44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 70,360 Q 80,355 90,365 Q 80,370 70,360 Z" fill="#ffcc44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 330,345 Q 345,340 355,350 Q 345,355 330,345 Z" fill="#ffcc44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Lush riverbank vegetation (Reeds and grass tufts) -->
+    <!-- Reed 1 -->
+    <path d="M 50,350 Q 40,250 30,180" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 50,350 Q 40,250 30,180" fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round" />
+    <ellipse cx="30" cy="180" rx="6" ry="20" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Reed 2 -->
+    <path d="M 70,355 Q 65,260 60,190" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 70,355 Q 65,260 60,190" fill="none" stroke="#4f7a4a" stroke-width="3" stroke-linecap="round" />
+    <ellipse cx="60" cy="190" rx="5" ry="16" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Reed 3 -->
+    <path d="M 340,340 Q 355,240 370,170" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 340,340 Q 355,240 370,170" fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round" />
+    <ellipse cx="370" cy="170" rx="6" ry="18" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Grass blades sticking out of clay -->
+    <path d="M 100,350 L 90,290 L 110,345 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 100,350 L 90,290 L 100,345 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+    <path d="M 120,345 L 130,280 L 140,340 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 120,345 L 130,280 L 135,340 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+    <path d="M 230,350 L 240,295 L 250,355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 230,350 L 240,295 L 243,355 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+    <path d="M 260,350 L 280,300 L 275,360 Z" fill="#2d6a4f" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 260,350 L 280,300 L 270,360 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Separate distinct fallen clay clumps / rocks -->
+    <path d="M 180,380 Q 200,370 215,385 Q 210,400 185,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 180,380 Q 200,370 215,385 Q 205,390 190,385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <path d="M 90,390 Q 105,375 125,390 L 115,400 L 90,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  </g>
+</svg>

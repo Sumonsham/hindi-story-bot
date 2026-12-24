@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="dhuni-fire-hearth">
+    
+    <!-- Ground patch under the hearth -->
+    <path d="M 60 380 Q 200 350 340 380 Q 370 400 30 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 80 390 Q 200 370 320 390 Q 340 400 60 400 Z" fill="#13381a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Hearth stones (Ring of stones) -->
+    <!-- Stone Back Left -->
+    <path d="M 80 340 Q 70 300 110 290 Q 140 290 145 330 Q 130 360 90 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110 295 Q 130 300 135 325 Q 115 345 95 335 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone Back Right -->
+    <path d="M 260 335 Q 265 295 305 290 Q 335 300 325 340 Q 300 365 270 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 280 300 Q 310 305 315 330 Q 290 345 275 330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone Far Back Center -->
+    <path d="M 160 280 Q 200 270 240 280 Q 250 310 210 315 Q 170 315 160 280 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 180 285 Q 200 280 220 288 Q 225 305 190 308 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone Front Left -->
+    <path d="M 50 370 Q 40 330 85 320 Q 120 330 115 375 Q 80 400 60 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 70 330 Q 100 335 105 365 Q 85 385 65 370 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone Front Right -->
+    <path d="M 290 365 Q 280 325 320 320 Q 360 330 355 370 Q 330 400 300 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 310 330 Q 340 335 340 360 Q 320 385 305 370 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone Front Center Bottom -->
+    <path d="M 130 380 Q 200 370 270 380 Q 280 405 200 405 Q 120 405 130 380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 160 383 Q 200 378 240 383 Q 245 398 200 398 Q 155 398 160 383 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Ash/Embers Base inside hearth -->
+    <ellipse cx="200" cy="355" rx="70" ry="25" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="200" cy="360" rx="55" ry="18" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Glowing Wood Logs -->
+    <!-- Log 1 (Left to Right) -->
+    <path d="M 110 360 Q 180 340 260 360 Q 255 375 250 380 Q 180 360 120 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 140 358 Q 180 348 230 362 Q 225 370 150 370 Z" fill="#ff7700" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Log 2 (Criss-cross) -->
+    <path d="M 130 340 Q 190 380 270 330 Q 280 345 275 355 Q 200 395 120 355 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 150 350 Q 200 380 250 345 Q 240 360 170 375 Z" fill="#ff7700" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Fire / Flames -->
+    <!-- Outer orange flames -->
+    <path d="M 140 350 Q 120 280 170 230 Q 185 270 200 210 Q 220 270 240 235 Q 280 290 260 350 Q 200 370 140 350 Z" fill="#ff7700" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Inner bright yellow-orange flames -->
+    <path d="M 165 345 Q 155 290 190 250 Q 200 280 210 245 Q 225 295 245 345 Q 200 360 165 345 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 180 335 Q 185 285 200 265 Q 215 290 220 335 Z" fill="#ff7700" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Floating Sparks -->
+    <circle cx="160" cy="190" r="6" fill="#ff7700" stroke="#1b1410" stroke-width="4" />
+    <circle cx="230" cy="170" r="8" fill="#ff7700" stroke="#1b1410" stroke-width="4" />
+    <circle cx="200" cy="130" r="5" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="130" cy="230" r="4" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="270" cy="220" r="5" fill="#ff7700" stroke="#1b1410" stroke-width="4" />
+    <circle cx="180" cy="205" r="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    
+  </g>
+</svg>

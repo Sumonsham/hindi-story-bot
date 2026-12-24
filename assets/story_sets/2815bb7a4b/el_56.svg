@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="wide-stone-staircase">
+    <!-- Base background ground/moss flanking edges -->
+    <path d="M0 400 L0 380 L40 370 L80 390 L120 375 L160 385 L200 370 L240 390 L280 375 L320 385 L360 370 L400 385 L400 400 Z" fill="#2e8b57" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Step 1 (Bottom, widest) -->
+    <path d="M-10 400 L410 400 L410 385 L-10 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-10 385 L410 385 L410 375 L-10 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Step 1 weathering cracks/details -->
+    <path d="M60 400 L70 385 M150 400 L140 385 M260 400 L275 385 M340 400 L330 385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 385 C100 382 300 382 400 385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Step 2 -->
+    <path d="M15 375 L385 375 L385 363 L15 363 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M15 363 L385 363 L385 352 L15 352 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M100 375 L110 363 M220 375 L210 363 M310 375 L320 363" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Step 3 -->
+    <path d="M35 352 L365 352 L365 340 L35 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M35 340 L365 340 L365 328 L35 328 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M90 352 L80 340 M180 352 L195 340 M290 352 L280 340" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Step 4 -->
+    <path d="M55 328 L345 328 L345 316 L55 316 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M55 316 L345 316 L345 304 L55 304 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M120 328 L130 316 M230 328 L220 316" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Step 5 -->
+    <path d="M75 304 L325 304 L325 292 L75 292 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M75 292 L325 292 L325 280 L75 280 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Step 6 -->
+    <path d="M95 280 L305 280 L305 268 L95 268 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M95 268 L305 268 L305 256 L95 256 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Step 7 -->
+    <path d="M110 256 L290 256 L290 244 L110 244 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110 244 L290 244 L290 232 L110 232 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Step 8 -->
+    <path d="M125 232 L275 232 L275 220 L125 220 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M125 220 L275 220 L275 208 L125 208 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Step 9 (Top landing leading to shrine) -->
+    <path d="M140 208 L260 208 L260 196 L140 196 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M140 196 L260 196 L260 180 L140 180 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Shrine threshold hint / doorway base at top -->
+    <path d="M150 180 L250 180 L250 130 L150 130 Z" fill="#fffff0" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M170 180 L170 145 L230 145 L230 180 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Overgrown Moss and Bushes on Sides (Flat cartoon style) -->
+    <!-- Left side moss/bushes -->
+    <path d="M-5 400 C-5 360 20 350 10 330 C0 310 25 290 15 270 C30 260 20 230 40 210 C20 190 35 170 20 150 L-5 150 Z" fill="#2e8b57" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-5 400 C15 380 5 350 25 330 C10 310 30 280 20 260 C40 240 25 210 45 190 L-5 190 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Right side moss/bushes -->
+    <path d="M405 400 C405 360 380 350 390 330 C400 310 375 290 385 270 C370 260 380 230 360 210 C380 190 365 170 380 150 L405 150 Z" fill="#2e8b57" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M405 400 C385 380 395 350 375 330 C390 310 370 280 380 260 C360 240 375 210 355 190 L405 190 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Individual separate leaf/moss tufts for richness -->
+    <path d="M15 375 C10 365 25 365 20 375 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M35 340 C30 330 45 330 40 340 Z" fill="#2e8b57" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M365 352 C370 342 355 342 360 352 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M345 316 C350 306 335 306 340 316 Z" fill="#2e8b57" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M55 316 C50 306 65 306 60 316 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M305 268 C310 258 295 258 300 268 Z" fill="#2e8b57" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M95 268 C90 258 105 258 100 268 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Additional cracked brick/stone texture details -->
+    <path d="M180 385 L185 375 M220 363 L215 352 M130 340 L135 328 M270 328 L265 316 M190 304 L195 292 M150 256 L155 244 M250 232 L245 220" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

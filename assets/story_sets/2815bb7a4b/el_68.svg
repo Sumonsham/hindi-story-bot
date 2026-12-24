@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style Earthen Water Jug (Matka) with Wooden Ladle -->
+  <g id="matka-scene">
+    
+    <!-- Ground surface shadow / base patch -->
+    <ellipse cx="200" cy="385" rx="120" ry="15" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Main Clay Matka (Earthen Water Jug) -->
+    <!-- Shadow / Dark side (Right/Back) -->
+    <path d="M 120,230 C 90,260 90,320 120,350 C 150,375 250,375 280,350 C 310,320 310,260 280,230 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Main Body Fill (Left/Front lit) -->
+    <path d="M 120,230 C 100,260 100,320 130,350 C 160,370 240,370 270,350 C 300,320 300,260 280,230 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Cel-shading / Inner darker contour on body -->
+    <path d="M 140,250 C 125,275 125,315 145,335 C 165,350 235,350 255,335 C 275,315 275,275 260,250 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Matka Base Ring / Flat Bottom -->
+    <path d="M 155,362 C 155,375 245,375 245,362 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Matka Neck & Rim -->
+    <!-- Neck Base -->
+    <path d="M 160,190 L 160,230 L 240,230 L 240,190 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Neck Shade -->
+    <path d="M 200,190 L 200,230 L 240,230 L 240,190 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Flared Rim -->
+    <path d="M 145,170 C 145,160 255,160 255,170 C 255,185 145,185 145,170 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 145,170 C 145,178 255,178 255,170 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Water Surface / Inside Rim Opening -->
+    <ellipse cx="200" cy="170" rx="45" ry="10" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="200" cy="170" rx="35" ry="6" fill="#4f7a4a" />
+
+    <!-- Decorative Painted Motif on Matka Body (Traditional Bengali Alpona-style/Lines) -->
+    <path d="M 145,280 Q 200,300 255,280" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round" />
+    <path d="M 138,295 Q 200,315 262,295" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Wooden Ladle (Hata / Guni) Leaning on Matka -->
+    <!-- Ladle Handle -->
+    <path d="M 220,110 L 270,320" fill="none" stroke="#cdb592" stroke-width="12" stroke-linecap="round" />
+    <path d="M 220,110 L 270,320" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    
+    <!-- Ladle Handle Grip/Shading Split -->
+    <path d="M 223,115 L 243,195" fill="none" stroke="#8e5e44" stroke-width="4" />
+
+    <!-- Ladle Scoop Bowl (Round Cup) -->
+    <circle cx="210" cy="100" r="22" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <circle cx="215" cy="103" r="14" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <circle cx="212" cy="100" r="6" fill="#fff5cc" />
+
+    <!-- Bright highlight gleams typical of 2D cartoon style -->
+    <path d="M 125,250 C 118,275 118,300 125,325" fill="none" stroke="#fff5cc" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+    <ellipse cx="225" cy="100" rx="3" ry="5" fill="#fff5cc" />
+
+    <!-- Foreground Leaf / Foliage accent to enrich the Bengali rural feel -->
+    <path d="M 40,400 Q 50,330 90,320 Q 70,370 60,400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+    <path d="M 65,360 Q 75,340 88,322" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M 330,400 Q 340,340 300,310 Q 320,360 335,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 322,355 Q 312,335 303,312" fill="none" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

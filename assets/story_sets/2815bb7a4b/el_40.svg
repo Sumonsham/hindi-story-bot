@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="distant-village-huts">
+    
+    <!-- BACK LAYER TREES AND FOLIAGE -->
+    <path d="M 20 400 L 20 280 Q 40 250 60 280 Q 80 240 100 270 Q 130 230 160 270 Q 190 235 220 275 Q 250 240 280 275 Q 310 245 340 275 Q 370 240 385 270 L 385 400 Z" fill="#388e3c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Cel-shading / inner details for back trees -->
+    <path d="M 60 280 Q 70 260 80 280 M 100 270 Q 115 250 130 270 M 160 270 Q 175 250 190 275 M 220 275 Q 235 255 250 275 M 280 275 Q 295 255 310 275" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 40 340 Q 60 320 80 350 Q 100 330 120 360" fill="none" stroke="#4f7a4a" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- DISTANT HUTS (PEEKING THROUGH) -->
+    <!-- Hut 1 (Left) -->
+    <rect x="75" y="320" width="55" height="45" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 65 322 L 102 285 L 140 322 Z" fill="#ffbb55" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Hut 1 Shadow/Shading -->
+    <path d="M 102 285 L 140 322 L 125 322 L 102 300 Z" fill="#e59833" stroke="none"/>
+    <path d="M 95 335 L 115 335 L 115 365 L 95 365 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Hut 2 (Center-Right) -->
+    <rect x="230" y="310" width="70" height="55" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 215 312 L 265 270 L 315 312 Z" fill="#ffbb55" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Hut 2 Shadow -->
+    <path d="M 265 270 L 315 312 L 300 312 L 265 285 Z" fill="#e59833" stroke="none"/>
+    <path d="M 250 330 L 275 330 L 275 365 L 250 365 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Hut 3 (Far Right, partial) -->
+    <rect x="330" y="330" width="50" height="35" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 320 332 L 355 300 L 390 332 Z" fill="#ffbb55" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- MIDGROUND FOLIAGE & BANANA/PALM LEAVES (Framing the huts) -->
+    <!-- Palm / Large leaves cluster left -->
+    <path d="M 0 400 L 10 320 Q 30 300 55 330 Q 30 350 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 25 360 Q 50 330 85 350 Q 55 375 25 360 Z" fill="#388e3c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Large overlapping bush center-left -->
+    <path d="M 110 400 L 100 300 Q 130 270 160 310 Q 190 280 210 320 Q 240 290 250 340 L 240 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Inner cel-shade shapes for midground bush -->
+    <path d="M 120 330 Q 140 310 160 335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 180 320 Q 200 300 220 330" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Trunks of trees showing behind huts -->
+    <path d="M 85 320 L 85 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 245 310 L 245 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 285 310 L 285 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- FOREGROUND BASE / EARTH BANK -->
+    <path d="M -10 375 Q 70 355 150 380 Q 250 355 350 375 Q 380 370 410 380 L 410 410 L -10 410 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Earth bank texture lines (Bengali style clay texture) -->
+    <path d="M 40 385 Q 55 378 70 388 M 120 388 Q 140 380 160 392 M 220 382 Q 245 375 270 386 M 320 385 Q 340 380 360 388" fill="none" stroke="#6e5440" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- FOREGROUND OVERHANGING LEAVES & GRASS TUFTS -->
+    <path d="M 0 380 Q 20 365 45 390" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 140 380 Q 165 360 185 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 310 378 Q 330 362 355 390" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    
+    <!-- Extra thatch texture strokes on roofs for detail -->
+    <path d="M 85 298 L 78 312 M 120 298 L 127 312" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 282 L 232 298 M 290 282 L 298 298" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  </g>
+</svg>

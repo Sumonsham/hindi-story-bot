@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="hanging-lamps-bg">
+    <!-- Branch structure hanging from top/sides -->
+    <path d="M-10,0 C80,30 180,20 410,10 L410,50 C200,60 80,70 -10,40 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Secondary intersecting branch -->
+    <path d="M120,35 C150,90 200,110 260,140 L240,165 C185,135 130,110 95,50 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Rich separate leaf clusters (Leaf green #44bd32 and deep night green #284c3a) -->
+    <!-- Top-left cluster -->
+    <path d="M30,20 C10,10 5,30 20,40 C5,50 15,70 35,60 C45,80 65,70 60,50 C80,40 75,20 55,25 C45,5 25,5 30,20 Z" fill="#44bd32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M35,25 C25,20 22,32 30,38 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Middle branch cluster -->
+    <path d="M100,45 C80,40 75,65 95,75 C85,95 110,105 120,85 C145,95 155,75 135,65 C155,50 135,30 115,45 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M110,55 C100,50 98,62 108,68 Z" fill="#44bd32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Right cluster -->
+    <path d="M280,15 C260,5 255,30 275,40 C260,55 285,75 305,60 C325,75 345,55 330,35 C350,25 340,5 320,15 C305,0 285,0 280,15 Z" fill="#44bd32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M300,20 C310,15 315,28 305,35 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Hanging ropes/chains -->
+    <!-- Left Lamp Chain -->
+    <line x1="80" y1="35" x2="80" y2="170" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <!-- Center Lamp Chain -->
+    <line x1="200" y1="50" x2="200" y2="210" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <!-- Right Lamp Chain -->
+    <line x1="310" y1="25" x2="310" y2="140" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Lamp 1 (Left - Brass/Terracotta style) -->
+    <g id="lamp-left">
+      <!-- Glow effect behind flame -->
+      <circle cx="80" cy="140" r="25" fill="#f5cd79" opacity="0.4"/>
+      <!-- Flame -->
+      <path d="M80,120 C75,130 70,140 80,148 C90,140 85,130 80,120 Z" fill="#f5cd79" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Terracotta/Brass Bowl -->
+      <path d="M50,170 C50,205 110,205 110,170 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Bowl rim/lip -->
+      <ellipse cx="80" cy="170" rx="30" ry="8" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+      <!-- Cel shade on bowl -->
+      <path d="M57,175 C57,195 80,200 85,198 C70,198 58,185 57,175 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+    <!-- Lamp 2 (Center - Main, larger) -->
+    <g id="lamp-center">
+      <!-- Glow -->
+      <circle cx="200" cy="180" r="35" fill="#f5cd79" opacity="0.4"/>
+      <!-- Flame -->
+      <path d="M200,155 C193,168 187,180 200,192 C213,180 207,168 200,155 Z" fill="#f5cd79" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Bowl -->
+      <path d="M165,210 C165,250 235,250 235,210 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Rim -->
+      <ellipse cx="200" cy="210" rx="35" ry="9" fill="#64483a" stroke="#1b1410" stroke-width="6"/>
+      <!-- Cel shade -->
+      <path d="M172,216 C172,240 200,245 208,242 C188,242 174,228 172,216 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+    <!-- Lamp 3 (Right) -->
+    <g id="lamp-right">
+      <!-- Glow -->
+      <circle cx="310" cy="110" r="25" fill="#f5cd79" opacity="0.4"/>
+      <!-- Flame -->
+      <path d="M310,90 C305,100 300,110 310,118 C320,110 315,100 310,90 Z" fill="#f5cd79" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Bowl -->
+      <path d="M282,140 C282,175 338,175 338,140 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Rim -->
+      <ellipse cx="310" cy="140" rx="28" ry="8" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+      <!-- Cel shade -->
+      <path d="M288,145 C288,165 310,170 315,168 C300,168 290,155 288,145 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+  </g>
+</svg>

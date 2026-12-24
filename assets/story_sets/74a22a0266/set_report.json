@@ -1,0 +1,98 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "foggy village path near a lit roadside tea stall under cold dusk sky",
+   "hour": 18.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "festive village market with three red paper stars hanging from bamboo poles",
+   "hour": 18.5,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "in front of Haradhan's large leather shoe shop adorned with festive lamps",
+   "hour": 19.0,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "a warm tea stall illuminated by three glowing brass lamps",
+   "hour": 19.3,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "under a big festive banyan tree with three hanging decorative oil lamps",
+   "hour": 19.6,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "crowded market courtyard decorated with Christmas ribbons and light bulbs",
+   "hour": 20.0,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "center of village market square near three stone benches",
+   "hour": 20.3,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "center of village square with crowd cheering around",
+   "hour": 20.5,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "center of village square with total silence in crowd",
+   "hour": 20.7,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "center of village square with total silence in crowd",
+   "hour": 21.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "festive market square under moonlight and three warm red star lamps",
+   "hour": 21.3,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 14,
+  "procedural": 26
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/74a22a0266",
+ "vehicles": [
+  "red wooden trunk cart"
+ ],
+ "props": [
+  "shoe polish box",
+  "brass oil lamp",
+  "red paper star",
+  "leather boot",
+  "wooden shoe brush"
+ ],
+ "reference": true
+}

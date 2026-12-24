@@ -1,0 +1,495 @@
+{
+ "era": "traditional rural Bengal winter",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "fog",
+   "setpiece": "tea",
+   "shot_style": "tense",
+   "camera": "Wide low-angle tracking shot moving slowly along the foggy village market path toward the glowing tea stall.",
+   "staging": {
+    "people": {
+     "রতন": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "lit shoe box with strange red light",
+    "foggy mud path",
+    "shivering orphan boy",
+    "roadside clay tea stall"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.5,
+   "weather": "fog",
+   "setpiece": "foodcart",
+   "shot_style": "calm",
+   "camera": "Medium panning shot tracking villagers in shawls walking past decorated bamboo poles.",
+   "staging": {
+    "people": {
+     "রতন": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হারাধন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "stick"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "red velvet banners",
+    "people eating nolen gur pithe",
+    "ratan's thin torn clothes",
+    "red paper stars"
+   ],
+   "variant": 88,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "Medium close-up shot focusing on Haradhan pointing aggressively at his leather boots.",
+   "staging": {
+    "people": {
+     "হারাধন": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "রতন": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "large leather shoe shop",
+    "festive lamps",
+    "muddy leather boots",
+    "merchant haradhan's ledger"
+   ],
+   "variant": 78,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.3,
+   "weather": "clear",
+   "setpiece": "tea",
+   "shot_style": "calm",
+   "camera": "Medium shot inside the warm tea stall, focusing on Sumon opening his cloth bag.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "under_roof",
+      "posture": "sit",
+      "holds": "bag"
+     },
+     "সায়ন": {
+      "where": "under_roof",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "রতন": {
+      "where": "under_roof",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "glowing brass lamps",
+    "honeycomb wax block",
+    "nolen gur liquid jar",
+    "sumon's cloth bag"
+   ],
+   "variant": 92,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.6,
+   "weather": "clear",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "Wide eye-level shot under the banyan tree with warm golden lighting.",
+   "staging": {
+    "people": {
+     "রতন": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": false
+   },
+   "show": [
+    "banyan tree with hanging oil lamps",
+    "magic tiffin box",
+    "hot gur naru",
+    "wooden ash and wax polish mixture"
+   ],
+   "variant": 89,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "clear",
+   "setpiece": "cart",
+   "shot_style": "tense",
+   "camera": "Medium wide tracking shot as Haradhan arrives with his red wooden trunk into the crowded square.",
+   "staging": {
+    "people": {
+     "হারাধন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রতন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "red wooden trunk",
+    "glossy leather boots inside trunk",
+    "christmas ribbons",
+    "crowd gathering"
+   ],
+   "variant": 79,
+   "angle": 5
+  },
+  {
+   "i": 6,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.3,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "reverent",
+   "camera": "Wide cinematic shot encircling the stone benches with the eager village crowd.",
+   "staging": {
+    "people": {
+     "হারাধন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রতন": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "three stone benches",
+    "magical polish box",
+    "old dirty boot",
+    "villagers forming a circle"
+   ],
+   "variant": 53,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.5,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "calm",
+   "camera": "Close-up tracking shot on the shoe surface as the magical polish creates silver sparkles.",
+   "staging": {
+    "people": {
+     "রতন": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": ""
+     },
+     "হারাধন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "polishing brush touching boot",
+    "silver sparkling reflection",
+    "dirty leather surface",
+    "surprised crowd"
+   ],
+   "variant": 35,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.7,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "comic",
+   "camera": "Extreme close-up shot reflecting Haradhan's shocked expression on the polished shoe leather.",
+   "staging": {
+    "people": {
+     "রতন": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "হারাধন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "mirror-like glossy boot surface",
+    "haradhan's foolish reflected face",
+    "soft cotton cloth",
+    "silent astonished crowd"
+   ],
+   "variant": 20,
+   "angle": 2
+  },
+  {
+   "i": 9,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.0,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "comic",
+   "camera": "Medium wide shot capturing the entire marketplace bursting into laughter.",
+   "staging": {
+    "people": {
+     "হারাধন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রতন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "red trunk new boots",
+    "warm winter shawl",
+    "laughing villagers",
+    "red embarrassed face of haradhan"
+   ],
+   "variant": 70,
+   "angle": 3
+  },
+  {
+   "i": 10,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.3,
+   "weather": "clear",
+   "setpiece": "lamppost",
+   "shot_style": "calm",
+   "camera": "Wide emotional crane shot lifting up toward the moonlit sky and glowing red star lamps.",
+   "staging": {
+    "people": {
+     "রতন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "shining new boots on ratan's feet",
+    "bright red star lamps",
+    "moonlit festive market",
+    "happy smiling face of ratan"
+   ],
+   "variant": 26,
+   "angle": 4
+  }
+ ],
+ "by": "gemini",
+ "key": "8f58327f81f6c17d"
+}

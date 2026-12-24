@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Haradhan's Shoe Shop (Night scene, Bengali 2D cartoon style) -->
+  
+  <!-- Main Shop Structure -->
+  <!-- Base wall (deep night green) -->
+  <rect x="50" y="120" width="300" height="280" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <!-- Wall shading / cel-shade -->
+  <path d="M 50 120 L 150 120 L 150 400 L 50 400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Wooden roof / eaves overhang -->
+  <polygon points="30,120 370,120 350,90 50,90" fill="#5a4232" stroke="#1b1410" stroke-width="6" />
+  <polygon points="30,120 370,120 370,128 30,128" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Wooden Beam Frame -->
+  <rect x="65" y="135" width="270" height="250" fill="none" stroke="#1b1410" stroke-width="5" />
+  <line x1="200" y1="135" x2="200" y2="385" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Large Glass Showcase (Left Side) -->
+  <rect x="80" y="160" width="100" height="150" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <rect x="90" y="170" width="80" height="130" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+  <!-- Glass panes division -->
+  <line x1="130" y1="170" x2="130" y2="300" stroke="#1b1410" stroke-width="4" />
+  <line x1="90" y1="235" x2="170" y2="235" stroke="#1b1410" stroke-width="4" />
+  <!-- Showcase reflection highlights -->
+  <path d="M 95 175 L 115 175 L 100 215 L 95 215 Z" fill="#e1b12c" opacity="0.6" stroke="none" />
+  <path d="M 135 240 L 155 240 L 140 280 L 135 280 Z" fill="#e1b12c" opacity="0.6" stroke="none" />
+
+  <!-- Leather Boots on Racks (Right Side) -->
+  <rect x="220" y="160" width="100" height="150" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+  <!-- Shelves -->
+  <line x1="220" y1="210" x2="320" y2="210" stroke="#1b1410" stroke-width="5" />
+  <line x1="220" y1="260" x2="320" y2="260" stroke="#1b1410" stroke-width="5" />
+  
+  <!-- Boots / Shoes on shelves (Stylized shapes) -->
+  <!-- Shelf 1 -->
+  <path d="M 235 210 L 235 190 C 235 185, 245 185, 245 190 L 255 210 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 265 210 L 265 190 C 265 185, 275 185, 275 190 L 285 210 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+  <!-- Shelf 2 -->
+  <path d="M 240 260 L 240 240 C 240 235, 250 235, 250 240 L 260 260 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <path d="M 275 260 L 275 238 C 275 233, 288 233, 288 238 L 295 260 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <!-- Shelf 3 -->
+  <path d="M 230 310 L 230 285 C 230 280, 243 280, 243 285 L 255 310 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 270 310 L 270 285 C 270 280, 283 280, 283 285 L 295 310 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Shop Entrance / Door (Center bottom) -->
+  <path d="M 170 400 L 170 300 C 170 290, 230 290, 230 300 L 230 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+  <path d="M 175 400 L 175 305 C 175 298, 225 298, 225 305 L 225 400 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Festive Oil Lamps (Diya) hanging under the roof & on sides -->
+  <!-- Lamp 1 (Left) -->
+  <line x1="70" y1="90" x2="70" y2="105" stroke="#1b1410" stroke-width="4" />
+  <path d="M 55 115 C 55 105, 85 105, 85 115 C 85 120, 55 120, 55 115 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4" />
+  <path d="M 70 105 C 65 95, 75 90, 70 80 C 75 90, 65 95, 70 105 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="3" />
+
+  <!-- Lamp 2 (Center-Left) -->
+  <line x1="160" y1="90" x2="160" y2="105" stroke="#1b1410" stroke-width="4" />
+  <path d="M 145 115 C 145 105, 175 105, 175 115 C 175 120, 145 120, 145 115 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4" />
+  <path d="M 160 105 C 155 95, 165 90, 160 80 C 165 90, 155 95, 160 105 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="3" />
+
+  <!-- Lamp 3 (Center-Right) -->
+  <line x1="240" y1="90" x2="240" y2="105" stroke="#1b1410" stroke-width="4" />
+  <path d="M 225 115 C 225 105, 255 105, 255 115 C 255 120, 225 120, 225 115 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4" />
+  <path d="M 240 105 C 235 95, 245 90, 240 80 C 245 90, 235 95, 240 105 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="3" />
+
+  <!-- Lamp 4 (Right) -->
+  <line x1="330" y1="90" x2="330" y2="105" stroke="#1b1410" stroke-width="4" />
+  <path d="M 315 115 C 315 105, 345 105, 345 115 C 345 120, 315 120, 315 115 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4" />
+  <path d="M 330 105 C 325 95, 335 90, 330 80 C 335 90, 325 95, 330 105 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="3" />
+
+  <!-- Ground Line -->
+  <line x1="0" y1="397" x2="400" y2="397" stroke="#1b1410" stroke-width="6" />
+</svg>

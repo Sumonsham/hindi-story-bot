@@ -5292,7 +5292,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5338,7 +5338,7 @@
    "yt_views": 8,
    "yt_avg_s": 192,
    "yt_avg_pct": 21.6,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5552,7 +5552,7 @@
    "yt_views": 1,
    "yt_avg_s": 13,
    "yt_avg_pct": 1.6,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5612,7 +5612,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5665,7 +5665,7 @@
    "yt_views": 3,
    "yt_avg_s": 7,
    "yt_avg_pct": 1.5,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5710,7 +5710,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6000,7 +6000,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6053,7 +6053,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6314,7 +6314,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6364,7 +6364,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6403,13 +6403,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 190,
+   "views": 194,
    "length_s": 817,
-   "yt_views": 162,
-   "yt_avg_s": 41,
-   "yt_avg_pct": 5.1,
+   "yt_views": 190,
+   "yt_avg_s": 40,
+   "yt_avg_pct": 5.0,
    "yt_drop_at": 3,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6832,13 +6832,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 196,
+   "views": 205,
    "length_s": 981,
-   "yt_views": 119,
-   "yt_avg_s": 88,
-   "yt_avg_pct": 9.0,
+   "yt_views": 197,
+   "yt_avg_s": 77,
+   "yt_avg_pct": 7.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6976,13 +6976,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 318,
+   "views": 407,
    "length_s": 841,
-   "yt_views": 187,
-   "yt_avg_s": 75,
-   "yt_avg_pct": 9.0,
+   "yt_views": 340,
+   "yt_avg_s": 77,
+   "yt_avg_pct": 9.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-21T19:35+00:00"
+   "checked": "2026-12-24T19:39+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7275,7 +7275,8 @@
    "views_before": 24,
    "at": "2026-12-21T19:37+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-20T10:24+00:00",
@@ -7710,6 +7711,10 @@
    "yt_views": 32,
    "yt_analytics_wait": true,
    "checked": "2026-12-24T07:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 68
   }
  },
  {
@@ -7747,6 +7752,15 @@
   "riddle": {
    "q": "কোন জিনিস যার নিজের প্রাণ নেই, কিন্তু সে সারা পৃথিবী ঘুরে বেড়ায়?",
    "a": "চিঠি"
+  },
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 55,
+   "length_s": 784,
+   "yt_views": 55,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-24T19:39+00:00"
   }
  },
  {
@@ -7810,5 +7824,54 @@
   "fb_reel": "1738307314301041",
   "fb_story": "1835821804203865",
   "yt_short": "guXM7yKjxBc"
+ },
+ {
+  "date": "2026-12-24T21:25+00:00",
+  "lang": "bn",
+  "slot": "2026-12-25@7",
+  "pending_comments": [
+   {
+    "id": "1884269612600023",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1599127995358076"
+   },
+   {
+    "id": "29687677857580247",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1599127995358076"
+   },
+   {
+    "id": "1599127995358076",
+    "text": "রতনের মতো কাউকে সাহায্য করতে পারলে তোমার কেমন লাগত? কমেন্টে জানাও! 🎄\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1884269612600023",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1599127995358076"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a festival special for Christmas: Christmas gift for the poor shoeshine boy - a NEW story told the way TODAY'S MODEL (the trending cartoon described below) tells its story",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "ক্রিসমাসের অলৌকিক উপহার ❄️🎁 | Shoeshine Boy Special ২০২৬",
+  "festival": "Christmas",
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "নলেন গুড় ও মোম"
+  },
+  "hook_style": "sound",
+  "shape": "change",
+  "moral": "দয়ার হাত বাড়িয়ে দিলে শীতের রাতও ভালোবাসার ওমে ভরিয়ে তোলা যায়।",
+  "title_b": "কনকনে শীতে অনাথ রতনের ক্রিসমাস জাদু! 🎄✨",
+  "question_post": null,
+  "facebook": "1599127995358076",
+  "youtube": "2iQyu6vS2Gg",
+  "fb_reel": "1884269612600023",
+  "fb_story": "1509437678047202",
+  "fb_reel2": "29687677857580247",
+  "coloring": "122143974086735948"
  }
 ]

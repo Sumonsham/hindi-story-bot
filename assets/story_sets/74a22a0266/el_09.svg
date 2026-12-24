@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Straw bits and market litter base element (dense cluster filling the bottom edge up to y=400) -->
+  <g stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- Deepest layer litter / dark background bits -->
+    <path fill="#3e5a42" d="M10,400 L30,360 L50,390 Z" />
+    <path fill="#5e4636" d="M60,400 L85,355 L110,400 Z" />
+    <path fill="#7c5640" d="M120,400 L145,365 L170,400 Z" />
+    <path fill="#3e5a42" d="M180,400 L210,350 L240,400 Z" />
+    <path fill="#5e4636" d="M250,400 L280,360 L310,400 Z" />
+    <path fill="#3e5a42" d="M320,400 L350,355 L385,400 Z" />
+
+    <!-- Mid layer straw stalks and clutter -->
+    <path fill="#b0906c" d="M20,400 L45,320 L60,400 Z" />
+    <path fill="#ffeaa7" d="M35,335 L50,320 L55,340 Z" />
+    <path fill="#7c5640" d="M70,400 L105,330 L130,400 Z" />
+    <path fill="#b0906c" d="M90,350 L115,330 L125,370 Z" />
+    <path fill="#ffeaa7" d="M135,400 L160,325 L190,400 Z" />
+    <path fill="#5e4636" d="M150,360 L170,335 L180,380 Z" />
+    <path fill="#b0906c" d="M195,400 L225,315 L255,400 Z" />
+    <path fill="#ffeaa7" d="M210,340 L235,320 L245,360 Z" />
+    <path fill="#7c5640" d="M265,400 L295,330 L325,400 Z" />
+    <path fill="#b0906c" d="M280,350 L305,335 L315,375 Z" />
+    <path fill="#ffeaa7" d="M335,400 L365,335 L390,400 Z" />
+
+    <!-- Scattered individual loose straw bits and curved stray blades -->
+    <path fill="#ffeaa7" d="M5,385 C20,370 50,390 65,375 C60,390 20,400 5,385 Z" />
+    <path fill="#b0906c" d="M45,345 C60,310 75,340 90,315 C85,340 60,360 45,345 Z" />
+    <path fill="#ffeaa7" d="M80,380 C110,360 120,385 150,365 C135,385 105,400 80,380 Z" />
+    <path fill="#b0906c" d="M120,325 C145,290 165,330 190,300 C175,335 140,350 120,325 Z" />
+    <path fill="#ffeaa7" d="M165,375 C190,355 210,380 235,360 C220,380 190,395 165,375 Z" />
+    <path fill="#b0906c" d="M205,330 C230,295 255,335 280,305 C265,335 235,355 205,330 Z" />
+    <path fill="#ffeaa7" d="M245,370 C270,350 295,375 320,355 C305,375 275,390 245,370 Z" />
+    <path fill="#b0906c" d="M300,320 C325,290 350,325 375,295 C360,330 330,345 300,320 Z" />
+    <path fill="#ffeaa7" d="M335,375 C355,360 375,385 395,370 C385,385 355,395 335,375 Z" />
+
+    <!-- Foreground scattered leaf litter & market scraps (greens and browns) -->
+    <path fill="#00b894" d="M15,395 C25,380 40,390 35,405 Z" />
+    <path fill="#3e5a42" d="M55,380 C70,365 85,385 70,400 Z" />
+    <path fill="#7c5640" d="M95,390 C110,375 125,395 110,405 Z" />
+    <path fill="#00b894" d="M140,385 C160,365 175,390 155,405 Z" />
+    <path fill="#5e4636" d="M185,390 C200,370 215,395 200,405 Z" />
+    <path fill="#00b894" d="M225,380 C240,360 265,385 250,405 Z" />
+    <path fill="#3e5a42" d="M275,385 C290,365 310,390 295,405 Z" />
+    <path fill="#7c5640" d="M325,390 C345,370 360,395 345,405 Z" />
+    <path fill="#00b894" d="M365,380 C380,365 395,385 385,405 Z" />
+
+    <!-- Dynamic flying / falling individual straw bits (adds texture and completes the pile) -->
+    <path fill="#ffeaa7" d="M30,310 L45,295 L40,315 Z" />
+    <path fill="#b0906c" d="M75,295 L95,280 L90,300 Z" />
+    <path fill="#ffeaa7" d="M115,285 L135,265 L130,290 Z" />
+    <path fill="#b0906c" d="M165,275 L185,255 L180,280 Z" />
+    <path fill="#ffeaa7" d="M220,270 L240,250 L235,275 Z" />
+    <path fill="#b0906c" d="M270,280 L290,260 L285,285 Z" />
+    <path fill="#ffeaa7" d="M320,290 L340,275 L335,295 Z" />
+    <path fill="#b0906c" d="M365,305 L385,290 L380,315 Z" />
+
+  </g>
+</svg>

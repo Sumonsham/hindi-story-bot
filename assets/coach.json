@@ -1,5 +1,5 @@
 {
- "day": "2026-12-24",
+ "day": "2026-12-25",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -168,6 +168,10 @@
   "2026-12-24": {
    "yt": 18,
    "fb": 211
+  },
+  "2026-12-25": {
+   "yt": 18,
+   "fb": 211
   }
  },
  "openings": {},
@@ -176,7 +180,7 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 18 subscriber (+0 আজ, +4 এই সপ্তাহে)",
+   "▶️ YouTube: 18 subscriber (+0 আজ, +3 এই সপ্তাহে)",
    "📘 Facebook: 211 follower (+0 আজ, +8 এই সপ্তাহে)",
    "📺 গড়ে ভিডিওর 6% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
@@ -188,35 +192,34 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "rows": 20,
   "rules": [
-   "Cut video length to 4 to 6 minutes until average retention percentage exceeds 35%.",
-   "Hook the viewer in the first 8 seconds with immediate action or character dialogue; eliminate slow music-only intros.",
-   "Reduce upload frequency from 3 videos a day to 1 high-quality video per day.",
-   "Stop repeating keywords like 'নলেন গুড়', 'কুয়াশা', or 'সিন্দুক' across consecutive titles.",
-   "Diversify story formats by testing popular kid-friendly standalone genres instead of dragging multi-part series."
+   "Hook the audience within the first 5 seconds by starting immediately with action or dialogue, completely cutting slow opening sounds or logos.",
+   "Shorten standard stories to 6-9 minutes to improve retention percentage until subscriber base stabilizes.",
+   "End the fatigue of the Bamakhepa serial and pivot towards standalone high-performing themes like mystery trains or food-themed adventures.",
+   "Eliminate repetitive keywords across consecutive titles (e.g., avoid using 'কুয়াশা' and 'নলেন গুড়' in every other upload).",
+   "Ensure 13:00 slot uploads maintain the supernatural-mystery tone which currently yields the highest median views."
   ],
   "more": [
-   "gopal",
-   "moral",
+   "rohosyo",
+   "jadu",
    "funny",
-   "panchatantra"
+   "adventure"
   ],
   "fewer": [
    "bamakhepa",
-   "kahani"
+   "bedtime"
   ],
   "diagnosis_bn": [
-   "দর্শকরা ভিডিওর শুরুতেই ছেড়ে চলে যাচ্ছে: প্রায় প্রতিটি ভিডিওতেই প্রথম ৩% সময়েই (২০-২৫ সেকেন্ডে) মারাত্মক ড্রপ দেখা যাচ্ছে (yt_drop_at_pct: ৩%)।",
-   "ভিডিও অনেক বড় কিন্তু গড় দেখার সময় খুবই কম: ১০-১৭ মিনিটের ভিডিওতে গড় ওয়াচ টাইম মাত্র ৬০-১২০ সেকেন্ড (yt_avg_pct মাত্র ৮%-১৭%)।",
-   "একই সিরিজের প্রতি দর্শকের আগ্রহ কমেছে: বামাক্ষ্যাপা পর্ব ৩-এ ৩১৮ ভিউ হলেও পর্ব ৭-এ তা নেমে মাত্র ১৫ ভিউতে ঠেকেছে।",
-   "অতিরিক্ত ভিডিও আপলোড: দিনে ৩টি করে ভিডিও দেওয়া সত্ত্বেও ১৮ জন সাবস্ক্রাইবার নিয়ে চ্যানেলের ইমপ্রেশন ও গ্রোথ আটকে আছে।",
-   "কন্টেন্টে বৈচিত্র্যের অভাব: ৫০টি অপশন থাকা সত্ত্বেও শুধু 'kahani' ও 'bamakhepa'-র মধ্যেই ঘুরপাক খাচ্ছে এবং শীত/কুয়াশা/নলেন গুড় বারবার পুনরাবৃত্তি হচ্ছে।"
+   "দর্শকরা ভিডিওর প্রথম ৩-৪ শতাংশের মধ্যেই বেরিয়ে যাচ্ছেন (yt_drop_at_pct বেশিরভাগ ভিডিওতেই ৩%), যার ফলে গড় ভিউ ডিউরেশন খুবই কম (মাত্র ৩% থেকে ১২%)।",
+   "বামাক্ষ্যাপা সিরিজের দর্শক পর্ব বাড়ার সাথে সাথে দ্রুত কমছে; পর্ব ৩-এ মোট ভিউ ছিল ৩১৮, যা পর্ব ৮-এ নেমে এসেছে মাত্র ৩২-এ।",
+   "১৩টার স্লটে রোমাঞ্চকর বা ট্রেন/রহস্যধর্মী গল্পগুলো ভালো সাড়া পাচ্ছে (যেমন নলেন গুড় এক্সপ্রেস এবং ভণ্ড জ্যোতিষী উভয়ই ১৫৮ ভিউ পেয়েছে)।",
+   "১০৩ মিনিটের বিশাল সংকলনটিতে দর্শক ধরে রাখা যাচ্ছে না; গড় ওয়াচটাইম মাত্র ৩১ সেকেন্ড (০.৫%), যা অ্যালগরিদমে নেতিবাচক সংকেত দিচ্ছে।"
   ],
   "policy_bn": [
-   "দিনে ৩টি করে একই ধাঁচের ভিডিও দেওয়া ইউটিউবের 'Repetitive or mass-produced content' নীতির আওতায় পড়ার ঝুঁকি তৈরি করে।",
-   "বাচ্চাদের কার্টুন হিসেবে ট্যাগ করে 'মহাশ্মশান' বা 'ভুতের ভয়' দেখালে মেড-ফর-কিডস নীতি লঙ্ঘন হতে পারে।"
+   "পরপর একই ধরণের টাইটেল টেমপ্লেট ('কুয়াশা...', 'নলেন গুড়...') এবং দিনে ৩টি করে ভিডিও আপলোড করলে ইউটিউব এটিকে 'Repetitive / Mass-produced content' হিসেবে চিহ্নিত করতে পারে।",
+   "ভূতের বা অলৌকিক থাম্বনেইল দিয়ে শিশুদের জন্য ভুল 'Made for Kids' ক্যাটাগরি নির্বাচন করলে ডিমোনিটাইজেশনের ঝুঁকি থাকে।"
   ],
   "data_enough": true
  }

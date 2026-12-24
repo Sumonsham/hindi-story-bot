@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="cobblestone-street">
+    <!-- Base ground / shop floor line -->
+    <path d="M 0 280 L 400 280" fill="none" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Background strip / dirt base under stones -->
+    <path d="M 0 280 L 400 280 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="6"/>
+    
+    <!-- Night moss/shadow patches (#27ae60 and #284c3a) -->
+    <path d="M 20 320 C 40 300, 70 310, 90 330 C 70 350, 40 340, 20 320 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 150 360 C 180 340, 220 350, 250 370 C 220 390, 180 380, 150 360 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 310 300 C 330 290, 360 300, 380 320 C 360 340, 330 330, 310 300 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 1: Topmost stones (smaller, near shop front y=280) -->
+    <path d="M 0 280 L 45 280 C 45 295, 35 315, 0 315 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 15 285 L 28 285 C 30 295, 25 305, 15 305 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 45 280 L 105 280 C 100 300, 90 320, 50 315 C 45 300, 45 290, 45 280 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 60 285 L 90 285 C 85 300, 75 305, 60 300 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 105 280 L 165 280 C 170 295, 160 315, 110 320 C 105 305, 105 295, 105 280 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 120 286 L 150 286 C 152 298, 140 308, 120 305 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 165 280 L 225 280 C 220 300, 230 315, 170 320 C 165 305, 165 295, 165 280 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 180 285 L 210 285 C 215 295, 200 310, 180 305 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 225 280 L 285 280 C 290 295, 280 315, 230 320 C 225 305, 225 295, 225 280 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 240 286 L 270 286 C 275 296, 260 308, 240 305 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 285 280 L 345 280 C 350 300, 340 320, 290 320 C 285 305, 285 295, 285 280 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 300 285 L 330 285 C 335 295, 325 310, 300 305 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 345 280 L 400 280 C 400 305, 390 315, 350 320 C 345 300, 345 290, 345 280 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 360 285 L 385 285 C 390 295, 380 305, 360 305 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 2: Middle-Upper stones (medium size) -->
+    <path d="M 0 315 C 35 315, 45 295, 45 280 L 80 280 C 80 305, 65 330, 0 340 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 15 320 C 30 320, 40 325, 45 332 C 25 335, 15 330, 15 320 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 80 280 C 90 320, 50 315, 45 315 L 50 315 C 90 320, 100 300, 105 280 Z" fill="#5a4232" stroke="#1b1410" stroke-width="0"/> <!-- overlap fix -->
+
+    <path d="M 75 315 C 105 315, 110 300, 105 280 L 155 280 C 160 300, 140 335, 75 340 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 95 320 L 135 320 C 140 328, 120 336, 95 332 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 150 318 C 170 318, 165 295, 165 280 L 225 280 C 230 300, 220 330, 150 345 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 175 322 L 205 322 C 210 332, 190 340, 175 335 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 220 320 C 230 315, 230 295, 225 280 L 285 280 C 280 315, 290 330, 220 345 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 240 325 L 270 325 C 275 332, 255 342, 240 338 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 280 320 C 290 315, 290 300, 285 280 L 345 280 C 340 300, 350 330, 275 348 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 300 325 L 330 325 C 335 335, 315 345, 300 340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 340 320 C 350 315, 345 300, 345 280 L 400 280 L 400 350 C 360 350, 350 330, 340 320 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 360 328 L 385 328 C 390 336, 375 344, 360 340 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 3: Middle-Lower stones (larger, irregular) -->
+    <path d="M 0 340 C 65 330, 80 315, 75 315 L 75 340 C 50 350, 30 375, 0 375 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 20 350 L 50 350 C 55 360, 40 370, 20 365 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 75 340 C 140 335, 150 318, 150 318 L 150 345 C 130 360, 100 375, 70 375 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 90 350 L 130 350 C 135 360, 110 370, 90 365 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 150 345 C 220 330, 220 320, 220 320 L 220 345 C 200 365, 160 378, 130 378 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 160 352 L 195 352 C 200 362, 180 372, 160 368 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 220 345 C 290 330, 280 320, 280 320 L 275 348 C 250 368, 210 378, 180 378 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 220 355 L 255 355 C 260 365, 240 372, 220 368 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 275 348 C 350 330, 340 320, 340 320 L 340 350 C 310 365, 270 380, 230 380 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 285 358 L 320 358 C 325 366, 305 375, 285 370 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 340 350 C 350 330, 360 320, 360 320 L 400 350 L 400 380 C 370 380, 340 370, 320 365 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 350 360 L 380 360 C 385 368, 370 376, 350 372 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 4: Foreground stones (largest, hitting bottom y=400) -->
+    <path d="M 0 375 C 30 375, 50 350, 70 375 L 60 400 L 0 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 20 380 L 45 380 C 50 390, 35 398, 20 395 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 70 375 C 100 375, 130 360, 130 378 L 120 400 L 55 400 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 85 382 L 115 382 C 120 392, 100 398, 85 395 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 130 378 C 160 378, 180 368, 210 378 L 195 400 L 115 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 145 385 L 180 385 C 185 394, 165 400, 145 397 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 210 378 C 230 378, 270 380, 285 370 L 275 400 L 190 400 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 225 385 L 260 385 C 265 394, 245 400, 225 396 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 285 370 C 310 365, 340 370, 350 372 L 340 400 L 270 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 295 380 L 330 380 C 335 390, 315 398, 295 394 Z" fill="#e1b12c" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 350 372 C 370 370, 380 380, 400 380 L 400 400 L 335 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 365 383 L 390 383 C 395 390, 380 398, 365 395 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Scattered small pebbles / mortar cracks (dark accents) -->
+    <circle cx="50" cy="345" r="4" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="135" cy="335" r="5" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="210" cy="305" r="4" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="265" cy="365" r="5" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="330" cy="335" r="4" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="370" cy="300" r="5" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

@@ -1459,5 +1459,95 @@
    }
   },
   "facebook": {}
+ },
+ "eznEGZPR2e8": {
+  "title": "অহংকারী কর্তার কুয়াশা ফাঁদ! ❄️ অনীকের বুদ্ধি ও নলেন গুড়",
+  "date": "2026-12-20T23:20",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 111,
+   "watch_min": 207,
+   "avg_s": 105,
+   "avg_pct": 11.9,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 94.5,
+    "SUBSCRIBER": 2.8,
+    "NO_LINK_OTHER": 0.9,
+    "YT_SEARCH": 0.9,
+    "YT_OTHER_PAGE": 0.9
+   },
+   "curve_points": 100,
+   "at_25pct": 13.8,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 6.4
+   }
+  },
+  "facebook": {}
+ },
+ "l6BrcqO-UBk": {
+  "title": "জাদুকরী ট্রাঙ্ক ও কনকনে শীতের রহস্য! ❄️",
+  "date": "2026-12-21T02:53",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 31,
+   "watch_min": 68,
+   "avg_s": 108,
+   "avg_pct": 10.7,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 77.4,
+    "SUBSCRIBER": 9.7,
+    "YT_OTHER_PAGE": 9.7,
+    "YT_SEARCH": 3.2,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 7.1,
+   "biggest_drop": {
+    "at_pct": 10,
+    "lost_pct": 7.1
+   }
+  },
+  "facebook": {}
+ },
+ "xmYRefs75-s": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৬: মা এলেন ছেলেকে ফেরাতে 🌺",
+  "date": "2026-12-21T10:12",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 69,
+   "watch_min": 77,
+   "avg_s": 56,
+   "avg_pct": 6.7,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 91.3,
+    "YT_SEARCH": 4.3,
+    "SUBSCRIBER": 2.9,
+    "EXT_URL": 1.4,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 4.7,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 7.8
+   }
+  },
+  "facebook": {}
  }
 }

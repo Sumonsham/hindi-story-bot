@@ -1,49 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 100,
-  "notes": [],
-  "added_hashtags": [],
-  "tags": 31,
-  "keywords": [
-   "সাইকেল লাইট",
-   "সাইকেল মডেল",
-   "ব্যাটারি ওয়ালা সাইকেল",
-   "হালকা সাইকেল",
-   "চার্জার বাইসাইকেল"
-  ],
-  "title": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮 | bangla cartoon golpo",
-  "thumb_click": 7.2,
-  "at": "2026-12-17T04:32"
- },
- {
-  "platform": "youtube",
-  "score": 100,
-  "notes": [],
-  "added_hashtags": [],
-  "tags": 24,
-  "keywords": [
-   "সাইকেল লাইট",
-   "সাইকেল মডেল",
-   "ব্যাটারি ওয়ালা সাইকেল",
-   "হালকা সাইকেল",
-   "চার্জার বাইসাইকেল"
-  ],
-  "title": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভবিষ্যৎ চক্র! 🚲🔮 #Shorts",
-  "thumb_click": null,
-  "at": "2026-12-17T04:33"
- },
- {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ২: রাতের নদীর ঘাটে ছোট্ট বামার পুজো 🌺",
-  "at": "2026-12-17T15:22"
- },
- {
-  "platform": "youtube",
   "score": 84,
   "notes": [
    "title over 70 letters: the end is hidden in search",
@@ -2183,5 +2140,145 @@
    ]
   ],
   "at": "2026-12-23T21:38"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-24T00:41"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 26,
+  "keywords": [
+   "কুয়াশা ভুতের গল্প",
+   "ভয়ানক ডাইনি",
+   "কুয়াশা ভিডিও",
+   "কুয়াশা",
+   "কুয়াশা ভুতের"
+  ],
+  "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨ | bangla moral story | Bangla Cartoon | Bengali C",
+  "thumb_click": 7.4,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-24T00:44"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 16,
+  "keywords": [
+   "কুয়াশা ভুতের গল্প",
+   "ভয়ানক ডাইনি",
+   "কুয়াশা ভিডিও",
+   "কুয়াশা",
+   "কুয়াশা ভুতের"
+  ],
+  "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨ #Shorts | Bangla Cartoon | Bengali Cartoon Story",
+  "thumb_click": null,
+  "checklist_score": 21,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-24T00:45"
  }
 ]

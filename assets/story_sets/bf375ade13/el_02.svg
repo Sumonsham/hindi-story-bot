@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bengali_tea_shop">
+    <!-- Main Wall Backplate -->
+    <rect x="50" y="160" width="300" height="240" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+    <path d="M50 160 L200 80 L350 160 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Thatch Roof Layers -->
+    <path d="M35 150 L200 65 L365 150 L350 170 L200 90 L50 170 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+    <path d="M40 145 Q200 120 360 145 L375 165 Q200 140 25 165 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Wooden Support Beams / Pillars -->
+    <rect x="70" y="160" width="16" height="240" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <rect x="314" y="160" width="16" height="240" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <rect x="192" y="200" width="16" height="200" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Open Front Counter / Benches -->
+    <rect x="80" y="290" width="240" height="25" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+    <rect x="70" y="315" width="260" height="85" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <line x1="120" y1="315" x2="120" y2="400" stroke="#1b1410" stroke-width="5" />
+    <line x1="280" y1="315" x2="280" y2="400" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Hanging Shelves & Glass Jars (Biscuit Jars) -->
+    <rect x="90" y="190" width="100" height="12" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <!-- Jars -->
+    <rect x="100" y="155" width="20" height="35" fill="#ffcc88" stroke="#1b1410" stroke-width="4" />
+    <path d="M100 155 Q110 148 120 155 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <rect x="130" y="155" width="20" height="35" fill="#ffcc88" stroke="#1b1410" stroke-width="4" />
+    <path d="M130 155 Q140 148 150 155 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <rect x="160" y="155" width="20" height="35" fill="#ffcc88" stroke="#1b1410" stroke-width="4" />
+    <path d="M160 155 Q170 148 180 155 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Tea Kettle & Stove (Bapari / Chai Vab) -->
+    <!-- Clay Oven (Chula) -->
+    <path d="M220 315 C215 275 265 275 260 315 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="240" cy="277" rx="15" ry="5" fill="#1b1410" stroke="#1b1410" stroke-width="3" />
+    <path d="M230 295 Q240 305 250 295" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Aluminium Kettle -->
+    <ellipse cx="280" cy="265" rx="18" ry="12" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M265 255 Q280 235 295 255" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M298 260 L315 250" fill="none" stroke="#1b1410" stroke-width="4" />
+    <circle cx="280" cy="250" r="3" fill="#5e4636" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Clay Teacups (Baharer Bhar) -->
+    <path d="M210 305 L215 315 L225 315 L230 305 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M200 305 L205 315 L215 315 L220 305 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Foliage / Banana Tree Leaves (Side Framing) -->
+    <!-- Left Bush & Leaves -->
+    <path d="M0 400 Q20 300 60 270 Q40 330 0 360 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <path d="M-10 350 Q40 270 90 220 Q50 310 -10 350 Z" fill="#5a7a50" stroke="#1b1410" stroke-width="5" />
+    <path d="M20 400 Q60 330 110 300 Q70 370 20 400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Right Bush & Leaves -->
+    <path d="M400 400 Q370 310 330 280 Q360 340 400 370 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+    <path d="M410 340 Q350 260 300 220 Q350 320 410 340 Z" fill="#5a7a50" stroke="#1b1410" stroke-width="5" />
+    <path d="M370 400 Q330 340 280 320 Q320 370 370 400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Hanging Signboard (No Text) -->
+    <rect x="160" y="110" width="80" height="40" rx="5" ry="5" fill="#ffcc88" stroke="#1b1410" stroke-width="5" />
+    <circle cx="200" cy="100" r="5" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="105" x2="200" y2="110" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional Details: Tin patch on wall -->
+    <rect x="220" y="180" width="60" height="40" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <circle cx="225" cy="185" r="2" fill="#1b1410" />
+    <circle cx="275" cy="185" r="2" fill="#1b1410" />
+    <circle cx="225" cy="215" r="2" fill="#1b1410" />
+    <circle cx="275" cy="215" r="2" fill="#1b1410" />
+  </g>
+</svg>

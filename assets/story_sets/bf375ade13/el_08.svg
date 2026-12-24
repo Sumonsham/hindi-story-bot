@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="thatched-hut">
+    <!-- Base Ground -->
+    <path d="M 0 370 Q 200 355 400 370 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 380 Q 200 368 400 380 L 400 400 L 0 400 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Mud Walls (Main Body) -->
+    <path d="M 100 230 L 300 230 L 310 375 L 90 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wall Shading / Texture -->
+    <path d="M 270 230 L 300 230 L 310 375 L 290 375 Z" fill="#bfa37c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 120 310 L 150 310 L 155 350 L 125 350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 230 290 L 260 290 L 265 340 L 235 340 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wooden Door -->
+    <path d="M 160 270 L 205 270 L 205 370 L 160 370 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 165 275 L 200 275 L 200 370 L 165 370 Z" fill="#584232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Door Planks / Detail -->
+    <line x1="182" y1="275" x2="182" y2="370" stroke="#1b1410" stroke-width="4" />
+    <circle cx="172" cy="320" r="4" fill="#1b1410" stroke="#1b1410" stroke-width="2" />
+
+    <!-- Thatched Roof - Back/Under layer -->
+    <path d="M 70 215 L 330 215 L 350 250 L 50 250 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Thatched Roof - Main Overhang (Front Gable) -->
+    <path d="M 200 90 L 360 225 L 40 225 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Roof Shading (Right side) -->
+    <path d="M 200 90 L 360 225 L 280 225 Z" fill="#b09977" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Thatch Texture / Layers (Rich separate shapes) -->
+    <path d="M 60 215 L 340 215 L 355 235 L 45 235 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 75 195 L 325 195 L 340 215 L 60 215 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 200 90 L 325 195 L 260 195 Z" fill="#b09977" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <path d="M 95 175 L 305 175 L 325 195 L 75 195 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 115 155 L 285 155 L 305 175 L 95 175 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 200 90 L 285 155 L 235 155 Z" fill="#b09977" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <path d="M 135 135 L 265 135 L 285 155 L 115 155 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 160 115 L 240 115 L 265 135 L 135 135 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 200 90 L 240 115 L 200 115 Z" fill="#b09977" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Thatch Ridge / Cap at the top -->
+    <path d="M 190 85 L 210 85 L 215 105 L 185 105 Z" fill="#fff1c8" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Overhanging Thatch Tufts (Edge details) -->
+    <path d="M 45 225 Q 40 240 55 245 Q 65 240 70 225 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 330 225 Q 340 240 355 235 Q 360 225 350 220 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Bengali Village Bush / Foliage Clump Left -->
+    <path d="M 20 380 Q 0 340 30 310 Q 50 300 70 330 Q 90 320 100 350 Q 110 380 70 380 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30 380 Q 20 350 45 330 Q 60 325 70 345 Q 85 340 90 380 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Bengali Village Bush / Foliage Clump Right -->
+    <path d="M 310 380 Q 330 330 360 320 Q 380 330 385 360 Q 400 370 390 390 Q 350 390 310 380 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 330 380 Q 350 340 370 340 Q 380 350 375 380 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Clay Pot (Handi) beside the door -->
+    <path d="M 235 340 Q 220 350 225 365 Q 235 375 250 375 Q 265 375 275 365 Q 280 350 265 340 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <ellipse cx="250" cy="340" rx="15" ry="5" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <path d="M 238 355 L 262 355" stroke="#fff1c8" stroke-width="4" stroke-linecap="round" />
+  </g>
+</svg>

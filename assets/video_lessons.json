@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-19T21:49",
-  "kind": "children's cartoon",
-  "score": 8.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-20T01:34",
   "kind": "children's cartoon",
   "score": 9.0,
@@ -112,5 +105,12 @@
    "Shows characters floating in clouds instead of dhaba interior.",
    "Close up of a single character talking instead of the broken door scene."
   ]
+ },
+ {
+  "at": "2026-12-24T00:41",
+  "kind": "children's cartoon",
+  "score": 9.0,
+  "faults": {},
+  "notes": []
  }
 ]

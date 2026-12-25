@@ -1,0 +1,72 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Tarapith Temple Courtyard under morning sunlight",
+   "hour": 8.0,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Outside Temple Kitchen step in courtyard",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Temple Courtyard under shade of banyan tree",
+   "hour": 11.5,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Tarapith Cremation Ground (Mahashashan) under serene ancient trees",
+   "hour": 12.0,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Tarapith Temple Office / Veranda",
+   "hour": 9.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Tarapith Temple Courtyard before sanctum",
+   "hour": 10.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Tarapith Temple in golden evening light with lamps burning",
+   "hour": 17.5,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 14,
+  "procedural": 14
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/3f8af2224d",
+ "vehicles": [
+  "bullock cart",
+  "horse"
+ ],
+ "props": [
+  "hurricane lantern",
+  "brass cooking pots",
+  "banana leaf plate",
+  "royal messenger scroll holder",
+  "brass offering tray",
+  "clay lamp"
+ ],
+ "reference": false
+}

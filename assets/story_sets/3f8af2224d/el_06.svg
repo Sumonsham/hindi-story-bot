@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="discarded-clay-cup-scene">
+    <!-- Ground patch / soil base -->
+    <path d="M 0 330 Q 120 310, 220 335 T 400 325 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 40 350 Q 150 340, 260 360 T 400 345 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Grass tufts around the cup (Bright leaf greens #3bb143 and #4f7a4a) -->
+    <path d="M 20 400 L 25 340 L 40 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30 400 L 45 350 L 55 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <path d="M 340 400 L 350 330 L 370 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 320 400 L 330 350 L 345 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <path d="M 100 400 L 95 345 L 115 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 290 400 L 305 355 L 315 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Main Broken Clay Cup (Bhar / Fold-rim unbaked tea cup) lying on its side -->
+    <!-- Cup body outer surface / base -->
+    <path d="M 80 340 C 70 310, 90 270, 140 250 C 190 235, 250 250, 280 280 C 310 310, 315 355, 300 385 C 290 400, 230 405, 170 395 C 110 385, 90 370, 80 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Cel-shade tone on body -->
+    <path d="M 120 375 C 160 385, 230 385, 270 365 C 290 340, 280 300, 250 280 C 210 260, 150 265, 115 295 C 95 320, 100 355, 120 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Inner hollow of the cup (darker unbaked clay interior) -->
+    <path d="M 130 290 C 150 275, 190 270, 220 285 C 240 295, 250 320, 230 340 C 210 355, 170 360, 150 345 C 130 330, 120 305, 130 290 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Dried tea stains / residue inside the cup -->
+    <path d="M 145 315 C 160 305, 190 305, 210 320 C 200 330, 160 335, 145 315 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Rim details and cracks -->
+    <path d="M 140 250 L 130 265" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 280 280 L 295 270" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Separate clay shards / broken pieces scattered around -->
+    <!-- Shard 1 -->
+    <path d="M 70 315 L 55 330 L 75 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Shard 2 -->
+    <path d="M 310 330 L 335 325 L 325 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Shard 3 (tiny crumb) -->
+    <path d="M 150 405 L 160 395 L 168 405 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foreground grass blades overlapping the cup base -->
+    <path d="M 135 400 L 142 360 L 155 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 230 400 L 240 355 L 255 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 210 400 L 220 370 L 230 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Extra scattered fallen dry leaves / details (using #fffaed and #8e5e44) -->
+    <path d="M 180 380 Q 195 375, 205 385 Q 190 390, 180 380 Z" fill="#fffaed" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 95 370 Q 110 365, 115 375 Q 100 380, 95 370 Z" fill="#fffaed" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  </g>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="sanctum-silver-doors">
+    <!-- Stone/Wall Shrine Frame (Background base behind doors) -->
+    <path d="M 60,390 L 60,70 Q 60,40 200,40 Q 340,40 340,70 L 340,390 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 75,390 L 75,80 Q 75,55 200,55 Q 325,55 325,80 L 325,390 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 75,80 Q 75,55 200,55 Q 325,55 325,80 L 325,95 Q 325,70 200,70 Q 75,70 75,95 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Outer Decorative Arch Trim -->
+    <path d="M 90,390 L 90,110 Q 90,75 200,75 Q 310,75 310,110 L 310,390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 100,390 L 100,115 Q 100,85 200,85 Q 300,85 300,115 L 300,390 Z" fill="#fffaed" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Left Door Leaf -->
+    <g id="left-door">
+      <path d="M 105,120 Q 200,120 200,120 L 200,385 L 105,385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6"/>
+      <!-- Cel shading on left door -->
+      <path d="M 105,120 Q 200,120 200,120 L 200,385 L 105,385 Z" fill="#8e5e44" opacity="0.25"/>
+      <path d="M 115,130 L 190,130 L 190,375 L 115,375 Z" fill="#fffaed" stroke="#1b1410" stroke-width="4"/>
+      <!-- Embossed traditional mandala / motif left -->
+      <circle cx="152" cy="250" r="28" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="152" cy="250" r="14" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="152" cy="250" r="5" fill="#fffaed" stroke="#1b1410" stroke-width="4"/>
+      <!-- Metal panel ribs and studs left -->
+      <line x1="115" y1="180" x2="190" y2="180" stroke="#1b1410" stroke-width="4"/>
+      <line x1="115" y1="320" x2="190" y2="320" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="125" cy="180" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="152" cy="180" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="180" cy="180" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="125" cy="320" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="152" cy="320" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="180" cy="320" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <!-- Floral embossed corner accents left -->
+      <path d="M 115,130 Q 135,130 135,150 Q 115,150 115,130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <path d="M 190,130 Q 170,130 170,150 Q 190,150 190,130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <path d="M 115,375 Q 135,375 135,355 Q 115,355 115,375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <path d="M 190,375 Q 170,375 170,355 Q 190,355 190,375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <!-- Left Ring Handle -->
+      <circle cx="178" cy="250" r="9" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="178" cy="250" r="4" fill="#fffaed"/>
+    </g>
+
+    <!-- Right Door Leaf -->
+    <g id="right-door">
+      <path d="M 295,120 Q 200,120 200,120 L 200,385 L 295,385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6"/>
+      <!-- Cel shading on right door -->
+      <path d="M 295,120 Q 200,120 200,120 L 200,385 L 295,385 Z" fill="#8e5e44" opacity="0.25"/>
+      <path d="M 285,130 L 210,130 L 210,375 L 285,375 Z" fill="#fffaed" stroke="#1b1410" stroke-width="4"/>
+      <!-- Embossed traditional mandala / motif right -->
+      <circle cx="248" cy="250" r="28" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="248" cy="250" r="14" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="248" cy="250" r="5" fill="#fffaed" stroke="#1b1410" stroke-width="4"/>
+      <!-- Metal panel ribs and studs right -->
+      <line x1="285" y1="180" x2="210" y2="180" stroke="#1b1410" stroke-width="4"/>
+      <line x1="285" y1="320" x2="210" y2="320" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="275" cy="180" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="248" cy="180" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="220" cy="180" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="275" cy="320" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="248" cy="320" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <circle cx="220" cy="320" r="3" fill="#3bb143" stroke="#1b1410" stroke-width="3"/>
+      <!-- Floral embossed corner accents right -->
+      <path d="M 285,130 Q 265,130 265,150 Q 285,150 285,130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <path d="M 210,130 Q 230,130 230,150 Q 210,150 210,130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <path d="M 285,375 Q 265,375 265,355 Q 285,355 285,375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <path d="M 210,375 Q 230,375 230,355 Q 210,355 210,375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+      <!-- Right Ring Handle -->
+      <circle cx="222" cy="250" r="9" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+      <circle cx="222" cy="250" r="4" fill="#fffaed"/>
+    </g>
+
+    <!-- Top Lintel Torana / Garland Decoration -->
+    <path d="M 80,110 Q 200,150 320,110 L 330,95 Q 200,135 70,95 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 90,115 Q 200,155 310,115" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Hanging Mango Leaves Torana Garland -->
+    <polygon points="120,128 135,128 127,155" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="135,133 150,133 142,160" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="150,137 165,137 157,164" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="165,140 180,140 172,167" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="180,142 195,142 187,169" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="200,142 215,142 207,169" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="215,140 230,140 222,167" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="230,137 245,137 237,164" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="245,133 260,133 252,160" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="260,128 275,128 267,155" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Base / Threshold Step -->
+    <rect x="50" y="380" width="300" height="20" fill="#6e5440" stroke="#1b1410" stroke-width="6"/>
+    <rect x="55" y="375" width="290" height="5" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+  </g>
+</svg>

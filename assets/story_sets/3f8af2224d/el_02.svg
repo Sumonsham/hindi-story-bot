@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style Stacked Clay Water Jars (Kolshi) in Daylight -->
+  <g id="stacked-clay-jars" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- Ground / Base platform -->
+    <path d="M 50 400 L 350 400 L 370 380 L 30 380 Z" fill="#6e5440" />
+    <path d="M 30 380 L 370 380 L 350 365 L 50 365 Z" fill="#cdb592" />
+    <path d="M 50 365 C 100 360, 300 360, 350 365 L 340 355 C 290 350, 110 350, 60 355 Z" fill="#4f7a4a" />
+
+    <!-- BASE LAYER: Large Pot (Left) -->
+    <path d="M 90 365 C 50 340, 50 270, 100 245 C 120 235, 140 235, 155 245 C 190 270, 190 340, 150 365 Z" fill="#8e5e44" />
+    <!-- Cel-shade Large Pot (Left) -->
+    <path d="M 125 242 C 140 235, 155 235, 155 245 C 190 270, 190 340, 150 365 C 175 330, 175 270, 135 248 Z" fill="#6e5440" />
+    <!-- Rim Large Pot (Left) -->
+    <ellipse cx="127" cy="242" rx="27" ry="9" fill="#cdb592" />
+    <ellipse cx="127" cy="242" rx="18" ry="5" fill="#8e5e44" />
+    <!-- Belly design line -->
+    <path d="M 75 305 C 100 315, 140 315, 165 305" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- BASE LAYER: Large Pot (Right) -->
+    <path d="M 230 365 C 190 340, 190 270, 240 245 C 260 235, 280 235, 295 245 C 330 270, 330 340, 290 365 Z" fill="#8e5e44" />
+    <!-- Cel-shade Large Pot (Right) -->
+    <path d="M 265 242 C 280 235, 295 235, 295 245 C 330 270, 330 340, 290 365 C 315 330, 315 270, 275 248 Z" fill="#6e5440" />
+    <!-- Rim Large Pot (Right) -->
+    <ellipse cx="267" cy="242" rx="27" ry="9" fill="#cdb592" />
+    <ellipse cx="267" cy="242" rx="18" ry="5" fill="#8e5e44" />
+    <!-- Belly design line -->
+    <path d="M 215 305 C 240 315, 280 315, 305 305" fill="none" stroke="#1b1410" stroke-width="4" />
+
+
+    <!-- SECOND LAYER: Center-Left Pot (Slightly tilted) -->
+    <path d="M 130 260 C 95 230, 105 170, 150 150 C 168 142, 188 145, 200 158 C 230 185, 220 245, 180 265 Z" fill="#cdb592" />
+    <!-- Cel-shade Second Layer Pot -->
+    <path d="M 165 146 C 185 144, 200 150, 200 158 C 230 185, 220 245, 180 265 C 205 230, 205 180, 175 152 Z" fill="#8e5e44" />
+    <!-- Rim Second Layer Pot -->
+    <ellipse cx="165" cy="148" rx="24" ry="8" transform="rotate(15 165 148)" fill="#8e5e44" />
+    <ellipse cx="165" cy="148" rx="15" ry="5" transform="rotate(15 165 148)" fill="#fffaed" />
+
+
+    <!-- TOP LAYER: Small Pot (Perched on top center) -->
+    <path d="M 175 165 C 150 145, 155 105, 185 90 C 198 84, 212 86, 222 95 C 245 115, 240 150, 210 168 Z" fill="#8e5e44" />
+    <!-- Cel-shade Top Pot -->
+    <path d="M 198 88 C 212 86, 222 95, 222 95 C 245 115, 240 150, 210 168 C 225 140, 220 110, 202 92 Z" fill="#6e5440" />
+    <!-- Rim Top Pot -->
+    <ellipse cx="204" cy="91" rx="18" ry="6" fill="#cdb592" />
+    <ellipse cx="204" cy="91" rx="11" ry="3.5" fill="#8e5e44" />
+
+
+    <!-- ADDITIONAL PROPS: Banana leaves and Foliage tucked around the base -->
+    <!-- Leaf 1 Left -->
+    <path d="M 60 380 C 30 360, 10 320, 0 280 C 20 310, 40 340, 65 375 Z" fill="#3bb143" />
+    <path d="M 10 320 C 25 335, 45 355, 65 375" fill="none" stroke="#1b1410" stroke-width="3" />
+    
+    <!-- Leaf 2 Left (Darker) -->
+    <path d="M 80 385 C 50 375, 20 350, 5 320 C 30 340, 55 365, 85 380 Z" fill="#4f7a4a" />
+
+    <!-- Leaf 3 Right -->
+    <path d="M 330 385 C 360 365, 380 330, 395 295 C 375 325, 355 355, 325 380 Z" fill="#3bb143" />
+    <path d="M 380 330 C 365 345, 345 365, 325 380" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Loose mango leaves near top -->
+    <path d="M 140 180 C 120 160, 100 160, 90 175 C 105 185, 120 190, 138 185 Z" fill="#3bb143" />
+    <path d="M 100 168 C 112 175, 125 180, 138 185" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <path d="M 240 190 C 265 175, 285 180, 295 195 C 280 205, 260 205, 242 195 Z" fill="#4f7a4a" />
+
+    <!-- Cloth cushion (Pera / Biree) under the top-left pot -->
+    <path d="M 130 162 C 120 150, 150 140, 165 155 C 160 165, 135 170, 130 162 Z" fill="#cdb592" />
+    <path d="M 135 158 C 142 152, 155 148, 160 152" fill="none" stroke="#1b1410" stroke-width="3" />
+
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="temple-floor-and-marigold-garland">
+    <!-- Temple Floor Base and Tiles -->
+    <rect x="0" y="320" width="400" height="80" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <!-- Floor Tile Lines & Cel-shading -->
+    <path d="M0 320 L400 320" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <path d="M0 350 L400 350" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M0 320 L400 320 L400 360 L0 360 Z" fill="#8e5e44" opacity="0.25" stroke="none"/>
+    
+    <line x1="80" y1="320" x2="60" y2="350" stroke="#1b1410" stroke-width="4"/>
+    <line x1="180" y1="320" x2="160" y2="350" stroke="#1b1410" stroke-width="4"/>
+    <line x1="280" y1="320" x2="270" y2="350" stroke="#1b1410" stroke-width="4"/>
+    <line x1="30" y1="350" x2="20" y2="400" stroke="#1b1410" stroke-width="4"/>
+    <line x1="130" y1="350" x2="120" y2="400" stroke="#1b1410" stroke-width="4"/>
+    <line x1="230" y1="350" x2="220" y2="400" stroke="#1b1410" stroke-width="4"/>
+    <line x1="330" y1="350" x2="330" y2="400" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Fallen Green Leaves under Garland -->
+    <path d="M 45 365 Q 55 355 70 360 Q 60 375 45 365 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 150 375 Q 165 365 180 375 Q 165 390 150 375 Z" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 280 360 Q 295 350 305 365 Q 290 380 280 360 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 330 385 Q 350 375 360 385 Q 345 400 330 385 Z" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- String/Thread background curves -->
+    <path d="M -10 335 Q 100 375 210 335 Q 310 300 410 350" fill="none" stroke="#6e5440" stroke-width="5"/>
+
+    <!-- Marigold Flowers - Segment 1 (Left) -->
+    <g stroke="#1b1410" stroke-width="5">
+      <circle cx="20" cy="342" r="16" fill="#fffaed"/>
+      <circle cx="20" cy="342" r="11" fill="#fffaed"/>
+      <!-- Inner petal details -->
+      <circle cx="50" cy="353" r="16" fill="#fffaed"/>
+      <circle cx="50" cy="353" r="11" fill="#fffaed"/>
+
+      <circle cx="80" cy="362" r="16" fill="#fffaed"/>
+      <circle cx="80" cy="362" r="11" fill="#fffaed"/>
+
+      <circle cx="110" cy="366" r="16" fill="#fffaed"/>
+      <circle cx="110" cy="366" r="11" fill="#fffaed"/>
+
+      <circle cx="140" cy="360" r="16" fill="#fffaed"/>
+      <circle cx="140" cy="360" r="11" fill="#fffaed"/>
+
+      <circle cx="170" cy="348" r="16" fill="#fffaed"/>
+      <circle cx="170" cy="348" r="11" fill="#fffaed"/>
+
+      <circle cx="200" cy="336" r="16" fill="#fffaed"/>
+      <circle cx="200" cy="336" r="11" fill="#fffaed"/>
+
+      <circle cx="230" cy="326" r="16" fill="#fffaed"/>
+      <circle cx="230" cy="326" r="11" fill="#fffaed"/>
+
+      <circle cx="260" cy="318" r="16" fill="#fffaed"/>
+      <circle cx="260" cy="318" r="11" fill="#fffaed"/>
+
+      <circle cx="290" cy="316" r="16" fill="#fffaed"/>
+      <circle cx="290" cy="316" r="11" fill="#fffaed"/>
+
+      <circle cx="320" cy="322" r="16" fill="#fffaed"/>
+      <circle cx="320" cy="322" r="11" fill="#fffaed"/>
+
+      <circle cx="350" cy="332" r="16" fill="#fffaed"/>
+      <circle cx="350" cy="332" r="11" fill="#fffaed"/>
+
+      <circle cx="380" cy="344" r="16" fill="#fffaed"/>
+      <circle cx="380" cy="344" r="11" fill="#fffaed"/>
+    </g>
+
+    <!-- Additional Foreground Leaves and Twigs -->
+    <path d="M 95 365 Q 100 345 108 350 Q 103 368 95 365 Z" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 215 330 Q 225 310 235 320 Q 225 338 215 330 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 305 320 Q 315 300 325 310 Q 315 328 305 320 Z" fill="#3bb143" stroke="#1b1410" stroke-width="4"/>
+  </g>
+</svg>

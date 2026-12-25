@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="funeral-pyre-ash-mounds">
+    <!-- Base Ground / Earth Under Ash -->
+    <path d="M 0,340 C 80,330 160,350 250,335 C 320,325 360,340 400,335 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Ground Shadow / Cel-shade -->
+    <path d="M 0,360 C 100,350 200,370 300,355 C 350,350 380,360 400,355 L 400,400 L 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Left Ash Mound (Background) -->
+    <path d="M 40,400 C 50,330 90,300 150,310 C 180,315 210,340 220,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Left Mound Cel-shade -->
+    <path d="M 120,320 C 150,325 180,350 195,400 L 220,400 C 210,340 180,315 150,310 C 140,308 130,312 120,320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Right Ash Mound (Main Foreground) -->
+    <path d="M 160,400 C 170,300 230,250 310,270 C 350,280 380,330 390,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Right Mound Cel-shade -->
+    <path d="M 260,278 C 300,285 340,320 365,400 L 390,400 C 380,330 350,280 310,270 C 295,268 280,272 260,278 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Center-Left Small Ash Heap -->
+    <path d="M 100,400 C 105,360 130,340 165,350 C 185,355 195,380 200,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 140,355 C 160,360 180,380 190,400 L 200,400 C 195,380 185,355 165,350 C 155,348 145,351 140,355 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Scattered Wood Remnants / Charcoal (Dark logs/sticks) -->
+    <path d="M 70,385 L 120,365 L 125,375 L 75,395 Z" fill="#2e4a29" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 220,380 L 270,350 L 260,340 L 210,370 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 180,390 L 230,395 L 235,385 L 185,380 Z" fill="#2e4a29" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 300,370 L 340,395 L 345,385 L 305,360 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Detailed Ash Texture Lines / Layers -->
+    <path d="M 70,360 C 90,350 110,355 130,350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 190,320 C 210,310 230,325 250,315" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 230,340 C 260,330 280,345 310,335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 95,335 C 110,325 125,330 140,325" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Glowing Embers (Bright orange-red spots with dark outlines) -->
+    <circle cx="110" cy="355" r="5" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="135" cy="345" r="7" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="150" cy="360" r="4" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    
+    <circle cx="240" cy="330" r="8" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="265" cy="315" r="6" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="290" cy="335" r="5" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="225" cy="350" r="4" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+
+    <circle cx="320" cy="350" r="6" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="345" cy="365" r="5" fill="#e74c3c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small Vegetation / Weeds at the base (Bengali countryside feel) -->
+    <path d="M 20,400 L 25,370 L 35,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 30,400 L 40,360 L 50,400 Z" fill="#2e4a29" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <path d="M 350,400 L 360,365 L 370,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 365,400 L 380,355 L 395,400 Z" fill="#2e4a29" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <path d="M 140,400 L 145,375 L 155,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

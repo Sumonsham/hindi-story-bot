@@ -6456,13 +6456,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 147,
+   "views": 148,
    "length_s": 1102,
-   "yt_views": 145,
-   "yt_avg_s": 66,
-   "yt_avg_pct": 6.1,
+   "yt_views": 148,
+   "yt_avg_s": 65,
+   "yt_avg_pct": 5.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T07:33+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6502,13 +6502,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 440,
+   "views": 442,
    "length_s": 1174,
-   "yt_views": 426,
-   "yt_avg_s": 76,
-   "yt_avg_pct": 6.6,
+   "yt_views": 440,
+   "yt_avg_s": 79,
+   "yt_avg_pct": 6.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T07:33+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6885,13 +6885,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 73,
+   "views": 78,
    "length_s": 908,
-   "yt_views": 70,
-   "yt_avg_s": 157,
-   "yt_avg_pct": 17.3,
+   "yt_views": 76,
+   "yt_avg_s": 151,
+   "yt_avg_pct": 16.6,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T07:33+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6931,13 +6931,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 105,
+   "views": 107,
    "length_s": 1030,
-   "yt_views": 104,
-   "yt_avg_s": 125,
-   "yt_avg_pct": 12.2,
+   "yt_views": 106,
+   "yt_avg_s": 131,
+   "yt_avg_pct": 12.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T07:33+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7026,10 +7026,10 @@
    "comments": 1,
    "views": 2,
    "length_s": 880,
-   "yt_views": 1,
+   "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-22T07:33+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7079,13 +7079,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 158,
+   "views": 168,
    "length_s": 885,
-   "yt_views": 127,
-   "yt_avg_s": 90,
-   "yt_avg_pct": 10.3,
+   "yt_views": 163,
+   "yt_avg_s": 99,
+   "yt_avg_pct": 11.3,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T07:33+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7570,13 +7570,15 @@
   "fb_story": "1694275552168059",
   "yt_short": "q01_PO_K0IM",
   "stats": {
-   "likes": 2,
+   "likes": 3,
    "comments": 1,
-   "views": 56,
+   "views": 71,
    "length_s": 641,
-   "yt_views": 56,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-24T07:34+00:00"
+   "yt_views": 31,
+   "yt_avg_s": 60,
+   "yt_avg_pct": 9.5,
+   "yt_drop_at": 3,
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7667,11 +7669,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 158,
+   "views": 169,
    "length_s": 847,
-   "yt_views": 158,
+   "yt_views": 169,
    "yt_analytics_wait": true,
-   "checked": "2026-12-23T21:46+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7711,11 +7713,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 32,
+   "views": 96,
    "length_s": 792,
-   "yt_views": 32,
+   "yt_views": 96,
    "yt_analytics_wait": true,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-25T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7766,6 +7768,10 @@
    "yt_views": 55,
    "yt_analytics_wait": true,
    "checked": "2026-12-24T19:39+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 80
   }
  },
  {
@@ -7806,6 +7812,12 @@
    "yt_views": 35,
    "yt_analytics_wait": true,
    "checked": "2026-12-24T21:30+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 37,
+   "at": "2026-12-25T07:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -7898,5 +7910,49 @@
   "fb_reel": "2243363806245997",
   "fb_story": "2278179183129315",
   "yt_short": "GJyrpBxJcRs"
+ },
+ {
+  "date": "2026-12-25T10:30+00:00",
+  "lang": "bn",
+  "slot": "2026-12-25@19",
+  "pending_comments": [
+   {
+    "id": "1547154503932068",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1689449772763561"
+   },
+   {
+    "id": "1689449772763561",
+    "text": "বামাক্ষ্যাপার এই সরল ভক্তি আপনার কেমন লাগল? কমেন্টে জানান! 🌺\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1547154503932068",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1689449772763561"
+   }
+  ],
+  "pub_off": 30,
+  "category": "bamakhepa",
+  "idea": "the food offering, the angry priests and the dream of the Maharani of Natore",
+  "episode": 10,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন 🌺",
+  "festival": "Christmas",
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "নাটোরের মহারানিকে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "শাস্ত্রীয় আচারের চেয়ে ভগবানের কাছে নিষ্পাপ ও ব্যাকুল ভালোবাসাই সর্বশ্রেষ্ঠ।",
+  "title_b": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের প্রসাদ ও অলৌকিক স্বপ্ন 🌺",
+  "question_post": null,
+  "facebook": "1689449772763561",
+  "youtube": "pHVdWrdwCqs",
+  "fb_reel": "1547154503932068",
+  "fb_story": "1495023999248154",
+  "yt_short": "NZ2lGCXNBN4"
  }
 ]

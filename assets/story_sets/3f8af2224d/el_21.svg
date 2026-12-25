@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Smoke Rising from Incense Burner -->
+  <path d="M 200 120 C 190 100, 210 80, 200 60 C 190 40, 215 20, 200 0" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 200 120 C 190 100, 210 80, 200 60 C 190 40, 215 20, 200 0" fill="none" stroke="#fffaed" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M 185 140 C 175 120, 195 100, 185 80 C 175 60, 195 40, 185 20" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 185 140 C 175 120, 195 100, 185 80 C 175 60, 195 40, 185 20" fill="none" stroke="#fffaed" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M 215 140 C 225 120, 205 100, 215 80 C 225 60, 205 40, 215 20" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 215 140 C 225 120, 205 100, 215 80 C 225 60, 205 40, 215 20" fill="none" stroke="#fffaed" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Base Ground / Moss -->
+  <path d="M 130 400 L 130 380 Q 150 375, 170 380 Q 200 370, 230 380 Q 250 375, 270 380 L 270 400 Z" fill="#3bb143" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 150 400 L 150 390 Q 160 385, 170 390 Q 190 380, 210 390 L 230 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Tall Carved Stone Pillar / Incense Burner -->
+  <!-- Bottom Plinth / Base -->
+  <polygon points="140,400 260,400 250,370 150,370" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="150,400 250,400 245,390 155,390" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Lower Pillar Section -->
+  <path d="M 150 370 L 250 370 L 245 280 L 155 280 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <!-- Cel-shade / Carving shadow -->
+  <path d="M 200 370 L 250 370 L 245 280 L 200 280 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 165 350 L 235 350" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 165 310 L 235 310" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <circle cx="200" cy="330" r="10" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Pillar Collar / Ring -->
+  <polygon points="145,280 255,280 260,265 140,265" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Upper Pillar Section -->
+  <path d="M 155 265 L 245 265 L 240 180 L 160 180 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <!-- Cel-shade -->
+  <path d="M 200 265 L 245 265 L 240 180 L 200 180 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 170 240 L 230 240" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 170 205 L 230 205" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <circle cx="200" cy="222" r="8" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Burner Bowl Support (Neck) -->
+  <path d="M 175 180 L 225 180 L 235 155 L 165 155 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Burner Bowl (Top) -->
+  <ellipse cx="200" cy="155" rx="50" ry="18" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="200" cy="150" rx="42" ry="12" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="200" cy="147" rx="30" ry="8" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Decorative Bricks/Engravings around the Bowl rim -->
+  <line x1="160" y1="155" x2="165" y2="165" stroke="#1b1410" stroke-width="4"/>
+  <line x1="180" y1="161" x2="183" y2="170" stroke="#1b1410" stroke-width="4"/>
+  <line x1="200" y1="163" x2="200" y2="173" stroke="#1b1410" stroke-width="4"/>
+  <line x1="220" y1="161" x2="217" y2="170" stroke="#1b1410" stroke-width="4"/>
+  <line x1="240" y1="155" x2="235" y2="165" stroke="#1b1410" stroke-width="4"/>
+</svg>

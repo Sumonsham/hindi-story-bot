@@ -1,56 +1,5 @@
 [
  {
-  "platform": "facebook",
-  "score": 95,
-  "notes": [],
-  "title": "লোভী কুমোর ও মায়াবী উনুন",
-  "at": "2026-12-19T02:06"
- },
- {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [],
-  "tags": 29,
-  "keywords": [
-   "উনুন",
-   "উনুন তৈরি করা",
-   "জাদুর উনুন",
-   "কুমোর",
-   "লোভী চাষী"
-  ],
-  "title": "লোভী কুমোর ও মায়াবী উনুন | bangla cartoon",
-  "thumb_click": 7.1,
-  "at": "2026-12-19T02:09"
- },
- {
-  "platform": "youtube",
-  "score": 71,
-  "notes": [
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "few tags"
-  ],
-  "added_hashtags": [
-   "#হেলদিলাইফএন্ডস্টাইল",
-   "#সপ্তাহে",
-   "#সপ্তাহেরনাম"
-  ],
-  "tags": 4,
-  "keywords": [
-   "হেলদি লাইফ এন্ড স্টাইল",
-   "সপ্তাহে",
-   "সপ্তাহের নাম",
-   "এক সপ্তাহ",
-   "সপ্তাহ"
-  ],
-  "title": "এই সপ্তাহের গল্প 🗓️ | এক মিনিটে সব গল্প #Shorts",
-  "thumb_click": 8.0,
-  "at": "2026-12-19T02:10"
- },
- {
   "platform": "youtube",
   "score": 100,
   "notes": [],
@@ -2561,5 +2510,142 @@
    ]
   ],
   "at": "2026-12-25T00:59"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন ",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-25T10:25"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search"
+  ],
+  "added_hashtags": [],
+  "tags": 23,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন ",
+  "thumb_click": 7.6,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-25T10:28"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 26,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন ",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-25T10:30"
  }
 ]

@@ -4806,6 +4806,559 @@
     "plot_two_lines": "a family works together to build a miniature clay house in their garden. They collect materials, construct the house, and decorate it with paint and flowers.",
     "not_our_kind": false
    }
+  },
+  "2026-12-26@7": {
+   "id": "DOUwU06a-bU",
+   "title": "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story",
+   "views": 1944795,
+   "day": "2026-12-25",
+   "blueprint": {
+    "premise_kind": "a mischievous devil tries to tempt a poor rural family into wrongdoing, but their honesty and hard work defeat him at every turn",
+    "structure": [
+     "devil tempts the woodcutter to use substandard wood",
+     "woodcutter refuses and continues honest work, earning praise",
+     "devil tempts the woodcutter's wife to gossip or be jealous, she refuses",
+     "wife meets a neighbour happily and celebrates her child's success",
+     "devil tempts the daughter to cheat in her school exams, she refuses",
+     "daughter achieves top marks through genuine effort",
+     "devil laments being unable to corrupt anyone in the family",
+     "family gathers happily outside the workshop",
+     "devil breaks the fourth wall talking to the audience, daughter playfully stops viewers from subscribing",
+     "devil gets frustrated and throws a tantrum with a treasure chest"
+    ],
+    "hook": "a red flying devil pops out of nowhere with magical sparks and tempts a cheerful carpenter",
+    "setting": "rural village in Bengal with wooden houses, bamboo fences, and a village school, daytime and evening",
+    "era": "modern rural Bengal",
+    "mood": "humorous, wholesome, lighthearted, morality tale",
+    "pacing": "fast-paced, snappy scene transitions with energetic sound effects",
+    "characters": [
+     {
+      "role": "carpenter / father",
+      "gender": "male",
+      "age": 40,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, tidy",
+      "face": "thin moustache, expressive eyebrows",
+      "clothes": "white shirt, brown leather apron, red-and-white checked gamchha tied around head",
+      "colours": [
+       "#ffffff",
+       "#8b5a2b",
+       "#d9534f"
+      ],
+      "accessories": "pencil behind ear",
+      "manner": "honest, cheerful, diligent worker"
+     },
+     {
+      "role": "little red devil",
+      "gender": "male",
+      "age": 1000,
+      "build": "small, chubby",
+      "height": "short",
+      "skin": "red",
+      "hair": "black tufts",
+      "face": "pointed ears, small horns, mischievous grin",
+      "clothes": "dark grey loincloth/shorts with belt",
+      "colours": [
+       "#d93838",
+       "#333333"
+      ],
+      "accessories": "miniature pitchfork, bat-like wings, tail with arrow tip",
+      "manner": "floats in the air, dramatic expressions, highly frustrated"
+     },
+     {
+      "role": "carpenter's wife",
+      "gender": "female",
+      "age": 35,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black tied back",
+      "face": "round face, bindi, large expressive eyes",
+      "clothes": "purple jamdani saree with red blouse and gold earrings",
+      "colours": [
+       "#8a2be2",
+       "#b22222",
+       "#ffd700"
+      ],
+      "accessories": "gold bangles, earrings, bindi",
+      "manner": "content, righteous, friendly"
+     },
+     {
+      "role": "daughter",
+      "gender": "female",
+      "age": 12,
+      "build": "slim",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "two pigtails with white ribbons",
+      "face": "large expressive eyes, cheerful smile",
+      "clothes": "school uniform: blue skirt, white shirt with tie, school bag",
+      "colours": [
+       "#000080",
+       "#ffffff"
+      ],
+      "accessories": "hair ribbons, earrings",
+      "manner": "studious, honest, playful"
+     }
+    ],
+    "places": [
+     {
+      "name": "carpenter's workshop",
+      "look": "tin and bamboo roof, wooden planks stacked neatly against pillars, hanging saws and tools on the wall, wooden chair displayed outside, Bengali signboard reading 'Rashid Miyar Kather Kaj'"
+     },
+     {
+      "name": "village street / courtyard",
+      "look": "muddy path, brick houses with tin roofs, clothesline with colorful clothes, potted flowering plants by the doorway, bamboo fences"
+     },
+     {
+      "name": "village school classroom",
+      "look": "wooden desks and benches, chalkboard with Bengali text ('Barshik Pariksha'), large windows letting in bright daylight"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "wooden chair",
+      "look": "well-crafted polished teak wood chair"
+     },
+     {
+      "name": "exam paper",
+      "look": "white paper with red circled mark '100'"
+     },
+     {
+      "name": "treasure chest",
+      "look": "wooden chest overflowing with gold coins and gems"
+     }
+    ],
+    "look": "3D animated cartoon style, vibrant saturated colors, smooth plastic-like texture shading, thick outlines on characters, rich and detailed background environments",
+    "backgrounds": [
+     {
+      "place": "carpenter's workshop exterior",
+      "layers": "sky and green trees / tin roof and hanging tools / wooden planks and workbench / wood dust and shavings",
+      "colours": [
+       "#87ceeb",
+       "#228b22",
+       "#d2b48c",
+       "#8b4513"
+      ],
+      "light": "bright warm afternoon sunlight",
+      "moving": "floating magical sparks and smoke trails from the devil"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "carpenter's workshop",
+      "who": "carpenter and devil",
+      "action": "devil appears in a puff of smoke next to the carpenter holding a damaged plank, whispering temptation",
+      "camera": "still"
+     },
+     {
+      "t": "0:01",
+      "shot": "close-up",
+      "place": "carpenter's workshop",
+      "who": "carpenter",
+      "action": "carpenter rejects the idea angrily and hits the faulty wood away",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:04",
+      "shot": "wide",
+      "place": "workshop exterior",
+      "who": "carpenter, villagers",
+      "action": "happy villagers come to collect their well-made furniture, praising the carpenter",
+      "camera": "pan"
+     },
+     {
+      "t": "0:07",
+      "shot": "medium",
+      "place": "village courtyard",
+      "who": "wife and devil",
+      "action": "devil appears beside the wife trying to make her jealous, but she ignores him with a smile",
+      "camera": "still"
+     },
+     {
+      "t": "0:13",
+      "shot": "medium",
+      "place": "village fence",
+      "who": "carpenter's wife and female neighbor",
+      "action": "wife warmly greets neighbor and expresses joy over neighbor's child's success",
+      "camera": "pan"
+     },
+     {
+      "t": "0:17",
+      "shot": "close-up",
+      "place": "school classroom",
+      "who": "daughter and devil",
+      "action": "devil tempts the girl to cheat during the exam; she firmly shakes her head",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:21",
+      "shot": "medium",
+      "place": "school notice board",
+      "who": "daughter",
+      "action": "daughter proudly shows her exam paper with 100 marks earned through honest effort",
+      "camera": "still"
+     },
+     {
+      "t": "0:24",
+      "shot": "wide",
+      "place": "workshop at sunset",
+      "who": "carpenter, wife, daughter, and frustrated devil",
+      "action": "family sits happily together at sunset while the devil fumes in frustration",
+      "camera": "pull-out"
+     },
+     {
+      "t": "0:29",
+      "shot": "medium",
+      "place": "workshop",
+      "who": "daughter, devil, family",
+      "action": "daughter playfully tells viewers not to subscribe so her trickster won't win",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:34",
+      "shot": "wide",
+      "place": "workshop",
+      "who": "devil, daughter",
+      "action": "devil gets angry, floats above a treasure chest and throws a comedic tantrum",
+      "camera": "shake"
+     }
+    ],
+    "why_watched": "engaging moral comedy with relatable characters and satisfying defeat of the villain",
+    "plot_two_lines": "a mischievous devil repeatedly tries to tempt a carpenter, his wife, and his daughter to take shortcuts in life. through unwavering honesty and hard work, the family resists every temptation and leaves the devil utterly defeated.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-26@13": {
+   "id": "ulEuqnsUNCY",
+   "title": "Amityville Horror Story | Hindi Horror Stories | Scary Pumpkin",
+   "views": 1600536,
+   "day": "2026-12-25",
+   "blueprint": {
+    "premise_kind": "a family moves into a suspiciously cheap house with a dark history and experiences supernatural terror",
+    "structure": [
+     "introduction of the haunted house legend",
+     "a couple buys a grand house for a suspiciously low price",
+     "they move in and start experiencing strange noises and cold spots",
+     "the husband discovers his wife floating in bed",
+     "strange occurrences escalate with doors moving and ghostly children talking",
+     "a priest is called to bless the house but flees in terror",
+     "the terror continues, leading to constant fear and insomnia",
+     "the couple decides to abandon the house after 28 days",
+     "reveal of the previous family's murder tragedy in the same house"
+    ],
+    "hook": "a dark warning about strange noises in empty rooms, followed by a sudden pumpkin scare",
+    "setting": "Amityville, Long Island, New York; day and night",
+    "era": "1970s",
+    "mood": "horrific, suspenseful, eerie",
+    "pacing": "steady and escalating",
+    "characters": [
+     {
+      "role": "George Lutz",
+      "gender": "male",
+      "age": 32,
+      "build": "average",
+      "height": "tall",
+      "skin": "wheatish",
+      "hair": "short brown, styled",
+      "face": "thick moustache, sharp eyebrows",
+      "clothes": "white shirt, brown trousers",
+      "colours": [
+       "#f5f0e1",
+       "#3e2723"
+      ],
+      "accessories": "watch",
+      "manner": "confident at first, then increasingly anxious and terrified"
+     },
+     {
+      "role": "Kathleen Lutz",
+      "gender": "female",
+      "age": 30,
+      "build": "slim",
+      "height": "average",
+      "skin": "fair",
+      "hair": "long dark red",
+      "face": "large blue eyes, calm expression",
+      "clothes": "beige blouse, dark skirt",
+      "colours": [
+       "#d7ccc8",
+       "#4e342e"
+      ],
+      "accessories": "pendant necklace",
+      "manner": "gentle, supportive, gradually fearful"
+     },
+     {
+      "role": "Priest",
+      "gender": "male",
+      "age": 45,
+      "build": "stout",
+      "height": "average",
+      "skin": "dark",
+      "hair": "short dark with grey temples",
+      "face": "serious, thick moustache",
+      "clothes": "priestly black robe with clerical collar and gold cross",
+      "colours": [
+       "#212121",
+       "#512da8"
+      ],
+      "accessories": "bible, gold cross necklace",
+      "manner": "authoritative, calm, then panicked"
+     }
+    ],
+    "places": [
+     {
+      "name": "Amityville Haunted House Exterior",
+      "look": "Dutch colonial style house with dark shingle siding, white trim, gabled roof, prominent porch, and autumnal trees"
+     },
+     {
+      "name": "Living Room",
+      "look": "brick fireplace, wooden bookshelves, patterned rug, vintage armchairs, table lamps, framed family photos"
+     },
+     {
+      "name": "Master Bedroom",
+      "look": "wooden double bed with patterned pillows, bedside tables with lamps, dark wood panelled walls, floral paintings"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "1970s car",
+      "look": "vintage sedan, brown, parked outside the house"
+     }
+    ],
+    "props": [
+     {
+      "name": "wall clock",
+      "look": "round wooden frame with roman numerals, white face"
+     },
+     {
+      "name": "bible",
+      "look": "black leather-bound book with a golden cross on the cover"
+     }
+    ],
+    "look": "rich 2D animation style with detailed painted backgrounds, clean dark outlines, dramatic lighting and shadows",
+    "backgrounds": [
+     {
+      "place": "corridor at night",
+      "layers": "dark wallpaper / framed paintings / wooden floor / ceiling lamp",
+      "colours": [
+       "#1a237e",
+       "#311b92"
+      ],
+      "light": "dim warm sconce lighting",
+      "moving": "subtle shadow shifts"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:04",
+      "shot": "wide",
+      "place": "hallway",
+      "who": "George Lutz",
+      "action": "George looks startled as he opens a door to inspect a sound",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:34",
+      "shot": "wide",
+      "place": "map of USA",
+      "who": "none",
+      "action": "map highlights the location in New York state",
+      "camera": "still"
+     },
+     {
+      "t": "0:37",
+      "shot": "medium",
+      "place": "newspaper clipping",
+      "who": "finger pointing",
+      "action": "pointing at Amityville Haunted House headline",
+      "camera": "still"
+     },
+     {
+      "t": "0:42",
+      "shot": "drone",
+      "place": "Amityville house exterior",
+      "who": "none",
+      "action": "aerial view of the house surrounded by trees",
+      "camera": "slow pan"
+     },
+     {
+      "t": "0:50",
+      "shot": "close",
+      "place": "living room",
+      "who": "family portrait",
+      "action": "photo of George, Kathleen, and daughter",
+      "camera": "still"
+     },
+     {
+      "t": "0:56",
+      "shot": "close",
+      "place": "table",
+      "who": "none",
+      "action": "Amityville Horror book and movie CD case on wooden table",
+      "camera": "still"
+     },
+     {
+      "t": "1:02",
+      "shot": "wide",
+      "place": "New York city skyline",
+      "who": "none",
+      "action": "establishing shot of city buildings",
+      "camera": "still"
+     },
+     {
+      "t": "1:09",
+      "shot": "wide",
+      "place": "house exterior",
+      "who": "none",
+      "action": "bright daytime view of the house",
+      "camera": "still"
+     },
+     {
+      "t": "1:14",
+      "shot": "medium",
+      "place": "front yard",
+      "who": "George and Kathleen",
+      "action": "couple smiling happily in front of the house",
+      "camera": "still"
+     },
+     {
+      "t": "1:20",
+      "shot": "over-the-shoulder",
+      "place": "front yard",
+      "who": "George and Kathleen",
+      "action": "couple looking at their new house from behind",
+      "camera": "still"
+     },
+     {
+      "t": "1:34",
+      "shot": "wide",
+      "place": "house exterior at night",
+      "who": "none",
+      "action": "lit windows under moonlight with Christmas wreath",
+      "camera": "still"
+     },
+     {
+      "t": "1:38",
+      "shot": "wide",
+      "place": "house exterior",
+      "who": "none",
+      "action": "house turns blood red under a red moon",
+      "camera": "still"
+     },
+     {
+      "t": "1:49",
+      "shot": "medium",
+      "place": "lake view",
+      "who": "George and Kathleen",
+      "action": "George talks to Kathleen with a smile",
+      "camera": "shot-reverse-shot"
+     },
+     {
+      "t": "2:26",
+      "shot": "medium",
+      "place": "dining room",
+      "who": "George, Kathleen, daughter",
+      "action": "family having dinner together",
+      "camera": "still"
+     },
+     {
+      "t": "2:38",
+      "shot": "close",
+      "place": "wall",
+      "who": "clock",
+      "action": "clock ticking at 10 o'clock",
+      "camera": "still"
+     },
+     {
+      "t": "2:42",
+      "shot": "medium",
+      "place": "corridor",
+      "who": "George",
+      "action": "George walking down the hallway at night hearing sounds",
+      "camera": "slow push-in"
+     },
+     {
+      "t": "2:56",
+      "shot": "medium",
+      "place": "living room",
+      "who": "George and Kathleen",
+      "action": "George asking Kathleen about footsteps upstairs",
+      "camera": "shot-reverse-shot"
+     },
+     {
+      "t": "3:33",
+      "shot": "close",
+      "place": "bedroom",
+      "who": "Kathleen",
+      "action": "Kathleen sleeping restlessly in bed",
+      "camera": "still"
+     },
+     {
+      "t": "3:37",
+      "shot": "medium",
+      "place": "corridor",
+      "who": "Kathleen",
+      "action": "Kathleen shivering from sudden cold",
+      "camera": "still"
+     },
+     {
+      "t": "3:52",
+      "shot": "close",
+      "place": "bedroom",
+      "who": "George",
+      "action": "George waking up in the middle of the night",
+      "camera": "still"
+     },
+     {
+      "t": "3:59",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "George",
+      "action": "George realizes Kathleen is missing from bed",
+      "camera": "push-in"
+     },
+     {
+      "t": "4:12",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "Kathleen",
+      "action": "Kathleen's body levitating in the air above the bed",
+      "camera": "still"
+     },
+     {
+      "t": "4:29",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "George and Kathleen",
+      "action": "George tries to grab levitating Kathleen in panic",
+      "camera": "still"
+     },
+     {
+      "t": "4:36",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "George and Kathleen",
+      "action": "Kathleen falls back onto the bed",
+      "camera": "still"
+     },
+     {
+      "t": "4:43",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "George and Kathleen",
+      "action": "George tells Kathleen what he saw while she denies it",
+      "camera": "shot-reverse-shot"
+     }
+    ],
+    "why_watched": "engaging narration of the infamous Amityville haunting legend with atmospheric vintage animation",
+    "plot_two_lines": "A family moves into a haunted house in Amityville and experiences terrifying supernatural events that force them to flee after 28 days. Later, it is revealed the house was the site of a brutal mass murder.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -4814,6 +5367,7 @@
   "6Ih2sM2Rb24",
   "BxVgenUED_c",
   "Culq_tBjoI8",
+  "DOUwU06a-bU",
   "DYCx9julXKc",
   "GdcGdnY6nUM",
   "HYiwRHFsFdY",
@@ -4822,6 +5376,7 @@
   "VBwNlD16Crw",
   "bWPjXORoZWs",
   "rM7ixpfaiN0",
+  "ulEuqnsUNCY",
   "v_8KJX-xWNI",
   "zBcCqfNWyiU"
  ]

@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 50
+  "stories": 52
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 35
+  "stories": 37
  },
  "mithu": {
   "motif": "low cello drone",
@@ -541,7 +541,7 @@
  },
  "haradhan": {
   "motif": "soft ghostly choir",
-  "stories": 5
+  "stories": 6
  },
  "shopper1": {
   "motif": "dark sitar drone",
@@ -585,7 +585,7 @@
  },
  "ramcharan": {
   "motif": "glass wind chimes",
-  "stories": 3
+  "stories": 4
  },
  "bama_balak": {
   "motif": "gentle santoor melody",
@@ -637,7 +637,7 @@
  },
  "villagers": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "shanto": {
   "motif": "bansuri flute soft",
@@ -689,11 +689,11 @@
  },
  "villager 1": {
   "motif": "distant temple bell",
-  "stories": 1
+  "stories": 2
  },
  "villager 2": {
   "motif": "slow harmonium chord",
-  "stories": 1
+  "stories": 2
  },
  "nagen": {
   "motif": "slow harmonium chord",
@@ -757,7 +757,7 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 6
+  "stories": 7
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
@@ -945,6 +945,34 @@
  },
  "royal_messenger": {
   "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "lalte": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "kamala": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "tuni": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "dhananjay": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "ojha": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "haria": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "lumididi": {
+  "motif": "low tanpura drone",
   "stories": 1
  }
 }

@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 13,
+   "used": 14,
    "score": 5.8,
-   "last_used": "2026-12-22@13"
+   "last_used": "2026-12-26@7"
   },
   {
    "id": "1fe1ab7b70",
@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 14,
+   "used": 15,
    "score": 5.8,
-   "last_used": "2026-12-25@13"
+   "last_used": "2026-12-26@13"
   },
   {
    "id": "39e19ec446",
@@ -52,9 +52,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 5,
+   "used": 6,
    "score": 2.6,
-   "last_used": "2026-12-22@13"
+   "last_used": "2026-12-26@7"
   },
   {
    "id": "4d50c305b2",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 26,
-   "score": 16.8,
-   "last_used": "2026-12-25@13"
+   "used": 28,
+   "score": 16.4,
+   "last_used": "2026-12-26@13"
   },
   {
    "id": "cfe29132bc",
@@ -95,7 +95,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 6,
-   "score": 5.0,
+   "score": 4.6,
    "last_used": "2026-12-24@13"
   },
   {
@@ -109,7 +109,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 5,
-   "score": 4.0,
+   "score": 3.6,
    "last_used": "2026-12-24@13"
   },
   {
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 17,
-   "score": 12.6,
-   "last_used": "2026-12-25@7"
+   "used": 18,
+   "score": 12.2,
+   "last_used": "2026-12-26@7"
   },
   {
    "id": "e49d7eb49e",
@@ -164,9 +164,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 4,
+   "used": 5,
    "score": 4.0,
-   "last_used": "2026-12-23@13"
+   "last_used": "2026-12-26@13"
   },
   {
    "id": "9a7bb2cd19",
@@ -178,9 +178,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 4,
+   "used": 5,
    "score": 3.0,
-   "last_used": "2026-12-25@7"
+   "last_used": "2026-12-26@13"
   },
   {
    "id": "dcf34ac690",
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 12,
-   "score": 6.6,
-   "last_used": "2026-12-25@13"
+   "used": 14,
+   "score": 6.2,
+   "last_used": "2026-12-26@13"
   }
  ],
  "days": {
@@ -304,6 +304,12 @@
   },
   "2026-12-25": {
    "sources": [],
+   "new": 0
+  },
+  "2026-12-26": {
+   "sources": [
+    "wikipedia"
+   ],
    "new": 0
   }
  },
@@ -500,6 +506,20 @@
    "c825eae158",
    "1fe1ab7b70",
    "4d50c305b2"
+  ],
+  "2026-12-26@7": [
+   "c9d8fcb9e0",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "91fefaadeb"
+  ],
+  "2026-12-26@13": [
+   "9a7bb2cd19",
+   "b421253e40",
+   "c825eae158",
+   "1fe1ab7b70",
+   "a57c31926b"
   ]
  },
  "credited": [
@@ -528,7 +548,9 @@
   "2026-12-22@13",
   "2026-12-22@7",
   "2026-12-23@13",
-  "2026-12-23@7"
+  "2026-12-23@7",
+  "2026-12-24@13",
+  "2026-12-24@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -548,6 +570,8 @@
   "writer:Dakshinaranjan Mitra Majumdar (Thakurmar Jhuli)",
   "wiki:Thakurmar Jhuli",
   "wiki:Jataka tales",
-  "writer:the Gopal Bhar folk tales of Bengal"
+  "writer:the Gopal Bhar folk tales of Bengal",
+  "writer:Lewis Carroll",
+  "wiki:Panchatantra"
  ]
 }

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="muddy-pond-bank-night">
+    <!-- Deep Night Water (Calm pond surface) -->
+    <path d="M0 240 Q 100 230, 200 245 T 400 235 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <!-- Water highlight/cel-shade -->
+    <path d="M0 270 Q 150 260, 300 280 T 400 275 L 400 320 Q 250 310, 100 325 T 0 315 Z" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Water ripple lines -->
+    <path d="M50 285 Q 90 280, 130 285" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M220 310 Q 270 303, 320 312" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M120 350 Q 170 342, 220 352" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Muddy Bank - Base brown shapes -->
+    <path d="M0 270 Q 60 250, 140 265 T 300 255 Q 360 260, 400 250 L 400 400 L 0 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6"/>
+    
+    <!-- Muddy Bank - Cel-shade dark earth tones -->
+    <path d="M0 320 Q 100 310, 220 330 T 400 315 L 400 400 L 0 400 Z" fill="#3c2a1e" stroke="#1b1410" stroke-width="5"/>
+    <path d="M80 350 Q 180 340, 300 360 T 400 355 L 400 400 L 0 400 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Soil texture patches / clay mounds -->
+    <path d="M30 330 Q 55 315, 80 335 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M160 315 Q 190 300, 215 320 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M290 335 Q 320 320, 350 340 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Lily Pads on Water (Separate shapes) -->
+    <!-- Lily Pad 1 -->
+    <path d="M60 245 C 40 245, 30 265, 50 275 C 70 285, 90 270, 80 255 Z" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+    <path d="M50 275 L 65 262" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M65 248 C 55 248, 40 260, 52 270" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Lily Pad 2 -->
+    <path d="M280 250 C 260 240, 250 260, 270 275 C 290 290, 315 275, 300 260 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M270 275 L 285 265" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M285 253 C 275 250, 260 260, 272 270" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Lily Pad 3 (Small) -->
+    <path d="M180 238 C 170 238, 165 248, 175 253 C 185 258, 195 250, 190 242 Z" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Blooming Lotus Flowers & Buds -->
+    <!-- Lotus Bud 1 (Left bank) -->
+    <path d="M90 260 Q 80 220, 95 190 Q 105 220, 100 260 Z" fill="#ffb6c1" stroke="#1b1410" stroke-width="4"/>
+    <path d="M95 190 Q 98 220, 97 260 Z" fill="#ff69b4" stroke="#1b1410" stroke-width="3"/>
+    <path d="M85 225 Q 92 210, 95 190" fill="#ffb6c1" stroke="#1b1410" stroke-width="3"/>
+    <!-- Stem 1 -->
+    <path d="M98 260 Q 95 275, 90 290" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Blooming Lotus 2 (Center-Right, large open flower) -->
+    <!-- Outer Petals -->
+    <path d="M220 220 Q 190 190, 205 160 Q 225 190, 235 220 Z" fill="#ffb6c1" stroke="#1b1410" stroke-width="4"/>
+    <path d="M260 215 Q 290 190, 280 160 Q 260 185, 245 215 Z" fill="#ffb6c1" stroke="#1b1410" stroke-width="4"/>
+    <path d="M220 225 Q 210 180, 240 165 Q 255 185, 240 225 Z" fill="#ff69b4" stroke="#1b1410" stroke-width="4"/>
+    <!-- Inner Petals & Base -->
+    <path d="M210 235 Q 195 210, 220 195 Q 235 215, 230 235 Z" fill="#ffb6c1" stroke="#1b1410" stroke-width="4"/>
+    <path d="M250 235 Q 265 210, 240 195 Q 225 215, 230 235 Z" fill="#ffb6c1" stroke="#1b1410" stroke-width="4"/>
+    <path d="M215 230 Q 240 210, 255 230 Q 240 245, 215 230 Z" fill="#ff1493" stroke="#1b1410" stroke-width="4"/>
+    <!-- Center Pod -->
+    <circle cx="235" cy="220" r="10" fill="#adff2f" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stem 2 -->
+    <path d="M232 235 Q 235 260, 245 285" fill="none" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Lotus Bud 3 (Far Right) -->
+    <path d="M330 240 Q 320 205, 332 175 Q 342 205, 338 240 Z" fill="#ff69b4" stroke="#1b1410" stroke-width="4"/>
+    <path d="M332 175 Q 335 205, 334 240 Z" fill="#ffb6c1" stroke="#1b1410" stroke-width="3"/>
+    <!-- Stem 3 -->
+    <path d="M335 240 Q 340 265, 345 280" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Rich bank vegetation: Reeds, Grasses, and Arum Leaves (Pata) -->
+    <!-- Large Arum Leaf 1 (Left) -->
+    <path d="M30 300 Q 10 240, 50 220 Q 75 250, 45 305 Z" fill="#006400" stroke="#1b1410" stroke-width="5"/>
+    <path d="M42 295 Q 50 265, 50 220" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M32 302 Q 15 255, 50 220" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Large Arum Leaf 2 (Right) -->
+    <path d="M350 310 Q 380 250, 340 230 Q 315 260, 345 315 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M338 305 Q 330 275, 340 230" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Individual Grass Blades & Reeds (Foreground Layer) -->
+    <!-- Bunch Left -->
+    <path d="M20 320 Q 10 270, 5 230" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M25 315 Q 20 260, 22 215" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M35 325 Q 40 270, 50 225" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M15 330 Q 5 290, 0 260" fill="none" stroke="#006400" stroke-width="5" stroke-linecap="round"/>
+    <path d="M22 315 Q 15 265, 12 215" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+    <path d="M27 315 Q 25 260, 32 215" fill="#adff2f" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Bunch Center-Left -->
+    <path d="M110 330 Q 115 270, 125 220" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M120 335 Q 130 280, 145 235" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M100 335 Q 95 290, 90 250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M112 330 Q 118 275, 125 220" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Reed / Cattail 1 -->
+    <path d="M150 340 Q 155 260, 153 190" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M148 230 Q 140 210, 148 190 Q 162 210, 158 230 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Reed / Cattail 2 -->
+    <path d="M290 345 Q 280 270, 275 200" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M272 235 Q 265 215, 272 195 Q 286 215, 282 235 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Bunch Right -->
+    <path d="M370 335 Q 380 280, 395 240" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M360 340 Q 365 290, 370 245" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M380 340 Q 395 290, 400 250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M365 340 Q 370 285, 375 245" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+    <path d="M375 338 Q 385 285, 390 240" fill="#adff2f" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Extra dynamic clumps of grass & ferns along the bank line -->
+    <path d="M75 320 Q 80 290, 90 270 Q 70 295, 65 322 Z" fill="#adff2f" stroke="#1b1410" stroke-width="4"/>
+    <path d="M190 325 Q 195 295, 205 275 Q 185 300, 180 327 Z" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+    <path d="M240 330 Q 248 300, 260 280 Q 235 305, 230 332 Z" fill="#adff2f" stroke="#1b1410" stroke-width="4"/>
+    <path d="M315 335 Q 320 305, 330 285 Q 310 310, 305 337 Z" fill="#006400" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small pebbles / rocks on the bank edge -->
+    <path d="M130 325 Q 145 315, 155 328 Q 140 338, 130 325 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M205 335 Q 215 325, 225 335 Q 215 345, 205 335 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <path d="M350 340 Q 360 330, 370 340 Q 365 350, 350 340 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

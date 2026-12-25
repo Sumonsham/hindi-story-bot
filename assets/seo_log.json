@@ -1,50 +1,5 @@
 [
  {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "title over 70 letters: the end is hidden in search"
-  ],
-  "added_hashtags": [],
-  "tags": 21,
-  "keywords": [
-   "সাইকেল মডেল",
-   "সাইকেল লাইট",
-   "ব্যাটারি ওয়ালা সাইকেল",
-   "হালকা সাইকেল",
-   "চার্জার বাইসাইকেল"
-  ],
-  "title": "চালাক সাইকেল মিস্ত্রি ও মায়াবী ভাগ্যচক্র! 🚲🔮 | New Bangla Natok ২০২৬ #Shorts",
-  "thumb_click": null,
-  "at": "2026-12-18T05:46"
- },
- {
-  "platform": "facebook",
-  "score": 95,
-  "notes": [],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৩: সাধক বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো 🌺",
-  "at": "2026-12-18T14:09"
- },
- {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "title over 70 letters: the end is hidden in search"
-  ],
-  "added_hashtags": [],
-  "tags": 29,
-  "keywords": [
-   "সাধক বামাক্ষ্যাপা",
-   "সাধক বামাক্ষ্যাপা সিরিয়াল",
-   "সাধক বামাক্ষ্যাপা সিনেমা",
-   "সাধক বামাক্ষ্যাপা মুভি",
-   "সাধক বামাক্ষ্যাপা ফুল মুভি"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৩: সাধক বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো 🌺 | ba",
-  "thumb_click": 8.2,
-  "at": "2026-12-18T14:11"
- },
- {
   "platform": "facebook",
   "score": 95,
   "notes": [],
@@ -2464,5 +2419,147 @@
    ]
   ],
   "at": "2026-12-24T21:24"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-25T00:55"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "বড়দিনের",
+   "বড়দিনের কাটুন",
+   "বাইবেলের বাক্য",
+   "লৌকিক অলৌকিক",
+   "অলৌকিক কাহিনী"
+  ],
+  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬ | bangla ca",
+  "thumb_click": 7.5,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-25T00:57"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 18,
+  "keywords": [
+   "বড়দিনের",
+   "বড়দিনের কাটুন",
+   "বাইবেলের বাক্য",
+   "লৌকিক অলৌকিক",
+   "অলৌকিক কাহিনী"
+  ],
+  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬ #Shorts | B",
+  "thumb_click": null,
+  "checklist_score": 21,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-25T00:59"
  }
 ]

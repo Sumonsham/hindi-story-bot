@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Terracotta pots and potted plants beside a stall for a Bengali 2D TV cartoon -->
+  <g id="terracotta-pots-plants">
+    
+    <!-- Large Back Pot -->
+    <!-- Pot Rim -->
+    <ellipse cx="140" cy="240" rx="45" ry="12" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="140" cy="240" rx="38" ry="9" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <!-- Pot Body -->
+    <path d="M 95 240 Q 80 320 100 380 L 180 380 Q 200 320 185 240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <!-- Cel-shade shadow on pot -->
+    <path d="M 140 249 Q 130 320 145 380 L 180 380 Q 200 320 185 240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <!-- Pot Base Line -->
+    <ellipse cx="140" cy="380" rx="40" ry="8" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Plant in Large Pot (Tulsi/Shrub style with bright greens and orange flower accents) -->
+    <!-- Stems -->
+    <path d="M 135 240 Q 120 190 100 140" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 145 240 Q 160 170 180 120" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 140 240 Q 140 170 130 100" fill="none" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Leaves (Back layer, dark green) -->
+    <path d="M 100 160 Q 70 150 90 120 Q 120 130 100 160 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 170 140 Q 200 130 190 100 Q 150 110 170 140 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 120 120 Q 100 80 130 70 Q 150 100 120 120 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Leaves (Front layer, bright green) -->
+    <path d="M 110 180 Q 80 170 100 130 Q 130 140 110 180 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 135 150 Q 110 110 140 90 Q 165 120 135 150 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 160 160 Q 190 150 170 110 Q 140 130 160 160 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 125 110 Q 95 90 120 60 Q 150 80 125 110 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 150 130 Q 180 100 160 70 Q 130 100 150 130 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Flowers / Red Accents (#ff4500) -->
+    <circle cx="115" cy="120" r="10" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="130" cy="75" r="9" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="165" cy="95" r="11" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="95" cy="155" r="8" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+
+
+    <!-- Small Front-Left Pot (Laying/Tipped or stacked style) -->
+    <!-- Pot Rim -->
+    <ellipse cx="260" cy="300" rx="30" ry="9" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="260" cy="300" rx="24" ry="7" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <!-- Pot Body -->
+    <path d="M 230 300 Q 220 350 235 395 L 285 395 Q 300 350 290 300 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <!-- Cel-shade shadow on small pot -->
+    <path d="M 260 307 Q 250 350 265 395 L 285 395 Q 300 350 290 300 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <!-- Pot Base -->
+    <ellipse cx="260" cy="395" rx="26" ry="6" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Plant in Small Pot (Spiky/Aloe or leafy succulent look) -->
+    <!-- Stems & Leaves -->
+    <path d="M 260 300 Q 240 250 220 230" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 260 300 Q 280 240 300 210" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 260 300 Q 260 230 250 180" fill="none" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Leaf shapes -->
+    <path d="M 235 250 Q 200 240 215 210 Q 245 230 235 250 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 245 230 Q 210 210 230 180 Q 260 200 245 230 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    
+    <path d="M 275 240 Q 310 220 295 195 Q 265 215 275 240 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 265 210 Q 300 180 280 150 Q 250 180 265 210 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+
+    <path d="M 250 190 Q 235 150 255 130 Q 275 160 250 190 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 260 170 Q 280 140 265 110 Q 240 140 260 170 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Small flowers on front plant -->
+    <circle cx="230" cy="175" r="8" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="270" cy="125" r="9" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Tiny broken terracotta piece on the ground for extra detail -->
+    <path d="M 330 380 Q 350 375 365 390 L 335 395 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 330 380 Q 345 375 355 383 Z" fill="#b0906c" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Ground line to anchor the pots -->
+    <path d="M 30 395 Q 200 385 390 395" fill="none" stroke="#1b1410" stroke-width="6"/>
+
+  </g>
+</svg>

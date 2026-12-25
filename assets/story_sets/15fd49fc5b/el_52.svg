@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bengali-fair-arch">
+    <!-- Outer Arch Structure / Pillars -->
+    <!-- Left Pillar Base -->
+    <path d="M 60 400 L 60 170 L 110 170 L 110 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Left Pillar Cel-Shade -->
+    <path d="M 60 400 L 60 170 L 85 170 L 85 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Right Pillar Base -->
+    <path d="M 290 400 L 290 170 L 340 170 L 340 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Right Pillar Cel-Shade -->
+    <path d="M 315 400 L 315 170 L 340 170 L 340 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Architectural Details on Pillars (Brick/Wood Panels) -->
+    <rect x="70" y="190" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+    <rect x="70" y="250" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+    <rect x="70" y="310" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <rect x="300" y="190" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+    <rect x="300" y="250" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+    <rect x="300" y="310" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Grand Arch Top Structure (Semi-circular / Dome Gate) -->
+    <path d="M 40 170 C 40 70, 360 70, 360 170 L 320 170 C 320 100, 80 100, 80 170 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 50 170 C 50 85, 350 85, 350 170 L 330 170 C 330 110, 70 110, 70 170 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Center Crown / Peak Ornament -->
+    <path d="M 180 90 L 200 40 L 220 90 Z" fill="#ffd700" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 200 40 L 200 90 L 220 90 Z" fill="#e5c100" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Festive Foliage / Greenery Decor (Mango Leaf Toran / Bushes) -->
+    <!-- Left foliage cluster -->
+    <path d="M 40 170 Q 20 150, 50 130 Q 70 150, 40 170 Z" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 60 170 Q 40 140, 80 130 Q 90 150, 60 170 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 80 170 Q 70 130, 110 130 Q 115 150, 80 170 Z" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Right foliage cluster -->
+    <path d="M 360 170 Q 380 150, 350 130 Q 330 150, 360 170 Z" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 340 170 Q 360 140, 320 130 Q 310 150, 340 170 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 320 170 Q 330 130, 290 130 Q 285 150, 320 170 Z" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Center Arch Leaf Garland -->
+    <path d="M 90 135 C 130 160, 270 160, 310 135 C 270 175, 130 175, 90 135 Z" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 120 145 C 150 165, 250 165, 280 145 C 250 180, 150 180, 120 145 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Christmas Stars / Illuminated Fair Star Ornaments -->
+    <!-- Star 1 (Top Center, below crown) -->
+    <polygon points="200,95 204,107 217,107 207,114 211,126 200,119 189,126 193,114 183,107 196,107" fill="#ffd700" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="200,95 204,107 200,119 189,126 193,114 183,107 196,107" fill="#fff099" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Star 2 (Left Arch) -->
+    <polygon points="100,120 103,128 112,128 105,133 108,141 100,136 92,141 95,133 88,128 97,128" fill="#ffd700" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="100,120 103,128 100,136 92,141 95,133 88,128 97,128" fill="#fff099" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Star 3 (Right Arch) -->
+    <polygon points="300,120 303,128 312,128 305,133 308,141 300,136 292,141 295,133 288,128 297,128" fill="#ffd700" stroke="#1b1410" stroke-width="4"/>
+    <polygon points="300,120 303,128 300,136 292,141 295,133 288,128 297,128" fill="#fff099" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Star 4 (Left Pillar) -->
+    <polygon points="85,220 87,225 94,225 89,228 91,234 85,230 79,234 81,228 76,225 83,225" fill="#ffd700" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Star 5 (Right Pillar) -->
+    <polygon points="315,220 317,225 324,225 319,228 321,234 315,230 309,234 311,228 306,225 313,225" fill="#ffd700" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Hanging Fairy Lights / Bulb Strings on the Arch -->
+    <circle cx="130" cy="120" r="5" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="160" cy="110" r="5" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="240" cy="110" r="5" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="270" cy="120" r="5" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Additional Decorative Bulb Strings across the opening -->
+    <path d="M 110 170 Q 200 210, 290 170" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="150" cy="189" r="4" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="200" cy="196" r="4" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="250" cy="189" r="4" fill="#ffd700" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

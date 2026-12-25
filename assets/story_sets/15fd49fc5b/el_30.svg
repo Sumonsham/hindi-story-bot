@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="wooden-stool-crafting-table">
+    <!-- Drop Shadow / Base ground shadow -->
+    <ellipse cx="200" cy="385" rx="140" ry="15" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Stool Back Left Leg -->
+    <path d="M 100 240 L 80 380 L 105 385 L 120 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Back Left Leg Cel-Shade -->
+    <path d="M 90 242 L 80 380 L 92 382 L 102 244 Z" fill="#64483a" stroke="none"/>
+
+    <!-- Stool Back Right Leg -->
+    <path d="M 300 240 L 320 380 L 295 385 L 280 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Back Right Leg Cel-Shade -->
+    <path d="M 290 242 L 320 380 L 308 382 L 278 244 Z" fill="#64483a" stroke="none"/>
+
+    <!-- Stool Front Left Leg -->
+    <path d="M 130 260 L 110 390 L 140 395 L 155 265 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <!-- Front Left Leg Cel-Shade -->
+    <path d="M 120 262 L 110 390 L 125 392 L 138 264 Z" fill="#5a4232" stroke="none"/>
+
+    <!-- Stool Front Right Leg -->
+    <path d="M 270 260 L 290 390 L 260 395 L 245 265 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <!-- Front Right Leg Cel-Shade -->
+    <path d="M 260 262 L 290 390 L 275 392 L 262 264 Z" fill="#5a4232" stroke="none"/>
+
+    <!-- Horizontal Support Rungs -->
+    <!-- Left Rung -->
+    <path d="M 92 310 L 125 325 L 120 335 L 87 320 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Right Rung -->
+    <path d="M 308 310 L 275 325 L 280 335 L 313 320 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Front Rung -->
+    <path d="M 125 345 L 275 345 L 270 358 L 130 358 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Stool Thick Wooden Seat (Oval/Pill shape) -->
+    <!-- Seat Edge/Thickness -->
+    <path d="M 60 230 C 60 260, 340 260, 340 230 L 340 245 C 340 275, 60 275, 60 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Seat Top Surface -->
+    <ellipse cx="200" cy="230" rx="140" ry="30" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <!-- Seat Surface Highlight / Grain texture block -->
+    <ellipse cx="200" cy="225" rx="110" ry="20" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Miniature House Crafting Elements on Table (Bengali rural toy making) -->
+    <!-- Miniature Mud Wall Section (Left) -->
+    <path d="M 90 220 L 130 200 L 130 235 L 90 245 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 95 222 L 125 207 L 125 230 L 95 237 Z" fill="#5a4232" stroke="none"/>
+
+    <!-- Miniature Thatched Roof Piece (Center/Right) -->
+    <path d="M 160 190 L 230 170 L 280 215 L 190 230 Z" fill="#228b22" stroke="#1b1410" stroke-width="5"/>
+    <!-- Thatch Texture Lines -->
+    <path d="M 175 188 L 185 221" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 200 181 L 210 215" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 225 177 L 235 210" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 250 185 L 255 212" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <!-- Cel-shading on thatch -->
+    <path d="M 230 170 L 280 215 L 265 220 L 220 180 Z" fill="#284c3a" stroke="none"/>
+
+    <!-- Bamboo/Wood Stick Bundle for crafting -->
+    <path d="M 260 235 L 310 195 L 318 203 L 268 243 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 265 240 L 315 200 L 320 208 L 270 248 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 255 245 L 305 205 L 310 212 L 260 252 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Small Earthen Pot (Kolshi/Hadi) containing glue/paint -->
+    <path d="M 130 220 C 120 200, 160 200, 150 220 C 160 240, 120 240, 130 220 Z" fill="#ffb347" stroke="#1b1410" stroke-width="5"/>
+    <!-- Pot Rim -->
+    <ellipse cx="140" cy="205" rx="10" ry="4" fill="#ffb347" stroke="#1b1410" stroke-width="4"/>
+    <!-- Pot Shadow / Cel-Shade -->
+    <path d="M 135 210 C 130 215, 130 230, 145 235 C 135 235, 128 225, 135 210 Z" fill="#5a4232" stroke="none"/>
+
+  </g>
+</svg>

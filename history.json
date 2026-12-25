@@ -7482,11 +7482,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 133,
+   "views": 146,
    "length_s": 521,
-   "yt_views": 133,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-23T19:40+00:00"
+   "yt_views": 120,
+   "yt_avg_s": 58,
+   "yt_avg_pct": 11.1,
+   "yt_drop_at": 4,
+   "checked": "2026-12-24T21:30+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7525,11 +7527,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 67,
+   "views": 79,
    "length_s": 332,
-   "yt_views": 67,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-23T19:40+00:00"
+   "yt_views": 45,
+   "yt_avg_s": 40,
+   "yt_avg_pct": 12.2,
+   "yt_drop_at": 3,
+   "checked": "2026-12-24T21:30+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7616,11 +7620,12 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 28,
+   "views": 36,
    "length_s": 800,
-   "yt_views": 28,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-23T19:40+00:00"
+   "yt_views": 7,
+   "yt_avg_s": 38,
+   "yt_avg_pct": 4.8,
+   "checked": "2026-12-24T21:30+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7792,7 +7797,16 @@
   "youtube": "-_iLYzl31O8",
   "fb_reel": "1212179938419063",
   "fb_story": "3042819049406611",
-  "yt_short": "XbyMSsBwvog"
+  "yt_short": "XbyMSsBwvog",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 35,
+   "length_s": 728,
+   "yt_views": 35,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-24T21:30+00:00"
+  }
  },
  {
   "date": "2026-12-24T11:45+00:00",
@@ -7829,24 +7843,7 @@
   "date": "2026-12-24T21:25+00:00",
   "lang": "bn",
   "slot": "2026-12-25@7",
-  "pending_comments": [
-   {
-    "id": "1884269612600023",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1599127995358076"
-   },
-   {
-    "id": "29687677857580247",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1599127995358076"
-   },
-   {
-    "id": "1599127995358076",
-    "text": "রতনের মতো কাউকে সাহায্য করতে পারলে তোমার কেমন লাগত? কমেন্টে জানাও! 🎄\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1884269612600023",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1599127995358076"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "kahani",
   "idea": "a festival special for Christmas: Christmas gift for the poor shoeshine boy - a NEW story told the way TODAY'S MODEL (the trending cartoon described below) tells its story",
@@ -7873,5 +7870,46 @@
   "fb_story": "1509437678047202",
   "fb_reel2": "29687677857580247",
   "coloring": "122143974086735948"
+ },
+ {
+  "date": "2026-12-25T00:59+00:00",
+  "lang": "bn",
+  "slot": "2026-12-25@13",
+  "pending_comments": [
+   {
+    "id": "2243363806245997",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1546848830589698"
+   },
+   {
+    "id": "1546848830589698",
+    "text": "আপনি কি কখনো নিজের হাতে তৈরি উপহার কাউকে দিয়েছেন? কমেন্টে জানান! ❄️\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2243363806245997",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1546848830589698"
+   }
+  ],
+  "pub_off": 90,
+  "category": "kahani",
+  "idea": "a festival special for Christmas: Christmas gift for the poor shoeshine boy - a NEW story told the way TODAY'S MODEL (the trending cartoon described below) tells its story",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬",
+  "festival": "Christmas",
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "টাকা দিয়ে অহংকার কেনা যায়, কিন্তু সততা ও ভালোবাসার শ্রম দিয়ে জয় করা যায় মানুষের হৃদয়।",
+  "title_b": "অলৌকিক জুতো জুড়ি ও বাবলুর ভালোবাসা ❄️✨ | EP 146",
+  "question_post": null,
+  "facebook": "1546848830589698",
+  "youtube": "7oDT680woP4",
+  "fb_reel": "2243363806245997",
+  "fb_story": "2278179183129315",
+  "yt_short": "GJyrpBxJcRs"
  }
 ]

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="straw-mat-background-element">
+    <!-- Dry Earth Base -->
+    <path d="M 0 320 Q 100 305 200 315 T 400 310 L 400 400 L 0 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 350 Q 150 340 280 355 T 400 345 L 400 400 L 0 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Earth cracks and dry texture details -->
+    <path d="M 50 365 L 75 385 M 120 330 L 140 340 M 230 370 L 260 365 M 320 335 L 350 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Scattered dry grass patches on earth -->
+    <path d="M 30 325 L 35 305 M 35 305 L 42 322" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 350 330 L 355 310 M 355 310 L 362 327" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180 320 L 185 300 M 185 300 L 192 318" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Main Woven Straw Mat (Chatai) -->
+    <!-- Base mat shape slanted on the ground -->
+    <polygon points="40,340 360,300 380,390 20,400" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Cel-shade shadow on the right side of the mat -->
+    <polygon points="300,308 360,300 380,390 310,397" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Woven pattern: Diagonal crossing strips (Group 1: Top-Left to Bottom-Right) -->
+    <line x1="50" y1="340" x2="90" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="90" y1="335" x2="130" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="130" y1="330" x2="170" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="170" y1="325" x2="210" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="210" y1="320" x2="250" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="250" y1="315" x2="290" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="290" y1="310" x2="330" y2="395" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="330" y1="305" x2="370" y2="390" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Woven pattern: Diagonal crossing strips (Group 2: Bottom-Left to Top-Right) -->
+    <line x1="30" y1="380" x2="110" y2="330" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="30" y1="360" x2="150" y2="325" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="30" y1="340" x2="210" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="60" y1="385" x2="270" y2="310" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="110" y1="395" x2="330" y2="305" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="160" y1="400" x2="370" y2="320" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Border binding of the mat (Reddish-orange accent cloth border, typical in rural Bengal) -->
+    <path d="M 40,340 L 360,300 L 380,390 L 20,400 Z" fill="none" stroke="#ff4500" stroke-width="6" stroke-linejoin="round" />
+    <!-- Outer bold outline for the border -->
+    <path d="M 40,340 L 360,300 L 380,390 L 20,400 Z" fill="none" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Highlights/Texturing patches on the mat to give dry straw look -->
+    <path d="M 80,360 Q 100,350 120,365 T 160,355" fill="none" stroke="#b0906c" stroke-width="4" stroke-linecap="round" />
+    <path d="M 200,340 Q 230,335 250,350 T 290,335" fill="none" stroke="#b0906c" stroke-width="4" stroke-linecap="round" />
+
+    <!-- A few stray dry straw blades resting on the mat -->
+    <path d="M 140,350 L 190,370" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 140,350 L 190,370" fill="none" stroke="#b0906c" stroke-width="3" stroke-linecap="round" />
+
+    <path d="M 240,325 L 210,360" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 240,325 L 210,360" fill="none" stroke="#b0906c" stroke-width="3" stroke-linecap="round" />
+
+  </g>
+</svg>

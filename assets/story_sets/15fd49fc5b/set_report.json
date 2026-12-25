@@ -1,0 +1,128 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "village fair ground near dhuni fire",
+   "hour": 18.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "shoe trader stall at christmas fair",
+   "hour": 18.5,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "fair ground corner",
+   "hour": 19.0,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "carpenter workshop corner",
+   "hour": 19.3,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "potter corner at fair",
+   "hour": 19.6,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "pond side under banyan tree",
+   "hour": 20.0,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "cottage crafting spot",
+   "hour": 20.3,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "contest display area",
+   "hour": 20.5,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "display area near manikbabu's stall",
+   "hour": 20.7,
+   "weather": "fog",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "competition ground",
+   "hour": 21.0,
+   "weather": "fog",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "bablu's cottage display",
+   "hour": 21.2,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "main judging area",
+   "hour": 21.4,
+   "weather": "fog",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "main stage of christmas fair",
+   "hour": 21.6,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "beside bablu's new work kit",
+   "hour": 21.8,
+   "weather": "fog",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "fair ground centre",
+   "hour": 22.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 16,
+  "procedural": 47
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/15fd49fc5b",
+ "vehicles": [
+  "wooden cart",
+  "bullock cart"
+ ],
+ "props": [
+  "clay pots",
+  "paint brushes",
+  "hurricane lantern",
+  "shoeshine box",
+  "glass casket",
+  "wooden planks"
+ ],
+ "reference": true
+}

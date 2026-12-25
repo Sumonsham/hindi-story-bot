@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-21T02:47",
-  "kind": "children's cartoon",
-  "score": 8.0,
-  "faults": {
-   "broken": 1
-  },
-  "notes": [
-   "Blank brown frame with missing characters"
-  ]
- },
- {
   "at": "2026-12-21T10:03",
   "kind": "children's cartoon",
   "score": 8.0,
@@ -117,5 +106,12 @@
   "notes": [
    "Shows a generic indoor hallway instead of a temple kitchen with pots and cooking"
   ]
+ },
+ {
+  "at": "2026-12-25T23:27",
+  "kind": "children's cartoon",
+  "score": 9.0,
+  "faults": {},
+  "notes": []
  }
 ]

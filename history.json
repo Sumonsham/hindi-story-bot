@@ -5387,7 +5387,7 @@
    "yt_views": 5,
    "yt_avg_s": 8,
    "yt_avg_pct": 0.9,
-   "checked": "2026-12-22T19:34+00:00"
+   "checked": "2026-12-25T19:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -5431,11 +5431,11 @@
    "comments": 1,
    "views": 136,
    "length_s": 839,
-   "yt_views": 135,
+   "yt_views": 136,
    "yt_avg_s": 85,
    "yt_avg_pct": 10.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T19:34+00:00"
+   "checked": "2026-12-25T19:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5771,7 +5771,7 @@
    "yt_avg_s": 22,
    "yt_avg_pct": 3.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T19:34+00:00"
+   "checked": "2026-12-25T19:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6106,7 +6106,7 @@
    "yt_avg_s": 72,
    "yt_avg_pct": 10.1,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T19:34+00:00"
+   "checked": "2026-12-25T19:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6548,13 +6548,13 @@
   "stats": {
    "likes": 5,
    "comments": 1,
-   "views": 142,
+   "views": 145,
    "length_s": 1137,
-   "yt_views": 139,
-   "yt_avg_s": 61,
-   "yt_avg_pct": 5.4,
+   "yt_views": 142,
+   "yt_avg_s": 60,
+   "yt_avg_pct": 5.3,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T19:34+00:00"
+   "checked": "2026-12-25T19:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7585,7 +7585,8 @@
    "views_before": 54,
    "at": "2026-12-23T19:40+00:00",
    "thumb": true
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-22T21:31+00:00",
@@ -7849,7 +7850,20 @@
   "youtube": "tuBq1jQpESY",
   "fb_reel": "1738307314301041",
   "fb_story": "1835821804203865",
-  "yt_short": "guXM7yKjxBc"
+  "yt_short": "guXM7yKjxBc",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 87,
+   "length_s": 1108,
+   "yt_views": 87,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-25T19:36+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 85
+  }
  },
  {
   "date": "2026-12-24T21:25+00:00",
@@ -7881,7 +7895,16 @@
   "fb_reel": "1884269612600023",
   "fb_story": "1509437678047202",
   "fb_reel2": "29687677857580247",
-  "coloring": "122143974086735948"
+  "coloring": "122143974086735948",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 34,
+   "length_s": 514,
+   "yt_views": 34,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-25T19:36+00:00"
+  }
  },
  {
   "date": "2026-12-25T00:59+00:00",
@@ -7941,5 +7964,54 @@
   "fb_reel": "1547154503932068",
   "fb_story": "1495023999248154",
   "yt_short": "NZ2lGCXNBN4"
+ },
+ {
+  "date": "2026-12-25T23:33+00:00",
+  "lang": "bn",
+  "slot": "2026-12-26@7",
+  "pending_comments": [
+   {
+    "id": "1159370546990918",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2754614881659970"
+   },
+   {
+    "id": "3138099525102856",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2754614881659970"
+   },
+   {
+    "id": "2754614881659970",
+    "text": "তুমি যদি হারাধনের জায়গায় থাকতে, তবে কি সোনা গাছে কুড়ুল চালাতে? কমেন্টে জানাও! 🌲👇\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1159370546990918",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/2754614881659970"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "শীতের হাটে লাল দৈত্য ও সততার পরীক্ষা! ❄️🍯 | Mystery Cartoon Golpo",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "পচা কাঠ ও তার ভাঙা শিং"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "লোভ মানুষকে বিপদে ফেলে, কিন্তু সততা চিরকাল জয়ী হয়।",
+  "title_b": "লাল দৈত্যের ফাঁদ ও কাঠুরে হারাধনের বুদ্ধি! 😈🔥",
+  "question_post": null,
+  "facebook": "2754614881659970",
+  "youtube": "00bVG-RBxaE",
+  "fb_reel": "1159370546990918",
+  "fb_story": "937556899382997",
+  "fb_reel2": "3138099525102856",
+  "coloring": "122144077748735948"
  }
 ]

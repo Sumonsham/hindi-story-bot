@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Village Shop Structures (Thatched Mud Huts with Colourful Awnings) -->
+  
+  <!-- Back wall / structure base -->
+  <path d="M40 400 L40 240 L190 200 L340 240 L340 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Cel-shade wall right -->
+  <path d="M190 200 L340 240 L340 400 L190 400 Z" fill="#bfa37c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Mud pillar supports -->
+  <rect x="70" y="240" width="20" height="160" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="230" y="240" width="20" height="160" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Open shop interior back wall (dark mud) -->
+  <path d="M90 250 H230 V390 H90 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Interior shelf / counter -->
+  <path d="M90 330 H230 V350 H90 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Clay pots on shelf (simplified silhouettes) -->
+  <circle cx="120" cy="315" r="15" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+  <path d="M112 315 H128" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="160" cy="310" r="18" fill="#ff4500" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="200" cy="315" r="15" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Colourful Awning (Orange & Green stripes) -->
+  <g stroke="#1b1410" stroke-width="5" stroke-linejoin="round">
+    <!-- Awning hanging from roof front -->
+    <path d="M50 240 L330 240 L310 280 L30 280 Z" fill="#ff4500"/>
+    <!-- Stripes on awning -->
+    <path d="M110 240 L90 280 L130 280 L150 240 Z" fill="#228b22"/>
+    <path d="M210 240 L190 280 L230 280 L250 240 Z" fill="#228b22"/>
+    <!-- Awning scalloped fringe drops -->
+    <path d="M30 280 Q 40 295 50 280 Q 60 295 70 280 Q 80 295 90 280 Q 100 295 110 280 Q 120 295 130 280 Q 140 295 150 280 Q 160 295 170 280 Q 180 295 190 280 Q 200 295 210 280 Q 220 295 230 280 Q 240 295 250 280 Q 260 295 270 280 Q 280 295 290 280 Q 300 295 310 280 Z" fill="#ff4500"/>
+  </g>
+
+  <!-- Large Thatched Roof (Rich layered straw texture) -->
+  <!-- Back overhang layer -->
+  <path d="M15 140 L385 140 L360 210 L40 210 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  
+  <!-- Main Thatch Triangle -->
+  <path d="M200 40 L370 170 L30 170 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Thatch cel-shade right half -->
+  <path d="M200 40 L370 170 L200 170 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Thatch texture lines / individual straw tufts at edges -->
+  <path d="M30 170 L35 185 M50 170 L55 190 M70 170 L72 188 M90 170 L96 192 M110 170 L113 186 M130 170 L135 190 M150 170 L154 187 M170 170 L175 191 M190 170 L193 188 M210 170 L215 190 M230 170 L233 186 M250 170 L256 192 M270 170 L273 188 M290 170 L295 190 M310 170 L313 186 M330 170 L335 190 M350 170 L355 185" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Foliage / Bushes framing the shop base -->
+  <!-- Left Bush -->
+  <path d="M0 400 Q-10 330 30 310 Q50 290 80 320 Q110 290 130 330 Q150 360 140 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M20 400 Q10 350 45 335 Q65 320 85 350 Q100 370 90 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Right Bush -->
+  <path d="M260 400 Q270 320 300 300 Q330 280 350 320 Q380 300 400 340 L400 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M300 400 Q315 340 340 330 Q365 320 375 360 Q390 380 395 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+</svg>

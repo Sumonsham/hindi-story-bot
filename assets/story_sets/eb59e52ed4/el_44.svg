@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="pebbles-dusty-ground">
+    <!-- Base Dusty Ground -->
+    <path d="M 0 320 Q 100 300 200 330 T 400 310 L 400 400 L 0 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0 350 Q 150 330 250 360 T 400 340 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Dusty Ground texture patches / soil lumps -->
+    <path d="M 40 370 Q 60 355 80 375 Q 60 390 40 370 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <path d="M 280 350 Q 310 340 330 365 Q 295 380 280 350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <path d="M 140 345 Q 170 335 190 350 Q 160 370 140 345 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Small Tufts of Grass (Green #006400 & #4f7a4a with vivid Bengali cartoon styling) -->
+    <!-- Grass clump left -->
+    <path d="M 60 355 Q 50 330 40 320 Q 55 340 60 355 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+    <path d="M 60 355 Q 70 330 85 325 Q 70 345 60 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 55 360 Q 60 335 65 315 Q 58 340 55 360 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Grass clump center -->
+    <path d="M 220 365 Q 210 340 205 325 Q 215 350 220 365 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220 365 Q 235 345 245 330 Q 230 350 220 365 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Grass clump right -->
+    <path d="M 345 350 Q 340 325 335 310 Q 345 335 345 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 345 350 Q 360 330 370 320 Q 355 340 345 350 Z" fill="#006400" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wildflowers (Accent color #ff4500) -->
+    <circle cx="212" cy="323" r="5" fill="#ff4500" stroke="#1b1410" stroke-width="4" />
+    <circle cx="337" cy="308" r="5" fill="#ff4500" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebbles / River Stones (Scattered, smooth shapes, dual-tone for cel-shading) -->
+    <!-- Pebble 1 (Large left) -->
+    <path d="M 80 390 Q 70 360 100 350 Q 130 355 135 385 Q 110 405 80 390 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 85 385 Q 80 368 102 358 Q 120 363 125 380 Q 105 395 85 385 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 2 (Medium lower center) -->
+    <path d="M 160 395 Q 150 375 180 370 Q 205 375 200 395 Q 185 410 160 395 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 168 392 Q 162 380 180 377 Q 195 381 192 392 Q 180 402 168 392 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 3 (Small foreground left) -->
+    <path d="M 35 395 Q 25 385 40 375 Q 55 380 50 395 Q 42 405 35 395 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <path d="M 38 393 Q 33 387 41 380 Q 48 383 46 392 Q 41 398 38 393 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Pebble 4 (Medium upper center-left) -->
+    <path d="M 115 355 Q 110 335 135 330 Q 155 340 150 360 Q 135 370 115 355 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 122 352 Q 120 340 137 337 Q 148 343 144 356 Q 130 362 122 352 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 5 (Small middle) -->
+    <path d="M 215 365 Q 208 350 228 345 Q 242 355 235 370 Q 220 375 215 365 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220 363 Q 215 354 228 350 Q 237 358 231 366 Q 220 370 220 363 Z" fill="#cdb592" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Pebble 6 (Large right) -->
+    <path d="M 270 385 Q 250 355 285 340 Q 320 345 325 375 Q 310 405 270 385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 280 375 Q 268 358 290 348 Q 312 353 315 370 Q 295 392 280 375 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 7 (Small upper right) -->
+    <path d="M 330 355 Q 320 340 340 335 Q 355 342 350 360 Q 338 368 330 355 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 334 352 Q 330 344 340 340 Q 349 346 345 355 Q 338 360 334 352 Z" fill="#cdb592" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Pebble 8 (Tiny accent stone bottom right) -->
+    <path d="M 370 390 Q 360 378 378 375 Q 392 382 385 395 Q 375 402 370 390 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 9 (Tiny accent stone top center) -->
+    <path d="M 185 340 Q 180 330 195 325 Q 205 332 200 342 Q 190 348 185 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Pebble 10 (Tiny accent stone far left) -->
+    <path d="M 15 370 Q 10 360 22 358 Q 30 365 25 375 Q 18 380 15 370 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Extra ground details: tiny pebbles / gravel dots -->
+    <circle cx="245" cy="385" r="4" fill="#6e5440" stroke="#1b1410" stroke-width="3" />
+    <circle cx="105" cy="330" r="5" fill="#8e5e44" stroke="#1b1410" stroke-width="3" />
+    <circle cx="255" cy="355" r="3" fill="#cdb592" stroke="#1b1410" stroke-width="3" />
+    <circle cx="320" cy="330" r="4" fill="#6e5440" stroke="#1b1410" stroke-width="3" />
+    <circle cx="70" cy="340" r="3.5" fill="#8e5e44" stroke="#1b1410" stroke-width="3" />
+  </g>
+</svg>

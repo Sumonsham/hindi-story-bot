@@ -1,0 +1,691 @@
+{
+ "era": "traditional rural Bengal",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "fog",
+   "setpiece": "bench",
+   "shot_style": "comic",
+   "camera": "medium shot of children gathering around a flickering clay lamp",
+   "staging": {
+    "people": {
+     "Haradhan": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "stick"
+     },
+     "Lalte": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Suman": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "clay oil lamp burning",
+    "carpenter holding wood",
+    "children listening closely",
+    "flying smoke trail"
+   ],
+   "variant": 51,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "fog",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "wide shot of workshop porch with soft morning sunlight",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "Sayan": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Haradhan": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "wrapped shawl",
+    "fresh sal wood planks",
+    "morning mist",
+    "carpenter tools"
+   ],
+   "variant": 45,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot of glowing golden tree in misty forest",
+   "staging": {
+    "people": {
+     "Haradhan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "golden glowing tree",
+    "axe in hand",
+    "magical sparkles",
+    "dense sal trees"
+   ],
+   "variant": 25,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up of rotten log with falling golden dust",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "Haradhan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Lalte": {
+      "where": "open_ground",
+      "posture": "run",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "wild mushrooms",
+    "golden dust falling",
+    "rotten tree stump",
+    "earthen pots of jaggery"
+   ],
+   "variant": 95,
+   "angle": 1
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "clear",
+   "setpiece": "grocery",
+   "shot_style": "tense",
+   "camera": "medium shot of village market stall with winter crowd",
+   "staging": {
+    "people": {
+     "Kamala": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "rice powder sacks",
+    "fake diamond necklace",
+    "winter shawl",
+    "crowded market stalls"
+   ],
+   "variant": 34,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "calm",
+   "camera": "medium shot of sweet stall with villagers enjoying naru",
+   "staging": {
+    "people": {
+     "Kamala": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "warm sesame naru",
+    "magical tiffin box",
+    "sweetmeats on display",
+    "winter sun"
+   ],
+   "variant": 93,
+   "angle": 1
+  },
+  {
+   "i": 6,
+   "world": "pukur_ghat",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide establishing shot of foggy river and bamboo bridge",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "in_water_edge",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "in_water_edge",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "foggy riverbank",
+    "bamboo bridge",
+    "giant mist monster",
+    "eerie shadows"
+   ],
+   "variant": 44,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "pukur_ghat",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up of brass lanterns casting warm light on mud",
+   "staging": {
+    "people": {
+     "Suman": {
+      "where": "in_water_edge",
+      "posture": "stand",
+      "holds": "diya"
+     },
+     "Sayan": {
+      "where": "in_water_edge",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Lalte": {
+      "where": "in_water_edge",
+      "posture": "run",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "brass lanterns",
+    "muddy slush",
+    "fading fog monster",
+    "splashing mud"
+   ],
+   "variant": 58,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot on school verandah with winter sunlight",
+   "staging": {
+    "people": {
+     "Tuni": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "book"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "magical pencil",
+    "school verandah",
+    "study books",
+    "winter noon sun"
+   ],
+   "variant": 51,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 13.0,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "calm",
+   "camera": "medium shot in school yard beside blooming marigolds",
+   "staging": {
+    "people": {
+     "Tuni": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Haradhan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Kamala": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Lalte": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "broken magical pencil",
+    "marigold flowers",
+    "school bench",
+    "happy family"
+   ],
+   "variant": 45,
+   "angle": 1
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide shot of panchayat square under giant banyan tree",
+   "staging": {
+    "people": {
+     "Haradhan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Lalte": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "Kamala": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "three earthen pots",
+    "giant banyan tree",
+    "locked wooden chest",
+    "village gathering"
+   ],
+   "variant": 87,
+   "angle": 2
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "close-up of opened chest revealing rotted wood and broken wings",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Lalte": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Haradhan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "opened chest",
+    "rotten wood pieces",
+    "broken devil wings and horn",
+    "villagers watching"
+   ],
+   "variant": 33,
+   "angle": 3
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot of trickster stuck upside down in a wooden drum",
+   "staging": {
+    "people": {
+     "Lalte": {
+      "where": "open_ground",
+      "posture": "run",
+      "holds": "none"
+     },
+     "Haradhan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "hollow wood-filled drum",
+    "laughing villagers",
+    "flying dust",
+    "afternoon sun"
+   ],
+   "variant": 36,
+   "angle": 4
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.0,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "calm",
+   "camera": "wide shot of family sitting on sturdy bench under banyan tree",
+   "staging": {
+    "people": {
+     "Haradhan": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Kamala": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "solid mahogany bench",
+    "banyan tree shade",
+    "sun rays",
+    "happy family members"
+   ],
+   "variant": 22,
+   "angle": 5
+  },
+  {
+   "i": 14,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of family around warm clay hearth fire at dusk",
+   "staging": {
+    "people": {
+     "Haradhan": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "basket"
+     },
+     "Kamala": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "basket"
+     },
+     "Tuni": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "clay hearth fire",
+    "steaming bhapa pitha",
+    "nolen gur pots",
+    "warm orange glow"
+   ],
+   "variant": 80,
+   "angle": 0
+  },
+  {
+   "i": 15,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of Sayan talking to viewers under starry night sky",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "starry winter sky",
+    "sweet naru plates",
+    "smiling children",
+    "smoke trails"
+   ],
+   "variant": 26,
+   "angle": 1
+  },
+  {
+   "i": 16,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot of village sleeping peacefully under moonlight",
+   "staging": {
+    "people": {},
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "fading smoke",
+    "pure moonlight",
+    "wooden drum",
+    "text overlay of honest word"
+   ],
+   "variant": 41,
+   "angle": 2
+  }
+ ],
+ "by": "gemini",
+ "key": "159b84627461d229"
+}

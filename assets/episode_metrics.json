@@ -1549,5 +1549,94 @@
    }
   },
   "facebook": {}
+ },
+ "O463tsUvsMM": {
+  "title": "নলেন গুড়ের ম্যাজিক | শীতে সবার মন জয়! ❄️🍯",
+  "date": "2026-12-21T21:11",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 120,
+   "watch_min": 115,
+   "avg_s": 58,
+   "avg_pct": 11.1,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 89.2,
+    "SUBSCRIBER": 5.8,
+    "YT_OTHER_PAGE": 3.3,
+    "NO_LINK_OTHER": 0.8,
+    "YT_SEARCH": 0.8
+   },
+   "curve_points": 100,
+   "at_25pct": 14.2,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 7.5
+   }
+  },
+  "facebook": {}
+ },
+ "ufjgEElSsbY": {
+  "title": "কুয়াশা রাতে চতুর্থ ছায়া ও জাদুকরী সিন্দুক! 👻❄️",
+  "date": "2026-12-21T22:31",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": "secret",
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 45,
+   "watch_min": 26,
+   "avg_s": 40,
+   "avg_pct": 12.2,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 82.2,
+    "SUBSCRIBER": 8.9,
+    "YT_SEARCH": 6.7,
+    "YT_OTHER_PAGE": 2.2,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 85,
+   "at_25pct": 11.4,
+   "biggest_drop": {
+    "at_pct": 14,
+    "lost_pct": 8.6
+   }
+  },
+  "facebook": {}
+ },
+ "oHdz-wbeWk8": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৭: মহাশ্মশানের সাধক বামাখ্যাপা! 🕉️",
+  "date": "2026-12-22T09:27",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 31,
+   "watch_min": 32,
+   "avg_s": 60,
+   "avg_pct": 9.5,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 87.1,
+    "SUBSCRIBER": 6.5,
+    "YT_SEARCH": 6.5,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 7.1,
+   "biggest_drop": {
+    "at_pct": 25,
+    "lost_pct": 7.2
+   }
+  },
+  "facebook": {}
  }
 }

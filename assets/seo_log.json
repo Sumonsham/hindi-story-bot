@@ -1,55 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 100,
-  "notes": [],
-  "added_hashtags": [],
-  "tags": 24,
-  "keywords": [
-   "উনুন",
-   "উনুন তৈরি করা",
-   "জাদুর উনুন",
-   "কুমোর",
-   "লোভী চাষী"
-  ],
-  "title": "লোভী কুমোর ও মায়াবী উনুন #Shorts",
-  "thumb_click": null,
-  "at": "2026-12-19T02:10"
- },
- {
-  "platform": "facebook",
-  "score": 95,
-  "notes": [],
-  "title": "ভণ্ড জ্যোতিষীর রাশিফাঁদ! 😱🔮 | Bhuter Cartoon Style Golpo",
-  "at": "2026-12-19T04:42"
- },
- {
-  "platform": "youtube",
-  "score": 69,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [
-   "#জ্যোতিষতান্ত্রিক",
-   "#তান্ত্রিকবই",
-   "#তান্ত্রিকবাবা"
-  ],
-  "tags": 16,
-  "keywords": [
-   "জ্যোতিষ তান্ত্রিক",
-   "তান্ত্রিক বই",
-   "তান্ত্রিক বাবা",
-   "তান্ত্রিক তান্ত্রিক",
-   "জ্যোতিষীর কথা"
-  ],
-  "title": "ভণ্ড জ্যোতিষীর রাশিফাঁদ! 😱🔮 | Bhuter Cartoon Style Golpo | bangla cartoon",
-  "thumb_click": 8.4,
-  "at": "2026-12-19T04:44"
- },
- {
-  "platform": "youtube",
   "score": 82,
   "notes": [
    "the searched words are not near the start of the title",
@@ -2647,5 +2598,147 @@
    ]
   ],
   "at": "2026-12-25T10:30"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "শীতের হাটে লাল দৈত্য ও সততার পরীক্ষা! ❄️🍯 | Mystery Cartoon Golpo",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-25T23:28"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "দৈত্য",
+   "ঠাকুরপাড়া",
+   "দৈত্য দৈত্য"
+  ],
+  "title": "শীতের হাটে লাল দৈত্য ও সততার পরীক্ষা! ❄️🍯 | Mystery Cartoon Golpo | bangla moral",
+  "thumb_click": 7.6,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-25T23:31"
+ },
+ {
+  "platform": "youtube",
+  "score": 63,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "few tags"
+  ],
+  "added_hashtags": [
+   "#হেলদিলাইফএন্ডস্টাইল",
+   "#সপ্তাহে",
+   "#সপ্তাহেরনাম"
+  ],
+  "tags": 4,
+  "keywords": [
+   "হেলদি লাইফ এন্ড স্টাইল",
+   "সপ্তাহে",
+   "সপ্তাহের নাম",
+   "এক সপ্তাহ",
+   "সপ্তাহ"
+  ],
+  "title": "এই সপ্তাহের গল্প 🗓️ | এক মিনিটে সব গল্প #Shorts | Bangla Cartoon | Bengali Carto",
+  "thumb_click": 8.5,
+  "checklist_score": 36,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    false
+   ]
+  ],
+  "at": "2026-12-25T23:32"
  }
 ]

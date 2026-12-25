@@ -35,6 +35,13 @@
    "556baa17fa850d22: dust"
   ]
  },
+ "carpenter tools": {
+  "n": 2,
+  "examples": [
+   "7a0db081692911cc: carpenter tools",
+   "159b84627461d229: carpenter tools"
+  ]
+ },
  "ancient carved wooden chest": {
   "n": 1,
   "examples": [
@@ -1569,12 +1576,6 @@
   "n": 1,
   "examples": [
    "7a0db081692911cc: three freshly carved wood planks"
-  ]
- },
- "carpenter tools": {
-  "n": 1,
-  "examples": [
-   "7a0db081692911cc: carpenter tools"
   ]
  },
  "wood shavings on the floor": {

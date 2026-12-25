@@ -1,0 +1,146 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "carpenter's workshop yard",
+   "hour": 18.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "workshop porch",
+   "hour": 8.0,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "misty sal forest",
+   "hour": 10.0,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "forest clearing",
+   "hour": 10.5,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "village market courtyard",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "market sweet stall",
+   "hour": 12.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "bamboo bridge over river",
+   "hour": 17.0,
+   "weather": "fog",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "riverbank slush",
+   "hour": 17.5,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "village school verandah",
+   "hour": 12.5,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "school yard bench",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "village panchayat square",
+   "hour": 14.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "panchayat trial ground",
+   "hour": 14.5,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "banyan tree shade",
+   "hour": 15.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "village banyan tree square",
+   "hour": 16.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "courtyard fireplace",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "storycircle finale",
+   "hour": 20.0,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  },
+  {
+   "scene": 17,
+   "place": "winter village night",
+   "hour": 20.5,
+   "weather": "clear",
+   "file": "set_17.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 12,
+  "procedural": 51
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/eb59e52ed4",
+ "vehicles": [
+  "bullock cart",
+  "bamboo hand cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "brass lantern",
+  "mahogany bench",
+  "wooden stool",
+  "clay hearth",
+  "earthen pot",
+  "treasure chest",
+  "wooden drum",
+  "pitchfork",
+  "pencil"
+ ],
+ "reference": true
+}

@@ -1,146 +1,159 @@
 {
  "cartoon_bn": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "topics": [
-   "A village doorstep where a thirsty old beggar asks for a sip of water, but after drinking, the entire pond inside the courtyard suddenly vanishes, leaving the g",
-   "A modest ancestral kitchen where a newly married bride visits her father's house, only for her greedy relatives to immediately ask how many days she plans to st",
-   "A rustic village courtyard where a clever royal court jester serves a massive feast that tastes completely bland, leaving the visiting king and the entire villa",
-   "A dark, misty bamboo grove at midnight where a trembling milkman discovers glowing footprints that belong neither to a human nor a beast, leading straight to an",
-   "A tiny mud hut where a poor woodcutter passes three severe family tests of honesty by returning a lost bag of shining coins, while his corrupt neighbor watches ",
-   "A mystical clouds palace where a mischievous young butter thief accidentally wanders into the sacred realm of a fierce goddess, causing a hilarious magical chas"
+   "A village teacher finds a mysterious clay pot in his backyard that doubles any food placed inside, but it demands a scary secret in return.",
+   "A greedy landlord tries to evict a poor widow, but her young son discovers an ancient, talking banyan tree that teaches the landlord a lesson.",
+   "A newlywed bride visits her husband's ancestral home and realizes the shadows in the house move independently of the people casting them.",
+   "A village boy discovers a hidden path behind a waterfall leading to a kingdom where animals talk and humans must solve riddles to survive.",
+   "Two brothers compete to prove who is smarter, but they accidentally invite a mischievous forest spirit into their kitchen during a feast.",
+   "A grandmother tells a story about a cursed mirror that shows the viewer's future, leading the village children on a quest to break the spell."
   ],
   "hashtags": [
+   "#GolpoLab",
+   "#গল্পল্যাব",
+   "#বাংলাগল্প",
+   "#কদিন_থাকবি",
+   "#বাপের_বাড়ি",
+   "#মা_মেয়ে",
+   "#বাবা_মেয়ে",
+   "#সংসার",
+   "#মেয়েদের_গল্প",
+   "#পাটিসাপটা",
    "#BanglaMoralStory",
-   "#BengaliFairyTales",
-   "#BanglaCartoon",
-   "#AnimatedStory",
-   "#GopalBhar",
-   "#BanglaGolpo",
-   "#HindiHorrorStory",
-   "#MoralStories",
-   "#CartoonAnimation",
-   "#BhooterGolpo"
+   "#BengaliAnimation"
   ],
   "keywords": [
-   "bangla moral story",
-   "bengali animated story",
-   "bangla cartoon golpo",
-   "bengali horror story",
-   "gopal bhar new episode",
-   "bangla emotional story",
-   "thakurmar jhuli cartoon",
-   "hindi horror stories animation"
+   "Bangla moral story",
+   "Bangla horror story",
+   "Bengali cartoon",
+   "Bangla golpo",
+   "Gopal Bhar new episode",
+   "Bangla animated story",
+   "Bangla funny video",
+   "Bengali fairy tales"
   ],
   "style": {
    "tags": [],
-   "hashtags": [],
-   "title_style": "These Bengali titles use a mix of native script and English keywords with heavy reliance on emotional hooks, emojis, and series part numbers. They range from concise dramatic statements to multi-part separators using vertical bars (|) to maximize click-through rates.",
-   "thumb_style": "The thumbnails feature high-contrast compositions with dramatic lighting, deep shadows, and vivid focal points like glowing eyes, distorted faces, or large expressive characters. They combine cinematic horror elements or crowded character setups with bold, stylized typography that dominates the visual space.",
-   "thumb_text_style": "Large, bold title text integrated directly onto the thumbnail in striking colors like red, white, or yellow, often featuring 2 to 5 words to highlight the video's core theme."
+   "hashtags": [
+    "#GolpoLab",
+    "#গল্পল্যাব",
+    "#বাংলাগল্প",
+    "#কদিন_থাকবি",
+    "#বাপের_বাড়ি",
+    "#মা_মেয়ে",
+    "#বাবা_মেয়ে",
+    "#সংসার",
+    "#মেয়েদের_গল্প",
+    "#পাটিসাপটা"
+   ],
+   "title_style": "Titles are medium-length and combine Bengali text with English keywords and subtitles to maximize reach. They use strong emotional triggers, clickbait phrasing, emojis, and episode numbering or series tags to keep viewers engaged.",
+   "thumb_style": "Thumbnails feature a mix of real actors in costume and stylized 2D/3D cartoons set against dramatic, high-contrast backdrops. They display exaggerated facial expressions like shock or fear, often incorporating bold graphic overlays, glowing text boxes, and series badges.",
+   "thumb_text_style": "Short Bengali or English text phrases consisting of 1 to 4 words, usually highlighted in bright yellow, white, or dark boxes with thick outlines."
   },
   "real": [
    {
-    "id": "AFadWO8_S74",
-    "title": "রাজনীতি পার্ট ৩ | Rajniti Part 3 | Bangla Natok | Agun & Sathi | Palli Gram TV | Robiul Sekh",
-    "views": 11970775,
-    "age": "7d ago"
-   },
-   {
     "id": "e4djRfgGTKM",
     "title": "ভুতের বিয়ে🤣। The Hunted Wedding। Bangla Funny Video।  Faysal 2.0",
-    "views": 4840925,
-    "age": "5d ago"
+    "views": 5957677,
+    "age": "6d ago"
    },
    {
-    "id": "D4mB_4DQSdk",
-    "title": "KARAAL 2 - Hindi Horror Story for 16+ | Animated Horror Short film - Horror Tales",
-    "views": 3139290,
-    "age": "7d ago"
+    "id": "UhL53PmbbgY",
+    "title": "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 18 | Niloy Alamgir | Heme | Preeti | Shahed |NAF",
+    "views": 5689712,
+    "age": "4d ago"
    },
    {
     "id": "saTVBfDS72k",
     "title": "একটু পানি চাইতে এসে সব পানি নিয়ে গেল 😱 |Bangla Moral Story",
-    "views": 2142244,
-    "age": "5d ago"
-   },
-   {
-    "id": "v_8KJX-xWNI",
-    "title": "\"নিজের বাড়ি\"। #bengalistory #2danimation #বাংলা_গল্প #বাংলাগল্প #emotionalstory",
-    "views": 2018725,
+    "views": 2145698,
     "age": "6d ago"
    },
    {
     "id": "KQKfULYVKfk",
     "title": "Udanta Ghara || Flying house || Natia Horror Story || Cartoon Universe",
-    "views": 1958926,
-    "age": "6d ago"
+    "views": 2039119,
+    "age": "7d ago"
    },
    {
     "id": "DOUwU06a-bU",
     "title": "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story",
-    "views": 1944795,
-    "age": "2d ago"
+    "views": 1950367,
+    "age": "3d ago"
    },
    {
     "id": "3zMOr7Jh4S4",
     "title": "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts",
-    "views": 1559539,
-    "age": "4d ago"
-   },
-   {
-    "id": "J1ctayLxins",
-    "title": "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation",
-    "views": 1491566,
-    "age": "4d ago"
-   },
-   {
-    "id": "O17N0OgkfbY",
-    "title": "বোনাপেটি | Bon Appétit in Bengali | @BengaliFairyTales",
-    "views": 1318826,
-    "age": "6d ago"
-   },
-   {
-    "id": "DncXguYZCoI",
-    "title": "Akasher Pori | EPISODE 6 | AKASHER PORI 4K Bangla Romantic Emotional AI Drama 2026 | By NEWROBO MAYA",
-    "views": 1313931,
+    "views": 1640617,
     "age": "5d ago"
    },
    {
     "id": "DwkzSDLLZok",
     "title": "পরীক্ষার আগে ১১০০ টাকা দেয় নাই চাচা, চাকরির পরে চায় ১০ লাখ | চাচার সোফা (পুরা গল্প)",
-    "views": 1301621,
-    "age": "4d ago"
+    "views": 1504681,
+    "age": "5d ago"
+   },
+   {
+    "id": "J1ctayLxins",
+    "title": "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation",
+    "views": 1493463,
+    "age": "5d ago"
    },
    {
     "id": "ALJL9PiyJQU",
     "title": "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story",
-    "views": 1211840,
-    "age": "2d ago"
+    "views": 1478305,
+    "age": "3d ago"
+   },
+   {
+    "id": "O17N0OgkfbY",
+    "title": "বোনাপেটি | Bon Appétit in Bengali | @BengaliFairyTales",
+    "views": 1469123,
+    "age": "7d ago"
    },
    {
     "id": "dhfF0lXfWpY",
     "title": "গোপালের ভোজ নিয়ে পুরো গ্রাম অসন্তুষ্ট ছিল! | Gopal Bhar | New Episode 2027",
-    "views": 1187252,
-    "age": "6d ago"
+    "views": 1245544,
+    "age": "7d ago"
+   },
+   {
+    "id": "jO76ZJSs1qw",
+    "title": "পাত্রী আমারে কইলো, \"একটু হাঁইটা দেখান তো\" | পাত্রী দেখার গল্প | আঠারো নম্বর বাড়ি (পর্ব ১-৩)",
+    "views": 1094536,
+    "age": "4d ago"
    },
    {
     "id": "3-5mVVV7jVA",
     "title": "ডাইনিদের পাড়ায় আমার পা সোজা ছিল… মা দেখলেই খেয়ে ফেলবে! 😱 | Bangla Horror Story #shorts",
-    "views": 975377,
-    "age": "6d ago"
+    "views": 979837,
+    "age": "7d ago"
+   },
+   {
+    "id": "AhNiPIwGFFY",
+    "title": "Gopal Bhar 1101",
+    "views": 810271,
+    "age": "5d ago"
+   },
+   {
+    "id": "GfeAm863PrI",
+    "title": "চুটকির দুটি দাঁত | পার্ট ৩ #khaufnamastudio #ভৌতিকভিডিও",
+    "views": 796206,
+    "age": "5d ago"
    }
   ],
   "youtube_top": [
-   "রাজনীতি পার্ট ৩ | Rajniti Part 3 | Bangla Natok | Agun & Sathi | Palli Gram TV | Robiul Sekh (11,970,775)",
-   "ভুতের বিয়ে🤣। The Hunted Wedding। Bangla Funny Video।  Faysal 2.0 (4,840,925)",
-   "KARAAL 2 - Hindi Horror Story for 16+ | Animated Horror Short film - Horror Tales (3,139,290)",
-   "একটু পানি চাইতে এসে সব পানি নিয়ে গেল 😱 |Bangla Moral Story (2,142,244)",
-   "\"নিজের বাড়ি\"। #bengalistory #2danimation #বাংলা_গল্প #বাংলাগল্প #emotionalstory (2,018,725)",
-   "Udanta Ghara || Flying house || Natia Horror Story || Cartoon Universe (1,958,926)",
-   "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story (1,944,795)",
-   "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts (1,559,539)",
-   "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation (1,491,566)",
-   "বোনাপেটি | Bon Appétit in Bengali | @BengaliFairyTales (1,318,826)"
+   "ভুতের বিয়ে🤣। The Hunted Wedding। Bangla Funny Video।  Faysal 2.0 (5,957,677)",
+   "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 18 | Niloy Alamgir | Heme | Preeti | Shahed |NAF (5,689,712)",
+   "একটু পানি চাইতে এসে সব পানি নিয়ে গেল 😱 |Bangla Moral Story (2,145,698)",
+   "Udanta Ghara || Flying house || Natia Horror Story || Cartoon Universe (2,039,119)",
+   "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story (1,950,367)",
+   "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts (1,640,617)",
+   "পরীক্ষার আগে ১১০০ টাকা দেয় নাই চাচা, চাকরির পরে চায় ১০ লাখ | চাচার সোফা (পুরা গল্প) (1,504,681)",
+   "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation (1,493,463)",
+   "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story (1,478,305)",
+   "বোনাপেটি | Bon Appétit in Bengali | @BengaliFairyTales (1,469,123)"
   ],
   "from": "youtube"
  },

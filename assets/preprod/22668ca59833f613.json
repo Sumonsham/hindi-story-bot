@@ -1,0 +1,501 @@
+{
+ "era": "19th century",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "storm",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Wide shot of the stormy cremation ground with flickering pyres in the distance",
+   "staging": {
+    "people": {
+     "রামচরণ": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "গ্রামবাসী": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "cremation pyres glowing in the dark",
+    "dark brooding sky with distant lightning",
+    "villagers talking in hushed tones",
+    "smoke rising from the funeral pyres"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "reverent",
+   "camera": "Medium shot of Bamakhyapa giving prasad to the cured person in the temple yard",
+   "staging": {
+    "people": {
+     "বামাক্ষ্যাপা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "অসুস্থ ব্যক্তি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "golden sunlight filtering through neem trees",
+    "ancient temple yard with earthen lamps",
+    "sick person receiving prasad",
+    "happy villagers watching the miracle"
+   ],
+   "variant": 69,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Close-up of Nanda Hati applying mud to his wounds as directed by Bama",
+   "staging": {
+    "people": {
+     "নন্দ হাড়ি": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "বামাক্ষ্যাপা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "morning mist rising over the cremation ground",
+    "leprosy-afflicted Nanda Hati applying sacred mud",
+    "Bamakhyapa pointing towards the damp earth",
+    "rays of hope through the smoky air"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Dynamic medium shot showing Nimai reacting to Bamakhyapa's sudden action",
+   "staging": {
+    "people": {
+     "নিমাই": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বামাক্ষ্যাপা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "muddy path near the cremation ground boundary",
+    "bright afternoon sunlight casting long shadows",
+    "Nimai recovering after a sudden kick from Bama",
+    "astonished villagers watching the scene"
+   ],
+   "variant": 2,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Medium tracking shot of the patient suddenly gaining strength and standing upright",
+   "staging": {
+    "people": {
+     "যক্ষ্মারোগী": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বামাক্ষ্যাপা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "late afternoon golden sunlight over the cremation ground",
+    "tuberculosis patient being shaken by Bamakhyapa",
+    "patient standing up healthy on his own feet",
+    "shocked onlookers whispering among themselves"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "tense",
+   "camera": "Close-up of the oil lamps flickering as Bamakhyapa delivers the divine message",
+   "staging": {
+    "people": {
+     "নগেন পাণ্ডা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "diya"
+     },
+     "ধনী ব্যক্তি": {
+      "where": "open_ground",
+      "posture": "lie",
+      "holds": "none"
+     },
+     "বামাক্ষ্যাপা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "twilight sky with glowing oil lamps flickering",
+    "priest Nagen Panda bringing a dying wealthy man",
+    "Bamakhyapa shouting 'Fat!' in divine trance",
+    "wealthy man passing away as Bama claims it was Mother Tara's will"
+   ],
+   "variant": 69,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "Wide angle shot capturing the eerie change in lighting on the village path",
+   "staging": {
+    "people": {
+     "তরুণ ১": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "তরুণ ২": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "none",
+    "shelter": false
+   },
+   "show": [
+    "evening dusk falling near the cremation ground boundary",
+    "two arrogant young men mocking Bamakhyapa",
+    "sudden distortion of light around them",
+    "confused expressions on the youths' faces"
+   ],
+   "variant": 2,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "sky",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 19.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "Full surreal fantasy shot of Bama as a deity and the youths as tiny bats",
+   "staging": {
+    "people": {
+     "বামাক্ষ্যাপা (দিব্য রূপ)": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রূপান্তরিত তরুণরা": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "none",
+    "shelter": false
+   },
+   "show": [
+    "surreal mystical ethereal light filling the vision space",
+    "Bamakhyapa and his dogs transformed into divine deities",
+    "two arrogant youths transformed into small bats",
+    "magical glowing aura surrounding the celestial space"
+   ],
+   "variant": 33,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "Medium group shot of villagers conversing joyfully in the temple courtyard",
+   "staging": {
+    "people": {
+     "ভক্তবৃন্দ": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bright sunny morning in the temple courtyard",
+    "devotees gathered discussing Bama's miracles",
+    "ancient temple architecture under clear blue sky",
+    "devotees preparing to touch Bama's feet"
+   ],
+   "variant": 69,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Wide static shot of Bamakhyapa meditating peacefully in the quiet shmashan",
+   "staging": {
+    "people": {
+     "বামাক্ষ্যাপা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "serene midday sunlight over the cremation ground",
+    "saint Bamakhyapa sitting alone immersed in deep meditation",
+    "child-like innocent expression on Bama's face",
+    "peaceful river Dwarka flowing silently in the background"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 10,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "Wide establishing shot of the temple glowing with warm oil lamp lights at twilight",
+   "staging": {
+    "people": {
+     "ভক্তগণ": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "diya"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "glowing evening twilight at Tarapith temple",
+    "earthen oil lamps illuminating the temple facade",
+    "devotees walking briskly towards the temple for evening arati",
+    "sound of conch shells and brass bells echoing"
+   ],
+   "variant": 69,
+   "angle": 0
+  },
+  {
+   "i": 11,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Medium shot of villagers walking peacefully along the moonlit path",
+   "staging": {
+    "people": {
+     "গ্রামবাসীরা": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "peaceful evening village path under starlight",
+    "devotees walking back home conversing thoughtfully",
+    "silhouette of palm trees against the starry night sky",
+    "serene rural landscape of 19th-century Birbhum"
+   ],
+   "variant": 2,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Long shot of devotees walking into the distance under the silver moonlight",
+   "staging": {
+    "people": {
+     "ভক্তরা": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "serene night road under bright moonlight",
+    "devotees returning home after bowing at Bama's feet",
+    "calm shadows stretching across the mud path",
+    "tranquil atmosphere wrapping the village"
+   ],
+   "variant": 11,
+   "angle": 1
+  },
+  {
+   "i": 13,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Lumi Didi narrating the story warmly in her cozy reading nook",
+   "staging": {
+    "people": {
+     "লুমি দিদি": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "book"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "Lumi Didi sitting in a cozy storytelling corner",
+    "warm fairy lights strung across wooden bookshelves",
+    "storybook open in Lumi Didi's hands",
+    "charming traditional Bengali art decor in the background"
+   ],
+   "variant": 60,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "22668ca59833f613"
+}

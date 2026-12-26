@@ -1,0 +1,628 @@
+{
+ "era": "rural Bengal village, winter setting, early 20th century or ",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Wide panning shot through the dense bamboo grove as a shadowy figure flees into the thick winter fog.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "বাবা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "thick winter fog",
+    "warm hurricane lantern",
+    "tall bamboo trees",
+    "shadow escaping",
+    "frantic rooster wings"
+   ],
+   "variant": 41,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "comic",
+   "camera": "Medium shot of Annapurna Dida rushing out of the shed with a broom in her hand, looking furious in the cold fog.",
+   "staging": {
+    "people": {
+     "অন্নপূর্ণা দিদা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "old broom",
+    "shivering old woman",
+    "red rooster cage",
+    "shaking lantern",
+    "muddy courtyard"
+   ],
+   "variant": 50,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Medium tracking shot of Sayan walking closely beside his father along the quiet village road on a chilly morning.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "cold winter breeze",
+    "dusty village path",
+    "bare trees"
+   ],
+   "variant": 2,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.5,
+   "weather": "clear",
+   "setpiece": "shed",
+   "shot_style": "tense",
+   "camera": "Close-up shot of the muddy ground near the chicken coop showing the torn yellow ribbon and shoe prints.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "torch"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "torn yellow ribbon",
+    "muddy footprints",
+    "pointed shoes impressions",
+    "lantern light on damp ground"
+   ],
+   "variant": 50,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "tea",
+   "shot_style": "comic",
+   "camera": "Medium shot of Valtu talking boastfully with hand gestures at the crowded village tea shop.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "clay tea cups",
+    "winter morning sun",
+    "village tea shop counter",
+    "gesturing arrogant man"
+   ],
+   "variant": 73,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Wide shot of Annapurna Dida's courtyard where she and the men are building a large bamboo cage trap.",
+   "staging": {
+    "people": {
+     "অন্নপূর্ণা দিদা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "stick"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "strong bamboo poles",
+    "coarse ropes",
+    "automatic trap door design",
+    "heavy wooden latch"
+   ],
+   "variant": 50,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "calm",
+   "camera": "Close-up shot inside the chicken coop showing the arrangement of sweets and nolen gur inside the trap cage.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "অন্নপূর্ণা দিদা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "বাবা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "three clay pots",
+    "straw sacks",
+    "warm nolen gur",
+    "delicious gurer pithe and coconut nalu"
+   ],
+   "variant": 39,
+   "angle": 1
+  },
+  {
+   "i": 7,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "comic",
+   "camera": "Medium shot of Valtu sneaking into the coop at night, suddenly startled by an owl's wing flap.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "doorway",
+      "posture": "",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": true
+   },
+   "show": [
+    "foggy night",
+    "owl sitting on tree branch",
+    "creeping thief",
+    "sweet aroma steam"
+   ],
+   "variant": 29,
+   "angle": 2
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "comic",
+   "camera": "Medium action shot of Valtu slipping on the wet bamboo planks inside the coop and falling flat on his back.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "on_floor",
+      "posture": "lie",
+      "holds": "basket"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": true
+   },
+   "show": [
+    "large fishing net",
+    "slippery wet bamboo planks",
+    "muddy floor",
+    "thief slipping"
+   ],
+   "variant": 75,
+   "angle": 3
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "calm",
+   "camera": "Close-up shot of Valtu blindly reaching inside the bamboo trap cage for the coconut naru plate.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "on_floor",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": true
+   },
+   "show": [
+    "plate full of coconut naru",
+    "trap cage door",
+    "greedy expression",
+    "plate of sweets"
+   ],
+   "variant": 10,
+   "angle": 4
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "comic",
+   "camera": "Medium shot of Valtu trapped inside the heavy bamboo cage as the door slams shut with a loud snap.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "on_cot",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": true
+   },
+   "show": [
+    "heavy bamboo door slamming down",
+    "tight bamboo bars",
+    "trapped thief rattling bars",
+    "pulled string mechanism"
+   ],
+   "variant": 32,
+   "angle": 5
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "calm",
+   "camera": "Medium shot of Annapurna Dida holding up the yellow ribbon and lantern in front of the trapped thief.",
+   "staging": {
+    "people": {
+     "অন্নপূর্ণা দিদা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভল্টু": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "lit hurricane lantern",
+    "torn yellow ribbon evidence",
+    "rooster feathers",
+    "bamboo cage bars"
+   ],
+   "variant": 38,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "shed",
+   "shot_style": "comic",
+   "camera": "Close-up shot of Valtu crying inside the cage with his head bowed down in shame.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "অন্নপূর্ণা দিদা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "crying face",
+    "downcast head inside cage",
+    "bamboo bars"
+   ],
+   "variant": 84,
+   "angle": 1
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Annapurna Dida opening the cage door and laying down the punishment terms for Valtu.",
+   "staging": {
+    "people": {
+     "অন্নপূর্ণা দিদা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "ভল্টু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "open cage door",
+    "strict face of grandmother",
+    "relieved thief",
+    "morning sunlight"
+   ],
+   "variant": 67,
+   "angle": 2
+  },
+  {
+   "i": 14,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Wide establishing shot of the sunny village courtyard where Valtu happily chops firewood and enjoys hot payesh.",
+   "staging": {
+    "people": {
+     "ভল্টু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "অন্নপূর্ণা দিদা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": ""
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "axe in hand",
+    "chopped firewood stack",
+    "bowl of hot nolen gur payesh",
+    "golden winter sunlight"
+   ],
+   "variant": 85,
+   "angle": 3
+  }
+ ],
+ "by": "gemini",
+ "key": "7c67e6efd54c6ba7"
+}

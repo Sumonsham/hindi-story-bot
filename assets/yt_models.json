@@ -5359,20 +5359,661 @@
     "plot_two_lines": "A family moves into a haunted house in Amityville and experiences terrifying supernatural events that force them to flee after 28 days. Later, it is revealed the house was the site of a brutal mass murder.",
     "not_our_kind": false
    }
+  },
+  "2026-12-27@7": {
+   "id": "DwkzSDLLZok",
+   "title": "পরীক্ষার আগে ১১০০ টাকা দেয় নাই চাচা, চাকরির পরে চায় ১০ লাখ | চাচার সোফা (পুরা গল্প)",
+   "views": 1504681,
+   "day": "2026-12-26",
+   "blueprint": {
+    "premise_kind": "a middle-class boy is constantly compared by his relatives to a topper girl based on their exam results over 15 years",
+    "structure": [
+     "introduction of the red sofa covered in polythene at uncle's house where the narrator is forbidden to sit",
+     "uncle cleans the sofa with a gamchha and offers his daughter's hand to the narrator after he gets a government job",
+     "flashback begins: narrator's family lives in poverty, father pulls a rented van, mother stays home",
+     "narrator and Liju study in the same class, Liju has three tutors while narrator studies by a kerosene lamp",
+     "PSC exam results: narrator gets GPA 5, Liju gets 4.33; mother washes his feet and sends him to uncle's house",
+     "uncle shows off the red sofa with shiny polythene and dismisses the PSC result, telling him to do well in JSC",
+     "years pass with endless coaching sheets from Mokhbul Kaka's shop and debt mounting from van loans",
+     "JSC exam results: narrator gets GPA 5 again, Liju gets 4.20; uncle dismisses it again, demanding success in SSC",
+     "father's van is stolen; family struggles through poverty with mother rolling cigarettes and narrator pulling vegetable trucks",
+     "SSC exam results: narrator gets 4.06, Liju gets GPA 5; uncle gloats over his daughter's success and humiliates the narrator",
+     "HSC exam results: narrator gets GPA 5, Liju gets 4.25; uncle still dismisses it, demanding university admission",
+     "university admission: narrator gets into a government university, finally earns enough to buy a sofa without polythene"
+    ],
+    "hook": "a red sofa covered in polythene for 15 years where sitting is forbidden because of dirt, setting up the central metaphor of untouchable success",
+    "setting": "a rural village in Bangladesh, transitioning from early morning to night across 15 years",
+    "era": "modern era (2000s to 2010s)",
+    "mood": "satirical, poignant, melancholic, persevering",
+    "pacing": "steady and episodic, mirroring the passage of school years and exam results",
+    "characters": [
+     {
+      "role": "narrator",
+      "gender": "male",
+      "age": 15,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, parted",
+      "face": "round face with a mole on the cheek",
+      "clothes": "blue checked shirt, dark pants",
+      "colours": [
+       "#1e90ff",
+       "#00008b"
+      ],
+      "accessories": "none",
+      "manner": "stoic, persevering, observant",
+      "ghost_form": null
+     },
+     {
+      "role": "Liju (topper girl)",
+      "gender": "female",
+      "age": 15,
+      "build": "average",
+      "height": "average",
+      "skin": "fair",
+      "hair": "pigtails with buns",
+      "face": "round face, serious expression",
+      "clothes": "floral pink dress, green/yellow salwar kameez",
+      "colours": [
+       "#ff69b4",
+       "#2e8b57"
+      ],
+      "accessories": "gold earrings",
+      "manner": "quiet, studious",
+      "ghost_form": null
+     },
+     {
+      "role": "uncle (chacha)",
+      "gender": "male",
+      "age": 50,
+      "build": "stout",
+      "height": "tall",
+      "skin": "wheatish",
+      "hair": "short grey, bald top",
+      "face": "white beard, glasses, mustache",
+      "clothes": "green kurta, lungi, checked gamchha",
+      "colours": [
+       "#228b22",
+       "#ffffff"
+      ],
+      "accessories": "round glasses, gamchha",
+      "manner": "arrogant, boastful, condescending",
+      "ghost_form": null
+     },
+     {
+      "role": "mother",
+      "gender": "female",
+      "age": 42,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "green bun",
+      "face": "round face, nose ring",
+      "clothes": "green and red saree",
+      "colours": [
+       "#006400",
+       "#dc143c"
+      ],
+      "accessories": "nose ring",
+      "manner": "caring, hardworking, tearful",
+      "ghost_form": null
+     },
+     {
+      "role": "father",
+      "gender": "male",
+      "age": 45,
+      "build": "thin",
+      "height": "average",
+      "skin": "dark",
+      "hair": "black with beard",
+      "face": "bearded, weary expression",
+      "clothes": "checked shirt, lungi, gamchha",
+      "colours": [
+       "#8b4513",
+       "#ffffff"
+      ],
+      "accessories": "gamchha",
+      "manner": "quiet, downtrodden, hardworking",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "uncle's living room",
+      "look": "mint green walls, large red sofa wrapped in polythene, blue circular rug, wall clock, framed family photos, orange curtains, window with green views"
+     },
+     {
+      "name": "narrator's tin-shed house",
+      "look": "corrugated grey tin walls, mud floor, small wooden shelf with books, calendar, low wooden stool (pidi), kerosene lamp"
+     },
+     {
+      "name": "Mokhbul Kaka's stationery shop",
+      "look": "wooden counter, shelves lined with colorful medicine/spice jars, hanging lantern, piles of old coaching sheets wrapped with twine and red stars"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "rental van (van-gari)",
+      "look": "blue wooden cargo bed on bicycle frame with large spoked wheels, pedal-powered by front"
+     }
+    ],
+    "props": [
+     {
+      "name": "red sofa",
+      "look": "large three-seater red upholstered couch covered entirely in shiny transparent polythene"
+     },
+     {
+      "name": "coaching sheet bundle",
+      "look": "stack of white paper sheets tied with jute string, marked with a red star sticker"
+     },
+     {
+      "name": "kerosene lamp (kupi)",
+      "look": "small glass base with burning wick and faint blue flame"
+     }
+    ],
+    "look": "2D digital vector animation with clean black outlines, flat and gradient shading, fully rendered indoor and outdoor backgrounds with rich cultural details",
+    "backgrounds": [
+     {
+      "place": "village courtyard in daytime",
+      "layers": "sky with clouds / palm trees and bamboo groves / tin-shed house and brick house / tubewell and dirt ground",
+      "colours": [
+       "#87ceeb",
+       "#2e8b57",
+       "#d2b48c",
+       "#cd853f"
+      ],
+      "light": "bright tropical sun",
+      "moving": "chickens walking, leaves swaying in breeze"
+     },
+     {
+      "place": "village at night",
+      "layers": "dark indigo sky with moon and stars / silhouette of palm trees / dark silhouette of houses",
+      "colours": [
+       "#191970",
+       "#000080",
+       "#2f4f4f"
+      ],
+      "light": "moonlight and faint lantern glow",
+      "moving": "drifting fog/smoke"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "uncle's living room",
+      "who": "narrator",
+      "action": "pans across the living room showing the red sofa covered in polythene",
+      "camera": "pan"
+     },
+     {
+      "t": "0:03",
+      "shot": "medium",
+      "place": "uncle's living room",
+      "who": "red sofa",
+      "action": "zooms in on the red sofa wrapped in plastic for 15 years",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:06",
+      "shot": "medium",
+      "place": "narrator's house",
+      "who": "narrator",
+      "action": "narrator stands in blue shirt looking thoughtfully",
+      "camera": "still"
+     },
+     {
+      "t": "0:08",
+      "shot": "medium",
+      "place": "uncle's living room",
+      "who": "uncle's wife and narrator",
+      "action": "uncle's wife points angrily at the narrator sitting on a pidi, telling him he'll make the sofa dirty",
+      "camera": "still"
+     },
+     {
+      "t": "0:11",
+      "shot": "wide",
+      "place": "uncle's living room",
+      "who": "narrator and uncle",
+      "action": "narrator stands beside uncle who cleans the sofa with his gamchha",
+      "camera": "still"
+     },
+     {
+      "t": "0:16",
+      "shot": "close",
+      "place": "uncle's living room",
+      "who": "uncle",
+      "action": "uncle smiles and tells narrator to sit on the sofa",
+      "camera": "still"
+     },
+     {
+      "t": "0:20",
+      "shot": "close",
+      "place": "uncle's living room",
+      "who": "uncle",
+      "action": "uncle announces he will give his daughter's hand in marriage to narrator",
+      "camera": "still"
+     },
+     {
+      "t": "0:26",
+      "shot": "wide",
+      "place": "village exterior at dusk",
+      "who": "narrator",
+      "action": "narrator walks past tubewell holding a pitcher near tin-shed houses",
+      "camera": "pan"
+     },
+     {
+      "t": "0:29",
+      "shot": "wide",
+      "place": "village path",
+      "who": "father",
+      "action": "father rides his rental van through green paddy fields under the sun",
+      "camera": "pan"
+     },
+     {
+      "t": "0:32",
+      "shot": "medium",
+      "place": "vegetable market",
+      "who": "father and vendor",
+      "action": "father hands earnings to market owner",
+      "camera": "still"
+     },
+     {
+      "t": "0:34",
+      "shot": "medium",
+      "place": "narrator's house",
+      "who": "narrator, father, mother",
+      "action": "family sits on floor eating meager meal of rice without fish",
+      "camera": "still"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium",
+      "place": "Mokhbul Kaka's shop",
+      "who": "uncle (elder)",
+      "action": "uncle's elder brother (rice wholesaler) holds red-starred packet",
+      "camera": "still"
+     },
+     {
+      "t": "0:40",
+      "shot": "wide",
+      "place": "narrator's courtyard",
+      "who": "mother and narrator",
+      "action": "mother and narrator stand outside tin-shed house next to tubewell",
+      "camera": "still"
+     },
+     {
+      "t": "0:44",
+      "shot": "medium",
+      "place": "narrator's house exterior",
+      "who": "cousin Ripon",
+      "action": "cousin Ripon stands holding phone outside brick house",
+      "camera": "still"
+     },
+     {
+      "t": "0:48",
+      "shot": "medium",
+      "place": "classroom",
+      "who": "Liju and narrator",
+      "action": "Liju and narrator sit together on a wooden school bench",
+      "camera": "still"
+     },
+     {
+      "t": "0:50",
+      "shot": "medium",
+      "place": "Liju's study room",
+      "who": "Liju and three tutors",
+      "action": "Liju studies at desk surrounded by three stern-looking private tutors",
+      "camera": "pan"
+     },
+     {
+      "t": "0:58",
+      "shot": "medium",
+      "place": "narrator's house at night",
+      "who": "narrator and mother",
+      "action": "narrator studies by a small kerosene lamp beside mother",
+      "camera": "still"
+     },
+     {
+      "t": "1:06",
+      "shot": "wide",
+      "place": "school gate",
+      "who": "narrator, Liju, and classmates",
+      "action": "students stand outside school gate waiting for PSC results",
+      "camera": "still"
+     },
+     {
+      "t": "1:09",
+      "shot": "medium",
+      "place": "result board",
+      "who": "none",
+      "action": "scoreboard shows PSC results: narrator gets 5.00, Liju gets 4.33",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "relatable middle-class struggle against societal comparison, academic pressure, and hypocritical relatives",
+    "plot_two_lines": "A boy strives through 15 years of academic comparisons and poverty to win his uncle's approval, only to realize that moving goalposts of societal standards can never be satisfied.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-27@13": {
+   "id": "ALJL9PiyJQU",
+   "title": "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story",
+   "views": 1522130,
+   "day": "2026-12-26",
+   "blueprint": {
+    "premise_kind": "a clever elderly woman outsmarts a thief by trapping him in a cage she built for him",
+    "structure": [
+     "An elderly woman discovers a thief stealing her chickens at night.",
+     "She suspects the thief is someone she knows.",
+     "She sets a trap by building a special cage.",
+     "She lures the thief into the cage.",
+     "The thief is trapped and tries to plead for mercy.",
+     "The woman reveals she knew his identity all along.",
+     "She confronts him about his greed and actions.",
+     "She forces him to work for her as punishment.",
+     "The thief accepts his fate and learns a lesson.",
+     "The woman ensures her farm is secure and continues her life."
+    ],
+    "hook": "The video starts with a warning message about the content, followed by an eerie night scene in a village, setting a mysterious and suspenseful tone.",
+    "setting": "A rural village, primarily at night.",
+    "era": "Modern rural setting.",
+    "mood": "Suspenseful, slightly eerie, and moralistic.",
+    "pacing": "Moderate, with moments of tension and dialogue-heavy scenes.",
+    "characters": [
+     {
+      "role": "Elderly Woman (Nani)",
+      "gender": "female",
+      "age": 70,
+      "build": "thin",
+      "height": "short",
+      "skin": "brown",
+      "hair": "white bun",
+      "face": "wrinkled, expressive",
+      "clothes": "white saree with red border",
+      "colours": [
+       "#FFFFFF",
+       "#FF0000"
+      ],
+      "accessories": "broom, lantern",
+      "manner": "determined, wise, speaks with authority"
+     },
+     {
+      "role": "Thief (Chokku)",
+      "gender": "male",
+      "age": 30,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "thin moustache",
+      "clothes": "yellow vest, blue lungi",
+      "colours": [
+       "#FFFF00",
+       "#0000FF"
+      ],
+      "accessories": "none",
+      "manner": "sneaky, nervous, manipulative"
+     }
+    ],
+    "places": [
+     {
+      "name": "Chicken Coop",
+      "look": "A structure made of bamboo and wire mesh, with a thatched roof, housing several chickens."
+     },
+     {
+      "name": "Village Path",
+      "look": "A dirt path surrounded by trees and bushes, illuminated by moonlight."
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "Hurricane Lantern",
+      "look": "A classic metal lantern with a glass chimney, emitting a warm glow."
+     },
+     {
+      "name": "Broom",
+      "look": "A traditional straw broom."
+     }
+    ],
+    "look": "2D animation, bold outlines, flat shading, detailed backgrounds.",
+    "backgrounds": [
+     {
+      "place": "Village at night",
+      "layers": "sky with moon / trees / huts / ground",
+      "colours": [
+       "#00008B",
+       "#000000"
+      ],
+      "light": "moonlight and lantern glow",
+      "moving": "leaves swaying, occasional wind"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:04",
+      "shot": "wide",
+      "place": "village",
+      "who": "none",
+      "action": "moonlit night scene",
+      "camera": "still"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium",
+      "place": "chicken coop",
+      "who": "Nani",
+      "action": "Nani holding a broom",
+      "camera": "still"
+     },
+     {
+      "t": "0:13",
+      "shot": "wide",
+      "place": "village path",
+      "who": "Nani, Fox",
+      "action": "Nani chasing a fox",
+      "camera": "pan"
+     },
+     {
+      "t": "0:16",
+      "shot": "close",
+      "place": "chicken coop",
+      "who": "Nani",
+      "action": "Nani talking to herself",
+      "camera": "still"
+     },
+     {
+      "t": "0:23",
+      "shot": "wide",
+      "place": "forest",
+      "who": "Fox",
+      "action": "fox running",
+      "camera": "pan"
+     },
+     {
+      "t": "0:27",
+      "shot": "wide",
+      "place": "forest",
+      "who": "Nani",
+      "action": "Nani walking with a lantern",
+      "camera": "pan"
+     },
+     {
+      "t": "0:34",
+      "shot": "close",
+      "place": "forest",
+      "who": "Nani",
+      "action": "Nani thinking",
+      "camera": "still"
+     },
+     {
+      "t": "0:38",
+      "shot": "wide",
+      "place": "forest",
+      "who": "Nani",
+      "action": "Nani walking",
+      "camera": "pan"
+     },
+     {
+      "t": "0:55",
+      "shot": "wide",
+      "place": "chicken coop",
+      "who": "Nani",
+      "action": "Nani counting chickens",
+      "camera": "still"
+     },
+     {
+      "t": "0:58",
+      "shot": "close",
+      "place": "chicken coop",
+      "who": "Nani",
+      "action": "Nani talking",
+      "camera": "still"
+     },
+     {
+      "t": "1:14",
+      "shot": "wide",
+      "place": "village",
+      "who": "Rooster",
+      "action": "rooster crowing at dawn",
+      "camera": "still"
+     },
+     {
+      "t": "1:18",
+      "shot": "wide",
+      "place": "village",
+      "who": "Nani",
+      "action": "Nani standing outside",
+      "camera": "still"
+     },
+     {
+      "t": "1:23",
+      "shot": "close",
+      "place": "village",
+      "who": "Woman",
+      "action": "woman talking",
+      "camera": "still"
+     },
+     {
+      "t": "1:26",
+      "shot": "wide",
+      "place": "village",
+      "who": "Nani, Woman",
+      "action": "Nani and woman talking",
+      "camera": "still"
+     },
+     {
+      "t": "1:33",
+      "shot": "close",
+      "place": "village",
+      "who": "Nani",
+      "action": "Nani talking",
+      "camera": "still"
+     },
+     {
+      "t": "1:45",
+      "shot": "wide",
+      "place": "village",
+      "who": "Nani, Woman",
+      "action": "Nani and woman talking",
+      "camera": "still"
+     },
+     {
+      "t": "1:55",
+      "shot": "wide",
+      "place": "chicken coop",
+      "who": "Nani, Woman",
+      "action": "Nani and woman talking",
+      "camera": "still"
+     },
+     {
+      "t": "2:16",
+      "shot": "wide",
+      "place": "village",
+      "who": "Two men",
+      "action": "two men walking",
+      "camera": "pan"
+     },
+     {
+      "t": "2:28",
+      "shot": "wide",
+      "place": "chicken coop",
+      "who": "Nani, Woman, Two men",
+      "action": "group talking",
+      "camera": "still"
+     },
+     {
+      "t": "2:33",
+      "shot": "close",
+      "place": "chicken coop",
+      "who": "Nani",
+      "action": "Nani talking",
+      "camera": "still"
+     },
+     {
+      "t": "2:36",
+      "shot": "wide",
+      "place": "ground",
+      "who": "none",
+      "action": "footprints on ground",
+      "camera": "still"
+     },
+     {
+      "t": "2:37",
+      "shot": "close",
+      "place": "village",
+      "who": "Man",
+      "action": "man talking",
+      "camera": "still"
+     },
+     {
+      "t": "2:49",
+      "shot": "wide",
+      "place": "chicken coop",
+      "who": "Nani, Woman, Two men",
+      "action": "group talking",
+      "camera": "still"
+     },
+     {
+      "t": "3:01",
+      "shot": "close",
+      "place": "village",
+      "who": "Man",
+      "action": "man talking",
+      "camera": "still"
+     },
+     {
+      "t": "3:08",
+      "shot": "wide",
+      "place": "village",
+      "who": "Nani, Woman, Two men",
+      "action": "group talking",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "The story uses a classic 'clever elder vs. thief' trope that is engaging and relatable.",
+    "plot_two_lines": "An elderly woman catches a thief stealing her chickens and uses her wit to trap and reform him. She successfully exposes his greed and makes him work to earn his keep.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
   "-5QPKI-cq5o",
   "2mUj7x6TqbM",
   "6Ih2sM2Rb24",
+  "ALJL9PiyJQU",
   "BxVgenUED_c",
   "Culq_tBjoI8",
   "DOUwU06a-bU",
   "DYCx9julXKc",
+  "DwkzSDLLZok",
   "GdcGdnY6nUM",
   "HYiwRHFsFdY",
   "LNUuyKG0-e8",
   "LOLWQNlXR-k",
+  "UhL53PmbbgY",
   "VBwNlD16Crw",
   "bWPjXORoZWs",
   "rM7ixpfaiN0",

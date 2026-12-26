@@ -16791,6 +16791,1238 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_pritam_c7f20": {
+   "spec": {
+    "name_bn": "Pritam",
+    "name_en": "lib_k_pritam_c7f20",
+    "category": "adult_male",
+    "age": 28,
+    "cast": "story_lib",
+    "personality": "a confident young man from Kolkata who laughs at ghost stories - until the night on the shortcut",
+    "voice": "young male, confident",
+    "height": 0.969,
+    "heads": 5.3,
+    "head": {
+     "shape": "egg",
+     "w": 0.81,
+     "ear": 0.95
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.08,
+     "eye_spacing": 0.42,
+     "iris": "#2a1a10",
+     "nose": "pointed",
+     "nose_size": 0.89,
+     "mouth_w": 1.0,
+     "brow_thick": 1.1,
+     "mouth_y": 0.15
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.78,
+     "chest": 0.7,
+     "waist": 0.58,
+     "hip": 0.56,
+     "arm_r": 0.095,
+     "leg_r": 0.12,
+     "leg": 0.47,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "shirt": "#1e5aa8",
+     "trousers": "#5a3a7a",
+     "shoe": "#2a2a2a",
+     "lip": "#9a5a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Pritam"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "narrator boy, age 15, average height, wheatish skin, short black hair parted, round face with mole on cheek, blue checked shirt, dark trousers | narrator; male; age 15; build: average; height: average; skin: wheatish; hair: short black, parted; face: round face with a mole on the cheek; clothes: blue checked shirt, dark pants; accessories: none; manner: stoic, persevering, observant",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep 15",
+   "key": "",
+   "made": "2026-12-26T17:17+00:00",
+   "check": {
+    "front_side_pixels": [
+     63551,
+     28822
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_tuli_cb94e": {
+   "spec": {
+    "name_bn": "Tuli",
+    "name_en": "lib_k_tuli_cb94e",
+    "category": "adult_female",
+    "age": 22,
+    "cast": "story_lib",
+    "personality": "a sharp college student who does not believe in ghosts; wants proof, records everything",
+    "voice": "young female, quick",
+    "height": 0.918,
+    "heads": 5.3,
+    "head": {
+     "shape": "heart",
+     "w": 0.754,
+     "ear": 0.85
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.094,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "button",
+     "nose_size": 1.13,
+     "mouth_w": 0.9,
+     "lashes": true,
+     "brow_thick": 0.85
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.6,
+     "chest": 0.58,
+     "waist": 0.46,
+     "hip": 0.6,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.48,
+     "arm": 0.41,
+     "shoe": "shoe",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#1e1410",
+     "kurta": "#f48fb1",
+     "dhoti": "#f48fb1",
+     "shoe": "#5a2a2a",
+     "lip": "#b0505a",
+     "ribbon": "#f3e5ab"
+    },
+    "accessories": [
+     "earrings",
+     "bangles"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Tuli"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "topper girl, age 15, fair skin, pigtails with buns, floral pink dress | Liju (topper girl); female; age 15; build: average; height: average; skin: fair; hair: pigtails with buns; face: round face, serious expression; clothes: floral pink dress, green/yellow salwar kameez; accessories: gold earrings; manner: quiet, studious",
+    "doing": [],
+    "gender": "female",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep 15",
+   "key": "",
+   "made": "2026-12-26T17:17+00:00",
+   "check": {
+    "front_side_pixels": [
+     56361,
+     29024
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_haren_6daa0": {
+   "spec": {
+    "name_bn": "Haren",
+    "category": "animal",
+    "cast": "story_lib",
+    "age": 30,
+    "animal": {
+     "species": "rabbit",
+     "size": 1.0
+    },
+    "colours": {
+     "body": "#f2f0ea"
+    },
+    "accessories": [
+     "glasses"
+    ],
+    "gender": "male",
+    "look": "uncle chacha, age 50, stout build, short grey hair with bald top, white beard, green kurta, lungi, checked gamchha, round glasses | uncle (chacha); male; age 50; build: stout; height: tall; skin: wheatish; hair: short grey, bald top; face: white beard, glasses, mustache; clothes: green kurta, lungi, checked gamchha; accessories: round glasses, gamchha; manner: arrogant, boastful, condescending",
+    "sample": false
+   },
+   "names": [
+    "Haren"
+   ],
+   "kind": "animal",
+   "bot": "kids",
+   "species": "rabbit",
+   "brief": {
+    "look": "uncle chacha, age 50, stout build, short grey hair with bald top, white beard, green kurta, lungi, checked gamchha, round glasses | uncle (chacha); male; age 50; build: stout; height: tall; skin: wheatish; hair: short grey, bald top; face: white beard, glasses, mustache; clothes: green kurta, lungi, checked gamchha; accessories: round glasses, gamchha; manner: arrogant, boastful, condescending",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "animal"
+   },
+   "story": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep 15",
+   "key": "",
+   "made": "2026-12-26T17:17+00:00",
+   "check": {
+    "front_side_pixels": [
+     13068,
+     13068
+    ],
+    "unlike_others": 99
+   }
+  },
+  "lib_k_mokhbul_eaeed": {
+   "spec": {
+    "name_bn": "Mokhbul",
+    "name_en": "lib_k_mokhbul_eaeed",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 1.061,
+    "heads": 4.8,
+    "head": {
+     "shape": "oval",
+     "w": 0.765,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.073,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "pointed",
+     "nose_size": 1.06,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.63,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none",
+     "lower": "lungi"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#3a3a3a",
+     "dhoti": "#3d6a8a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040",
+     "gamchha_shoulder": "#c8342c"
+    },
+    "accessories": [
+     "gamchha_shoulder"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Mokhbul"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "tea stall and stationery owner, age 55, thin, grey hair, brown vest and lungi",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep 15",
+   "key": "",
+   "made": "2026-12-26T17:17+00:00",
+   "check": {
+    "front_side_pixels": [
+     78985,
+     41763
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_father_acbff": {
+   "spec": {
+    "name_bn": "Father",
+    "name_en": "lib_k_father_acbff",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.982,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.965,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 0.92,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half",
+     "lower": "lungi"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a2a2a",
+     "kurta": "#2f3e5c",
+     "dhoti": "#3d6a8a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "beard": "#2a2a2a",
+     "gamchha_shoulder": "#c0392b"
+    },
+    "accessories": [
+     "gamchha_shoulder"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Father"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "van driver, age 45, thin, dark skin, black hair with beard, checked shirt, lungi | father; male; age 45; build: thin; height: average; skin: dark; hair: black with beard; face: bearded, weary expression; clothes: checked shirt, lungi, gamchha; accessories: gamchha; manner: quiet, downtrodden, hardworking",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep 15",
+   "key": "",
+   "made": "2026-12-26T17:17+00:00",
+   "check": {
+    "front_side_pixels": [
+     79697,
+     43382
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_mother_ddb8b": {
+   "spec": {
+    "name_bn": "Mother",
+    "name_en": "lib_k_mother_ddb8b",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.931,
+    "heads": 5.0,
+    "head": {
+     "shape": "oval",
+     "w": 0.88,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.077,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "long",
+     "nose_size": 1.01,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#120e0c",
+     "saree": "#2e7d32",
+     "border": "#c62828",
+     "blouse": "#6a6a2a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Mother"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "housewife, age 42, green and red saree, hair bun, nose ring | mother; female; age 42; build: average; height: average; skin: wheatish; hair: green bun; face: round face, nose ring; clothes: green and red saree; accessories: nose ring; manner: caring, hardworking, tearful",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep 15",
+   "key": "",
+   "made": "2026-12-26T17:17+00:00",
+   "check": {
+    "front_side_pixels": [
+     77065,
+     36376
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_annapurna_dida_50eca": {
+   "spec": {
+    "name_bn": "Annapurna Dida",
+    "name_en": "lib_k_annapurna_dida_50eca",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.827,
+    "heads": 4.3,
+    "head": {
+     "shape": "square",
+     "w": 0.819,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.07,
+     "eye_spacing": 0.4,
+     "iris": "#3a2a1a",
+     "nose": "long",
+     "nose_size": 1.15,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.558,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#c8c8c0",
+     "saree": "#f2f0e8",
+     "border": "#c62828",
+     "blouse": "#c62828",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Annapurna Dida"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "70 years old, thin, short, brown skin, white hair in a bun. Wears a white saree with a red border. Carries a broom and a lantern. | Elderly Woman (Nani); female; age 70; build: thin; height: short; skin: brown; hair: white bun; face: wrinkled, expressive; clothes: white saree with red border; accessories: broom, lantern; manner: determined, wise, speaks with authority",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতে অলৌকিক খাঁচা ও লোভী চোরের কাণ্ড! ❄️",
+   "key": "",
+   "made": "2026-12-26T17:23+00:00",
+   "check": {
+    "front_side_pixels": [
+     55205,
+     29004
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_bholtu_ac1e1": {
+   "spec": {
+    "name_bn": "Bholtu",
+    "name_en": "lib_k_bholtu_ac1e1",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.889,
+    "heads": 4.4,
+    "head": {
+     "shape": "long",
+     "w": 0.973,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.073,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "broad",
+     "nose_size": 1.0,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half",
+     "lower": "lungi"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "kurta": "#8a4a2a",
+     "dhoti": "#3d6a8a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#1e1410"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Bholtu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "30, average build, wheatish skin, short black hair, thin moustache. Wears a yellow vest and blue lungi.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতে অলৌকিক খাঁচা ও লোভী চোরের কাণ্ড! ❄️",
+   "key": "",
+   "made": "2026-12-26T17:23+00:00",
+   "check": {
+    "front_side_pixels": [
+     65407,
+     35347
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_nanda_handi_cf551": {
+   "spec": {
+    "name_bn": "Nanda Handi",
+    "name_en": "lib_k_nanda_handi_cf551",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.853,
+    "heads": 4.4,
+    "head": {
+     "shape": "heart",
+     "w": 0.985,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.071,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 1.15,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#8a5a32",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Nanda Handi"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A thin Bengali villager with tired brown skin, short greying hair, wearing a simple worn white dhoti, looking distressed and weak from suffering.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     58501,
+     30954
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_nimai_7fed3": {
+   "spec": {
+    "name_bn": "Nimai",
+    "name_en": "lib_k_nimai_7fed3",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.994,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.847,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.068,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 1.01,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#1e1410",
+     "kurta": "#5a3a2a",
+     "dhoti": "#8a4a2a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "gamchha_shoulder": "#c8342c"
+    },
+    "accessories": [
+     "gamchha_shoulder"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Nimai"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A young Bengali villager of Balagram, thin, dressed in a simple light cotton dhoti, showing deep pain and despair on his face.",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     76927,
+     38975
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_nagen_panda_aeedb": {
+   "spec": {
+    "name_bn": "Nagen Panda",
+    "name_en": "lib_k_nagen_panda_aeedb",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.992,
+    "heads": 4.4,
+    "head": {
+     "shape": "oval",
+     "w": 0.894,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.078,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 1.12,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#1e1410",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "tilak": "#f0e0b0"
+    },
+    "accessories": [
+     "sacred_thread",
+     "tilak"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Nagen Panda"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A traditional Tarapith temple priest with a clean-shaven head, a sandalwood tilak on his forehead, wearing a clean white dhoti and a sacred thread across his chest.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     77571,
+     40558
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_young_man_one_846d6": {
+   "spec": {
+    "name_bn": "young_man_one",
+    "name_en": "lib_k_young_man_one_846d6",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.933,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.971,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.96,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#1e1410",
+     "kurta": "#a8862a",
+     "dhoti": "#2e6a3a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "young_man_one"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "An arrogant young village youth with slicked-back hair, wearing a bright colourful dhoti and shawl, wearing a smirk on his face.",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     70359,
+     41238
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_young_man_two_67165": {
+   "spec": {
+    "name_bn": "young_man_two",
+    "name_en": "lib_k_young_man_two_67165",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 1.043,
+    "heads": 4.4,
+    "head": {
+     "shape": "round",
+     "w": 0.989,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.075,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 1.0,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#120e0c",
+     "kurta": "#a8862a",
+     "dhoti": "#1f5f7a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "young_man_two"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Another arrogant young village youth, slightly taller, wearing a patterned kurta and dhoti, with an expression of idle curiosity and mischief.",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     87209,
+     49353
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_villager_one_e39ec": {
+   "spec": {
+    "name_bn": "villager_one",
+    "name_en": "lib_k_villager_one_e39ec",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.869,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.989,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.077,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 1.07,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.2,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#2a1a10",
+     "kurta": "#2b3f73",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "beard": "#2a1a10",
+     "gamchha_shoulder": "#c0392b"
+    },
+    "accessories": [
+     "gamchha_shoulder"
+    ],
+    "sample": false
+   },
+   "names": [
+    "villager_one"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "A simple rural Bengali villager with a short beard, wearing a plain white dhoti and a gamchha on his shoulder.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     61577,
+     32467
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_villager_two_b7c28": {
+   "spec": {
+    "name_bn": "villager_two",
+    "name_en": "lib_k_villager_two_b7c28",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.907,
+    "heads": 4.8,
+    "head": {
+     "shape": "long",
+     "w": 0.789,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.071,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "round",
+     "nose_size": 0.94,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#5a3a2a",
+     "dhoti": "#f2f0e8",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040",
+     "gamchha_shoulder": "#c8342c"
+    },
+    "accessories": [
+     "shawl",
+     "gamchha_shoulder"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "villager_two"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "An elderly Bengali villager with white hair, a gentle wrinkled face, wearing a white cotton dhoti and a warm winter shawl.",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+   "key": "",
+   "made": "2026-12-26T17:26+00:00",
+   "check": {
+    "front_side_pixels": [
+     58096,
+     30197
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

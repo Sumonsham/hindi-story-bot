@@ -1,24 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-25T01:30+00:00",
+  "made": "2026-12-27T01:30+00:00",
   "lessons": [
-   "Keep the opening hook fast and dramatic within the first 3 percent, as drop-off spikes early across story types.",
-   "Focus on moral or greedy-character lessons (like greedy smiths or sweet-makers), which consistently drive higher view counts.",
-   "Maintain moderate length for mythological or biographical series like Sadhak Bamakhepa to keep audience retention stable.",
-   "Use familiar cultural touchstones such as winter sweets (nolen gur) and local folklore to immediately ground the audience.",
-   "Conclude stories with clear emotional resolutions or divine interventions that match viewer expectations in the comments."
+   "Keep introductions very short since the majority of viewers leave around chapter 3 across most videos.",
+   "Standalone and relatable themed stories like greed or simple village plots perform better than complex multi-part series with low engagement.",
+   "Maintain high pacing and conflict early in chapter 3 to prevent viewer drop-off.",
+   "Shorter narrative formats tend to retain attention better than overly long compilation or sleepy audios which suffer high immediate drop-offs.",
+   "Focus on emotional and moral conflicts involving common folk, as these generate higher interaction and stable viewership."
   ],
   "titles": [
-   "Titles featuring direct questions or high-stakes words like 'mysterious' and 'punishment' get stronger click-through rates.",
-   "Adding recognizable seasonal emojis (❄️, 🍯) to winter-themed titles successfully captures casual scrollers' attention.",
-   "Swapping underperforming titles for sharper character-focused hooks helps revive viewer interest quickly."
+   "Titles featuring direct emotional or mystery hooks (e.g., specific warnings, secret objects, or clear consequences) drive better click-through rates.",
+   "Including recognizable seasonal elements (such as winter or festival tags) alongside dramatic words increases curiosity.",
+   "Clear, punchy titles perform significantly better than vague or overly descriptive episodic headers."
   ],
   "requests": [
-   "Visits to Tarapith and deeper stories about Maa Tara",
-   "Creative toy-making and crafting using discarded materials",
-   "Ghostly and paranormal experiences",
-   "Real-life stories of solving difficult dangers using cleverness",
-   "Discussions on pure child-like devotion and faith"
+   "Stories featuring ghosts or haunted locations",
+   "Village-based traditional folk and moral tales",
+   "Devotional and biographical accounts of saints like Bamakhepa",
+   "Interactive quiz elements within the storyline",
+   "Characters facing moral dilemmas with valuable life lessons",
+   "Magical objects and mysterious items like old trunks or pots"
   ]
  }
 }

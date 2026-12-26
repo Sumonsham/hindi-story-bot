@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 52
+  "stories": 55
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -57,11 +57,11 @@
  },
  "lumi didi": {
   "motif": "low cello drone",
-  "stories": 4
+  "stories": 5
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 37
+  "stories": 40
  },
  "mithu": {
   "motif": "low cello drone",
@@ -221,7 +221,7 @@
  },
  "champa": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "puli": {
   "motif": "low cello drone",
@@ -593,7 +593,7 @@
  },
  "nimai": {
   "motif": "low tanpura drone",
-  "stories": 1
+  "stories": 2
  },
  "gouranga": {
   "motif": "low cello drone",
@@ -757,7 +757,7 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 7
+  "stories": 8
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
@@ -913,7 +913,7 @@
  },
  "judge": {
   "motif": "distant temple bell",
-  "stories": 2
+  "stories": 3
  },
  "manikbabu": {
   "motif": "low tanpura drone",
@@ -973,6 +973,74 @@
  },
  "lumididi": {
   "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "harish": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "harihar": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "roktim": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "tuli": {
+  "motif": "dark sitar drone",
+  "stories": 2
+ },
+ "mokhbul": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "haren": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "pritam": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "father": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "mother": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "annapurna dida": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "bholtu": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "villager_one": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "villager_two": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "nanda handi": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "nagen panda": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "young_man_one": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "young_man_two": {
+  "motif": "dark sitar drone",
   "stories": 1
  }
 }

@@ -25,6 +25,22 @@ class Actor:
                 self.sp[i] = s
         self.walk = self._cycle(spec["walk"])
         self.t0 = 0.0
+        self.mouths = None                  # (grid sprites, {pose id: (cx, cy, w) in ORIGINAL sprite px})
+        self._mc = {}
+
+    def set_mouths(self, sprites, boxes):
+        self.mouths = (sprites, boxes)
+
+    def talk_sprite(self, pid, shape):
+        """the pose with a grid mouth painted on it (cached); the plain pose when it has no mouth box"""
+        if self.mouths is None or pid not in self.mouths[1] or shape is None:
+            return self.sp[pid]
+        key = (pid, shape)
+        if key not in self._mc:
+            from .mouths import paint
+            cx, cy, w = [v * self.k for v in self.mouths[1][pid]]
+            self._mc[key] = paint(self.sp[pid], self.mouths[0], shape, cx, cy, w)
+        return self._mc[key]
 
     def _cycle(self, ids):
         """order the walk poses into a loop: nearest silhouette next (feet / arms change a little each step)"""
@@ -91,6 +107,7 @@ class Show:
         self.cam = []                                              # (t, cx, zoom)
         self.caps = []
         self.floor = int(IH * 0.93)
+        self.voices = []                                           # (name, t0, Voice)
 
     def add(self, a):
         self.actors[a.name] = a
@@ -137,6 +154,13 @@ class Show:
             return seq[i], d.get("x", sp["x0"]), d.get("flip", False), lb, breath, sway, mix, nxt
         return sp["stand"][0], sp["x0"], False, 0, breath, sway, 1.0, None
 
+    def mouth_shape(self, name, t):
+        """the grid mouth for a speaking actor at time t (None = no voice then: the painted mouth stays)"""
+        for (n, t0, v) in self.voices:
+            if n == name and t0 <= t <= t0 + v.dur + 0.15:
+                return v.shape(t - t0)
+        return None
+
     def camera(self, t):
         c = self.cam
         if t <= c[0][0]:
@@ -168,11 +192,13 @@ class Show:
                 continue
             by = self.floor
             shadow(fr, x, by, a.sp[pid].shape[1] * 0.34)
+            shp = self.mouth_shape(n, t)
+            S = (lambda q: a.talk_sprite(q, shp)) if shp is not None else (lambda q: a.sp[q])
             if nxt is not None and mix > 0:
-                blit(fr, a.sp[pid], x, by + bob, 1 - mix, flip, breath, sway)
-                blit(fr, a.sp[nxt], x, by + bob, mix, flip, breath, sway)
+                blit(fr, S(pid), x, by + bob, 1 - mix, flip, breath, sway)
+                blit(fr, S(nxt), x, by + bob, mix, flip, breath, sway)
             else:
-                blit(fr, a.sp[pid], x, by + bob, 1.0, flip, breath, sway)
+                blit(fr, S(pid), x, by + bob, 1.0, flip, breath, sway)
         # vignette
         v = 1 - 0.28 * (((xx - IW / 2) / (IW / 2)) ** 2 + ((yy - IH / 2) / (IH / 2)) ** 2) / 2
         fr *= v[..., None]
@@ -205,9 +231,9 @@ class Show:
         pil = pil
         return cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
 
-    def render(self, path, dur):
+    def render(self, path, dur, audio=None):
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{self.out[0]}x{self.out[1]}",
-               "-r", str(self.fps), "-i", "-", "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", path + ".tmp.mp4"]
+               "-r", str(self.fps), "-i", "-"] + (["-i", audio, "-c:a", "aac", "-b:a", "160k", "-shortest"] if audio else []) + ["-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", path + ".tmp.mp4"]
         p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         for i in range(int(dur * self.fps)):
             p.stdin.write(self.caption(self.frame(i / self.fps, dur), i / self.fps).tobytes())

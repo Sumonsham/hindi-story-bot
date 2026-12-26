@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="village-huts">
+    <!-- Ground / Base -->
+    <path d="M0 340 Q100 330 200 345 T400 340 L400 400 L0 400 Z" fill="#4caf50" stroke="#1b1410" stroke-width="5" />
+    <path d="M0 365 Q150 350 400 370 L400 400 L0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Back Hut (Left) -->
+    <!-- Mud Walls -->
+    <rect x="40" y="220" width="110" height="130" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M40 300 L150 300" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Straw Roof -->
+    <polygon points="20,225 95,140 170,225" fill="#fff59d" stroke="#1b1410" stroke-width="5" />
+    <path d="M35 225 L95 155 L155 225 Z" fill="#e6d773" stroke="#1b1410" stroke-width="4" />
+    <!-- Thatch texture lines -->
+    <line x1="95" y1="140" x2="60" y2="225" stroke="#1b1410" stroke-width="4" />
+    <line x1="95" y1="140" x2="130" y2="225" stroke="#1b1410" stroke-width="4" />
+    <!-- Door -->
+    <rect x="75" y="270" width="40" height="80" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Main Large Hut (Right-Center) -->
+    <!-- Mud Walls -->
+    <rect x="180" y="180" width="190" height="170" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M180 250 L370 250" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M180 310 L370 310" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Wall Shadow/Texture -->
+    <path d="M180 180 L230 180 L230 350 L180 350 Z" fill="#bfa37e" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Straw Roof (Main) -->
+    <polygon points="150,195 275,80 400,195" fill="#fff59d" stroke="#1b1410" stroke-width="5" />
+    <!-- Roof Overhang/Layers (Traditional Bengali Chala) -->
+    <polygon points="160,185 275,95 390,185" fill="#e6d773" stroke="#1b1410" stroke-width="5" />
+    <path d="M210,135 L275,105 L340,135" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Thatch detail lines -->
+    <line x1="275" y1="80" x2="200" y2="185" stroke="#1b1410" stroke-width="4" />
+    <line x1="275" y1="80" x2="350" y2="185" stroke="#1b1410" stroke-width="4" />
+    <line x1="275" y1="80" x2="275" y2="185" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wooden Veranda Posts -->
+    <rect x="210" y="250" width="14" height="100" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="310" y="250" width="14" height="100" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Doors & Windows -->
+    <rect x="240" y="270" width="45" height="80" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Window -->
+    <circle cx="340" cy="215" r="18" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <line x1="322" y1="215" x2="358" y2="215" stroke="#1b1410" stroke-width="4" />
+    <line x1="340" y1="197" x2="340" y2="233" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Clay Pots (Patil) outside -->
+    <circle cx="155" cy="335" r="15" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="148" y="312" width="14" height="8" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    
+    <circle cx="130" cy="342" r="12" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <rect x="125" y="324" width="10" height="6" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Foliage / Bushes around huts -->
+    <path d="M10 400 Q15 330 45 340 Q75 320 100 350 Q130 330 160 400 Z" fill="#4caf50" stroke="#1b1410" stroke-width="5" />
+    <path d="M25 400 Q40 345 60 360 Q85 340 110 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M300 400 Q320 330 350 345 Q375 325 395 360 L400 400 Z" fill="#4caf50" stroke="#1b1410" stroke-width="5" />
+    <path d="M340 400 Q360 350 380 365 Q390 355 400 370 L400 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

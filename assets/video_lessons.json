@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-21T10:03",
-  "kind": "children's cartoon",
-  "score": 8.0,
-  "faults": {
-   "frame": 1
-  },
-  "notes": [
-   "character cut off at top showing only legs and basket"
-  ]
- },
- {
   "at": "2026-12-21T21:07",
   "kind": "children's cartoon",
   "score": 10.0,
@@ -111,6 +100,13 @@
   "at": "2026-12-25T23:27",
   "kind": "children's cartoon",
   "score": 9.0,
+  "faults": {},
+  "notes": []
+ },
+ {
+  "at": "2026-12-26T01:37",
+  "kind": "children's cartoon",
+  "score": 10.0,
   "faults": {},
   "notes": []
  }

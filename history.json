@@ -7124,13 +7124,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 75,
+   "views": 78,
    "length_s": 639,
-   "yt_views": 70,
+   "yt_views": 76,
    "yt_avg_s": 57,
-   "yt_avg_pct": 8.9,
+   "yt_avg_pct": 9.0,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T21:36+00:00"
+   "checked": "2026-12-25T23:37+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7169,13 +7169,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 63,
+   "views": 68,
    "length_s": 740,
-   "yt_views": 50,
-   "yt_avg_s": 27,
-   "yt_avg_pct": 3.7,
+   "yt_views": 66,
+   "yt_avg_s": 24,
+   "yt_avg_pct": 3.4,
    "yt_drop_at": 3,
-   "checked": "2026-12-22T21:36+00:00"
+   "checked": "2026-12-25T23:37+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7336,13 +7336,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 113,
+   "views": 159,
    "length_s": 880,
-   "yt_views": 31,
-   "yt_avg_s": 112,
-   "yt_avg_pct": 12.6,
-   "yt_drop_at": 6,
-   "checked": "2026-12-22T21:36+00:00"
+   "yt_views": 159,
+   "yt_avg_s": 109,
+   "yt_avg_pct": 12.3,
+   "yt_drop_at": 4,
+   "checked": "2026-12-25T23:37+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7764,11 +7764,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 55,
+   "views": 99,
    "length_s": 784,
-   "yt_views": 55,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-24T19:39+00:00"
+   "yt_views": 33,
+   "yt_avg_s": 19,
+   "yt_avg_pct": 2.5,
+   "yt_drop_at": 5,
+   "checked": "2026-12-25T23:37+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7808,11 +7810,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 35,
+   "views": 52,
    "length_s": 728,
-   "yt_views": 35,
+   "yt_views": 52,
    "yt_analytics_wait": true,
-   "checked": "2026-12-24T21:30+00:00"
+   "checked": "2026-12-25T23:37+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7904,6 +7906,12 @@
    "yt_views": 34,
    "yt_analytics_wait": true,
    "checked": "2026-12-25T19:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 38,
+   "at": "2026-12-25T23:37+00:00",
+   "thumb": true
   }
  },
  {
@@ -7932,7 +7940,16 @@
   "youtube": "7oDT680woP4",
   "fb_reel": "2243363806245997",
   "fb_story": "2278179183129315",
-  "yt_short": "GJyrpBxJcRs"
+  "yt_short": "GJyrpBxJcRs",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 4,
+   "length_s": 974,
+   "yt_views": 4,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-25T23:37+00:00"
+  }
  },
  {
   "date": "2026-12-25T10:30+00:00",
@@ -7969,24 +7986,7 @@
   "date": "2026-12-25T23:33+00:00",
   "lang": "bn",
   "slot": "2026-12-26@7",
-  "pending_comments": [
-   {
-    "id": "1159370546990918",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2754614881659970"
-   },
-   {
-    "id": "3138099525102856",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2754614881659970"
-   },
-   {
-    "id": "2754614881659970",
-    "text": "তুমি যদি হারাধনের জায়গায় থাকতে, তবে কি সোনা গাছে কুড়ুল চালাতে? কমেন্টে জানাও! 🌲👇\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1159370546990918",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/2754614881659970"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "kahani",
   "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
@@ -8013,5 +8013,49 @@
   "fb_story": "937556899382997",
   "fb_reel2": "3138099525102856",
   "coloring": "122144077748735948"
+ },
+ {
+  "date": "2026-12-26T01:41+00:00",
+  "lang": "bn",
+  "slot": "2026-12-26@13",
+  "pending_comments": [
+   {
+    "id": "1989291075762492",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1930372264778681"
+   },
+   {
+    "id": "1930372264778681",
+    "text": "আপনারা যদি এই ভুতুড়ে বাড়িতে থাকতেন, কী করতেন? 👻\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1989291075762492",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1930372264778681"
+   }
+  ],
+  "pub_off": 90,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশা রাতে রাজবাড়ির গোপন রহস্য! ❄️👻",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "ভিটেমাটি বাঁচাতে"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "ভয় পেয়ে পালিয়ে না গিয়ে বুদ্ধি ও সাহস দিয়ে সমস্যার মুখোমুখি হলেই সব রহস্যের সমাধান মিলে যায়।",
+  "title_b": "ভূতের ডেরায় সুমনের বুদ্ধি! 🏚️✨",
+  "question_post": null,
+  "facebook": "1930372264778681",
+  "youtube": "uwtzaJEOZvw",
+  "fb_reel": "1989291075762492",
+  "fb_story": "1810972590135375",
+  "yt_short": "Rl-RuGGqkv4"
  }
 ]

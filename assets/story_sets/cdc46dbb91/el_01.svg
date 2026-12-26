@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="tea-stall-counter">
+    
+    <!-- Base Ground / Platform -->
+    <path d="M 40 370 L 360 370 L 380 400 L 20 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 50 375 L 350 375 L 365 395 L 35 395 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Main Counter Structure (Wooden Body) -->
+    <path d="M 60 210 L 340 210 L 350 370 L 50 370 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Wooden Planks / Panels Details -->
+    <line x1="130" y1="210" x2="120" y2="370" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <line x1="200" y1="210" x2="200" y2="370" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <line x1="270" y1="210" x2="280" y2="370" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Counter Top / Shelf -->
+    <path d="M 40 195 L 360 195 L 350 215 L 50 215 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cel-shade underneath counter top -->
+    <path d="M 52 210 L 348 210 L 348 222 L 52 222 Z" fill="#8e5e44" stroke="none"/>
+
+    <!-- Tea Glass Shelf (Upper Tier) -->
+    <path d="M 80 110 L 320 110 L 315 125 L 85 125 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Support Brackets for Upper Shelf -->
+    <path d="M 110 125 L 125 125 L 110 160 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 290 125 L 275 125 L 290 160 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Tea Glasses on Shelf -->
+    <!-- Glass 1 -->
+    <path d="M 100 85 L 120 85 L 116 110 L 104 110 Z" fill="#fff59d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 106 90 L 114 90 L 113 105 L 107 105 Z" fill="#cdb592" stroke="none"/>
+    <!-- Glass 2 -->
+    <path d="M 130 85 L 150 85 L 146 110 L 134 110 Z" fill="#fff59d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 136 90 L 144 90 L 143 105 L 137 105 Z" fill="#cdb592" stroke="none"/>
+    <!-- Glass 3 -->
+    <path d="M 160 85 L 180 85 L 176 110 L 164 110 Z" fill="#fff59d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 166 90 L 174 90 L 173 105 L 167 105 Z" fill="#cdb592" stroke="none"/>
+
+    <!-- Jar with Biscuits / Snacks -->
+    <path d="M 220 75 L 260 75 L 265 110 L 215 110 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 225 70 L 255 70 L 255 75 L 225 75 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Jar lid -->
+    <ellipse cx="240" cy="70" rx="15" ry="5" fill="#fff59d" stroke="#1b1410" stroke-width="4"/>
+    <!-- Biscuits inside -->
+    <circle cx="233" cy="90" r="4" fill="#8e5e44" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="247" cy="95" r="4" fill="#8e5e44" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="238" cy="102" r="4" fill="#8e5e44" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Aluminium Kettle (Betiya) on Counter -->
+    <path d="M 140 160 L 185 160 L 195 195 L 130 195 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Kettle Lid -->
+    <path d="M 152 160 L 173 160 L 167 150 L 158 150 Z" fill="#fff59d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="162" cy="146" r="3" fill="#1b1410"/>
+    <!-- Kettle Spout -->
+    <path d="M 185 170 C 205 165 210 150 215 140 L 205 135 C 200 145 195 155 180 165 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Kettle Handle -->
+    <path d="M 133 168 C 115 170 115 190 133 192" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Clay Pot (Bharar/Hari) for Tea/Milk -->
+    <path d="M 260 155 C 240 155 235 185 245 195 C 265 205 275 205 295 195 C 305 185 300 155 280 155 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Clay Pot Rim -->
+    <ellipse cx="270" cy="155" rx="12" ry="4" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+    <!-- Clay Pot Highlight -->
+    <path d="M 255 170 Q 250 180 260 188" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Banana Leaves / Foliage Hanging/Decorating Top or Side -->
+    <path d="M 20 60 C 40 40 70 50 80 80 C 60 90 30 80 20 60 Z" fill="#4caf50" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 380 70 C 360 50 330 60 320 90 C 340 100 370 90 380 70 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Big Leaf behind counter -->
+    <path d="M 20 180 C -10 140 10 100 50 110 C 70 130 60 160 20 180 Z" fill="#4caf50" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="20" y1="155" x2="45" y2="125" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Additional Tea Glasses on Counter -->
+    <path d="M 200 170 L 216 170 L 212 195 L 204 195 Z" fill="#fff59d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 218 172 L 234 172 L 230 195 L 222 195 Z" fill="#fff59d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+  </g>
+</svg>

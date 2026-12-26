@@ -1,114 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 82,
-  "notes": [
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [],
-  "tags": 17,
-  "keywords": [
-   "জ্যোতিষ তান্ত্রিক",
-   "তান্ত্রিক বই",
-   "তান্ত্রিক বাবা",
-   "তান্ত্রিক তান্ত্রিক",
-   "জ্যোতিষীর কথা"
-  ],
-  "title": "ভণ্ড জ্যোতিষীর রাশিফাঁদ! 😱🔮 | Bhuter Cartoon Style Golpo #Shorts",
-  "thumb_click": null,
-  "at": "2026-12-19T04:45"
- },
- {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৪: সাধক মা তারা বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে 🌺",
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ]
-  ],
-  "at": "2026-12-19T18:29"
- },
- {
-  "platform": "youtube",
-  "score": 87,
-  "notes": [
-   "title over 70 letters: the end is hidden in search"
-  ],
-  "added_hashtags": [
-   "#সাধকবামাক্ষ্যাপা",
-   "#সাধকবামাক্ষ্যাপাসিরিয়াল",
-   "#সাধকবামাক্ষ্যাপাবই"
-  ],
-  "tags": 28,
-  "keywords": [
-   "সাধক বামাক্ষ্যাপা",
-   "সাধক বামাক্ষ্যাপা সিরিয়াল",
-   "সাধক বামাক্ষ্যাপা বই",
-   "সাধক বামাক্ষ্যাপা মুভি",
-   "সাধক বামাক্ষ্যাপা ফুল মুভি"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৪: সাধক মা তারা বলে বিভোর - দ্বারকা সাঁতরে তারাপীঠে 🌺 | b",
-  "thumb_click": 8.0,
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-19T18:30"
- },
- {
-  "platform": "youtube",
   "score": 87,
   "notes": [
    "title over 70 letters: the end is hidden in search"
@@ -2740,5 +2632,147 @@
    ]
   ],
   "at": "2026-12-25T23:32"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "কুয়াশা রাতে রাজবাড়ির গোপন রহস্য! ❄️👻",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-26T01:38"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 29,
+  "keywords": [
+   "কুয়াশা ভুতের গল্প",
+   "কুয়াশা রাতে অজানা ভয়",
+   "কুয়াশা রাতে অজানা ভয় পাট ২",
+   "কুয়াশা রাতে মাছ ধরা",
+   "কুয়াশা রাতের আঁধার নাটক"
+  ],
+  "title": "কুয়াশা রাতে রাজবাড়ির গোপন রহস্য! ❄️👻 | bangla moral story | Bangla Cartoon | Ben",
+  "thumb_click": 8.0,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-26T01:40"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 23,
+  "keywords": [
+   "কুয়াশা ভুতের গল্প",
+   "কুয়াশা রাতে অজানা ভয়",
+   "কুয়াশা রাতে অজানা ভয় পাট ২",
+   "কুয়াশা রাতে মাছ ধরা",
+   "কুয়াশা রাতের আঁধার নাটক"
+  ],
+  "title": "কুয়াশা রাতে রাজবাড়ির গোপন রহস্য! ❄️👻 #Shorts | Bangla Cartoon | Bengali Cartoon ",
+  "thumb_click": null,
+  "checklist_score": 21,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-26T01:41"
  }
 ]

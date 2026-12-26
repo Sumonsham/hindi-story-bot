@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bg-pots">
+    <!-- Ground Shadow -->
+    <ellipse cx="200" cy="385" rx="140" ry="15" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Bottom Left Pot (Large) -->
+    <path d="M 90 320 C 50 320 60 260 110 260 C 130 260 140 280 140 290 C 140 310 110 320 90 320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <!-- Bottom Left Pot Rim & Cel Shade -->
+    <path d="M 110 260 C 120 260 125 265 125 270 C 125 275 120 280 110 280 C 100 280 95 275 95 270 C 95 265 100 260 110 260 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 115 312 C 95 312 80 300 75 285 C 85 305 105 312 115 312 Z" fill="#6e5440" stroke="none"/>
+
+    <!-- Bottom Right Pot (Large) -->
+    <path d="M 310 340 C 270 340 260 280 310 270 C 330 265 350 285 355 295 C 365 315 340 340 310 340 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <!-- Bottom Right Pot Rim & Cel Shade -->
+    <path d="M 310 270 C 320 268 328 273 328 278 C 328 283 320 288 310 286 C 300 284 295 279 295 274 C 295 269 302 271 310 270 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 335 320 C 345 305 340 290 330 285 C 345 300 345 320 335 320 Z" fill="#6e5440" stroke="none"/>
+
+    <!-- Center Base Pot (Main Massive Stack Base) -->
+    <path d="M 140 395 C 80 395 70 300 150 280 C 180 273 220 273 250 280 C 330 300 320 395 260 395 C 230 395 170 395 140 395 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <!-- Center Base Pot Neck & Opening -->
+    <path d="M 170 280 L 175 255 C 175 250 225 250 225 255 L 230 280 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="200" cy="255" rx="25" ry="8" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <!-- Center Base Pot Cel Shade & Texture -->
+    <path d="M 260 370 C 290 350 300 320 290 300 C 305 330 295 365 260 370 Z" fill="#8e5e44" stroke="none"/>
+    <path d="M 150 320 C 170 310 230 310 250 320 C 240 335 160 335 150 320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Middle Stacked Pot (Balanced on Top) -->
+    <path d="M 150 260 C 110 260 120 180 170 170 C 190 165 210 165 230 170 C 280 180 290 260 250 260 C 220 260 180 260 150 260 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <!-- Middle Pot Neck & Opening -->
+    <path d="M 180 170 L 183 145 C 183 140 217 140 217 145 L 220 170 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="200" cy="145" rx="17" ry="6" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <!-- Middle Pot Cel Shade -->
+    <path d="M 235 235 C 260 220 270 195 260 185 C 270 210 260 230 235 235 Z" fill="#6e5440" stroke="none"/>
+    <path d="M 175 195 C 185 185 215 185 225 195 C 215 205 185 205 175 195 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Top Pot (Smallest, Tilted) -->
+    <path d="M 165 150 C 140 150 145 95 180 90 C 195 87 210 90 220 100 C 240 120 230 150 205 150 C 190 150 175 150 165 150 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <!-- Top Pot Neck & Opening -->
+    <path d="M 193 92 L 203 72 C 205 68 225 75 220 82 L 213 95 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="212" cy="78" rx="10" ry="4" transform="rotate(15 212 78)" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+    <!-- Top Pot Cel Shade -->
+    <path d="M 215 130 C 225 120 225 110 215 105 C 225 115 225 125 215 130 Z" fill="#8e5e44" stroke="none"/>
+
+    <!-- Banana Leaves / Foliage behind and around pots -->
+    <!-- Leaf 1 (Left background) -->
+    <path d="M 60 230 C 20 200 10 120 30 80 C 40 120 60 170 90 200 Z" fill="#1b5a2b" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 30 80 C 45 120 65 160 90 200" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Leaf 2 (Right background drooping) -->
+    <path d="M 320 240 C 370 230 390 170 370 120 C 350 160 330 200 300 220 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 370 120 C 350 160 330 190 300 220" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Leaf 3 (Top center arching) -->
+    <path d="M 190 70 C 190 20 240 10 280 20 C 250 40 220 50 200 75 Z" fill="#1b5a2b" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 280 20 C 250 35 220 50 200 75" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Water Splash Drops (Stylized Animation Accents) -->
+    <circle cx="230" cy="65" r="5" fill="#a0b0b8" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="245" cy="50" r="3" fill="#a0b0b8" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 215 80 Q 222 70 225 75" fill="none" stroke="#1b1410" stroke-width="4"/>
+  </g>
+</svg>

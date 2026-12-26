@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bg-ash-patches">
+    <!-- Base ground mound supporting the ash pile -->
+    <path d="M 30 400 C 60 360, 110 340, 170 350 C 230 360, 270 340, 320 355 C 360 368, 385 380, 400 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Cel-shade tone for the ground mound -->
+    <path d="M 30 400 C 60 375, 100 360, 170 368 C 220 374, 270 360, 320 370 C 355 377, 380 388, 400 400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Green foliage tufts growing around the edges of the ash ground -->
+    <path d="M 40 400 L 45 375 L 55 390 L 65 370 L 75 400 Z" fill="#1b4a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 340 400 L 350 370 L 360 388 L 375 365 L 385 400 Z" fill="#1b4a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main Ash Mound Base (Layer 1 - Darker grey-brown ash) -->
+    <path d="M 90 400 C 95 350, 130 310, 200 315 C 270 320, 310 350, 330 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main Ash Mound (Layer 2 - Lighter sacred ash patch #b0906c) -->
+    <path d="M 110 400 C 120 360, 150 330, 200 335 C 250 340, 290 365, 310 400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Inner Highlight Ash Patch (Vibrant warm accent #f0b078) -->
+    <path d="M 140 400 C 150 375, 170 355, 205 360 C 240 365, 270 380, 280 400 Z" fill="#f0b078" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Scattered individual sacred ash lumps and embers on the left -->
+    <circle cx="70" cy="385" r="10" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 65 385 C 65 380, 75 380, 75 385 Z" fill="#f0b078" stroke="#1b1410" stroke-width="3"/>
+
+    <circle cx="95" cy="360" r="12" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="95" cy="358" rx="6" ry="4" fill="#b0906c" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Scattered individual sacred ash lumps and embers on the right -->
+    <circle cx="330" cy="375" r="14" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 324 373 C 330 365, 336 373, 336 373 Z" fill="#f0b078" stroke="#1b1410" stroke-width="3"/>
+
+    <circle cx="355" cy="390" r="8" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Detailed texture strokes and small ash patches across the mound (separate drawn shapes) -->
+    <path d="M 160 380 C 175 365, 195 370, 210 390 C 190 395, 170 395, 160 380 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 170 383 C 180 372, 195 375, 200 387 Z" fill="#f0b078" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <path d="M 215 350 C 230 338, 255 345, 265 365 C 245 370, 225 365, 215 350 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 225 352 C 235 345, 250 348, 255 360 Z" fill="#b0906c" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <path d="M 130 355 C 140 340, 165 345, 175 365 C 155 370, 140 365, 130 355 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 138 358 C 145 348, 160 352, 165 362 Z" fill="#b0906c" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Small charred wood remnants / sticks mixed in the ash -->
+    <path d="M 180 330 L 195 370 L 190 375 L 175 335 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 245 345 L 230 385 L 225 380 L 240 340 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 155 370 L 130 395 L 125 390 L 150 365 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Foreground dust / fine ash particles (circles with thick outlines) -->
+    <circle cx="180" cy="395" r="4" fill="#f0b078" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="220" cy="385" r="5" fill="#b0906c" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="260" cy="392" r="3" fill="#f0b078" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="120" cy="380" r="4" fill="#7c5640" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="290" cy="382" r="5" fill="#b0906c" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

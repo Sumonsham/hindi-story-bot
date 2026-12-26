@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D TV Cartoon Muddy Pools Background Element -->
+  <g id="muddy-pools-element">
+    
+    <!-- Base Ground / Earth Layer -->
+    <path d="M 0,280 Q 100,265 200,275 Q 300,285 400,270 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Cel-shading under ground -->
+    <path d="M 0,330 Q 120,320 250,335 Q 340,345 400,330 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Large Muddy Pool 1 (Left to Center) -->
+    <path d="M 40,320 Q 90,290 170,305 Q 240,320 220,365 Q 180,390 100,380 Q 30,370 40,320 Z" fill="#8090a0" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Muddy Water inner reflection / bank shadow -->
+    <path d="M 60,330 Q 100,310 150,320 Q 200,330 195,355 Q 170,375 110,365 Q 65,355 60,330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Small Muddy Pool 2 (Right) -->
+    <path d="M 260,310 Q 310,295 370,325 Q 395,355 350,380 Q 280,390 255,350 Q 240,325 260,310 Z" fill="#8090a0" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Small Muddy Pool inner -->
+    <path d="M 275,325 Q 310,315 350,335 Q 370,355 340,368 Q 295,375 270,348 Q 265,335 275,325 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Mud splashes / clumps around pools -->
+    <path d="M 30,320 Q 20,300 45,305 Q 50,315 30,320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 215,310 Q 230,295 240,315 Q 225,325 215,310 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 235,375 Q 250,385 240,395 Q 225,390 235,375 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 370,310 Q 385,300 390,320 Q 375,325 370,310 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Lush Bengali Village Weeds and Grass Clumps (Left) -->
+    <path d="M 15,290 Q 5,260 25,245 Q 20,270 35,285 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 25,285 Q 35,250 55,255 Q 45,275 50,290 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 5,300 Q -5,275 10,265 Q 12,285 20,295 Z" fill="#184520" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Lush Weeds and Grass Clumps (Middle Divider) -->
+    <path d="M 210,280 Q 220,245 240,240 Q 235,265 245,280 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 230,285 Q 245,250 265,260 Q 255,275 260,290 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 195,290 Q 200,260 215,255 Q 210,275 220,285 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Lush Weeds and Grass Clumps (Right Edge) -->
+    <path d="M 375,280 Q 390,250 405,260 Q 395,275 400,290 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 355,285 Q 365,255 385,265 Q 375,285 380,295 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Arum / Taro leaves (Kochu pata) typical in Bengali wet areas -->
+    <path d="M 65,275 Q 85,230 115,255 Q 120,280 90,290 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 85,265 Q 95,245 110,258 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <path d="M 310,285 Q 330,240 360,265 Q 365,290 335,300 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 330,275 Q 340,255 355,268 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Additional scattered pebbles / soil texture near pools -->
+    <circle cx="150" cy="300" r="5" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="165" cy="298" r="3" fill="#cdb592" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="280" cy="305" r="4" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="110" cy="385" r="4" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="330" cy="385" r="5" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

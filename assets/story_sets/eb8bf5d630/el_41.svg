@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Bengali 2D TV Cartoon Style Funeral Pyre Platforms (Chita Platforms) -->
+  <!-- Base Ground & Riverbank Mud -->
+  <path d="M 0 340 Q 120 325 240 335 T 400 330 L 400 400 L 0 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M 0 355 Q 150 345 300 360 T 400 350 L 400 400 L 0 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Background Vegetation (Jungle/Bushes under Day Light) -->
+  <path d="M 10 340 Q 30 280 60 310 Q 80 260 110 300 Q 140 250 170 310 L 190 340 Z" fill="#1b4a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M 20 340 Q 40 290 65 315 Q 90 270 120 310 Q 150 265 175 320 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  
+  <path d="M 230 350 Q 260 270 290 320 Q 315 260 350 310 Q 375 270 395 340 Z" fill="#1b4a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M 245 350 Q 275 285 300 330 Q 330 280 360 325 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Platform 1: Left Pyre Platform (Stone/Brick Structure) -->
+  <!-- Base Platform shadow/side -->
+  <polygon points="30,390 150,390 160,345 40,345" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <!-- Base Platform top surface -->
+  <polygon points="40,345 160,345 150,335 50,335" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <!-- Platform 1 inner brick lines (individual shapes for rich look) -->
+  <line x1="70" y1="345" x2="65" y2="390" stroke="#1b1410" stroke-width="4" />
+  <line x1="100" y1="345" x2="95" y2="390" stroke="#1b1410" stroke-width="4" />
+  <line x1="130" y1="345" x2="125" y2="390" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Platform 1 Upper Tier (Smaller raised area for the pyre) -->
+  <polygon points="65,335 135,335 140,310 60,310" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="60,310 140,310 135,302 65,302" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Platform 1 Ash / Remnants (Stylized wood/ash symbols) -->
+  <ellipse cx="100" cy="305" rx="25" ry="5" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+  <path d="M 85 303 Q 95 293 105 303 Z" fill="#f0b078" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 95 304 Q 105 290 115 304 Z" fill="#f0b078" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+
+  <!-- Platform 2: Right Pyre Platform (Larger, angled perspective) -->
+  <!-- Base Platform side -->
+  <polygon points="210,395 365,385 355,335 225,345" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <!-- Base Platform top surface -->
+  <polygon points="225,345 355,335 345,320 235,330" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <!-- Platform 2 brick texture lines -->
+  <line x1="260" y1="342" x2="255" y2="390" stroke="#1b1410" stroke-width="4" />
+  <line x1="295" y1="339" x2="290" y2="388" stroke="#1b1410" stroke-width="4" />
+  <line x1="330" y1="336" x2="325" y2="386" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Platform 2 Upper Tier -->
+  <polygon points="250,330 330,320 320,295 260,305" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="260,305 320,295 315,288 265,298" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Platform 2 Ash & Unburnt Logs -->
+  <ellipse cx="290" cy="296" rx="22" ry="4" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+  <path d="M 275 295 Q 285 280 300 295 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 285 297 Q 295 283 310 296 Z" fill="#f0b078" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+
+  <!-- Foreground Details: Scattered ritual clay pots (Ghot/Harhi) typical of cremation grounds -->
+  <!-- Pot 1 -->
+  <circle cx="175" cy="375" r="14" fill="#f0b078" stroke="#1b1410" stroke-width="5" />
+  <path d="M 166 364 L 184 364 L 182 359 L 168 359 Z" fill="#f0b078" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <ellipse cx="175" cy="375" rx="8" ry="11" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Pot 2 (Broken/Shattered piece) -->
+  <path d="M 195 385 Q 210 380 215 390 L 190 395 Z" fill="#f0b078" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 198 387 Q 205 383 210 388 Z" fill="#7c5640" stroke="#1b1410" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Small ritual stones / pebbles -->
+  <circle cx="185" cy="345" r="6" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+  <circle cx="195" cy="350" r="4" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+  <circle cx="370" cy="370" r="7" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+  <circle cx="355" cy="375" r="5" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+
+</svg>

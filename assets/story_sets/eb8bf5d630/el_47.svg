@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Dry dirt clearing / dust circle around pyre base -->
+  <!-- Base Ground / Night Field -->
+  <path d="M 0 330 Q 200 310 400 330 L 400 400 L 0 400 Z" fill="#0e2a15" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <!-- Secondary darker night shadow layer -->
+  <path d="M 0 350 Q 200 335 400 350 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- The Dry Dust Clearing / Ash Circle (main feature) -->
+  <ellipse cx="200" cy="370" rx="160" ry="30" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+  <ellipse cx="200" cy="372" rx="130" ry="22" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <!-- Inner Ash Ring / Pyre Spot -->
+  <ellipse cx="200" cy="375" rx="70" ry="12" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Cel-shade shadows inside clearing -->
+  <path d="M 70 370 Q 200 400 330 370 Q 200 380 70 370 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Scattered Ember / Glow spots (warm #ffaa44 accents) -->
+  <circle cx="180" cy="373" r="5" fill="#ffaa44" stroke="#1b1410" stroke-width="4" />
+  <circle cx="215" cy="378" r="4" fill="#ffaa44" stroke="#1b1410" stroke-width="4" />
+  <circle cx="195" cy="382" r="3" fill="#ffaa44" stroke="#1b1410" stroke-width="4" />
+  <circle cx="230" cy="370" r="3" fill="#ffaa44" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Dry earth lumps / dirt clods around the clearing -->
+  <path d="M 40 345 Q 45 335 55 342 Q 60 350 40 345 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 330 348 Q 340 340 350 350 Q 340 358 330 348 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 90 332 Q 98 325 105 335 Q 95 340 90 332 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 300 335 Q 312 328 315 338 Q 305 342 300 335 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Shallow Water Vortex Element -->
+  <g id="water-vortex-scene">
+    
+    <!-- Base muddy water bed / shallow bank (bottom corners) -->
+    <path d="M 0,330 C 50,310 100,340 150,370 L 150,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30,340 C 60,330 90,350 110,370" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    
+    <path d="M 400,340 C 350,320 300,350 250,380 L 250,400 L 400,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 370,350 C 340,340 310,365 285,385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Shallow water main fill (Day palette: blue-greens, deep greens) -->
+    <path d="M 0,220 C 100,200 300,200 400,220 L 400,400 L 0,400 Z" fill="#6a7a8a" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Secondary water layer (deeper pool area) -->
+    <path d="M 30,250 C 120,230 280,230 370,250 C 390,300 390,370 370,390 C 280,410 120,410 30,390 C 10,350 10,300 30,250 Z" fill="#123818" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Cel-shade shadow on deep water -->
+    <path d="M 50,270 C 130,255 270,255 350,270 C 365,310 365,360 350,375 C 270,390 130,390 50,375 C 35,340 35,300 50,270 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Vortex spiral outer ring (muddy sediment & foam mix) -->
+    <path d="M 200,260 C 260,260 310,300 290,350 C 270,400 180,390 140,350 C 100,310 130,260 170,240 C 200,225 240,235 260,250" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    
+    <!-- Swirl arm 1 (Outer sand/clay current) -->
+    <path d="M 80,330 C 110,290 160,270 210,280 C 260,290 280,330 250,360 C 220,385 160,370 140,345 C 130,330 140,310 165,305 C 190,300 220,320 215,340" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <!-- Cel-shading on Swirl arm 1 -->
+    <path d="M 145,345 C 140,330 150,315 165,312 C 185,307 205,320 205,335 C 205,345 190,355 175,350" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Swirl arm 2 (Opposite current band) -->
+    <path d="M 320,280 C 290,320 240,340 190,330 C 140,320 120,280 150,250 C 180,225 240,240 260,265 C 270,280 260,300 235,305 C 210,310 180,290 185,270" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <!-- Cel-shading on Swirl arm 2 -->
+    <path d="M 235,305 C 215,310 195,295 192,280 C 190,265 205,255 220,260 C 235,265 245,285 235,305 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Center Vortex Eye / Funnel (Deep abyss core) -->
+    <ellipse cx="200" cy="315" rx="45" ry="25" fill="#123818" stroke="#1b1410" stroke-width="6" />
+    <ellipse cx="200" cy="315" rx="25" ry="12" fill="#051508" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Water ripples / concentric curved strokes around the vortex -->
+    <path d="M 100,240 C 150,215 250,215 300,245" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 120,247 C 160,230 240,230 280,252" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 70,280 C 90,260 120,255 140,265" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 330,280 C 310,260 280,255 260,265" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 85,370 C 100,390 130,395 150,385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 315,370 C 300,390 270,395 250,385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Floating debris / leaf 1 (Bright leaf green) -->
+    <path d="M 115,230 Q 130,220 145,235 Q 135,250 115,230 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 120,233 Q 132,233 140,238" fill="none" stroke="#1b1410" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Floating debris / leaf 2 (Brown dry leaf near edge) -->
+    <path d="M 285,305 Q 310,310 300,330 Q 280,325 285,305 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 290,315 Q 295,320 297,325" fill="none" stroke="#1b1410" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Foam / Bubbles around the vortex -->
+    <circle cx="155" cy="285" r="7" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="245" cy="275" r="5" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="230" cy="345" r="6" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="160" cy="340" r="4" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Dynamic splash drops -->
+    <circle cx="180" cy="210" r="5" fill="#6a7a8a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 178,205 C 180,200 182,200 184,205" fill="none" stroke="#1b1410" stroke-width="3" stroke-linecap="round" />
+
+    <circle cx="225" cy="215" r="7" fill="#6a7a8a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 222,208 C 225,202 228,202 231,208" fill="none" stroke="#1b1410" stroke-width="3" stroke-linecap="round" />
+
+    <circle cx="205" cy="200" r="4" fill="#6a7a8a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional bank grass tufts (Left) -->
+    <path d="M 10,335 L 5,310 L 15,320 L 20,295 L 25,325 L 35,315 L 30,340 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 20,295 L 20,325" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Additional bank grass tufts (Right) -->
+    <path d="M 370,335 L 390,305 L 375,320 L 365,295 L 360,325 L 350,315 L 365,342 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 365,295 L 362,325" fill="none" stroke="#1b1410" stroke-width="3" />
+
+  </g>
+</svg>

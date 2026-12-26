@@ -1,0 +1,112 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Atla village house courtyard",
+   "hour": 15.5,
+   "weather": "rain",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Village courtyard edge",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Muddy village path",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Dwarka riverbank",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Riverbank edge",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Muddy riverbank edge",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "River edge",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Middle of the raging Dwarka river",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Dwarka river",
+   "hour": 13.0,
+   "weather": "rain",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Tarapith riverbank",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Tarapith cremation ground",
+   "hour": 18.2,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Tarapith cremation ground at night",
+   "hour": 21.5,
+   "weather": "rain",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Tarapith cremation ground at night",
+   "hour": 21.5,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 28,
+  "procedural": 24
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/eb8bf5d630",
+ "vehicles": [
+  "bullock cart",
+  "wooden boat"
+ ],
+ "props": [
+  "hurricane lantern",
+  "clay water jar",
+  "wooden pyre logs",
+  "earthen ritual pot"
+ ],
+ "reference": false
+}

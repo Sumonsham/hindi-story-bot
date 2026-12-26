@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="giant-river-wave">
+    <!-- Base background wave body (deep muddy water) -->
+    <path d="M 0 400 L 0 280 Q 80 250 160 270 T 320 220 Q 360 210 400 240 L 400 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Cel-shade tone on main body -->
+    <path d="M 0 400 L 0 330 Q 90 310 180 330 T 360 290 L 400 310 L 400 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Mid wave wall (rising dynamic bulk) -->
+    <path d="M 0 400 L 0 220 Q 100 180 200 210 Q 300 240 370 170 Q 390 150 400 130 L 400 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Cel-shade on mid wave wall -->
+    <path d="M 0 400 L 0 300 Q 120 260 240 285 Q 330 310 380 230 L 400 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Giant Cresting Wave Wall (main brown wall curling over) -->
+    <path d="M 400 80 Q 340 90 290 130 Q 220 190 180 260 Q 150 310 140 400 L 400 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Darker shadow side of the crest wall -->
+    <path d="M 400 130 Q 350 145 310 185 Q 260 235 220 300 Q 190 350 185 400 L 400 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- The massive curling crest (The hook/wave top) -->
+    <path d="M 370 50 Q 280 40 210 100 Q 140 160 120 230 Q 110 210 130 170 Q 170 100 250 60 Q 320 25 380 30 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Inner lip of the crest (shadowed overhang) -->
+    <path d="M 240 75 Q 300 50 360 60 Q 320 90 270 115 Q 220 135 180 150 Q 210 105 240 75 Z" fill="#647484" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Raging foam and splashes (styled as separate bold cartoon shapes) -->
+    <path d="M 120 230 Q 100 220 110 200 Q 120 180 140 190 Q 130 210 120 230 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 100 260 Q 80 250 90 230 Q 100 210 125 225 Q 110 245 100 260 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 150 170 Q 130 160 145 145 Q 160 130 175 145 Q 165 160 150 170 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 180 120 Q 160 110 175 95 Q 190 80 205 95 Q 195 110 180 120 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Heavy water splashes at the base / turbulent bursts -->
+    <path d="M 40 340 Q 20 310 50 300 Q 80 290 90 320 Q 65 350 40 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 120 360 Q 100 330 130 310 Q 160 290 170 330 Q 145 375 120 360 Z" fill="#647484" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 280 330 Q 250 300 290 280 Q 330 260 340 300 Q 310 340 280 330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Swirling water detail lines (Cartesian wave ripples) -->
+    <path d="M 20 380 Q 60 360 100 375" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 160 350 Q 210 320 260 360" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 300 380 Q 340 350 380 370" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 210 240 Q 260 210 310 235" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 270 170 Q 310 150 350 175" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Floating vegetation sucked into the river wave (vivid greens & dark tones) -->
+    <path d="M 80 310 Q 70 290 90 280 Q 110 290 100 310 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 90 295 L 75 270" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 90 295 L 105 270" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M 230 280 Q 220 260 240 250 Q 260 260 250 280 Z" fill="#103217" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 240 265 L 225 245" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 265 L 260 245" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M 320 220 Q 310 200 330 190 Q 350 200 340 220 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 330 205 L 315 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Additional dynamic froth drops -->
+    <circle cx="105" cy="170" r="10" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="145" cy="115" r="8" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="190" cy="70" r="7" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="340" cy="45" r="9" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+  </g>
+</svg>

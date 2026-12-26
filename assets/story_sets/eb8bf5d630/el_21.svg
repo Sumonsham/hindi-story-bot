@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D Cartoon Turbulent River Element -->
+  <g id="turbulent-river">
+    
+    <!-- River Banks (Left & Right) -->
+    <!-- Left Bank Base -->
+    <path d="M 0,220 C 40,230 60,260 80,300 C 95,330 90,370 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Left Bank Cel-shade -->
+    <path d="M 0,250 C 30,265 50,290 65,330 C 75,355 70,380 0,400 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Right Bank Base -->
+    <path d="M 400,200 C 360,220 340,250 310,290 C 290,320 305,370 400,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Right Bank Cel-shade -->
+    <path d="M 400,240 C 375,255 355,280 335,320 C 320,345 330,375 400,400 Z" fill="#184520" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Main Rushing Water Body -->
+    <path d="M 0,220 C 80,230 140,200 200,220 C 260,240 320,210 400,200 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Flowing Water Waves & Cel-shade Layers (Brown & Muddy Tones) -->
+    <!-- Upper Stream Surge -->
+    <path d="M 30,245 C 90,260 150,230 210,255 C 270,280 330,240 375,235 C 375,250 370,265 360,275 C 315,280 260,300 200,285 C 130,270 80,290 30,280 C 15,270 20,255 30,245 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Mid Stream Rapids -->
+    <path d="M 15,310 C 70,300 120,330 180,310 C 240,290 290,320 350,305 C 365,315 375,335 385,350 C 320,370 260,340 190,360 C 120,380 60,350 10,365 C 10,345 10,325 15,310 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Bottom Turbulent Eddy -->
+    <path d="M 0,385 C 80,370 160,400 240,380 C 310,360 360,385 400,380 L 400,400 L 0,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Raging White/Blue Froth & Whirlpools -->
+    <!-- Foam Splash 1 (Left) -->
+    <path d="M 60,265 C 75,250 95,255 105,275 C 115,295 85,305 70,290 C 55,275 45,280 60,265 Z" fill="#8090a0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 70,272 C 78,265 88,268 93,278 C 98,288 84,292 78,284 C 72,276 62,279 70,272 Z" fill="#ffffff" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foam Splash 2 (Center) -->
+    <path d="M 175,235 C 195,215 225,225 235,245 C 245,265 210,285 195,265 C 180,245 155,255 175,235 Z" fill="#8090a0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 187,243 C 197,233 213,237 218,247 C 223,257 203,267 197,259 C 191,251 177,253 187,243 Z" fill="#ffffff" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foam Splash 3 (Right) -->
+    <path d="M 290,265 C 310,245 335,255 345,275 C 355,295 325,315 310,295 C 295,275 270,285 290,265 Z" fill="#8090a0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 302,273 C 312,263 328,267 333,277 C 338,287 318,297 312,289 C 306,281 292,283 302,273 Z" fill="#ffffff" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Swirling Water Current Lines -->
+    <!-- Current Line 1 -->
+    <path d="M 100,240 C 130,225 150,250 180,235" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <!-- Current Line 2 -->
+    <path d="M 230,260 C 270,245 290,270 330,255" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <!-- Current Line 3 -->
+    <path d="M 50,330 C 90,315 120,345 160,330" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <!-- Current Line 4 -->
+    <path d="M 220,335 C 260,320 290,350 330,335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Floating Debris / Water Splashes (Sticks/Bubbles) -->
+    <!-- Floating Stick 1 -->
+    <path d="M 125,290 L 155,298 L 153,304 L 123,296 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <!-- Floating Stick 2 -->
+    <path d="M 265,310 L 295,315 L 293,321 L 263,316 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Small Water Bubbles -->
+    <circle cx="215" cy="305" r="5" fill="#8090a0" stroke="#1b1410" stroke-width="4" />
+    <circle cx="230" cy="315" r="3" fill="#ffffff" stroke="#1b1410" stroke-width="3" />
+    <circle cx="110" cy="335" r="4" fill="#8090a0" stroke="#1b1410" stroke-width="4" />
+    <circle cx="295" cy="245" r="5" fill="#ffffff" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

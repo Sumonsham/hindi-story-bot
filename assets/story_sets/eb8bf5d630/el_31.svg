@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D TV Cartoon: Roaring Brown Rapids (Day) -->
+  <!-- Base water body: deep turbulent river surface -->
+  <path d="M 0 140 Q 100 120 200 140 Q 300 160 400 135 L 400 400 L 0 400 Z" fill="#647484" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <!-- Deep water cel-shadow layer -->
+  <path d="M 0 220 Q 120 200 240 230 Q 330 250 400 210 L 400 400 L 0 400 Z" fill="#103217" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Roaring brown rapids and muddy torrent layers -->
+  <path d="M -10 330 Q 80 270 170 320 Q 280 370 380 300 Q 420 270 410 340 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <!-- Major rushing water waves (brown & tan highlights) -->
+  <path d="M 20 310 Q 70 250 130 300 Q 190 350 250 280 Q 310 210 380 270 L 360 330 Q 300 270 240 330 Q 180 390 110 340 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <path d="M 120 370 Q 170 310 240 350 Q 310 390 370 330 L 390 360 Q 320 420 240 380 Q 160 340 100 390 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Mid-river frothing churning foam shapes -->
+  <path d="M 40 240 Q 70 210 100 240 Q 130 270 160 230 Q 190 190 220 240 Q 250 290 290 230 Q 330 170 370 230 L 350 270 Q 310 220 280 260 Q 250 300 210 260 Q 170 220 140 270 Q 110 320 70 270 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Foreground roaring white-water caps and splashes -->
+  <path d="M 10 370 Q 50 330 90 370 Q 130 410 180 360 Q 230 310 270 370 Q 310 430 360 360 L 380 380 Q 320 450 260 390 Q 200 330 150 400 Q 100 440 40 390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Dynamic splash details and isolated foam chunks -->
+  <path d="M 70 290 Q 90 270 110 290 Q 130 310 110 330 Q 90 350 70 330 Q 50 310 70 290 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 230 300 Q 250 280 270 300 Q 290 320 270 340 Q 250 360 230 340 Q 210 320 230 300 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 320 240 Q 340 220 360 240 Q 380 260 360 280 Q 340 300 320 280 Q 300 260 320 240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 150 210 Q 170 190 190 210 Q 210 230 190 250 Q 170 270 150 250 Q 130 230 150 210 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Sharp rushing wave crests -->
+  <path d="M 0 170 Q 50 150 90 190 Q 130 230 180 170 Q 230 110 290 180 Q 350 250 400 190 L 400 220 Q 340 280 280 210 Q 220 140 170 200 Q 120 260 70 210 Q 30 170 0 200 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Additional chaotic swirl elements for rapid current -->
+  <path d="M 80 150 Q 95 135 110 150 Q 125 165 110 180 Q 95 195 80 180 Q 65 165 80 150 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 280 130 Q 295 115 310 130 Q 325 145 310 160 Q 295 175 280 160 Q 265 145 280 130 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 180 260 Q 195 245 210 260 Q 225 275 210 290 Q 195 305 180 290 Q 165 275 180 260 Z" fill="#647484" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+</svg>

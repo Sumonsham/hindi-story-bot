@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="river-water">
+    <!-- Base muddy water body -->
+    <path d="M 0 150 C 100 130, 300 170, 400 150 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Cel-shade shadow on the water -->
+    <path d="M 0 230 C 120 210, 280 250, 400 230 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Water reflection accents using #8090a0 -->
+    <path d="M 60 270 C 90 265, 130 275, 160 270" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 60 270 C 90 265, 130 275, 160 270" fill="none" stroke="#8090a0" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 230 320 C 270 315, 320 325, 360 320" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 230 320 C 270 315, 320 325, 360 320" fill="none" stroke="#8090a0" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 100 360 C 140 355, 180 365, 220 360" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 100 360 C 140 355, 180 365, 220 360" fill="none" stroke="#8090a0" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Gentle wavy water current lines (#cdb592 and #8e5e44) -->
+    <path d="M 20 180 C 100 170, 200 190, 380 175" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 20 180 C 100 170, 200 190, 380 175" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 40 210 C 150 200, 250 220, 360 205" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 40 210 C 150 200, 250 220, 360 205" fill="none" stroke="#8e5e44" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 10 250 C 120 240, 260 260, 390 245" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 10 250 C 120 240, 260 260, 390 245" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 30 295 C 130 285, 270 305, 370 290" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 30 295 C 130 285, 270 305, 370 290" fill="none" stroke="#8e5e44" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 50 340 C 150 330, 250 350, 350 335" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 50 340 C 150 330, 250 350, 350 335" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 20 380 C 120 375, 220 385, 380 375" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 20 380 C 120 375, 220 385, 380 375" fill="none" stroke="#8e5e44" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Muddy riverbank edge (left) -->
+    <path d="M 0 150 C 30 160, 40 220, 20 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0 150 C 15 160, 20 220, 10 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Muddy riverbank edge (right) -->
+    <path d="M 400 150 C 370 160, 350 210, 380 400 L 400 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 400 150 C 385 160, 375 210, 390 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Tufts of grass / vegetation on left bank (using #154020 and #4f7a4a) -->
+    <path d="M 0 160 C -10 150, 5 140, 15 155 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 10 155 C 5 140, 20 135, 25 150 Z" fill="#154020" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 20 165 C 25 150, 40 155, 35 170 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Tufts of grass / vegetation on right bank -->
+    <path d="M 400 160 C 410 150, 395 140, 385 155 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 390 155 C 395 140, 380 135, 375 150 Z" fill="#154020" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 380 165 C 375 150, 360 155, 365 170 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

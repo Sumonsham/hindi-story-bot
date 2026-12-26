@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="sacred-stone-slab">
+    <!-- Ground / Earth Base -->
+    <path d="M 0 370 Q 200 355 400 370 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 0 380 Q 200 368 400 380 L 400 400 L 0 400 Z" fill="#0a2010" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Ritual Pyre / Base Platform (Ash and Ember Pit) -->
+    <path d="M 120 375 L 280 375 L 260 345 L 140 345 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 135 370 L 265 370 L 252 350 L 148 350 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    
+    <!-- Glowing Embers in Pyre Pit -->
+    <ellipse cx="200" cy="360" rx="45" ry="8" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="185" cy="360" rx="15" ry="4" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="220" cy="360" rx="18" ry="4" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+    <circle cx="160" cy="360" r="3" fill="#ff9933" stroke="#1b1410" stroke-width="3" />
+    <circle cx="245" cy="359" r="4" fill="#ff9933" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Sacred Stone Slab (Primary Seat / Vedi) -->
+    <!-- Support Bricks / Lower Blocks -->
+    <path d="M 100 375 L 140 375 L 135 315 L 105 315 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 105 375 L 135 375 L 132 340 L 108 340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <path d="M 260 375 L 300 375 L 295 315 L 265 315 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 265 375 L 295 375 L 292 340 L 268 340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Main Flat Stone Slab (Top) -->
+    <path d="M 70 315 L 330 315 L 320 270 L 80 270 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+    
+    <!-- Cel-shade / Depth on Slab Front Edge -->
+    <path d="M 75 315 L 325 315 L 320 295 L 80 295 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Weathered Cracks and Texture on Slab Top -->
+    <path d="M 150 270 L 165 290 L 155 315" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 240 270 L 230 285 L 245 300" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="100" y1="285" x2="125" y2="285" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="280" y1="290" x2="305" y2="290" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Ritual Markings (Chandan / Sindoor or Sacred Lines on Stone) -->
+    <path d="M 180 282 L 220 282" fill="none" stroke="#ff9933" stroke-width="5" stroke-linecap="round" />
+    <path d="M 180 290 L 220 290" fill="none" stroke="#ff9933" stroke-width="5" stroke-linecap="round" />
+    <circle cx="200" cy="286" r="5" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Ambient Night Foliage / Bushes behind and around the slab -->
+    <!-- Left Bush -->
+    <path d="M 20 400 L 20 340 Q 30 320 50 330 Q 70 310 90 330 Q 110 320 120 350 L 120 400 Z" fill="#0a2010" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 40 400 L 40 355 Q 55 340 70 360 Q 85 345 100 370 L 100 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Right Bush -->
+    <path d="M 290 400 L 290 350 Q 310 325 330 345 Q 350 325 370 340 Q 390 335 390 370 L 390 400 Z" fill="#0a2010" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 310 400 L 310 365 Q 330 350 350 370 Q 370 355 380 380 L 380 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Separate Stylized Leaves (Richness, Bengali Animation Style) -->
+    <path d="M 50 330 Q 40 310 25 320 Q 35 335 50 330 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 85 315 Q 95 295 110 305 Q 100 320 85 315 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 335 340 Q 345 320 360 330 Q 350 345 335 340 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Scattered Ritual Offering Flowers / Petals near pyre -->
+    <circle cx="160" cy="385" r="6" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+    <circle cx="172" cy="390" r="5" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+    <circle cx="230" cy="388" r="6" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+    <circle cx="245" cy="383" r="5" fill="#ff9933" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

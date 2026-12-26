@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="ghat-steps-element">
+    <!-- Base River and Bank Foundation -->
+    <path d="M 0,220 C 120,210 280,210 400,220 L 400,400 L 0,400 Z" fill="#ffeca8" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Water lap against bottom steps -->
+    <path d="M 0,260 C 100,250 300,270 400,255 L 400,400 L 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Step 1 (Lowest, partially in water) -->
+    <path d="M 40,260 L 360,260 L 370,285 L 30,285 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 40,260 L 360,260 L 360,268 L 40,268 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Brick cracks/details on step 1 -->
+    <path d="M 120,268 L 120,285 M 220,268 L 220,285 M 310,268 L 310,285" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Step 2 -->
+    <path d="M 30,285 L 370,285 L 380,310 L 20,310 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 30,285 L 370,285 L 370,293 L 30,293 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 80,293 L 80,310 M 170,293 L 170,310 M 270,293 L 270,310 M 340,293 L 340,310" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Step 3 -->
+    <path d="M 20,310 L 380,310 L 390,340 L 10,340 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 20,310 L 380,310 L 380,319 L 20,319 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 60,319 L 60,340 M 130,319 L 130,340 M 200,319 L 200,340 M 290,319 L 290,340 M 350,319 L 350,340" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Step 4 (Widest / Main Landing) -->
+    <path d="M 10,340 L 390,340 L 400,375 L 0,375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 10,340 L 390,340 L 390,350 L 10,350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 50,350 L 50,375 M 100,350 L 100,375 M 160,350 L 160,375 M 220,350 L 220,375 M 280,350 L 280,375 M 340,350 L 340,375" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Step 5 (Bottom-most touch screen edge) -->
+    <path d="M 0,375 L 400,375 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0,375 L 400,375 L 400,383 L 0,383 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 70,383 L 70,400 M 140,383 L 140,400 M 210,383 L 210,400 M 300,383 L 300,400" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Left side moss and vegetation bank -->
+    <path d="M 0,220 L 35,220 L 25,270 L 0,280 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0,230 Q 15,220 30,240 Q 15,250 0,260 Z" fill="#22662c" stroke="#1b1410" stroke-width="5" />
+    <!-- Individual Bush Leaves Left -->
+    <path d="M 15,225 C 20,210 35,215 30,230 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 25,235 C 35,225 45,240 35,250 Z" fill="#22662c" stroke="#1b1410" stroke-width="4" />
+    <path d="M 10,250 C 20,245 25,260 15,265 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Right side overgrown bushes and brick ruin fragment -->
+    <path d="M 370,220 L 400,215 L 400,265 L 365,260 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 370,225 Q 385,210 400,230 L 395,250 Q 380,240 370,235 Z" fill="#22662c" stroke="#1b1410" stroke-width="5" />
+    <!-- Individual Bush Leaves Right -->
+    <path d="M 380,215 C 390,200 405,210 395,225 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 365,230 C 375,220 390,235 380,245 Z" fill="#22662c" stroke="#1b1410" stroke-width="4" />
+    <path d="M 385,240 C 400,235 405,255 390,260 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Moss patches on steps (Cel-shaded flat style) -->
+    <path d="M 300,285 Q 320,280 340,285 L 335,295 Q 315,293 305,295 Z" fill="#22662c" stroke="#1b1410" stroke-width="4" />
+    <path d="M 50,310 Q 70,305 85,310 L 80,320 Q 65,318 55,320 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220,340 Q 240,335 260,340 L 255,352 Q 235,350 225,352 Z" fill="#22662c" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Clay water jar (Kalosh) sitting on the ghat steps -->
+    <g id="clay-jar">
+      <path d="M 310,325 C 300,320 295,305 305,295 C 315,285 335,285 345,295 C 355,305 350,320 340,325 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+      <!-- Jar Neck and Rim -->
+      <path d="M 317,285 L 333,285 L 335,278 L 315,278 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="325" cy="278" rx="10" ry="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+      <!-- Cel-shade shadow on jar -->
+      <path d="M 325,290 C 335,290 342,300 340,315 C 335,322 325,325 325,325 C 325,325 315,322 312,312 C 310,302 315,290 325,290 Z" fill="#6e5440" stroke="none" />
+      <path d="M 325,290 C 335,290 342,300 340,315 C 335,322 325,325 325,325 C 325,325 315,322 312,312 C 310,302 315,290 325,290 Z" fill="none" stroke="#1b1410" stroke-width="4" />
+    </g>
+  </g>
+</svg>

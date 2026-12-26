@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Low boundary mud wall with vegetation, Bengali rural cartoon style -->
+  <g id="mud-wall-boundary">
+    
+    <!-- Base wall structure -->
+    <path d="M 10 395 L 15 240 C 60 235, 120 245, 180 238 C 240 242, 310 236, 385 242 L 390 395 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Wall cel-shading / darker tone -->
+    <path d="M 15 240 C 60 235, 120 245, 180 238 C 240 242, 310 236, 385 242 L 387 280 C 310 274, 240 280, 180 276 C 120 282, 60 273, 13 278 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wall top plaster cap (lighter mud/clay) -->
+    <path d="M 12 242 C 60 230, 120 242, 185 235 C 245 238, 310 232, 388 240 L 385 248 C 310 240, 245 246, 185 243 C 120 250, 60 238, 15 250 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Texture patches on wall (cracks/mud bricks) -->
+    <path d="M 70 290 L 95 285 L 90 330 L 65 335 Z" fill="#5c4331" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 220 310 L 260 305 L 255 350 L 215 355 Z" fill="#5c4331" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 310 280 L 340 275 L 345 320 L 315 325 Z" fill="#5c4331" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Moss and lichen patches on the wall -->
+    <path d="M 30 252 C 45 248, 55 260, 45 270 C 30 275, 20 260, 30 252 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 150 245 C 165 240, 175 255, 160 262 C 145 260, 140 248, 150 245 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 280 240 C 295 238, 305 250, 290 258 C 275 255, 270 242, 280 240 Z" fill="#154a22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Base ground / soil mound in front of wall -->
+    <path d="M 0 400 L 0 370 C 80 360, 150 380, 220 372 C 290 380, 350 365, 400 375 L 400 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 370 C 80 360, 150 380, 220 372 C 290 380, 350 365, 400 375 L 400 385 C 350 375, 290 390, 220 382 C 150 390, 80 370, 0 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Lush tropical bush / weeds growing from behind and on the wall -->
+    <!-- Left Bush cluster -->
+    <path d="M 20 245 C 5 220, 25 190, 50 205 C 70 180, 100 200, 95 225 C 120 230, 115 260, 90 250 Z" fill="#154a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 35 240 C 20 220, 35 200, 55 210 C 65 195, 85 205, 80 225 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Center Bush cluster -->
+    <path d="M 140 240 C 130 200, 160 170, 190 190 C 215 165, 250 190, 240 220 C 265 230, 255 260, 225 250 Z" fill="#154a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 160 230 C 150 200, 175 180, 195 195 C 215 180, 235 195, 230 220 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Right Bush cluster -->
+    <path d="M 300 245 C 290 210, 320 185, 345 205 C 370 185, 395 210, 385 235 C 405 245, 395 270, 370 260 Z" fill="#154a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 320 235 C 310 210, 330 195, 350 210 C 365 195, 385 210, 375 235 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Individual Arum / Taro leaves (typical Bengali village flora) -->
+    <!-- Leaf 1 -->
+    <path d="M 75 240 C 70 190, 95 150, 115 160 C 130 170, 110 210, 90 245 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 90 235 C 95 200, 105 170, 112 165" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Leaf 2 -->
+    <path d="M 255 240 C 265 185, 240 145, 220 155 C 205 165, 225 205, 240 245 Z" fill="#154a22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 240 235 C 235 200, 225 170, 218 165" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Small grass blades at the base -->
+    <path d="M 50 380 C 45 340, 55 320, 60 310 C 65 330, 75 350, 85 382 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 120 385 C 115 350, 125 330, 130 320 C 135 340, 145 360, 155 385 Z" fill="#154a22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 135 384 C 138 355, 148 340, 152 330 C 152 350, 158 365, 165 386 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 280 378 C 275 340, 285 320, 290 310 C 295 330, 305 350, 315 380 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 330 377 C 328 345, 335 325, 340 315 C 345 335, 355 355, 360 379 Z" fill="#154a22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Sky reflection/accent highlights or small atmospheric details (stylized clouds/tones using #90a0a8) -->
+    <path d="M 180 200 C 190 190, 210 190, 220 200 C 210 205, 190 205, 180 200 Z" fill="#90a0a8" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

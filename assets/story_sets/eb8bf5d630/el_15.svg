@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="river-debris-day">
+    <!-- Base Water Ripples / Swirls around debris -->
+    <path d="M 20 370 C 80 350, 140 390, 200 370 C 260 350, 320 390, 380 370" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 50 385 C 100 375, 150 395, 220 385 C 290 375, 340 395, 370 385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Foam Cluster 1 (Left) -->
+    <g id="foam-1">
+      <path d="M 40 360 C 30 350, 40 330, 60 330 C 70 320, 90 330, 95 345 C 105 350, 105 370, 90 375 C 70 380, 50 375, 40 360 Z" fill="#708090" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 50 355 C 45 345, 55 338, 65 342" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 70 338 C 80 335, 88 345, 82 355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Foam Cluster 2 (Center-Right) -->
+    <g id="foam-2">
+      <path d="M 270 365 C 260 350, 275 335, 295 338 C 310 325, 335 335, 345 350 C 360 360, 355 380, 335 385 C 310 390, 285 380, 270 365 Z" fill="#708090" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 285 355 C 280 345, 295 340, 305 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 320 342 C 330 340, 340 350, 335 365" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Small Foam Patches -->
+    <path d="M 180 345 C 170 340, 175 330, 190 332 C 200 328, 210 338, 205 350 C 195 355, 185 350, 180 345 Z" fill="#708090" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 120 380 C 115 372, 125 368, 135 372 C 142 370, 148 378, 142 385 C 135 390, 125 388, 120 380 Z" fill="#708090" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Main Twig / Branch 1 (Diagonal, crossing center) -->
+    <g id="twig-1">
+      <!-- Cel shade / underside -->
+      <path d="M 60 320 L 320 280 L 335 295 L 75 335 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Main body -->
+      <path d="M 50 300 C 120 290, 240 270, 330 265 C 340 265, 345 275, 335 285 C 245 295, 125 315, 50 315 C 40 315, 40 300, 50 300 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Bark texture lines -->
+      <path d="M 100 297 L 110 310" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 180 283 L 195 298" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 260 273 L 270 288" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <!-- Small branching twig off main -->
+      <path d="M 200 280 C 210 260, 220 240, 225 235 C 232 232, 238 240, 230 250 C 220 265, 210 280, 205 285 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Secondary Twig (Crosswise, lower left to upper right) -->
+    <g id="twig-2">
+      <path d="M 80 380 C 120 350, 180 320, 280 310 C 295 310, 298 325, 285 330 C 185 345, 125 375, 85 395 C 75 400, 70 385, 80 380 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 140 355 L 155 342" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 210 330 L 222 318" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Floating Thatch / Straw Bundle -->
+    <g id="thatch-bundle">
+      <path d="M 220 350 C 240 335, 280 330, 310 345 C 320 350, 315 365, 300 365 C 270 365, 235 365, 220 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Individual straw lines -->
+      <path d="M 230 352 L 290 342" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 235 358 L 305 348" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 240 362 L 285 358" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Floating Water Hyacinth Leaves (Bengali river vibe) -->
+    <!-- Leaf 1 (Large left) -->
+    <g id="leaf-1">
+      <path d="M 120 330 C 100 310, 80 325, 90 350 C 100 370, 130 370, 140 350 C 150 330, 135 315, 120 330 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cel shade half -->
+      <path d="M 120 330 C 135 315, 150 330, 140 350 C 130 370, 115 370, 120 330 Z" fill="#10401b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Leaf vein -->
+      <path d="M 120 332 C 120 345, 122 355, 125 362" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Leaf 2 (Overlapping twig center) -->
+    <g id="leaf-2">
+      <path d="M 170 300 C 150 280, 130 295, 140 320 C 150 340, 180 340, 190 320 C 200 300, 185 285, 170 300 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 170 300 C 185 285, 200 300, 190 320 C 180 340, 165 340, 170 300 Z" fill="#10401b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 170 302 C 170 315, 172 325, 175 332" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Leaf 3 (Small right) -->
+    <g id="leaf-3">
+      <path d="M 280 290 C 265 275, 250 285, 258 305 C 265 320, 290 320, 298 305 C 305 290, 295 280, 280 290 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 280 290 C 295 280, 305 290, 298 305 C 290 320, 278 320, 280 290 Z" fill="#10401b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 280 292 L 278 312" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Extra small detached debris bits for richness -->
+    <path d="M 70 350 C 65 345, 72 342, 78 348 C 82 352, 75 358, 70 350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 315 325 C 310 320, 320 315, 328 322 C 332 328, 322 332, 315 325 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 200 375 C 205 370, 215 375, 212 382 C 208 388, 198 385, 200 375 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

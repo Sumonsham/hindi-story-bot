@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Distant River Bank Trees for Bengali 2D Cartoon -->
+  <g id="distant-tree-line">
+    
+    <!-- Muddy river bank base -->
+    <path d="M 0 350 Q 150 335 400 345 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0 365 Q 200 355 400 362 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Background distant foliage layer (darker, atmospheric blue-grey greens) -->
+    <path d="M 0 340 L 0 280 Q 25 270 50 280 Q 75 260 110 275 Q 140 250 180 270 Q 215 255 250 275 Q 290 260 330 275 Q 365 255 400 270 L 400 350 Z" fill="#708090" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Mid-distance tree trunks and branches -->
+    <path d="M 60 350 L 55 270" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 120 350 L 125 260" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 190 350 L 185 250" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 270 350 L 275 265" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 340 350 L 335 255" fill="none" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Main dense tree line - Back mass (Dark green #10401b) -->
+    <path d="M -10 320 
+             Q 30 240 70 260 
+             Q 110 220 150 250 
+             Q 190 210 230 245 
+             Q 270 215 310 250 
+             Q 350 220 410 255 
+             L 410 360 L -10 360 Z" 
+          fill="#10401b" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Secondary tree canopy mass and cel-shading shapes (#4f7a4a) -->
+    <path d="M 20 290 Q 50 230 90 250 Q 130 215 170 245 Q 210 210 250 240 Q 290 215 330 245 Q 370 225 390 260 L 390 340 L 20 340 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Individual prominent leafy clumps along the top edge for rich silhouette -->
+    <circle cx="50" cy="245" r="30" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <circle cx="85" cy="235" r="25" fill="#10401b" stroke="#1b1410" stroke-width="5" />
+    
+    <circle cx="130" cy="225" r="35" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <circle cx="160" cy="215" r="28" fill="#10401b" stroke="#1b1410" stroke-width="5" />
+
+    <circle cx="210" cy="220" r="32" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <circle cx="245" cy="230" r="26" fill="#10401b" stroke="#1b1410" stroke-width="5" />
+
+    <circle cx="290" cy="215" r="34" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <circle cx="325" cy="225" r="28" fill="#10401b" stroke="#1b1410" stroke-width="5" />
+    <circle cx="365" cy="235" r="24" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Foreground foliage details / overlapping clumps -->
+    <path d="M 30 270 Q 45 250 65 265 Q 85 245 105 265" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 110 250 Q 130 230 150 250 Q 170 230 190 255" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200 240 Q 220 220 240 245 Q 260 225 280 245" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 290 235 Q 310 215 330 235 Q 350 215 370 240" fill="none" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Sandy earth highlights on the bank -->
+    <path d="M 40 375 Q 150 365 280 372 L 270 385 Q 150 380 50 388 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

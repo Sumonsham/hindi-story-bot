@@ -1,148 +1,5 @@
 [
  {
-  "platform": "youtube",
-  "score": 87,
-  "notes": [
-   "title over 70 letters: the end is hidden in search"
-  ],
-  "added_hashtags": [
-   "#এভাবেইভালোবাসাতৈরিহয়নাটক",
-   "#এভাবেইভালোবাসাতৈরিহয়",
-   "#এভাবেসুন্দরভালোবাসাতৈরিহয়"
-  ],
-  "tags": 9,
-  "keywords": [
-   "এভাবেই ভালোবাসা তৈরি হয় নাটক",
-   "এভাবেই ভালোবাসা তৈরি হয়",
-   "এভাবে সুন্দর ভালোবাসা তৈরি হয়ে গেছে",
-   "এভাবে সুন্দর ভালোবাসা তৈরি হয়ে গেছে নাটক",
-   "এভাবে সুন্দর ভালোবাসা তৈরি হয়"
-  ],
-  "title": "এভাবেই তৈরি হয় আমাদের কার্টুন: bama_balak | পর্দার আড়ালে #Shorts | Bangla Cart",
-  "thumb_click": 8.3,
-  "checklist_score": 86,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    false
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-19T18:32"
- },
- {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️",
-  "checklist_score": 73,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ]
-  ],
-  "at": "2026-12-19T21:50"
- },
- {
-  "platform": "youtube",
-  "score": 74,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "more than 10 hashtags - cut to 10"
-  ],
-  "added_hashtags": [],
-  "tags": 28,
-  "keywords": [
-   "কুয়াশা",
-   "কুয়াশা ছবি",
-   "কুয়াশা রাতে অজানা ভয়",
-   "কুয়াশা রাতে অজানা ভয় পাট ২",
-   "কুয়াশা রাতে মাছ ধরা"
-  ],
-  "title": "কুয়াশা রাতে অলৌকিক সিন্দুক ও ৩টি বরফ হাত! ❄️ | bhuter cartoon | Bangla Cartoon",
-  "thumb_click": 8.3,
-  "checklist_score": 57,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-19T21:52"
- },
- {
   "platform": "facebook",
   "score": 95,
   "notes": [],
@@ -2774,5 +2631,142 @@
    ]
   ],
   "at": "2026-12-26T01:41"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১১: মায়ের শেষযাত্রা - বন্যার নদী 🌊🌺 | সাধক",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-26T11:33"
+ },
+ {
+  "platform": "youtube",
+  "score": 84,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 28,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১১: মায়ের শেষযাত্রা - বন্যার নদী 🌊🌺 | সাধক | bangla mora",
+  "thumb_click": 7.5,
+  "checklist_score": 79,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-26T11:38"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "সাধক বামাক্ষ্যাপা",
+   "সাধক বামাক্ষ্যাপা সিরিয়াল",
+   "সাধক বামাক্ষ্যাপা ফুল মুভি",
+   "সাধক বামাক্ষ্যাপা মুভি",
+   "সাধক বামাক্ষ্যাপা সিনেমা"
+  ],
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১১: মায়ের শেষযাত্রা - বন্যার নদী 🌊🌺 | সাধক #Shorts | Ban",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-26T11:39"
  }
 ]

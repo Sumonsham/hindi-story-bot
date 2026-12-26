@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="bengali-cartoon-muddy-river-surge">
+    <!-- Back base water / deep river layer -->
+    <path d="M 0,220 Q 100,200 200,225 T 400,215 L 400,400 L 0,400 Z" fill="#6a7a8a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Cel shade detail on deep water -->
+    <path d="M 0,260 Q 120,240 220,265 T 400,250 L 400,400 L 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Midground turbulent muddy surge -->
+    <path d="M -10,310 Q 70,260 150,290 T 320,270 Q 370,290 410,260 L 410,400 L -10,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Cel-shading on midground mud -->
+    <path d="M 30,340 Q 110,310 190,330 T 350,320 L 410,340 L 410,400 L -10,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Foreground heavy mud wave -->
+    <path d="M 0,365 Q 80,320 170,350 Q 260,380 340,335 Q 380,315 400,340 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Cel-shade on foreground wave -->
+    <path d="M 0,385 Q 120,360 210,380 T 400,370 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Churning Foamy Waves & Swirls (Beige/Cream #cdb592 and Green accents #123818) -->
+    
+    <!-- Foam cluster left -->
+    <path d="M 30,320 C 15,310 20,290 40,295 C 50,280 75,285 80,305 C 100,300 110,320 90,335 C 70,345 40,340 30,320 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 45,310 C 35,305 45,295 55,302 C 65,298 70,310 60,318 Z" fill="#123818" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foam cluster center-right surge -->
+    <path d="M 160,280 C 140,260 170,230 200,250 C 220,230 255,250 250,275 C 280,275 295,300 270,320 C 240,330 190,320 160,280 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 185,260 C 175,250 195,240 210,255 C 225,245 240,260 230,275 Z" fill="#123818" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 235,285 C 225,275 245,270 255,282 C 265,280 270,295 255,302 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foam cluster right -->
+    <path d="M 310,295 C 300,275 330,265 345,285 C 365,275 385,290 375,315 C 360,335 320,325 310,295 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 330,285 C 322,278 335,272 345,282 C 355,278 362,288 352,296 Z" fill="#123818" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Additional dynamic splashes and ripples -->
+    <path d="M 95,355 C 85,345 105,335 120,350 C 135,340 150,355 140,370 C 120,380 105,370 95,355 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 240,345 C 230,335 245,325 260,340 C 275,330 290,345 280,360 C 265,370 250,360 240,345 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Water Swirl Lines (Vivid cartoon motion lines) -->
+    <path d="M 20,240 Q 50,230 70,250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 120,210 Q 150,195 180,220" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 280,230 Q 310,215 340,240" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 60,380 Q 90,370 110,385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 300,360 Q 330,350 360,375" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  </g>
+</svg>

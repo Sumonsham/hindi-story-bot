@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D TV Cartoon River Bank Mud (Day) -->
+  <g id="river-bank">
+    <!-- Base sloping mud bank -->
+    <path d="M 0,220 Q 150,200 400,160 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Mud bank cel-shade / darker plane -->
+    <path d="M 0,280 Q 180,260 400,220 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Approachable sloping pathway / foot-track in mud -->
+    <path d="M 120,210 Q 180,290 240,400 L 320,400 Q 240,280 170,210 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Water edge silt / lighter mud deposit -->
+    <path d="M 0,205 Q 200,185 400,150 L 400,175 Q 200,210 0,230 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Water strip at the base of the bank (river edge) -->
+    <path d="M 0,350 Q 200,330 400,360 L 400,400 L 0,400 Z" fill="#8090a0" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0,375 Q 200,355 400,380 L 400,400 L 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Rich vegetation: Grass tufts and bushes along the bank -->
+    <!-- Bush group left -->
+    <path d="M 10,215 Q 0,190 25,185 Q 35,165 55,180 Q 75,170 85,195 Q 105,200 95,225 Z" fill="#154020" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 20,210 Q 15,195 30,190 Q 40,180 50,190 Q 60,185 70,205 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Bush group center-left -->
+    <path d="M 130,195 Q 120,165 145,160 Q 160,140 180,160 Q 200,145 215,170 Q 235,175 225,205 Z" fill="#154020" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 145,190 Q 140,175 155,170 Q 170,160 185,175 Q 195,165 210,185 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Bush group right -->
+    <path d="M 310,160 Q 300,130 330,125 Q 350,105 375,130 Q 395,115 410,145 L 390,180 Z" fill="#154020" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 325,150 Q 320,135 340,130 Q 355,120 370,140 Q 385,130 395,155 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Individual separate grass blades and reeds (rich cartoon look) -->
+    <!-- Reeds cluster 1 -->
+    <path d="M 70,210 L 65,120 L 75,120 L 80,210 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 85,215 L 85,130 L 93,130 L 95,215 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 55,205 L 45,140 L 53,140 L 63,205 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Reeds cluster 2 -->
+    <path d="M 245,190 L 240,100 L 248,100 L 255,190 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 260,195 L 265,115 L 273,115 L 270,195 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 230,185 L 220,125 L 228,125 L 238,185 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Reeds cluster 3 -->
+    <path d="M 350,150 L 345,75 L 353,75 L 360,150 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 365,155 L 375,90 L 383,90 L 375,155 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Extra scattered ground weeds / grass patches on the slope -->
+    <path d="M 110,240 Q 115,220 125,245 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 120,242 Q 130,225 135,248 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 200,280 Q 210,260 215,285 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 212,282 Q 220,265 225,288 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 290,230 Q 295,210 305,235 Z" fill="#154020" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Mud texture details (small clumps/cracks) drawn as distinct shapes -->
+    <path d="M 50,260 Q 65,255 70,265 Q 55,270 50,260 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180,330 Q 195,325 205,335 Q 190,342 180,330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 300,280 Q 315,275 325,285 Q 310,292 300,280 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

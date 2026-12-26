@@ -7441,7 +7441,8 @@
   "title_test": {
    "result": "kept",
    "views": 119
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-21T21:11+00:00",
@@ -7727,7 +7728,8 @@
   "title_test": {
    "result": "kept",
    "views": 68
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-23T21:40+00:00",
@@ -7860,11 +7862,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 87,
+   "views": 110,
    "length_s": 1108,
-   "yt_views": 87,
+   "yt_views": 110,
    "yt_analytics_wait": true,
-   "checked": "2026-12-25T19:36+00:00"
+   "checked": "2026-12-26T19:36+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7905,11 +7907,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 34,
+   "views": 43,
    "length_s": 514,
-   "yt_views": 34,
+   "yt_views": 43,
    "yt_analytics_wait": true,
-   "checked": "2026-12-25T19:36+00:00"
+   "checked": "2026-12-26T19:36+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7999,6 +8001,10 @@
    "yt_views": 6,
    "yt_analytics_wait": true,
    "checked": "2026-12-26T07:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 60
   }
  },
  {
@@ -8031,7 +8037,16 @@
   "fb_reel": "1159370546990918",
   "fb_story": "937556899382997",
   "fb_reel2": "3138099525102856",
-  "coloring": "122144077748735948"
+  "coloring": "122144077748735948",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 33,
+   "length_s": 819,
+   "yt_views": 33,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-26T19:36+00:00"
+  }
  },
  {
   "date": "2026-12-26T01:41+00:00",
@@ -8094,5 +8109,54 @@
   "fb_reel": "1546881064167434",
   "fb_story": "1060474613756191",
   "yt_short": "TdATgZbJEdQ"
+ },
+ {
+  "date": "2026-12-26T22:38+00:00",
+  "lang": "bn",
+  "slot": "2026-12-27@7",
+  "pending_comments": [
+   {
+    "id": "1842020823723621",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1642623770954273"
+   },
+   {
+    "id": "2849896318862372",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1642623770954273"
+   },
+   {
+    "id": "1642623770954273",
+    "text": "হরেন কাকার ভুল ভাঙা আপনার কেমন লাগল? কমেন্টে জানান! 💬✨\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1842020823723621",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1642623770954273"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep ১৫",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "প্রীতম"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "সৎ পরিশ্রম ও বাস্তব অভিজ্ঞতার মেধা সব সময় অহংকারকে পরাজিত করে।",
+  "title_b": "প্লাস্টিক মোড়ানো সোফা ও গরীব ছেলের মেধার লড়াই! 🛋️❄️",
+  "question_post": null,
+  "facebook": "1642623770954273",
+  "youtube": "50gacQQ0880",
+  "fb_reel": "1842020823723621",
+  "fb_story": "2082205289833600",
+  "fb_reel2": "2849896318862372",
+  "coloring": "122144168510735948"
  }
 ]

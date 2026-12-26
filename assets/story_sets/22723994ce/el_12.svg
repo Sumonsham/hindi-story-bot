@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bhares-scene">
+    <!-- Ground surface -->
+    <path d="M0 350 Q200 330 400 350 L400 400 L0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Fallen green leaves in background -->
+    <path d="M80 370 Q70 350 90 340 Q110 355 100 375 Z" fill="#32cd32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M310 365 Q330 355 320 340 Q300 350 295 365 Z" fill="#32cd32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- ========================================== -->
+    <!-- BHARE 1: Left (Behind, tilted slightly) -->
+    <!-- ========================================== -->
+    <g id="bhare-left">
+      <!-- Rim interior (dark) -->
+      <ellipse cx="110" cy="220" rx="28" ry="8" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+      <!-- Main body (Unglazed clay) -->
+      <path d="M 82 220 Q 75 300 95 375 L 125 375 Q 145 300 138 220 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cel-shade shadow on right side -->
+      <path d="M 115 220 Q 128 300 125 375 L 125 375 Q 145 300 138 220 Z" fill="#6e5440" opacity="0.6"/>
+      <!-- Rim top edge -->
+      <ellipse cx="110" cy="220" rx="28" ry="9" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+      <!-- Characteristic ridges of a bhare -->
+      <path d="M 84 250 Q 110 258 136 250" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 88 290 Q 110 298 132 290" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 91 330 Q 110 338 129 330" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <!-- Highlight spot -->
+      <path d="M 95 240 Q 93 270 98 275" fill="none" stroke="#fffacd" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- BHARE 2: Right (Foreground, upright) -->
+    <!-- ========================================== -->
+    <g id="bhare-right">
+      <!-- Rim interior -->
+      <ellipse cx="260" cy="180" rx="35" ry="10" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+      <!-- Main body -->
+      <path d="M 225 180 Q 215 280 238 385 L 282 385 Q 305 280 295 180 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cel-shade shadow on right side -->
+      <path d="M 268 180 Q 288 280 282 385 L 282 385 Q 305 280 295 180 Z" fill="#6e5440" opacity="0.6"/>
+      <!-- Rim top edge -->
+      <ellipse cx="260" cy="180" rx="35" ry="11" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+      <!-- Characteristic ridges -->
+      <path d="M 229 215 Q 260 224 291 215" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 233 260 Q 260 269 287 260" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 236 310 Q 260 319 284 310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 237 350 Q 260 358 283 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <!-- Highlight spot -->
+      <path d="M 240 200 Q 237 240 244 245" fill="none" stroke="#fffacd" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- BHARE 3: Center-Front (Leaning on Right one)-->
+    <!-- ========================================== -->
+    <g id="bhare-center">
+      <!-- Rim interior -->
+      <ellipse cx="185" cy="255" rx="32" ry="9" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+      <!-- Main body -->
+      <path d="M 153 255 Q 145 330 170 395 L 205 395 Q 230 330 217 255 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cel-shade shadow on right side -->
+      <path d="M 190 255 Q 215 330 205 395 L 205 395 Q 230 330 217 255 Z" fill="#8e5e44" opacity="0.6"/>
+      <!-- Rim top edge -->
+      <ellipse cx="185" cy="255" rx="32" ry="10" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+      <!-- Characteristic ridges -->
+      <path d="M 157 285 Q 185 293 213 285" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 161 325 Q 185 333 209 325" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 165 365 Q 185 372 205 365" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <!-- Highlight spot -->
+      <path d="M 164 270 Q 161 300 167 305" fill="none" stroke="#fffacd" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Foreground extra leaves to integrate into the scene -->
+    <path d="M 50 380 Q 40 360 65 350 Q 85 365 70 385 Z" fill="#32cd32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 330 375 Q 350 355 375 370 Q 360 390 340 385 Z" fill="#32cd32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 345 375 Q 360 365 355 355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 55 365 Q 45 355 50 345" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

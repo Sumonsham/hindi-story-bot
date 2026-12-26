@@ -1638,5 +1638,93 @@
    }
   },
   "facebook": {}
+ },
+ "bVTDhbankng": {
+  "title": "হলুদ দেওয়ালের গোপন রহস্য 🎨 | Yellow Wall Mystery | Bangla Cartoon Golpo ২০২৬",
+  "date": "2026-12-22T21:31",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 32,
+   "watch_min": 10,
+   "avg_s": 16,
+   "avg_pct": 2.1,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 87.5,
+    "YT_SEARCH": 6.2,
+    "SUBSCRIBER": 3.1,
+    "YT_OTHER_PAGE": 3.1,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 21,
+   "at_25pct": 4.0,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 8.0
+   }
+  },
+  "facebook": {}
+ },
+ "rUAOA2y7Aoo": {
+  "title": "নলেন গুড় এক্সপ্রেস | Winter Magic Train Mystery! 🚂❄️ | Bangla Cartoon Golpo ২০২৬",
+  "date": "2026-12-23T00:27",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 165,
+   "watch_min": 149,
+   "avg_s": 52,
+   "avg_pct": 6.2,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 92.1,
+    "SUBSCRIBER": 3.0,
+    "YT_OTHER_PAGE": 3.0,
+    "YT_SEARCH": 1.2,
+    "NO_LINK_OTHER": 0.6
+   },
+   "curve_points": 100,
+   "at_25pct": 5.0,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 4.3
+   }
+  },
+  "facebook": {}
+ },
+ "UPxwqTROJ7I": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৮: কৌশিকী অমাবস্যার রাতে মা তারার দর্শন 🌺",
+  "date": "2026-12-23T10:05",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 39,
+   "watch_min": 31,
+   "avg_s": 49,
+   "avg_pct": 6.2,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 92.3,
+    "SUBSCRIBER": 7.7,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 78,
+   "at_25pct": 8.8,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 5.9
+   }
+  },
+  "facebook": {}
  }
 }

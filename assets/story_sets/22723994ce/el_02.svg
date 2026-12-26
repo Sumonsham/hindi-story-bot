@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Tea Stall Wooden Bench (Night) -->
+  <g id="bench-element">
+    <!-- Ground / Dirt floor at the base -->
+    <path d="M 10 380 Q 200 375 390 380 L 395 400 L 5 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 40 385 Q 150 382 360 388" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Left Leg (Rear) -->
+    <path d="M 70 250 L 95 250 L 85 385 L 65 385 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 70 250 L 80 250 L 75 385 L 65 385 Z" fill="#64483a" stroke="none" />
+
+    <!-- Right Leg (Rear) -->
+    <path d="M 305 250 L 330 250 L 335 385 L 315 385 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 305 250 L 315 250 L 320 385 L 315 385 Z" fill="#64483a" stroke="none" />
+
+    <!-- Left Leg (Front) -->
+    <path d="M 50 240 L 80 240 L 70 390 L 45 390 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 50 240 L 60 240 L 55 390 L 45 390 Z" fill="#5a4232" stroke="none" />
+
+    <!-- Right Leg (Front) -->
+    <path d="M 320 240 L 350 240 L 355 390 L 330 390 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 320 240 L 330 240 L 335 390 L 330 390 Z" fill="#5a4232" stroke="none" />
+
+    <!-- Support Cross-beams under seat -->
+    <path d="M 75 310 L 325 310 L 325 330 L 75 330 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 75 310 L 325 310 L 325 318 L 75 318 Z" fill="#64483a" stroke="none" />
+
+    <!-- Main Bench Seat (Thick Wooden Planks stacked) -->
+    <!-- Plank 1 (Front edge) -->
+    <path d="M 30 230 L 370 230 L 370 255 L 30 255 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Cel shade under front plank -->
+    <path d="M 30 250 L 370 250 L 370 255 L 30 255 Z" fill="#5a4232" stroke="none" />
+
+    <!-- Plank 2 -->
+    <path d="M 30 205 L 370 205 L 370 230 L 30 230 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30 225 L 370 225 L 370 230 L 30 230 Z" fill="#64483a" stroke="none" />
+
+    <!-- Plank 3 -->
+    <path d="M 30 180 L 370 180 L 370 205 L 30 205 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30 200 L 370 200 L 370 205 L 30 205 Z" fill="#5a4232" stroke="none" />
+
+    <!-- Plank 4 (Back edge) -->
+    <path d="M 30 155 L 370 155 L 370 180 L 30 180 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30 175 L 370 175 L 370 180 L 30 180 Z" fill="#64483a" stroke="none" />
+
+    <!-- Peeling Brown Paint Flakes / Patches and Wood Grain Details -->
+    <!-- Paint patch 1 -->
+    <path d="M 60 165 C 75 160, 90 170, 80 185 C 70 190, 50 180, 60 165 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 65 170 C 72 168, 78 175, 74 180 C 68 182, 60 175, 65 170 Z" fill="#ff8c00" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Paint patch 2 -->
+    <path d="M 150 190 C 170 185, 195 195, 180 215 C 165 220, 140 210, 150 190 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+    <path d="M 155 195 C 168 193, 182 202, 172 210 C 160 212, 148 202, 155 195 Z" fill="#ff8c00" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Paint patch 3 -->
+    <path d="M 260 215 C 280 210, 310 220, 295 240 C 280 245, 250 235, 260 215 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+    <path d="M 268 220 C 278 218, 292 225, 284 235 C 274 238, 260 230, 268 220 Z" fill="#ff8c00" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Paint patch 4 (Front plank peel) -->
+    <path d="M 100 238 C 120 235, 140 242, 130 252 C 115 255, 90 248, 100 238 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 105 241 C 115 240, 128 245, 122 250 C 112 252, 100 245, 105 241 Z" fill="#ff8c00" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Additional wood cracks and knots -->
+    <path d="M 220 160 Q 225 170 215 180" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <circle cx="218" cy="170" r="4" fill="#1b1410" stroke="none" />
+
+    <path d="M 110 210 Q 115 215 105 220" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <circle cx="110" cy="215" r="3" fill="#1b1410" stroke="none" />
+
+    <path d="M 310 190 Q 320 195 315 205" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Glowing warm light cast on the bench surface from bottom/side (night atmosphere hint) -->
+    <path d="M 40 240 Q 200 250 360 240 L 350 248 Q 200 258 50 248 Z" fill="#ff8c00" stroke="#1b1410" stroke-width="4" opacity="0.85" stroke-linejoin="round" />
+
+    <!-- Additional rich texture details: protruding wooden pegs / nails -->
+    <circle cx="50" cy="167" r="4" fill="#1b1410" stroke="#7a6650" stroke-width="2" />
+    <circle cx="350" cy="167" r="4" fill="#1b1410" stroke="#7a6650" stroke-width="2" />
+    <circle cx="50" cy="242" r="4" fill="#1b1410" stroke="#7a6650" stroke-width="2" />
+    <circle cx="350" cy="242" r="4" fill="#1b1410" stroke="#7a6650" stroke-width="2" />
+
+    <!-- Foliage / Night Bush creeping up behind the left leg (Bengali rural night vibe) -->
+    <path d="M 20 400 L 25 330 C 30 310, 45 300, 60 310 L 65 400 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 10 400 L 20 350 C 25 330, 40 320, 50 330 L 45 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Individual leaf shapes on the bush -->
+    <path d="M 35 320 C 20 310, 25 290, 45 300 C 55 310, 50 325, 35 320 Z" fill="#1b4d2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 50 310 C 65 300, 75 315, 65 330 C 50 335, 45 320, 50 310 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 25 340 C 5 335, 10 315, 30 325 C 40 335, 35 345, 25 340 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,12 +1,12 @@
 {
- "day": "2026-12-20",
+ "day": "2026-12-27",
  "rules": {
-  "writer": "Ensure all story pitches clearly outline central character motivations and regional details before script approval.",
-  "editor": "Maintain strict zero-error checks on Bengali subtitles while keeping line delivery speeds optimal.",
-  "art": "Mandate mandatory re-checks on all AI inspector-flagged clips involving weather, hand-face, and float adjustments.",
-  "sound": "Verify that all returning character themes play correctly in every episode score.",
-  "voice": "Ensure all character dialogue emotional tones match the storyboard context perfectly.",
-  "thumbnail": "Review all video titles and metadata to remove redundant tags and ensure character accuracy."
+  "writer": "Ensure all story scripts are written and finalized ahead of time to avoid last-minute production delays.",
+  "editor": "Maintain zero spelling errors and strictly monitor dialogue delivery speed across all video clips.",
+  "art": "Thoroughly review AI-inspected clips for weather, hand_face, float, and scale anomalies before final rendering.",
+  "sound": "Consistently incorporate specific signature musical themes for all returning characters in every episode.",
+  "voice": "Verify that all voice lines match the required emotional tone and that dialogue adjustments are properly applied.",
+  "thumbnail": "Keep titles and themes engaging to consistently maintain high viewer panel ratings and audience engagement."
  },
- "summary_bn": "এই সপ্তাহে আমাদের কার্টুন প্রোডাকশন হাউসে প্রতিটি পর্বের এআই পরিবর্ধন, সাবটাইটেল এবং সাউন্ড ডিজাইন নিখুঁতভাবে সম্পন্ন হয়েছে। দর্শকের গড় রেটিং সন্তোষজনক এবং নীতি-অফিসার কিছু অতিরিক্ত ট্যাগ সফলভাবে অপসারণ করেছেন।"
+ "summary_bn": "এই সপ্তাহে আমাদের অ্যানিমেশন প্রযোজনা সংস্থায় সব বিভাগের কাজ অত্যন্ত সফলভাবে সম্পন্ন হয়েছে। এআই পরিদর্শক ক্লিপগুলোর ত্রুটিগুলো নিরাপদে সংশোধন করেছে এবং দর্শক প্যানেল থেকেও খুব ভালো রেটিং পাওয়া গেছে। আগামী সপ্তাহে গল্পের সময়মতো প্রস্তুতি এবং সুরের ধারাবাহিকতা বজায় রাখার ওপর আরও জোর দেওয়া হবে।"
 }

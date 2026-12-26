@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Thatched Eave / Roof Overhang of a Bengali Mud House (Day) -->
+  <g stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- UPPER MUD WALL BASE (supporting the eave) -->
+    <path d="M 60 400 L 60 270 Q 200 280 340 270 L 340 400 Z" fill="#cdb592" />
+    <path d="M 75 400 L 75 285 Q 200 295 325 285 L 325 400 Z" fill="#8e5e44" /> <!-- wall shadow/shade -->
+    
+    <!-- BAMBOO RAFTERS & SUPPORTS UNDER EAVE -->
+    <g fill="#cdb592">
+      <path d="M 90 270 L 70 200 L 85 195 L 105 270 Z" />
+      <path d="M 160 272 L 140 200 L 155 195 L 175 272 Z" />
+      <path d="M 230 272 L 210 200 L 225 195 L 245 272 Z" />
+      <path d="M 300 270 L 280 200 L 295 195 L 315 270 Z" />
+    </g>
+    <!-- Rafter Cel-shading -->
+    <g fill="#8e5e44" stroke="none">
+      <path d="M 95 270 L 79 205 L 85 195 L 105 270 Z" />
+      <path d="M 165 272 L 149 205 L 155 195 L 175 272 Z" />
+      <path d="M 235 272 L 219 205 L 225 195 L 245 272 Z" />
+      <path d="M 305 270 L 289 205 L 295 195 L 315 270 Z" />
+    </g>
+    <!-- Rafter Outlines -->
+    <path d="M 90 270 L 70 200 L 85 195 L 105 270 Z M 160 272 L 140 200 L 155 195 L 175 272 Z M 230 272 L 210 200 L 225 195 L 245 272 Z M 300 270 L 280 200 L 295 195 L 315 270 Z" fill="none" stroke="#1b1410" stroke-width="5" />
+
+    <!-- MAIN THATCHED ROOF OVERHANG (Base shape) -->
+    <path d="M 20 200 Q 200 120 380 200 L 360 250 Q 200 180 40 250 Z" fill="#6e5440" />
+
+    <!-- THATCH LAYERS (Rich textured straw segments overlapping) -->
+    <!-- Deepest/Top Thatch Layer -->
+    <path d="M 30 190 Q 200 110 370 190 L 380 215 Q 200 145 20 215 Z" fill="#cdb592" />
+    
+    <!-- Mid Thatch Layer with individual straw bunch shapes -->
+    <path d="M 25 210 Q 200 140 375 210 L 365 235 Q 200 170 35 235 Z" fill="#fffa82" />
+    
+    <!-- Lower Thatch Overhang Layer -->
+    <path d="M 35 230 Q 200 165 365 230 L 350 265 Q 200 200 50 265 Z" fill="#cdb592" />
+    
+    <!-- Cel-shade underneath the thatch overhang -->
+    <path d="M 50 265 Q 200 200 350 265 L 340 275 Q 200 210 60 275 Z" fill="#6e5440" />
+
+    <!-- INDIVIDUAL STRAW LOCKS & TEXTURE DETAILS -->
+    <g fill="#8e5e44">
+      <path d="M 50 215 L 40 238 L 52 235 Z" />
+      <path d="M 80 210 L 75 242 L 88 238 Z" />
+      <path d="M 110 205 L 105 235 L 118 233 Z" />
+      <path d="M 150 202 L 148 240 L 160 237 Z" />
+      <path d="M 190 201 L 195 245 L 208 240 Z" />
+      <path d="M 230 202 L 235 240 L 248 237 Z" />
+      <path d="M 270 205 L 278 235 L 290 232 Z" />
+      <path d="M 310 210 L 315 242 L 328 238 Z" />
+      <path d="M 345 215 L 355 238 L 365 235 Z" />
+    </g>
+
+    <!-- Front edge straw fringe (Jagged thatch ends characteristic of Bengali huts) -->
+    <path d="M 40 265 
+             L 50 282 L 60 267 L 72 285 L 85 269 L 98 288 L 110 270 
+             L 125 290 L 138 272 L 152 291 L 165 273 L 180 293 L 195 272 
+             L 210 293 L 225 273 L 238 291 L 252 272 L 265 290 L 278 270 
+             L 292 288 L 305 269 L 318 285 L 330 267 L 340 282 L 350 265 Z" fill="#cdb592" />
+
+    <!-- Fringe Cel-shading -->
+    <path d="M 45 275 L 50 282 L 55 276 
+             L 67 278 L 72 285 L 77 277 
+             L 90 280 L 98 288 L 104 279 
+             L 118 282 L 125 290 L 131 281 
+             L 145 282 L 152 291 L 159 282 
+             L 172 284 L 180 293 L 188 282 
+             L 202 282 L 210 293 L 218 282 
+             L 230 282 L 238 291 L 245 281 
+             L 258 281 L 265 290 L 272 280 
+             L 285 279 L 292 288 L 298 278 
+             L 312 277 L 318 285 L 324 275 
+             L 335 274 L 340 282 L 345 273 Z" fill="#8e5e44" stroke="none" />
+
+    <!-- OVERHANGNG TROPICAL FOLIAGE (Banana/Palm leaf accents typical in rural Bengal) -->
+    <g>
+      <!-- Leaf 1 (Left) -->
+      <path d="M 20 200 Q 5 240 -10 280 Q 20 270 45 230 Z" fill="#008000" />
+      <path d="M 20 200 Q 5 240 -10 280 Q 10 265 25 230 Z" fill="#4f7a4a" stroke="none" />
+      <path d="M 20 200 Q 5 240 -10 280 Q 20 270 45 230 Z" fill="none" stroke="#1b1410" stroke-width="5" />
+      
+      <!-- Leaf 2 (Right drooping) -->
+      <path d="M 370 190 Q 390 235 415 275 Q 385 260 350 220 Z" fill="#008000" />
+      <path d="M 370 190 Q 390 235 415 275 Q 395 250 370 215 Z" fill="#4f7a4a" stroke="none" />
+      <path d="M 370 190 Q 390 235 415 275 Q 385 260 350 220 Z" fill="none" stroke="#1b1410" stroke-width="5" />
+    </g>
+
+  </g>
+</svg>

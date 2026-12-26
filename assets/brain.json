@@ -1,9 +1,9 @@
 {
  "yt_words": {
   "পরিবারের": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "অমূল্য": {
    "days": 3,
@@ -26,9 +26,9 @@
    "last": "2026-12-26"
   },
   "gopal": {
-   "days": 18,
+   "days": 19,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "প্রশ্নের": {
    "days": 5,
@@ -101,9 +101,9 @@
    "last": "2026-12-05"
   },
   "bhar": {
-   "days": 18,
+   "days": 19,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "মাছের": {
    "days": 5,
@@ -141,9 +141,9 @@
    "last": "2026-12-05"
   },
   "গেল": {
-   "days": 12,
+   "days": 13,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "প্রাণ": {
    "days": 5,
@@ -201,9 +201,9 @@
    "last": "2026-12-09"
   },
   "funny": {
-   "days": 6,
+   "days": 7,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "দোকানে": {
    "days": 2,
@@ -241,9 +241,9 @@
    "last": "2026-12-11"
   },
   "animation": {
-   "days": 12,
+   "days": 13,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ভাঁড়ের": {
    "days": 12,
@@ -301,9 +301,9 @@
    "last": "2026-12-09"
   },
   "ভোজ": {
-   "days": 12,
+   "days": 13,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রানিও": {
    "days": 5,
@@ -321,9 +321,9 @@
    "last": "2026-12-09"
   },
   "খেয়ে": {
-   "days": 9,
+   "days": 10,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বিশাল": {
    "days": 2,
@@ -596,9 +596,9 @@
    "last": "2026-12-09"
   },
   "animated": {
-   "days": 9,
+   "days": 10,
    "first": "2026-12-02",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "মন্ত্রীকে": {
    "days": 6,
@@ -776,9 +776,9 @@
    "last": "2026-12-09"
   },
   "moral": {
-   "days": 9,
+   "days": 10,
    "first": "2026-12-05",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বিপদের": {
    "days": 5,
@@ -816,9 +816,9 @@
    "last": "2026-12-15"
   },
   "নিয়ে": {
-   "days": 7,
+   "days": 8,
    "first": "2026-12-05",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বন্ধু": {
    "days": 5,
@@ -891,9 +891,9 @@
    "last": "2026-12-11"
   },
   "গোপালের": {
-   "days": 11,
+   "days": 12,
    "first": "2026-12-06",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "দোকান": {
    "days": 7,
@@ -936,9 +936,9 @@
    "last": "2026-12-08"
   },
   "দুই": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-07",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ধরে": {
    "days": 5,
@@ -1041,9 +1041,9 @@
    "last": "2026-12-24"
   },
   "house": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-07",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "raz": {
    "days": 5,
@@ -1116,9 +1116,9 @@
    "last": "2026-12-08"
   },
   "প্রথম": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-07",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "হয়ে": {
    "days": 2,
@@ -1181,9 +1181,9 @@
    "last": "2026-12-24"
   },
   "আসল": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-09",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "emotional": {
    "days": 4,
@@ -1270,120 +1270,10 @@
    "first": "2026-12-15",
    "last": "2026-12-21"
   },
-  "ভাবিনি": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "grandma": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "apshagun": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "dihaner": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "পুরোনো": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "বিপদে": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "হবে": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "ভুতুড়ে": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "ভর্তা": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "পড়লেন": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "गर्मियों": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "movie": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "শত্রুদের": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "পিঠে": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "বছরের": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "boroi": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
   "ghost": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-15",
-   "last": "2026-12-26"
-  },
-  "বাঁচাবে": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "করাল": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "জমি": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "একটি": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "পারবে": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
-  },
-  "তুলল": {
-   "days": 1,
-   "first": "2026-12-15",
-   "last": "2026-12-15"
+   "last": "2026-12-27"
   },
   "কাফেলা": {
    "days": 1,
@@ -1411,9 +1301,9 @@
    "last": "2026-12-15"
   },
   "দিন": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-15",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "wala": {
    "days": 2,
@@ -1501,9 +1391,9 @@
    "last": "2026-12-15"
   },
   "চোর": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-15",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রসের": {
    "days": 1,
@@ -1641,9 +1531,9 @@
    "last": "2026-12-15"
   },
   "mystery": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-15",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "শুরু": {
    "days": 2,
@@ -2216,14 +2106,14 @@
    "last": "2026-12-24"
   },
   "চাইতে": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-22",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "একটু": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-22",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বাংলাগল্প": {
    "days": 4,
@@ -2236,9 +2126,9 @@
    "last": "2026-12-25"
   },
   "বাড়ি": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-22",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "even": {
    "days": 1,
@@ -2336,9 +2226,9 @@
    "last": "2026-12-22"
   },
   "এসে": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-22",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "one": {
    "days": 4,
@@ -2346,9 +2236,9 @@
    "last": "2026-12-25"
   },
   "পানি": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-22",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bhootya": {
    "days": 2,
@@ -2426,9 +2316,9 @@
    "last": "2026-12-26"
   },
   "@bengalifairytales": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-23",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "other": {
    "days": 2,
@@ -2466,9 +2356,9 @@
    "last": "2026-12-24"
   },
   "appétit": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-23",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "shuttlecock": {
    "days": 2,
@@ -2496,9 +2386,9 @@
    "last": "2026-12-24"
   },
   "bon": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-23",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bhute": {
    "days": 2,
@@ -2521,9 +2411,9 @@
    "last": "2026-12-26"
   },
   "বোনাপেটি": {
-   "days": 4,
+   "days": 5,
    "first": "2026-12-23",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "newrobo": {
    "days": 2,
@@ -2531,14 +2421,14 @@
    "last": "2026-12-26"
   },
   "গ্রাম": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-24",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "অসন্তুষ্ট": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-24",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "akasher": {
    "days": 2,
@@ -2551,9 +2441,9 @@
    "last": "2026-12-26"
   },
   "ছিল": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-24",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "আকাশের": {
    "days": 1,
@@ -2566,9 +2456,9 @@
    "last": "2026-12-24"
   },
   "পুরো": {
-   "days": 3,
+   "days": 4,
    "first": "2026-12-24",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "maya": {
    "days": 2,
@@ -2586,19 +2476,19 @@
    "last": "2026-12-25"
   },
   "ফেলবে": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ছিল…": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "kali": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "suitcase": {
    "days": 1,
@@ -2606,24 +2496,24 @@
    "last": "2026-12-25"
   },
   "eating": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "পাড়ায়": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বাপের": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "মুরগি": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "captive": {
    "days": 1,
@@ -2631,9 +2521,9 @@
    "last": "2026-12-25"
   },
   "দেখলেই": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "abhayaranya": {
    "days": 1,
@@ -2641,9 +2531,9 @@
    "last": "2026-12-25"
   },
   "krishna": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "স্যুটকেস": {
    "days": 1,
@@ -2656,9 +2546,9 @@
    "last": "2026-12-25"
   },
   "maakali": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "moner": {
    "days": 1,
@@ -2666,44 +2556,44 @@
    "last": "2026-12-25"
   },
   "maa": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "থাকবি": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "পেয়ে": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "শিয়াল": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "3danimation": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "fuunyshorts": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "প্রশ্ন": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ডাইনিদের": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বিধবার": {
    "days": 1,
@@ -2721,9 +2611,9 @@
    "last": "2026-12-25"
   },
   "আমার": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "chor": {
    "days": 1,
@@ -2761,14 +2651,14 @@
    "last": "2026-12-25"
   },
   "সোজা": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "butter": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ssoftoons": {
    "days": 1,
@@ -2781,9 +2671,9 @@
    "last": "2026-12-25"
   },
   "caught": {
-   "days": 2,
+   "days": 3,
    "first": "2026-12-25",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "water": {
    "days": 1,
@@ -2801,14 +2691,14 @@
    "last": "2026-12-25"
   },
   "udanta": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "চায়": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "rajniti": {
    "days": 1,
@@ -2816,9 +2706,9 @@
    "last": "2026-12-26"
   },
   "faysal": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রাজনীতি": {
    "days": 1,
@@ -2826,14 +2716,14 @@
    "last": "2026-12-26"
   },
   "নাই": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "সততার": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "robiul": {
    "days": 1,
@@ -2841,14 +2731,14 @@
    "last": "2026-12-26"
   },
   "flying": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "আগে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "karaal": {
    "days": 1,
@@ -2856,19 +2746,19 @@
    "last": "2026-12-26"
   },
   "সোফা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "৩টা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "পরীক্ষা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "sekh": {
    "days": 1,
@@ -2876,19 +2766,19 @@
    "last": "2026-12-26"
   },
   "wedding": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "চাচার": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বরকত": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "16+": {
    "days": 1,
@@ -2901,54 +2791,54 @@
    "last": "2026-12-26"
   },
   "চাচা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "চাকরির": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "কাঠেই": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "একই": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ghara": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "hunted": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "দেয়": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "লাখ": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "ভুতের": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "universe": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "sathi": {
    "days": 1,
@@ -2956,19 +2846,19 @@
    "last": "2026-12-26"
   },
   "পরে": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "পুরা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "পরীক্ষার": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "palli": {
    "days": 1,
@@ -2976,29 +2866,139 @@
    "last": "2026-12-26"
   },
   "natia": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "বিয়ে🤣": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "পার্ট": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "টাকা": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "agun": {
    "days": 1,
    "first": "2026-12-26",
    "last": "2026-12-26"
+  },
+  "দেখান": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "চুটকির": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "preeti": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "heme": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "niloy": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "shahed": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "দুটি": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "ভৌতিকভিডিও": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "হাঁইটা": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "naf": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "কইলো": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "prothom": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "নম্বর": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "আঠারো": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "দেখার": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "পাত্রী": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "premer": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "alamgir": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "আমারে": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "khaufnamastudio": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "প্রেমের": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
+  },
+  "দাঁত": {
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
   }
  },
  "yt_seen": {
@@ -4145,8 +4145,8 @@
   "saTVBfDS72k": {
    "title": "একটু পানি চাইতে এসে সব পানি নিয়ে গেল 😱 |Bangla Moral Story",
    "first": "2026-12-22",
-   "views": 2142244,
-   "last": "2026-12-26"
+   "views": 2145698,
+   "last": "2026-12-27"
   },
   "v_8KJX-xWNI": {
    "title": "\"নিজের বাড়ি\"। #bengalistory #2danimation #বাংলা_গল্প #বাংলাগল্প #emotionalstory",
@@ -4199,8 +4199,8 @@
   "O17N0OgkfbY": {
    "title": "বোনাপেটি | Bon Appétit in Bengali | @BengaliFairyTales",
    "first": "2026-12-23",
-   "views": 1318826,
-   "last": "2026-12-26"
+   "views": 1469123,
+   "last": "2026-12-27"
   },
   "vsofS9t2SbI": {
    "title": "No one on the other side of the net… yet the shuttlecock came back 😨 | Midnight Badminton | Bhute...",
@@ -4223,8 +4223,8 @@
   "dhfF0lXfWpY": {
    "title": "গোপালের ভোজ নিয়ে পুরো গ্রাম অসন্তুষ্ট ছিল! | Gopal Bhar | New Episode 2027",
    "first": "2026-12-24",
-   "views": 1187252,
-   "last": "2026-12-26"
+   "views": 1245544,
+   "last": "2026-12-27"
   },
   "63cxvPwKRWY": {
    "title": "1036 ss",
@@ -4241,26 +4241,26 @@
   "J1ctayLxins": {
    "title": "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation",
    "first": "2026-12-25",
-   "views": 1491566,
-   "last": "2026-12-26"
+   "views": 1493463,
+   "last": "2026-12-27"
   },
   "3zMOr7Jh4S4": {
    "title": "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts",
    "first": "2026-12-25",
-   "views": 1559539,
-   "last": "2026-12-26"
+   "views": 1640617,
+   "last": "2026-12-27"
   },
   "3-5mVVV7jVA": {
    "title": "ডাইনিদের পাড়ায় আমার পা সোজা ছিল… মা দেখলেই খেয়ে ফেলবে! 😱 | Bangla Horror Story #shorts",
    "first": "2026-12-25",
-   "views": 975377,
-   "last": "2026-12-26"
+   "views": 979837,
+   "last": "2026-12-27"
   },
   "ALJL9PiyJQU": {
    "title": "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Murgi Chor Bangla Cartoon Golpo | Bengali Ghost Story",
    "first": "2026-12-25",
-   "views": 1211840,
-   "last": "2026-12-26"
+   "views": 1478305,
+   "last": "2026-12-27"
   },
   "I4o-lB86JMI": {
    "title": "The Water Monster and the Captive Roopmala | Bangla Fairy Tales | Fairy Tales in Bengali | Bengal...",
@@ -4289,8 +4289,8 @@
   "e4djRfgGTKM": {
    "title": "ভুতের বিয়ে🤣। The Hunted Wedding। Bangla Funny Video।  Faysal 2.0",
    "first": "2026-12-26",
-   "views": 4840925,
-   "last": "2026-12-26"
+   "views": 5957677,
+   "last": "2026-12-27"
   },
   "D4mB_4DQSdk": {
    "title": "KARAAL 2 - Hindi Horror Story for 16+ | Animated Horror Short film - Horror Tales",
@@ -4301,14 +4301,14 @@
   "KQKfULYVKfk": {
    "title": "Udanta Ghara || Flying house || Natia Horror Story || Cartoon Universe",
    "first": "2026-12-26",
-   "views": 1958926,
-   "last": "2026-12-26"
+   "views": 2039119,
+   "last": "2026-12-27"
   },
   "DOUwU06a-bU": {
    "title": "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story",
    "first": "2026-12-26",
-   "views": 1944795,
-   "last": "2026-12-26"
+   "views": 1950367,
+   "last": "2026-12-27"
   },
   "DncXguYZCoI": {
    "title": "Akasher Pori | EPISODE 6 | AKASHER PORI 4K Bangla Romantic Emotional AI Drama 2026 | By NEWROBO MAYA",
@@ -4319,41 +4319,35 @@
   "DwkzSDLLZok": {
    "title": "পরীক্ষার আগে ১১০০ টাকা দেয় নাই চাচা, চাকরির পরে চায় ১০ লাখ | চাচার সোফা (পুরা গল্প)",
    "first": "2026-12-26",
-   "views": 1301621,
-   "last": "2026-12-26"
+   "views": 1504681,
+   "last": "2026-12-27"
+  },
+  "UhL53PmbbgY": {
+   "title": "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 18 | Niloy Alamgir | Heme | Preeti | Shahed |NAF",
+   "first": "2026-12-27",
+   "views": 5689712,
+   "last": "2026-12-27"
+  },
+  "jO76ZJSs1qw": {
+   "title": "পাত্রী আমারে কইলো, \"একটু হাঁইটা দেখান তো\" | পাত্রী দেখার গল্প | আঠারো নম্বর বাড়ি (পর্ব ১-৩)",
+   "first": "2026-12-27",
+   "views": 1094536,
+   "last": "2026-12-27"
+  },
+  "AhNiPIwGFFY": {
+   "title": "Gopal Bhar 1101",
+   "first": "2026-12-27",
+   "views": 810271,
+   "last": "2026-12-27"
+  },
+  "GfeAm863PrI": {
+   "title": "চুটকির দুটি দাঁত | পার্ট ৩ #khaufnamastudio #ভৌতিকভিডিও",
+   "first": "2026-12-27",
+   "views": 796206,
+   "last": "2026-12-27"
   }
  },
  "ideas": [
-  {
-   "t": "A clever village youth tricks a greedy royal tax collector into eating spicy mud by pretending it is royal pudding inside an ancient royal granary.",
-   "day": "2026-12-08",
-   "offered": 0
-  },
-  {
-   "t": "A witty court jester enters a haunted mango orchard at midnight to expose a fake ghost scaring the villagers for free fruits.",
-   "day": "2026-12-08",
-   "offered": 0
-  },
-  {
-   "t": "A poor farmer in a remote rural valley uses a talking parrot to outsmart a corrupt village landlord during a severe drought.",
-   "day": "2026-12-08",
-   "offered": 0
-  },
-  {
-   "t": "A clever cook inside the grand palace kitchen manages to serve invisible food to a notoriously proud visiting emperor to teach him humility.",
-   "day": "2026-12-08",
-   "offered": 0
-  },
-  {
-   "t": "A mischievous village boy sets up a honey trap in the local marketplace to catch the notorious thief who steals everyone's winter blankets.",
-   "day": "2026-12-08",
-   "offered": 0
-  },
-  {
-   "t": "A clever elderly storyteller by the riverbank uses a magical floating wooden boat to cure the entire village of their mysterious sleeping sickness.",
-   "day": "2026-12-08",
-   "offered": 0
-  },
   {
    "t": "A clever village youth tricks a greedy royal tax collector into eating spicy mud by pretending it is royal pudding inside an ancient royal granary.",
    "day": "2026-12-08",
@@ -4923,53 +4917,83 @@
    "t": "A mystical clouds palace where a mischievous young butter thief accidentally wanders into the sacred realm of a fierce goddess, causing a hilarious magical chas",
    "day": "2026-12-26",
    "offered": 2
+  },
+  {
+   "t": "A village teacher finds a mysterious clay pot in his backyard that doubles any food placed inside, but it demands a scary secret in return.",
+   "day": "2026-12-27",
+   "offered": 0
+  },
+  {
+   "t": "A greedy landlord tries to evict a poor widow, but her young son discovers an ancient, talking banyan tree that teaches the landlord a lesson.",
+   "day": "2026-12-27",
+   "offered": 0
+  },
+  {
+   "t": "A newlywed bride visits her husband's ancestral home and realizes the shadows in the house move independently of the people casting them.",
+   "day": "2026-12-27",
+   "offered": 0
+  },
+  {
+   "t": "A village boy discovers a hidden path behind a waterfall leading to a kingdom where animals talk and humans must solve riddles to survive.",
+   "day": "2026-12-27",
+   "offered": 0
+  },
+  {
+   "t": "Two brothers compete to prove who is smarter, but they accidentally invite a mischievous forest spirit into their kitchen during a feast.",
+   "day": "2026-12-27",
+   "offered": 0
+  },
+  {
+   "t": "A grandmother tells a story about a cursed mirror that shows the viewer's future, leading the village children on a quest to break the spell.",
+   "day": "2026-12-27",
+   "offered": 0
   }
  ],
  "google": {
   "thakurmar jhuli cartoon": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "stories story bangla": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "what is the moral of the story bangla meaning": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্প বাংলা": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bangla cartoon golpo new": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli shakchunni": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্প সংগ্রহ করেছেন এমন একজন লেখকের নাম": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli golpo pdf": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bangla cartoon golpo video": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli video": {
    "days": 17,
@@ -4977,24 +5001,24 @@
    "last": "2026-12-25"
   },
   "gopal bhar photo": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্প লিখিত": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "short moral story bangla": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "moral of the story bangla lyrics": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bangla cartoon golpo story": {
    "days": 21,
@@ -5002,34 +5026,34 @@
    "last": "2026-12-21"
   },
   "bangla cartoon golpo youtube": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bangla cartoon golpo konna": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "gopal bhar bangla": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "islamic moral story bangla": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্প বাংলা কার্টুন": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bangla cartoon golpo script": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "gopal bhar new episode": {
    "days": 6,
@@ -5037,14 +5061,14 @@
    "last": "2026-12-11"
   },
   "gopal bhar golpo": {
-   "days": 22,
+   "days": 23,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli golpo": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli movie": {
    "days": 21,
@@ -5052,39 +5076,39 @@
    "last": "2026-12-25"
   },
   "গোপাল ভার": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "gopal bhar cartoon": {
-   "days": 22,
+   "days": 23,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্পের নাম": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্প কার্টুন": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "gopal bhar real photo": {
-   "days": 15,
+   "days": 16,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "রূপকথার গল্প বই": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "মোরাল স্টোরি বাংলা": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli bangla cartoon": {
    "days": 17,
@@ -5092,29 +5116,29 @@
    "last": "2026-12-25"
   },
   "moral story for kids bangla": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "bangla cartoon golpo book": {
-   "days": 26,
+   "days": 27,
    "first": "2026-12-01",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli series": {
-   "days": 9,
+   "days": 10,
    "first": "2026-12-02",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "gopal bhar video": {
-   "days": 24,
+   "days": 25,
    "first": "2026-12-02",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli pdf": {
-   "days": 9,
+   "days": 10,
    "first": "2026-12-02",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "গোপাল ভার নতুন পর্ব 2026": {
    "days": 11,
@@ -5132,14 +5156,14 @@
    "last": "2026-12-23"
   },
   "বাংলা কার্টুন golpo": {
-   "days": 5,
+   "days": 6,
    "first": "2026-12-22",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "thakurmar jhuli written by": {
-   "days": 1,
+   "days": 2,
    "first": "2026-12-26",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   }
  },
  "library": [
@@ -5607,17 +5631,6 @@
     "opening": "sound"
    },
    {
-    "title": "শীতের হাটে জাদুকরী কাঠ ও মন্ত্রীর জব্দ! 😂 গোপাল ভাঁড় ❄️🔥",
-    "kind": "gopal",
-    "slot": "2026-12-15@13",
-    "views": 442,
-    "yt_pct": 6.7,
-    "fb_s": null,
-    "likes": 2,
-    "comments": 1,
-    "opening": "sound"
-   },
-   {
     "title": "সাধক বামাক্ষ্যাপা পর্ব ৩: সাধক বাবার প্রয়াণ, আত্মীয়ের বাড়িতে গরু চরানো 🌺",
     "kind": "bamakhepa",
     "slot": "2026-12-18@19",
@@ -5627,30 +5640,41 @@
     "likes": 1,
     "comments": 1,
     "opening": "voice"
-   }
-  ],
-  "weak": [
+   },
    {
-    "title": "হলুদ দেওয়ালের গোপন রহস্য 🎨 | Yellow Wall Mystery | Bangla Cartoon Golpo ২০২৬",
+    "title": "লোভী স্যাকরা | Ek Greedy Metalsmith Golpo | Bangla Cartoon 🪙",
     "kind": "kahani",
-    "slot": "2026-12-23@7",
-    "views": 36,
-    "yt_pct": 4.8,
+    "slot": "2026-12-16@13",
+    "views": 273,
+    "yt_pct": 15.0,
     "fb_s": null,
     "likes": 1,
     "comments": 1,
     "opening": "sound"
-   },
+   }
+  ],
+  "weak": [
    {
-    "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨",
-    "kind": "kahani",
-    "slot": "2026-12-24@13",
-    "views": 35,
+    "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন ",
+    "kind": "bamakhepa",
+    "slot": "2026-12-25@19",
+    "views": 6,
     "yt_pct": null,
     "fb_s": null,
-    "likes": 1,
+    "likes": 0,
     "comments": 1,
-    "opening": "voice"
+    "opening": "sound"
+   },
+   {
+    "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬",
+    "kind": "kahani",
+    "slot": "2026-12-25@13",
+    "views": 4,
+    "yt_pct": null,
+    "fb_s": null,
+    "likes": 0,
+    "comments": 1,
+    "opening": "sound"
    },
    {
     "title": "লোভী কুমোর ও মায়াবী উনুন",
@@ -5666,28 +5690,11 @@
   ],
   "best_kinds": [
    "kahani",
-   "bamakhepa",
-   "gopal"
+   "bamakhepa"
   ],
   "n": 30
  },
  "lessons": [
-  {
-   "r": "Create unique, high-contrast thumbnails for every video instead of using repetitive templates.",
-   "day": "2026-12-22"
-  },
-  {
-   "r": "Vary the story themes; stop posting back-to-back episodes of the same series in a single day.",
-   "day": "2026-12-22"
-  },
-  {
-   "r": "Cut video duration down to 6-8 minutes to improve average view percentage and pacing.",
-   "day": "2026-12-23"
-  },
-  {
-   "r": "Replace slow sound/voice atmospheric intros with an immediate 5-second hook dialogue or high-stakes action scene.",
-   "day": "2026-12-23"
-  },
   {
    "r": "Stop repetitive keywords like 'নলেন গুড়', 'কুয়াশা', or duplicate 'সাইকেল মিস্ত্রি' plots across consecutive uploads.",
    "day": "2026-12-23"
@@ -5751,6 +5758,22 @@
   {
    "r": "Ensure thumbnails visually depict the exact conflict or main character promised in the title without generic spooky or winter tropes.",
    "day": "2026-12-26"
+  },
+  {
+   "r": "Hook the viewer within the first 5 seconds with an intriguing visual dialogue or question, avoiding slow sound-only intros.",
+   "day": "2026-12-27"
+  },
+  {
+   "r": "Limit story length strictly between 6 to 9 minutes to improve average percentage viewed above 30%.",
+   "day": "2026-12-27"
+  },
+  {
+   "r": "Stop repeating near-identical titles and keywords like 'কুয়াশা', 'নলেন গুড়', and 'অলৌকিক উপহার' across consecutive days.",
+   "day": "2026-12-27"
+  },
+  {
+   "r": "Do not publish duplicated storylines under different titles (e.g., EP 145/146 Christmas specials within hours).",
+   "day": "2026-12-27"
   }
  ],
  "watched": [
@@ -5909,20 +5932,15 @@
    "day": "2026-12-26",
    "views": 11970775,
    "ok": true
+  },
+  {
+   "id": "e4djRfgGTKM",
+   "day": "2026-12-27",
+   "views": 5957677,
+   "ok": true
   }
  ],
  "craft": [
-  {
-   "hook": "The video instantly hooks viewers with a high-contrast nighttime train journey beneath a glowing full moon.",
-   "pacing": "The pacing balances quick, breathless dialogue during surprises with reflective pauses that build tension.",
-   "narrator": "The dialogue delivery uses lively, expressive voicing by multiple characters to create an immersive, dynamic atmosphere.",
-   "sound": "Atmospheric train chugs, whistles, and ambient night sounds blend seamlessly with an intriguing musical underscore.",
-   "visuals": "The visuals transition smoothly between cozy train interiors and wide, moonlit outdoor landscapes with expressive character animation.",
-   "keeps_watching": "The escalating mystery of the elusive white figure keeps viewers guessing until the truth is revealed.",
-   "avoid": "",
-   "day": "2026-12-15",
-   "views": 2342364
-  },
   {
    "hook": "A bold warning screen and a sudden appearance of a ghostly entity grab viewers immediately.",
    "pacing": "Deliberate and steady, using natural conversational pauses between characters to let eerie moments settle in.",
@@ -6043,6 +6061,17 @@
    "avoid": "The disclaimer regarding fictional characters and firearms safety could be minimized or skipped.",
    "day": "2026-12-26",
    "views": 11970775
+  },
+  {
+   "hook": "An unconventional wedding board welcoming a groom to marry a ghost sets an immediate comedic and bizarre premise.",
+   "pacing": "Fast-paced editing with rapid comedic dialogue, quick character reactions, and swift transitions between past flashbacks and present interactions.",
+   "narrator": "First-person storytelling delivered with a dramatic yet humorous, conversational voice that enhances the absurdity of the situation.",
+   "sound": "Dynamic sound effects punctuate comedic slaps, supernatural encounters, and shifts in emotional tension.",
+   "visuals": "Bright, vibrant framing focusing on exaggerated character expressions and dynamic framing of comedic interactions.",
+   "keeps_watching": "The curiosity of how a man ended up marrying a supernatural ghost in such bizarre circumstances.",
+   "avoid": "Repetitive arguments that slightly stall the comedic momentum in the middle dialogue sections.",
+   "day": "2026-12-27",
+   "views": 5957677
   }
  ],
  "playbook": [
@@ -6053,8 +6082,8 @@
   "Keep visual framing focused on clear character interactions and expressions.",
   "Ensure every conflict leads immediately to visible consequences."
  ],
- "playbook_day": "2026-12-26",
- "day": "2026-12-26",
+ "playbook_day": "2026-12-27",
+ "day": "2026-12-27",
  "drop_done": [
   "0NiYTSVexdU",
   "1TB81fvWlQM",
@@ -6080,9 +6109,11 @@
   "RLpiCRoA9wk",
   "SS-0jdBmLL4",
   "UAbdzEFbrCY",
+  "UPxwqTROJ7I",
   "Y-ANdQG9nXY",
   "ZSi4ij7YNck",
   "_wCft4SGI9k",
+  "bVTDhbankng",
   "bvhIxN2fpVQ",
   "cLtfu9LjZf4",
   "cNKq9tqTR38",
@@ -6104,6 +6135,7 @@
   "oHdz-wbeWk8",
   "pVAsSqNBUF8",
   "pqo-QnxIOkk",
+  "rUAOA2y7Aoo",
   "sbZnpI1krBQ",
   "ufjgEElSsbY",
   "vktnzYAZshU",
@@ -6115,20 +6147,20 @@
   "zuj6Np8lx7A"
  ],
  "gap_day": "2026-12-23",
- "links_day": "2026-12-20",
- "plan_কার্টুন": "2026-12-20",
+ "links_day": "2026-12-27",
+ "plan_কার্টুন": "2026-12-27",
  "drop_lessons": [
-  "Remove redundant dialogue that restates the exact same plot point or visual clue.",
-  "Cut weak conversational filler and get straight to the action or conflict.",
-  "Pacing must remain tight around the 0.5 to 0.7-minute mark to prevent mid-intro drop-offs."
+  "Cut philosophical or abstract dialogue immediately.",
+  "Avoid slow, preachy monologues that stall the plot.",
+  "Keep character confrontations direct and fast-paced."
  ],
- "drop_day": "2026-12-26",
+ "drop_day": "2026-12-27",
  "growth_notes": [
-  "Our 'kahani' stories keep viewers longest (10% watched, 14 videos) and 'gopal' the least (1%, 7 videos) - learn from the first, tighten the second; this is a pattern, not a rule.",
-  "By a quarter of the video only 9% of our viewers are still there (median of 28 videos): the first minutes must move faster and keep the opening's promise.",
+  "Our 'kahani' stories keep viewers longest (10% watched, 16 videos) and 'gopal' the least (1%, 7 videos) - learn from the first, tighten the second; this is a pattern, not a rule.",
+  "By a quarter of the video only 8% of our viewers are still there (median of 31 videos): the first minutes must move faster and keep the opening's promise.",
   "Most of our viewers come from SUGGESTED / home: the thumbnail and the first 30 seconds decide everything - one clear ghost, one clear question."
  ],
- "growth_day": "2026-12-25",
+ "growth_day": "2026-12-26",
  "engine_notes": [
   "This week the most watched videos of our kind run ~12.1 min with titles of ~87 letters; words viewers respond to: bengali, bangla, cartoon, golpo (craft only - never their stories).",
   "Our biggest YouTube audience: male viewers aged 25-34 (34.6%) - write so they feel spoken to, without leaving the others out."

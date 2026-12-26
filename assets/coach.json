@@ -1,5 +1,5 @@
 {
- "day": "2026-12-26",
+ "day": "2026-12-27",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -176,6 +176,10 @@
   "2026-12-26": {
    "yt": 18,
    "fb": 213
+  },
+  "2026-12-27": {
+   "yt": 18,
+   "fb": 213
   }
  },
  "openings": {},
@@ -185,10 +189,10 @@
  "last_report": {
   "lines": [
    "▶️ YouTube: 18 subscriber (+0 আজ, +2 এই সপ্তাহে)",
-   "📘 Facebook: 213 follower (+2 আজ, +6 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 7% দেখা হচ্ছে",
+   "📘 Facebook: 213 follower (+0 আজ, +2 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 8% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
-   "🏆 সেরা: শীতের হাটে জাদুকরী কাঠ ও মন্ত্রীর জব্দ! 😂 গোপাল ভা (👁 442)"
+   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 145)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -196,34 +200,34 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "rows": 20,
   "rules": [
-   "Hook viewers within the first 5 seconds with an intriguing visual question or action before introducing any intro sound or voiceover.",
-   "Keep story length strictly between 5 and 8 minutes until audience retention crosses 30%.",
-   "Stop repeating keywords like 'কুয়াশা', 'নলেন গুড়', and 'সিন্দুক' across consecutive titles; make every story premise distinct.",
-   "Ensure thumbnails visually depict the exact conflict or main character promised in the title without generic spooky or winter tropes."
+   "Hook the viewer within the first 5 seconds with an intriguing visual dialogue or question, avoiding slow sound-only intros.",
+   "Limit story length strictly between 6 to 9 minutes to improve average percentage viewed above 30%.",
+   "Stop repeating near-identical titles and keywords like 'কুয়াশা', 'নলেন গুড়', and 'অলৌকিক উপহার' across consecutive days.",
+   "Do not publish duplicated storylines under different titles (e.g., EP 145/146 Christmas specials within hours)."
   ],
   "more": [
-   "moral",
-   "panchatantra",
    "gopal",
-   "animal"
+   "panchatantra",
+   "funny",
+   "rohosyo"
   ],
   "fewer": [
-   "kahani",
    "bamakhepa",
+   "kahani",
    "bedtime"
   ],
   "diagnosis_bn": [
-   "দর্শকেরা প্রথম ৩-৪ শতাংশ সময়ের মধ্যেই (yt_drop_at_pct মাত্র ৩% থেকে ৪%) ভিডিও ছেড়ে চলে যাচ্ছে, অর্থাৎ শুরুর হুক একদমই কাজ করছে না।",
-   "গড়ে ভিডিও দেখার হার ভীষণ কম (yt_avg_pct মাত্র ৪% থেকে ১২%), এমনকি ১০৩ মিনিটের ভিডিওটিতে দর্শকেরা মাত্র ৩১ সেকেন্ড (০.৫%) থেকেছে।",
-   "১০-১৬ মিনিটের তুলনায় ৮ মিনিটের ছোট ভিডিও বেশি ভিউ টানছে (যেমন 'নলেন গুড়ের ম্যাজিক' ৮.৭ মিনিটে ১২০ টি ইউটিউব ভিউ পেয়েছে)।",
-   "একই ধরনের শব্দ (কুয়াশা, নলেন গুড়, রহস্য, জাদুকরী) বারবার টাইটেলে ব্যবহার করায় দর্শকেরা নতুনত্ব খুঁজে পাচ্ছে না এবং ক্লিক কমে ৩৫-৫৫ ভিউতে নেমে এসেছে।"
+   "ভিডিও শুরু হতেই দর্শকরা চলে যাচ্ছে; অধিকাংশ ভিডিওতেই yt_drop_at_pct মাত্র ৩% থেকে ৫% এর মধ্যে, অর্থাৎ প্রথম কয়েক সেকেন্ডেই বড় ড্রপ হচ্ছে।",
+   "গড় দেখার সময় (yt_avg_pct) ভয়ানক কম—১০৩ মিনিটের ভিডিওতে মাত্র ০.৮% এবং অধিকাংশ ১৫ মিনিটের ভিডিওতে ৫% থেকে ১৩%-এর বেশি এগোচ্ছে না।",
+   "ইউটিউবে ভিউ খুব কম (১৮ সাবস্ক্রাইবার, অধিকাংশ ভিডিওতে ৩০-৭০ ভিউ), তবে সকাল ৭টা ও দুপুর ১টার স্লটে 'নলেন গুড়' ও ট্রেনের গল্পে তুলনামূলক বেশি ভিউ (১৫৯ ও ১৮৬) এসেছে।",
+   "প্রতিদিন ৩টি করে ভিডিও আপলোড করা হচ্ছে, কিন্তু দর্শক এনগেজমেন্ট (লাইক ০-৩ এবং কমেন্ট মাত্র ১) একদমই বাড়ছে না।"
   ],
   "policy_bn": [
-   "ধারাবাহিকভাবে একই ধাঁচের টাইটেল ও টেমপ্লেট ব্যবহার করায় ইউটিউবের 'Repetitive Content' পলিসি ভঙ্গের ঝুঁকি রয়েছে।",
-   "শিশুদের অ্যানিমেশন ও ভূতুড়ে/সাধকের বিষয়ের মিশ্রণে ভুল 'Made for Kids' ক্যাটাগরি নির্বাচনের ঝুঁকি তৈরি হতে পারে।"
+   "একই দিনে একই থিম বা গল্প বার বার আপলোড করার কারণে YouTube 'Repetitive / Mass-produced content' হিসেবে মনিটাইজেশন বাতিল করতে পারে।",
+   "গল্পের কন্টেন্ট ছোটদের জন্য হলেও যদি সঠিক 'Made for Kids' বা 'AI-generated content' ডিসক্লোজার না থাকে তবে প্ল্যাটফর্ম স্ট্রাইক দিতে পারে।"
   ],
   "data_enough": true
  }

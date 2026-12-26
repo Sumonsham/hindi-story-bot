@@ -6301,6 +6301,8 @@ def main():
     try:                                             # (owner, 14 Dec 2026) the last film's faults are cured now
         import video_review as _VRn
         _VRn.apply_next("children's cartoon", log)
+        import target_gap as _TG0                     # (26 Dec 2026) the trending target video's lessons
+        _TG0.apply_next("cartoon", log)
     except Exception as e:
         log("  lessons from the last film skipped:", str(e)[:100])
     if env("MODE") == "compilation":
@@ -7135,6 +7137,14 @@ def main():
                     if s_[0] <= t_:
                         ln_ = s_[3]
                 return sc_.get("place", ""), ln_
+            try:                                      # (26 Dec 2026) the same film against the trending TARGET video
+                import target_gap as _TG
+                _tg_ = _TG.compare(video, "cartoon", _TG.pick_target("cartoon", globals().get("TREND_BP"), log), WORK,
+                                   str(story.get("title", "")), log)
+                if _tg_:
+                    (extras.telegram if hasattr(extras, "telegram") else extras.note)(_TG.telegram_line(_tg_))
+            except Exception as e_tg:
+                log("  target comparison skipped:", str(e_tg)[:100])
             vrep_ = _VR.review(video, story, _moment, WORK, "children's cartoon", log=log)
             if vrep_:
                 (extras.telegram if hasattr(extras, "telegram") else extras.note)(f"🎬 পোস্টের আগে পুরো কার্টুন দেখা হলো: {vrep_['score']:.0f}/10 - {vrep_['summary_bn']}"

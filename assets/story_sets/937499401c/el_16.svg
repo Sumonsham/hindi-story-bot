@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="mud-boundary-wall">
+    
+    <!-- Grass/Bush base behind the wall (Foreground vegetation #228B22 & #4f7a4a) -->
+    <path d="M 0 400 L 0 350 Q 30 330 60 360 Q 90 320 120 350 Q 150 310 180 340 Q 210 320 240 350 Q 270 310 300 340 Q 330 320 360 350 Q 380 330 400 360 L 400 400 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Cel shade for grass background -->
+    <path d="M 0 400 L 0 370 Q 30 350 60 380 Q 90 350 120 375 Q 150 340 180 370 Q 210 350 240 375 Q 270 345 300 370 Q 330 350 360 375 Q 380 355 400 380 L 400 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Main Mud Wall Base Structure (#6e5440) -->
+    <path d="M 20 400 L 20 240 Q 200 230 380 240 L 380 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Wall Texture / Patches / Cel Shade (#8e5e44) -->
+    <path d="M 40 400 L 40 260 Q 200 250 360 260 L 360 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Mud cracks and weathered texture shapes -->
+    <path d="M 80 280 L 95 330 L 85 360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 220 270 L 210 320 L 230 370" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 310 290 L 325 340" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Uneven patch on mud wall -->
+    <path d="M 120 300 Q 150 290 170 320 Q 140 340 120 300 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 260 330 Q 290 320 300 350 Q 270 360 260 330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Straw Thatch Roof Support / Bamboo ties -->
+    <path d="M 15 242 Q 200 232 385 242 L 385 225 Q 200 215 15 225 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Straw Thatch Top - Individual layered straw bunches (#cdb592 & #FFFAF0) -->
+    <!-- Back thatch layer -->
+    <path d="M 10 230 Q 50 180 100 225 Q 150 180 200 225 Q 250 180 300 225 Q 350 180 390 230 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Thatch vertical strands and texture lines -->
+    <path d="M 30 225 L 25 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 60 225 L 65 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 90 225 L 85 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 120 225 L 125 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 150 225 L 145 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 180 225 L 185 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 210 225 L 205 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 225 L 245 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 270 225 L 265 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 300 225 L 305 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 330 225 L 325 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 360 225 L 365 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Front Thatch Layer (Main highlighted straw #FFFAF0) -->
+    <path d="M 5 220 Q 40 160 90 215 Q 140 160 190 215 Q 240 160 290 215 Q 340 160 395 220 Z" fill="#FFFAF0" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Highlight thatch texture strokes -->
+    <path d="M 45 215 L 40 175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 75 215 L 80 170" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 105 215 L 100 175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 135 215 L 140 170" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 165 215 L 160 175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 195 215 L 200 170" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 225 215 L 220 175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 255 215 L 260 170" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 285 215 L 280 175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 315 215 L 320 170" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 345 215 L 340 175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Foreground Overlapping Bushes & Weeds at the base of the wall (#228B22) -->
+    <path d="M 0 400 L 0 370 Q 25 340 50 375 Q 75 345 100 370 Q 125 330 150 365 Q 175 340 200 370 Q 225 335 250 365 Q 275 340 300 370 Q 325 335 350 365 Q 375 345 400 370 L 400 400 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Individual leaf tufts / detailed foliage elements -->
+    <path d="M 30 400 Q 35 350 50 360 Q 45 400 30 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 110 400 Q 125 345 140 365 Q 130 400 110 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 220 400 Q 235 350 250 360 Q 240 400 220 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 320 400 Q 335 340 350 365 Q 340 400 320 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  </g>
+</svg>

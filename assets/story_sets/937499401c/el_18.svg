@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Style Large Clay Water Pitcher (Kolshi/Motka) on Ring Base -->
+  <g id="clay-pitcher-scene">
+    
+    <!-- Ground Line & Base Shadow -->
+    <path d="M 0 380 Q 200 370 400 380 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="200" cy="385" rx="85" ry="12" fill="#228B22" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Plant / Foliage behind the pitcher (Vivid Bengali cartoon greens) -->
+    <g id="background-leaves">
+      <!-- Leaf 1 -->
+      <path d="M 100 380 C 80 320 50 290 20 270 C 50 310 80 350 100 380 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 90 365 C 75 325 50 305 30 290 C 50 320 75 345 90 365 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      
+      <!-- Leaf 2 -->
+      <path d="M 300 380 C 320 320 350 290 380 270 C 350 310 320 350 300 380 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 310 365 C 325 325 350 305 370 290 C 350 320 325 345 310 365 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+      <!-- Leaf 3 (Top Arching) -->
+      <path d="M 140 380 C 110 300 90 240 60 200 C 100 230 130 290 145 350 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 260 380 C 290 300 310 240 340 200 C 300 230 270 290 255 350 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Ring Base (Goal/Nora) for the Pitcher -->
+    <g id="ring-base">
+      <path d="M 140 375 Q 200 360 260 375 Q 285 390 260 400 Q 200 385 140 400 Q 115 390 140 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cel shade for ring base -->
+      <path d="M 160 382 Q 200 372 240 382 Q 255 390 240 395 Q 200 385 160 395 Q 145 390 160 382 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+    <!-- Large Clay Water Pitcher (Kolshi) -->
+    <g id="clay-pitcher">
+      
+      <!-- Main Body Drop Shadow / Base Fill -->
+      <path d="M 160 180 C 80 180 80 320 150 375 C 170 390 230 390 250 375 C 320 320 320 180 240 180 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+      <!-- Cel-Shade Right Side (Darker tone) -->
+      <path d="M 200 180 C 260 180 300 230 290 300 C 280 350 250 375 250 375 C 230 390 230 390 230 390 C 230 390 260 350 268 290 C 275 230 235 195 200 180 Z" fill="#8e5e44" stroke="none"/>
+
+      <!-- Pitcher Neck -->
+      <path d="M 160 120 L 240 120 L 245 180 L 155 180 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Neck Cel-Shade -->
+      <path d="M 200 120 L 240 120 L 245 180 L 200 180 Z" fill="#8e5e44" stroke="none"/>
+
+      <!-- Pitcher Rim / Lip -->
+      <path d="M 150 100 C 150 90 250 90 250 100 C 250 115 150 115 150 100 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+      <ellipse cx="200" cy="100" rx="50" ry="8" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+      <!-- Inner Rim Hole (Water reflection hint inside) -->
+      <ellipse cx="200" cy="101" rx="42" ry="5" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+      <!-- Traditional Painted Motif / Belly Band on Kolshi (#FFFAF0 cream patterns) -->
+      <g id="pitcher-motifs" stroke="#1b1410" stroke-width="4" stroke-linejoin="round">
+        <!-- Top wavy line band -->
+        <path d="M 122 210 Q 140 200 160 210 Q 180 220 200 210 Q 220 200 240 210 Q 260 220 278 210" fill="none" stroke-width="5"/>
+        <path d="M 120 218 Q 140 208 160 218 Q 180 228 200 218 Q 220 208 240 218 Q 260 228 280 218" fill="none" stroke-width="4"/>
+
+        <!-- Central Decorative Belt -->
+        <path d="M 105 275 C 135 265 265 265 295 275" fill="none" stroke-width="6"/>
+        <path d="M 110 288 C 137 278 263 278 290 288" fill="none" stroke-width="6"/>
+        
+        <!-- Geometric motifs between lines -->
+        <polygon points="150,276 160,287 140,287" fill="#FFFAF0" stroke="#1b1410" stroke-width="4"/>
+        <polygon points="180,276 190,287 170,287" fill="#FFFAF0" stroke="#1b1410" stroke-width="4"/>
+        <polygon points="210,276 220,287 200,287" fill="#FFFAF0" stroke="#1b1410" stroke-width="4"/>
+        <polygon points="240,276 250,287 230,287" fill="#FFFAF0" stroke="#1b1410" stroke-width="4"/>
+        
+        <!-- Bottom wavy line band -->
+        <path d="M 132 345 Q 150 335 168 345 Q 186 355 204 345 Q 222 335 240 345 Q 258 355 268 345" fill="none" stroke-width="5"/>
+      </g>
+
+      <!-- Bright Highlight Spot on Pitcher (Classic 2D Cartoon Style) -->
+      <path d="M 135 230 C 130 250 120 270 125 290 C 130 270 140 250 135 230 Z" fill="#FFFAF0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Foreground Overlapping Leaves (Adds depth to bottom) -->
+    <g id="foreground-leaves">
+      <path d="M 0 395 C 40 370 70 380 90 400 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 330 400 C 350 375 380 370 400 390 L 400 400 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+
+  </g>
+</svg>

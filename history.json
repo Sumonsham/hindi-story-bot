@@ -5458,7 +5458,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-23T19:40+00:00"
+   "checked": "2026-12-26T22:43+00:00"
   }
  },
  {
@@ -5505,7 +5505,7 @@
    "yt_views": 1,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-23T19:40+00:00"
+   "checked": "2026-12-26T22:43+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6196,7 +6196,7 @@
    "yt_views": 2,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.2,
-   "checked": "2026-12-23T19:40+00:00"
+   "checked": "2026-12-26T22:43+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8077,7 +8077,16 @@
   "youtube": "uwtzaJEOZvw",
   "fb_reel": "1989291075762492",
   "fb_story": "1810972590135375",
-  "yt_short": "Rl-RuGGqkv4"
+  "yt_short": "Rl-RuGGqkv4",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 48,
+   "length_s": 833,
+   "yt_views": 48,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-26T22:43+00:00"
+  }
  },
  {
   "date": "2026-12-26T11:40+00:00",
@@ -8114,24 +8123,7 @@
   "date": "2026-12-26T22:38+00:00",
   "lang": "bn",
   "slot": "2026-12-27@7",
-  "pending_comments": [
-   {
-    "id": "1842020823723621",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1642623770954273"
-   },
-   {
-    "id": "2849896318862372",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1642623770954273"
-   },
-   {
-    "id": "1642623770954273",
-    "text": "হরেন কাকার ভুল ভাঙা আপনার কেমন লাগল? কমেন্টে জানান! 💬✨\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1842020823723621",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1642623770954273"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "kahani",
   "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
@@ -8158,5 +8150,46 @@
   "fb_story": "2082205289833600",
   "fb_reel2": "2849896318862372",
   "coloring": "122144168510735948"
+ },
+ {
+  "date": "2026-12-27T01:01+00:00",
+  "lang": "bn",
+  "slot": "2026-12-27@13",
+  "pending_comments": [
+   {
+    "id": "1540758071247322",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1315488360787864"
+   },
+   {
+    "id": "1315488360787864",
+    "text": "আপনারা কি কখনো নিজের হাতে কিছু তৈরি করেছেন? 🛠️\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1540758071247322",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1315488360787864"
+   }
+  ],
+  "pub_off": 90,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশা রাতে অলৌকিক খাঁচা ও লোভী চোরের কাণ্ড! ❄️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "পরিশ্রমের ফলই সবচেয়ে মিষ্টি।",
+  "title_b": "চোরের পিঠের লোভ ও অন্নপূর্ণা দিদার বুদ্ধি! 🐔",
+  "question_post": null,
+  "facebook": "1315488360787864",
+  "youtube": "QEIsG6Q4wVk",
+  "fb_reel": "1540758071247322",
+  "fb_story": "1848672179725320",
+  "yt_short": "3ijo42dX548"
  }
 ]

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="wooden-chopping-block">
+    <!-- Ground patch / moss around the base -->
+    <path d="M50 385 C80 370, 120 375, 160 380 C220 385, 270 370, 320 385 C350 393, 370 398, 385 400 L15 400 C30 395, 40 390, 50 385 Z" fill="#32CD32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M60 392 C100 380, 150 390, 200 385 C260 380, 320 390, 350 400 L50 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Grass tufts at base -->
+    <path d="M70 385 L65 355 L80 380 Z" fill="#32CD32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M82 382 L85 360 L95 385 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M300 388 L315 362 L320 389 Z" fill="#32CD32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M318 388 L330 368 L335 390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Main Log Body (Back/Shadow side & base structure) -->
+    <path d="M90 180 C90 160, 310 160, 310 180 L335 385 C335 395, 65 395, 65 385 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Log Bark Texture (Vertical grooves and segments) -->
+    <path d="M120 183 L115 388" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M170 181 L165 391" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M230 181 L235 391" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M280 183 L285 388" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Bark highlights / lighter wooden strips -->
+    <path d="M122 190 C130 250, 135 300, 130 385 L165 391 C170 300, 165 250, 168 181 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M237 181 C235 250, 240 300, 235 391 L285 388 C280 300, 275 250, 278 183 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Knothole on the side of the log -->
+    <path d="M185 280 C170 280, 165 310, 185 315 C205 320, 210 290, 195 282 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <ellipse cx="188" cy="298" rx="8" ry="6" fill="#1b1410" />
+
+    <!-- Top Surface of the Stump (Ellipse) -->
+    <ellipse cx="200" cy="180" rx="110" ry="35" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+
+    <!-- Inner Rings of the Tree Stump -->
+    <ellipse cx="200" cy="180" rx="85" ry="26" fill="none" stroke="#8e5e44" stroke-width="5" />
+    <ellipse cx="200" cy="180" rx="60" ry="18" fill="none" stroke="#8e5e44" stroke-width="5" />
+    <ellipse cx="200" cy="180" rx="35" ry="10" fill="none" stroke="#8e5e44" stroke-width="4" />
+    <ellipse cx="200" cy="180" rx="15" ry="4" fill="#FFFACD" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Radial cracks on top surface for cartoon detail -->
+    <path d="M200 180 L280 170" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M200 180 L130 190" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M200 180 L210 160" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Moss patches growing on the top edge -->
+    <path d="M105 175 C95 165, 115 155, 125 170 Z" fill="#32CD32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M285 175 C295 165, 305 180, 290 190 Z" fill="#32CD32" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M190 150 C200 140, 215 145, 210 158 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

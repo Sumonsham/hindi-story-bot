@@ -1,0 +1,650 @@
+{
+ "era": "1837-1911",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "medium shot of Nalinikanta waking up in bed holding a glowing leaf",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "bilvapatra leaf",
+    "red sandalwood script",
+    "glowing sadhu",
+    "wooden bed",
+    "clay lamp"
+   ],
+   "variant": 95,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "wide shot of Nalinikanta stepping out of his courtyard into the morning",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "mud house",
+    "tulsi tula",
+    "paddy straw roof",
+    "morning sun"
+   ],
+   "variant": 45,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "medium shot of Nalinikanta asking village scholars in a assembly hall",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਪণ্ডিত": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "book"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "palm leaf manuscripts",
+    "scholars",
+    "wooden floor mat",
+    "clay lamp"
+   ],
+   "variant": 42,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "tracking shot of Nalinikanta walking along a village path towards Tarapith",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "mud path",
+    "paddy fields",
+    "walking stick",
+    "distant trees"
+   ],
+   "variant": 1,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "wide establishing shot of Tarapith cremation ground with Bamakhyapa by the fire",
+   "staging": {
+    "people": {
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "Mahashol tree",
+    "dhuni fire",
+    "smoke",
+    "Bamakhyapa with matted hair"
+   ],
+   "variant": 35,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "close up of Nalinikanta bowing at Bamakhyapa's feet",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "dhuni fire",
+    "tears of joy",
+    "bowing disciple",
+    "ash on ground"
+   ],
+   "variant": 60,
+   "angle": 1
+  },
+  {
+   "i": 6,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "medium shot of Bamakhyapa initiating Nalinikanta for 21 days sadhana",
+   "staging": {
+    "people": {
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "bilvapatra leaf",
+    "dhuni fire",
+    "cremation ground",
+    "ash"
+   ],
+   "variant": 2,
+   "angle": 2
+  },
+  {
+   "i": 7,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide night shot of Nalinikanta meditating alone near the fire",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "night sky",
+    "dhuni fire",
+    "meditating figure",
+    "jackal silhouettes"
+   ],
+   "variant": 24,
+   "angle": 3
+  },
+  {
+   "i": 8,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Bamakhyapa encouraging Nalinikanta during sadhana",
+   "staging": {
+    "people": {
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Mahashol tree",
+    "dhuni fire",
+    "blessing hand",
+    "smoke"
+   ],
+   "variant": 53,
+   "angle": 4
+  },
+  {
+   "i": 9,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "epic",
+   "camera": "wide shot of Goddess Tara appearing before Nalinikanta in dazzling light",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "divine light",
+    "glowing Goddess Tara",
+    "celestial aura",
+    "night cremation ground"
+   ],
+   "variant": 67,
+   "angle": 5
+  },
+  {
+   "i": 10,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "epic",
+   "camera": "close up of the divine light emerging from Nalinikanta's body",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "radiant divine energy",
+    "body emitting light",
+    "cosmic glow",
+    "night sky"
+   ],
+   "variant": 89,
+   "angle": 0
+  },
+  {
+   "i": 11,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 6.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "medium shot of Nalinikanta crying in joy at Bamakhyapa's feet after vision",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "morning sun",
+    "tears of joy",
+    "blessing hand",
+    "dhuni fire"
+   ],
+   "variant": 47,
+   "angle": 1
+  },
+  {
+   "i": 12,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Bamakhyapa guiding Nalinikanta for sannyasa and world welfare",
+   "staging": {
+    "people": {
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Mahashol tree",
+    "dhuni fire",
+    "blessing gesture",
+    "cremation ground"
+   ],
+   "variant": 96,
+   "angle": 2
+  },
+  {
+   "i": 13,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "wide shot symbolizing Nigamanda Paramahamsa spreading divine light",
+   "staging": {
+    "people": {
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Mahashol tree",
+    "dhuni fire",
+    "spiritual aura",
+    "holy ashes"
+   ],
+   "variant": 74,
+   "angle": 3
+  },
+  {
+   "i": 14,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Tarakhyapa serving Bamakhyapa with total devotion",
+   "staging": {
+    "people": {
+     "ਤਾਰਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Taraphyapa serving Bamakhyapa",
+    "dhuni fire",
+    "clay pot",
+    "cremation ground"
+   ],
+   "variant": 60,
+   "angle": 4
+  },
+  {
+   "i": 15,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Tarakhyapa offering prasad to Bamakhyapa",
+   "staging": {
+    "people": {
+     "ਤਾਰਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": ""
+     },
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "clay bowl with prasad",
+    "Mahashol tree",
+    "dhuni fire",
+    "smiles"
+   ],
+   "variant": 46,
+   "angle": 5
+  },
+  {
+   "i": 16,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "wide group shot of Bamakhyapa with Nalinikanta and Tarakhyapa",
+   "staging": {
+    "people": {
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਤਾਰਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "two disciples",
+    "Bamakhyapa",
+    "dhuni fire",
+    "Mahashol tree"
+   ],
+   "variant": 24,
+   "angle": 0
+  },
+  {
+   "i": 17,
+   "world": "shmashan",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "medium shot of emotional farewell and upcoming transition in Tarapith",
+   "staging": {
+    "people": {
+     "ਬਾਮਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਨਲਿਨੀਕਾਂਤ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ਤਾਰਾਖ্যাপਾ": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Mahashol tree",
+    "dhuni fire",
+    "emotional disciples",
+    "sunset glow"
+   ],
+   "variant": 34,
+   "angle": 1
+  }
+ ],
+ "by": "gemini",
+ "key": "03c307e6efba976d"
+}

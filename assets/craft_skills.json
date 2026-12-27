@@ -11,7 +11,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 14,
-   "score": 5.8,
+   "score": 5.4,
    "last_used": "2026-12-26@7"
   },
   {
@@ -53,7 +53,7 @@
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
    "used": 6,
-   "score": 2.6,
+   "score": 2.2,
    "last_used": "2026-12-26@7"
   },
   {
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 30,
-   "score": 15.6,
-   "last_used": "2026-12-27@13"
+   "used": 32,
+   "score": 15.2,
+   "last_used": "2026-12-28@13"
   },
   {
    "id": "cfe29132bc",
@@ -108,9 +108,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 5,
+   "used": 6,
    "score": 3.6,
-   "last_used": "2026-12-24@13"
+   "last_used": "2026-12-28@7"
   },
   {
    "id": "4f5d32ebb6",
@@ -123,7 +123,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 19,
-   "score": 11.8,
+   "score": 11.4,
    "last_used": "2026-12-27@7"
   },
   {
@@ -164,9 +164,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 5,
+   "used": 6,
    "score": 4.0,
-   "last_used": "2026-12-26@13"
+   "last_used": "2026-12-28@13"
   },
   {
    "id": "9a7bb2cd19",
@@ -206,9 +206,51 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 16,
-   "score": 5.4,
-   "last_used": "2026-12-27@13"
+   "used": 18,
+   "score": 5.0,
+   "last_used": "2026-12-28@13"
+  },
+  {
+   "id": "79848a6727",
+   "kind": "plot",
+   "name": "Hierarchical Dominance Loop Inversion",
+   "how": "Structure a seeker's journey along an escalating ladder of elemental or social authority, where each newly encountered entity easily overwhelms the previous one. Conclude the quest by exposing a hidden vulnerability in the supposedly supreme force that is effortlessly overcome by the humblest, initial subject, transforming a linear quest into an empowering circle.",
+   "check": "The plot contains a succession of entities of steadily increasing magnitude, with the final entity being subordinated by the modest protagonist or starting subject.",
+   "source": "wikipedia",
+   "source_title": "Cumulative tale",
+   "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
+   "day": "2026-12-28",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-28@13"
+  },
+  {
+   "id": "c2a12edfb3",
+   "kind": "structure",
+   "name": "Unilateral Dependency Chain Cascade",
+   "how": "Block a character's simple practical goal behind a string of uncooperative agents, where each party demands a favor from another party before helping. Once the ultimate, reachable requirement is fulfilled at the far end of the chain, trigger an immediate, high-tempo reverse sequence where each obligation is paid off one after another until the original objective is unlocked.",
+   "check": "A sequence of contingent requests stacks up progressively, followed by an unbroken, rapid backward sequence of fulfilled demands that resolves the opening obstacle.",
+   "source": "wikipedia",
+   "source_title": "Cumulative tale",
+   "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
+   "day": "2026-12-28",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2026-12-28@7"
+  },
+  {
+   "id": "06e06a158c",
+   "kind": "ending",
+   "name": "Truncated Momentum Snapping Climax",
+   "how": "Establish a fast, rhythmic pattern of repeated successful evasions against an ever-growing line of challengers to give the protagonist an illusion of invulnerability. Abruptly snap this rhythmic inertia in a single, unadorned sentence where a deceptive or quiet opponent consumes or halts the protagonist without an extended chase or customary counter-play.",
+   "check": "An established repetitive cycle of successful escapes terminates instantly on an unceremonious, sudden defeat that contrasts sharply with the preceding rhythmic buildup.",
+   "source": "wikipedia",
+   "source_title": "Cumulative tale",
+   "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
+   "day": "2026-12-28",
+   "used": 2,
+   "score": 0.0,
+   "last_used": "2026-12-28@13"
   }
  ],
  "days": {
@@ -315,6 +357,12 @@
   "2026-12-27": {
    "sources": [],
    "new": 0
+  },
+  "2026-12-28": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -538,6 +586,20 @@
    "c825eae158",
    "1fe1ab7b70",
    "39e19ec446"
+  ],
+  "2026-12-28@7": [
+   "c2a12edfb3",
+   "b421253e40",
+   "c825eae158",
+   "06e06a158c",
+   "e90806ae47"
+  ],
+  "2026-12-28@13": [
+   "79848a6727",
+   "b421253e40",
+   "c825eae158",
+   "06e06a158c",
+   "a57c31926b"
   ]
  },
  "credited": [
@@ -570,7 +632,9 @@
   "2026-12-24@13",
   "2026-12-24@7",
   "2026-12-25@13",
-  "2026-12-25@7"
+  "2026-12-25@7",
+  "2026-12-26@13",
+  "2026-12-26@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -592,6 +656,8 @@
   "wiki:Jataka tales",
   "writer:the Gopal Bhar folk tales of Bengal",
   "writer:Lewis Carroll",
-  "wiki:Panchatantra"
+  "wiki:Panchatantra",
+  "wiki:Cumulative tale",
+  "writer:Rudyard Kipling (Just So Stories, The Jungle Book)"
  ]
 }

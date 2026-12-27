@@ -1,0 +1,644 @@
+{
+ "era": "rural modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.5,
+   "weather": "fog",
+   "setpiece": "tea",
+   "shot_style": "comic",
+   "camera": "medium shot of the tea stall with characters warming their hands by the fire",
+   "staging": {
+    "people": {
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "খোকন": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "clay cups of tea",
+    "roadside tea stall",
+    "warm fire light",
+    "misty winter night"
+   ],
+   "variant": 14,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "cart",
+   "shot_style": "comic",
+   "camera": "wide tracking shot of the yellow car arriving at the village square",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "খোকন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাপ্পা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "yellow car parked near trees",
+    "pomegranate trees",
+    "villagers gathered"
+   ],
+   "variant": 20,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium pan shot across the crowded market square",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মাস্টারমশাই": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "crowd of villagers",
+    "election stage banner",
+    "curious faces"
+   ],
+   "variant": 59,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "medium tracking shot of inspector horen riding in on a red motorcycle",
+   "staging": {
+    "people": {
+     "হরেন": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "red motorcycle",
+    "police uniform",
+    "whistle"
+   ],
+   "variant": 14,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 13.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "close-up pan showing the sweet pots and talking villagers",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "three large sweet pots",
+    "sweet stall counter",
+    "crowd of villagers"
+   ],
+   "variant": 59,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "tense",
+   "camera": "close-up over-the-shoulder shot of the dropped red envelope",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "red paper envelope",
+    "handwritten speech draft",
+    "market stalls background"
+   ],
+   "variant": 24,
+   "angle": 1
+  },
+  {
+   "i": 6,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.5,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "calm",
+   "camera": "medium shot of the team sitting on wooden stools planning behind the trees",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "four wooden stools",
+    "three pine trees",
+    "tea stall backyard"
+   ],
+   "variant": 14,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "wide pan shot of the decorated election stage under colourful arches",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "three colourful arches",
+    "election debate stage",
+    "banner flags"
+   ],
+   "variant": 20,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.5,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "medium shot focusing on kalupad speaking into the microphone",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "microphone stand",
+    "election stage podium",
+    "seated village crowd"
+   ],
+   "variant": 42,
+   "angle": 2
+  },
+  {
+   "i": 9,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "medium tracking shot facing the restless crowd shouting back at the stage",
+   "staging": {
+    "people": {
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "crowd of angry villagers",
+    "election stage front",
+    "placards"
+   ],
+   "variant": 64,
+   "angle": 3
+  },
+  {
+   "i": 10,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.3,
+   "weather": "clear",
+   "setpiece": "shed",
+   "shot_style": "calm",
+   "camera": "medium shot showing inspector horen and sayan unlocking the warehouse door",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মাস্টারমশাই": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "old blue rice warehouse",
+    "metal padlock on door",
+    "red string signal"
+   ],
+   "variant": 29,
+   "angle": 4
+  },
+  {
+   "i": 11,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.6,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "medium push-in shot of kalupad's shocked expression as master moshai arrives",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মাস্টারমশাই": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "election stage podium",
+    "master moshai walking up",
+    "shocked face of kalupad"
+   ],
+   "variant": 43,
+   "angle": 5
+  },
+  {
+   "i": 12,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.8,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "close-up shot on sayan exposing the sticky fake government seal",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "fake government seal with nolen gur",
+    "sayan pointing finger",
+    "stunned imposter"
+   ],
+   "variant": 49,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "roadside",
+   "shot_style": "comic",
+   "camera": "wide chaotic tracking shot of kalupad running away chased by villagers",
+   "staging": {
+    "people": {
+     "কালুপদ": {
+      "where": "roadside",
+      "posture": "run",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "falling shoes",
+    "running henchmen",
+    "villagers chasing with sticks"
+   ],
+   "variant": 7,
+   "angle": 1
+  },
+  {
+   "i": 14,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "epic",
+   "camera": "wide celebratory drone-style pan over the happy village festival",
+   "staging": {
+    "people": {
+     "মাস্টারমশাই": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভোলা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "শিবরাম": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "flower garlands on stage",
+    "plate of nolen gur naru",
+    "smiling villagers"
+   ],
+   "variant": 88,
+   "angle": 2
+  }
+ ],
+ "by": "gemini",
+ "key": "4cbcfe438102ab88"
+}

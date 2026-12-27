@@ -18023,6 +18023,810 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_banty_c35e1": {
+   "spec": {
+    "name_bn": "Banty",
+    "name_en": "lib_k_banty_c35e1",
+    "category": "boy",
+    "sample": false,
+    "age": 9,
+    "personality": "a naughty, curious boy who loves football and mangoes; brave in daylight, scared at night",
+    "voice": "boy",
+    "height": 0.584,
+    "heads": 3.3,
+    "head": {
+     "shape": "heart",
+     "w": 0.996,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.096,
+     "eye_spacing": 0.42,
+     "iris": "#3a2412",
+     "nose": "pointed",
+     "nose_size": 0.94,
+     "mouth_w": 0.95,
+     "brow_thick": 1.0,
+     "eye_y": 0.46,
+     "child": 1,
+     "mouth_y": 0.18
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.38,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "sandal",
+     "foot": 1.1
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "tshirt": "#1e5aa8",
+     "stripe": "#1e5aa8",
+     "shorts": "#1e5aa8",
+     "shoe": "#333344",
+     "lip": "#9a5040"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Banty"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Older boy, 10 years old, average build, short height, wheatish skin, messy short black hair, expressive round face with big curious eyes, wearing a vibrant blue shirt, blue shorts, and rubber slippers. | older boy (Banty); male; age 10; build: average; height: short; skin: wheatish; hair: short black, messy; face: expressive round face, big eyes; clothes: blue shirt, blue shorts, rubber slippers; accessories: none; manner: energetic, curious, always pointing and shouting",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️",
+   "key": "",
+   "made": "2026-12-27T16:12+00:00",
+   "check": {
+    "front_side_pixels": [
+     33704,
+     19067
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_chintu_695d7": {
+   "spec": {
+    "name_bn": "Chintu",
+    "name_en": "lib_k_chintu_695d7",
+    "category": "boy",
+    "sample": false,
+    "age": 9,
+    "personality": "a naughty, curious boy who loves football and mangoes; brave in daylight, scared at night",
+    "voice": "boy",
+    "height": 0.588,
+    "heads": 3.3,
+    "head": {
+     "shape": "oval",
+     "w": 0.872,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.1,
+     "eye_spacing": 0.42,
+     "iris": "#3a2412",
+     "nose": "long",
+     "nose_size": 1.15,
+     "mouth_w": 0.95,
+     "brow_thick": 1.0,
+     "eye_y": 0.46,
+     "child": 1,
+     "mouth_y": 0.18
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.38,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "sandal",
+     "foot": 1.1
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "tshirt": "#f9c02a",
+     "stripe": "#f9c02a",
+     "shorts": "#1e5aa8",
+     "shoe": "#333344",
+     "lip": "#9a5040"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Chintu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Younger boy, 7 years old, slender build, short height, wheatish skin, short black hair, innocent round face, wearing a bright yellow t-shirt and blue shorts, barefoot. | younger boy (Chintu); male; age 7; build: slender; height: short; skin: wheatish; hair: short black; face: innocent round face; clothes: yellow t-shirt, blue shorts, barefoot; accessories: none; manner: excited, follows older brother closely",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️",
+   "key": "",
+   "made": "2026-12-27T16:12+00:00",
+   "check": {
+    "front_side_pixels": [
+     33471,
+     18328
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_haran_463a4": {
+   "spec": {
+    "name_bn": "Haran",
+    "name_en": "lib_k_haran_463a4",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.885,
+    "heads": 4.8,
+    "head": {
+     "shape": "long",
+     "w": 0.755,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.07,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 0.95,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#8a5a32",
+     "dhoti": "#f2f0e8",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Haran"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Village carpenter, 62 years old, stubborn build, tan skin, grey hair, wearing a dark brown kurta and white dhoti, holding a wooden saw or measuring tape. | older boy (Banty); male; age 10; build: average; height: short; skin: wheatish; hair: short black, messy; face: expressive round face, big eyes; clothes: blue shirt, blue shorts, rubber slippers; accessories: none; manner: energetic, curious, always pointing and shouting",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️",
+   "key": "",
+   "made": "2026-12-27T16:12+00:00",
+   "check": {
+    "front_side_pixels": [
+     56230,
+     28635
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_subal_f2a10": {
+   "spec": {
+    "name_bn": "Subal",
+    "name_en": "lib_k_subal_f2a10",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.899,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.987,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.068,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 0.92,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "kurta": "#f2f0e8",
+     "dhoti": "#1e5aa8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#1e1410",
+     "gamchha_shoulder": "#c0392b"
+    },
+    "accessories": [
+     "gamchha_shoulder"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Subal"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Father, 40 years old, average build, wheatish skin, short black parted hair, thin moustache, expressive anxious eyes, wearing white kurta-pajama with a white towel on shoulder. | older boy (Banty); male; age 10; build: average; height: short; skin: wheatish; hair: short black, messy; face: expressive round face, big eyes; clothes: blue shirt, blue shorts, rubber slippers; accessories: none; manner: energetic, curious, always pointing and shouting",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️",
+   "key": "",
+   "made": "2026-12-27T16:12+00:00",
+   "check": {
+    "front_side_pixels": [
+     64902,
+     34252
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_kalupada_ad6f0": {
+   "spec": {
+    "name_bn": "Kalupada",
+    "name_en": "lib_k_kalupada_ad6f0",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.984,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.877,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.07,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "long",
+     "nose_size": 0.93,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#2a2a2a",
+     "shirt": "#1e5aa8",
+     "trousers": "#8a4a2a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Kalupada"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "42-year-old cunning man with curly black hair, goatee, mole on cheek, blue floral shirt over yellow tee, chunky gold neck chains, rings on fingers",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "শীতের রাতে ভণ্ড প্রার্থীর গোলমাল! 😂 | EP 147 | Bangla Cartoon Golpo 2026 🗳️❄️",
+   "key": "",
+   "made": "2026-12-27T16:33+00:00",
+   "check": {
+    "front_side_pixels": [
+     69134,
+     33115
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_shivram_4327a": {
+   "spec": {
+    "name_bn": "Shivram",
+    "name_en": "lib_k_shivram_4327a",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.991,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.839,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.076,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "button",
+     "nose_size": 0.9,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.25
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "shirt": "#2e6a3a",
+     "trousers": "#2e6a3a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "moustache": "#120e0c"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Shivram"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "40-year-old energetic villager, stout build, black hair tufts on sides, bald top, large thick moustache, round face, red tunic with dark vest",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "শীতের রাতে ভণ্ড প্রার্থীর গোলমাল! 😂 | EP 147 | Bangla Cartoon Golpo 2026 🗳️❄️",
+   "key": "",
+   "made": "2026-12-27T16:33+00:00",
+   "check": {
+    "front_side_pixels": [
+     68130,
+     32520
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_inspector_haren_055e2": {
+   "spec": {
+    "name_bn": "Inspector Haren",
+    "category": "animal",
+    "cast": "story_lib",
+    "age": 30,
+    "animal": {
+     "species": "rabbit",
+     "size": 1.0
+    },
+    "colours": {
+     "body": "#8a5a32"
+    },
+    "accessories": [
+     "cap",
+     "glasses"
+    ],
+    "gender": "male",
+    "look": "45-year-old tall police inspector, curled black moustache, sunglasses, khaki police uniform with medals, police cap, whistle around neck | police chief chingum; male; age 45; build: tall; height: tall; skin: brown; hair: black moustache, police cap; face: sunglasses, curled moustache; clothes: khaki police uniform, medals, cap; accessories: sunglasses, police cap, whistle; manner: dramatic, overly confident, struts around",
+    "sample": false
+   },
+   "names": [
+    "Inspector Haren"
+   ],
+   "kind": "animal",
+   "bot": "kids",
+   "species": "rabbit",
+   "brief": {
+    "look": "45-year-old tall police inspector, curled black moustache, sunglasses, khaki police uniform with medals, police cap, whistle around neck | police chief chingum; male; age 45; build: tall; height: tall; skin: brown; hair: black moustache, police cap; face: sunglasses, curled moustache; clothes: khaki police uniform, medals, cap; accessories: sunglasses, police cap, whistle; manner: dramatic, overly confident, struts around",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "animal"
+   },
+   "story": "শীতের রাতে ভণ্ড প্রার্থীর গোলমাল! 😂 | EP 147 | Bangla Cartoon Golpo 2026 🗳️❄️",
+   "key": "",
+   "made": "2026-12-27T16:33+00:00",
+   "check": {
+    "front_side_pixels": [
+     13367,
+     13367
+    ],
+    "unlike_others": 99
+   }
+  },
+  "lib_k_mastermoshai_566cc": {
+   "spec": {
+    "name_bn": "Mastermoshai",
+    "name_en": "lib_k_mastermoshai_566cc",
+    "category": "elderly_male",
+    "sample": false,
+    "age": 74,
+    "personality": "a wise, teasing grandfather and story-teller; slow, gentle, loves riddles",
+    "voice": "old male, slightly husky",
+    "height": 0.976,
+    "heads": 4.8,
+    "head": {
+     "shape": "long",
+     "w": 0.735,
+     "ear": 1.2
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2a1a",
+     "nose": "pointed",
+     "nose_size": 1.11,
+     "mouth_w": 0.95,
+     "moustache": "bushy",
+     "brow_thick": 1.1,
+     "brow_col": "#efefef",
+     "wrinkles": true,
+     "eye_y": 0.52,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.7,
+     "chest": 0.64,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.44,
+     "arm": 0.42,
+     "stoop": 0.08,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#cf9a72",
+     "hair": "#c8c8c0",
+     "moustache": "#f4f4f2",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#5a3a22",
+     "lip": "#8a5040",
+     "beard": "#a8a8a0"
+    },
+    "accessories": [
+     "glasses_round",
+     "glasses_round",
+     "shawl"
+    ],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Mastermoshai"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "65-year-old gentle elderly school master, white hair and beard, wire-rimmed spectacles, simple white dhoti and beige woollen shawl",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "শীতের রাতে ভণ্ড প্রার্থীর গোলমাল! 😂 | EP 147 | Bangla Cartoon Golpo 2026 🗳️❄️",
+   "key": "",
+   "made": "2026-12-27T16:33+00:00",
+   "check": {
+    "front_side_pixels": [
+     67802,
+     36351
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_nalinikanta_8adba": {
+   "spec": {
+    "name_bn": "Nalinikanta",
+    "name_en": "lib_k_nalinikanta_8adba",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.921,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.886,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.076,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "pointed",
+     "nose_size": 0.94,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#2a1a10",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Nalinikanta"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Young Bengali man, fair complexion, neat hair, wearing a white dhoti and a clean shawl, looks eager and devoted.",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা - পর্ব ১৩: শিষ্য নলিনীকান্ত ও তারাক্ষ্যাপা 🕉️",
+   "key": "",
+   "made": "2026-12-27T16:38+00:00",
+   "check": {
+    "front_side_pixels": [
+     67169,
+     36865
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_tarakhepa_ba02a": {
+   "spec": {
+    "name_bn": "Tarakhepa",
+    "name_en": "lib_k_tarakhepa_ba02a",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.88,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.767,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.074,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "long",
+     "nose_size": 1.04,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3,
+     "beard": 1.0
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#2a1a10",
+     "shirt": "#a8862a",
+     "trousers": "#8a4a2a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "beard": "#2a1a10"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Tarakhepa"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Devoted disciple, simple appearance, wearing a saffron cloth, calm face, clean-shaven or short beard.",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সাধক বামাক্ষ্যাপা - পর্ব ১৩: শিষ্য নলিনীকান্ত ও তারাক্ষ্যাপা 🕉️",
+   "key": "",
+   "made": "2026-12-27T16:38+00:00",
+   "check": {
+    "front_side_pixels": [
+     55146,
+     25243
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

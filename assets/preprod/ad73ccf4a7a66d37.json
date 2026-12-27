@@ -1,0 +1,574 @@
+{
+ "era": "rural Bengal village, present times",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of children whispering in the foggy alley with a yellow truck approaching",
+   "staging": {
+    "people": {
+     "বান্টি": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "ছোটদের দল": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "foggy winter morning light",
+    "group of children sitting in a circle",
+    "yellow truck entering the alley",
+    "broken clay pots"
+   ],
+   "variant": 33,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of Nitai holding an iron shovel by the misty mud foundation",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "iron shovel in hand",
+    "mud foundation trench",
+    "bamboo scaffolding and bricks"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide shot of massive sand piles blocking the narrow village alley",
+   "staging": {
+    "people": {
+     "হরেন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুবল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "giant sand piles blocking the path",
+    "dumper truck tracks",
+    "muddy alleyway"
+   ],
+   "variant": 33,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "storm",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "close-up of Subal looking worried at dark clouds over the foundation trench",
+   "staging": {
+    "people": {
+     "সুবল": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মায়া": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "dark clouds gathering in the sky",
+    "mud wall base trench",
+    "bags of cement and sand"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium tracking shot of Suman and Sayan walking with a basket of pithas",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "basket"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "woven blanket wrapped around shoulders",
+    "basket of steaming bhapa pitha",
+    "village path"
+   ],
+   "variant": 33,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot of Haran standing beside massive wooden logs with a saw",
+   "staging": {
+    "people": {
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "large hand saw",
+    "three giant wooden logs in dust",
+    "carpenter workshop courtyard"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "wide shot of the brick kiln yard with massive coal heaps and an iron trolley",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     },
+     "ভাটার মালিক": {
+      "where": "at_counter",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "giant coal piles",
+    "iron trolley",
+    "thick wooden block stuck under the wheel"
+   ],
+   "variant": 34,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot of the construction yard with a yellow mixer truck and wooden planks",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "yellow concrete mixer truck spinning",
+    "wooden planks piled up",
+    "freshly arrived bullock cart"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "epic",
+   "camera": "action shot tilting up along the bamboo scaffolding and pulley rope",
+   "staging": {
+    "people": {
+     "সুবল": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bamboo scaffolding frame",
+    "iron rod mesh",
+    "red cement buckets lifting up"
+   ],
+   "variant": 2,
+   "angle": 1
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.5,
+   "weather": "storm",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "close-up of the roof pulley wheel jammed with tangled rope and sparking friction",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "flying cement sacks in strong wind",
+    "jammed iron pulley wheel with tangled rope",
+    "hanging cement bucket"
+   ],
+   "variant": 92,
+   "angle": 2
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.0,
+   "weather": "storm",
+   "setpiece": "",
+   "shot_style": "epic",
+   "camera": "medium action shot of Nitai and Haran pulling the jammed rope together in the mud",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     },
+     "সুবল": {
+      "where": "open_ground",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "muddy wet courtyard ground",
+    "pulley rope held tightly by multiple hands",
+    "slipping feet in mud"
+   ],
+   "variant": 46,
+   "angle": 3
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "high angle pan shot of the roof slab as sunlight breaks through the clouds",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "sun rays breaking through clouds",
+    "pulled rope spinning freely",
+    "wet cement spreading on iron mesh"
+   ],
+   "variant": 15,
+   "angle": 4
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Nitai and Haran smoothing the freshly cast concrete roof",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "stick"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "flat wooden trowel smoothing wet concrete",
+    "corner pillars",
+    "shining concrete roof slab"
+   ],
+   "variant": 89,
+   "angle": 5
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "calm",
+   "camera": "medium shot of Maya serving hot pithas and ladoos in the courtyard veranda",
+   "staging": {
+    "people": {
+     "মায়া": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "বান্টি": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুবল": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "brass platter with steaming bhapa pitha and til ladoo",
+    "warm winter afternoon sun",
+    "mud house veranda"
+   ],
+   "variant": 67,
+   "angle": 0
+  },
+  {
+   "i": 14,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot of the two elders hugging under the newly cast porch in the golden sunset",
+   "staging": {
+    "people": {
+     "নিতাই": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরেন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুবল": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "newly built concrete porch",
+    "setting golden sun",
+    "celebratory thread on wrist"
+   ],
+   "variant": 53,
+   "angle": 1
+  }
+ ],
+ "by": "gemini",
+ "key": "ad73ccf4a7a66d37"
+}

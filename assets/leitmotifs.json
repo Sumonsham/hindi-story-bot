@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 55
+  "stories": 58
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 40
+  "stories": 43
  },
  "mithu": {
   "motif": "low cello drone",
@@ -173,7 +173,7 @@
  },
  "bhola": {
   "motif": "distant temple bell",
-  "stories": 2
+  "stories": 3
  },
  "krishna": {
   "motif": "gentle santoor melody",
@@ -217,7 +217,7 @@
  },
  "nitai": {
   "motif": "soft eerie music box melody",
-  "stories": 3
+  "stories": 4
  },
  "champa": {
   "motif": "gentle santoor melody",
@@ -541,7 +541,7 @@
  },
  "haradhan": {
   "motif": "soft ghostly choir",
-  "stories": 6
+  "stories": 7
  },
  "shopper1": {
   "motif": "dark sitar drone",
@@ -757,7 +757,7 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 8
+  "stories": 9
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
@@ -785,7 +785,7 @@
  },
  "subal": {
   "motif": "slow harmonium chord",
-  "stories": 1
+  "stories": 2
  },
  "beena": {
   "motif": "soft ghostly choir",
@@ -837,7 +837,7 @@
  },
  "maya": {
   "motif": "low cello drone",
-  "stories": 1
+  "stories": 2
  },
  "malati": {
   "motif": "gentle santoor melody",
@@ -861,7 +861,7 @@
  },
  "tara": {
   "motif": "low tanpura drone",
-  "stories": 2
+  "stories": 3
  },
  "dada-moni": {
   "motif": "low tanpura drone",
@@ -1041,6 +1041,54 @@
  },
  "young_man_two": {
   "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "banty": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "chintu": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "haran": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "bishu": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "jagat": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "inspector kirtania": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "shivram": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "kalupada": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "inspector haren": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "mastermoshai": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "nalinikanta": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "tarakhepa": {
+  "motif": "slow harmonium chord",
   "stories": 1
  }
 }

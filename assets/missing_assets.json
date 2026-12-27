@@ -7,6 +7,22 @@
    "556baa17fa850d22: starry night sky"
   ]
  },
+ "night sky": {
+  "n": 3,
+  "examples": [
+   "556baa17fa850d22: night sky",
+   "03c307e6efba976d: night sky",
+   "03c307e6efba976d: night sky"
+  ]
+ },
+ "cremation ground": {
+  "n": 3,
+  "examples": [
+   "03c307e6efba976d: cremation ground",
+   "03c307e6efba976d: cremation ground",
+   "03c307e6efba976d: cremation ground"
+  ]
+ },
  "thick red razai quilts": {
   "n": 2,
   "examples": [
@@ -40,6 +56,48 @@
   "examples": [
    "7a0db081692911cc: carpenter tools",
    "159b84627461d229: carpenter tools"
+  ]
+ },
+ "crowd of villagers": {
+  "n": 2,
+  "examples": [
+   "4cbcfe438102ab88: crowd of villagers",
+   "4cbcfe438102ab88: crowd of villagers"
+  ]
+ },
+ "election stage podium": {
+  "n": 2,
+  "examples": [
+   "4cbcfe438102ab88: election stage podium",
+   "4cbcfe438102ab88: election stage podium"
+  ]
+ },
+ "bilvapatra leaf": {
+  "n": 2,
+  "examples": [
+   "03c307e6efba976d: bilvapatra leaf",
+   "03c307e6efba976d: bilvapatra leaf"
+  ]
+ },
+ "morning sun": {
+  "n": 2,
+  "examples": [
+   "03c307e6efba976d: morning sun",
+   "03c307e6efba976d: morning sun"
+  ]
+ },
+ "tears of joy": {
+  "n": 2,
+  "examples": [
+   "03c307e6efba976d: tears of joy",
+   "03c307e6efba976d: tears of joy"
+  ]
+ },
+ "blessing hand": {
+  "n": 2,
+  "examples": [
+   "03c307e6efba976d: blessing hand",
+   "03c307e6efba976d: blessing hand"
   ]
  },
  "ancient carved wooden chest": {
@@ -1110,12 +1168,6 @@
    "556baa17fa850d22: cremation ground dust"
   ]
  },
- "night sky": {
-  "n": 1,
-  "examples": [
-   "556baa17fa850d22: night sky"
-  ]
- },
  "ashy ground": {
   "n": 1,
   "examples": [
@@ -1762,48 +1814,6 @@
   "n": 1,
   "examples": [
    "928030b2ad793e32: stone pillars of kitchen entrance"
-  ]
- },
- "temple stone steps": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: temple stone steps"
-  ]
- },
- "temple courtyard stone floor": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: temple courtyard stone floor"
-  ]
- },
- "river dwarka bank": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: river Dwarka bank"
-  ]
- },
- "rajbari massive wooden gate": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: rajbari massive wooden gate"
-  ]
- },
- "terracotta arches": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: terracotta arches"
-  ]
- },
- "radiant divine aura filling the": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: radiant divine aura filling the royal room"
-  ]
- },
- "palace courtyard pillars": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: palace courtyard pillars"
   ]
  }
 }

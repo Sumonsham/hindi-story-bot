@@ -5997,6 +5997,704 @@
     "plot_two_lines": "An elderly woman catches a thief stealing her chickens and uses her wit to trap and reform him. She successfully exposes his greed and makes him work to earn his keep.",
     "not_our_kind": false
    }
+  },
+  "2026-12-28@7": {
+   "id": "lI7ec_itUEQ",
+   "title": "Gaon Ka Pehla Pakka Ghar 90s Ki Emotional Hindi Nostalgia Story|| #90s #nostalgia #90severgreen",
+   "views": 3331963,
+   "day": "2026-12-27",
+   "blueprint": {
+    "premise_kind": "a poor village family builds their first concrete house with the help of neighbours against time and weather",
+    "structure": [
+     "two kids playing marbles near a mud pot see a commotion",
+     "cement trucks and building materials arrive in the village",
+     "grandfather marks the foundation site with a shovel",
+     "sand and gravel trucks dump material, creating giant piles",
+     "concrete mixer machine arrives and starts operating",
+     "kids watch brick wall construction from scratch",
+     "crane and rope pulley system lifts cement buckets to the roof",
+     "rope gets stuck on the pulley during heavy wind",
+     "grandfather and father pull the rope together to clear it",
+     "cement is poured and smoothed over roof iron rods",
+     "roof sets and rain clouds clear away",
+     "parents and family celebrate completion at the doorway",
+     "neighbours and grandfather greet the father with sweets",
+     "family distributes ladoos to kids in the courtyard at night",
+     "kids eat sweets on a charpoy under the moonlight"
+    ],
+    "hook": "two village kids startled by approaching construction trucks and loud commotion right in their quiet alley",
+    "setting": "rural Indian village during pre-monsoon season",
+    "era": "modern rural India",
+    "mood": "nostalgic, heartwarming, hopeful",
+    "pacing": "fast-paced, rhythmic, energetic",
+    "characters": [
+     {
+      "role": "older boy (Banty)",
+      "gender": "male",
+      "age": 10,
+      "build": "average",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "short black, messy",
+      "face": "expressive round face, big eyes",
+      "clothes": "blue shirt, blue shorts, rubber slippers",
+      "colours": [
+       "#2B6CB0",
+       "#3182CE"
+      ],
+      "accessories": "none",
+      "manner": "energetic, curious, always pointing and shouting"
+     },
+     {
+      "role": "younger boy (Chintu)",
+      "gender": "male",
+      "age": 7,
+      "build": "slender",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "innocent round face",
+      "clothes": "yellow t-shirt, blue shorts, barefoot",
+      "colours": [
+       "#D69E2E",
+       "#3182CE"
+      ],
+      "accessories": "none",
+      "manner": "excited, follows older brother closely"
+     },
+     {
+      "role": "grandfather (Mason)",
+      "gender": "male",
+      "age": 65,
+      "build": "lean",
+      "height": "average",
+      "skin": "brown",
+      "hair": "white hair and beard, wearing a white turban",
+      "face": "wrinkled, determined expression",
+      "clothes": "white kurta, white dhoti, white gamchha",
+      "colours": [
+       "#FFFFFF",
+       "#CBD5E0"
+      ],
+      "accessories": "spectacles",
+      "manner": "hardworking, authoritative yet gentle"
+     },
+     {
+      "role": "father",
+      "gender": "male",
+      "age": 40,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, parted",
+      "face": "thin moustache, expressive eyes",
+      "clothes": "white kurta-pajama, white towel on shoulder",
+      "colours": [
+       "#FFFFFF",
+       "#EDF2F7"
+      ],
+      "accessories": "none",
+      "manner": "anxious, hardworking, emotional"
+     },
+     {
+      "role": "mother",
+      "gender": "female",
+      "age": 35,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black tied back",
+      "face": "gentle round face",
+      "clothes": "green saree with pallu over head",
+      "colours": [
+       "#38A169",
+       "#2F855A"
+      ],
+      "accessories": "bangles, bindi",
+      "manner": "caring, tearful with joy"
+     }
+    ],
+    "places": [
+     {
+      "name": "village alley",
+      "look": "dirt path, mud brick houses with clay tile roofs, large green trees overhead, scattered marbles and broken clay pot"
+     },
+     {
+      "name": "construction site",
+      "look": "open plot with red brick walls coming up, stacked sand and gravel piles, cement mixer, pulley crane system"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "yellow cement mixer truck",
+      "look": "dusty yellow cabin with rotating concrete drum mixer at the back, large black tires"
+     },
+     {
+      "name": "dump truck",
+      "look": "old Indian lorry with raised bed dumping gravel and sand"
+     }
+    ],
+    "props": [
+     {
+      "name": "clay pot (matka)",
+      "look": "round earthen pot cracked on the dirt path with spilled water"
+     },
+     {
+      "name": "glass marbles",
+      "look": "colorful translucent glass spheres scattered on the ground"
+     },
+     {
+      "name": "pulley crane",
+      "look": "wooden tripod stand with rope, iron pulley wheel, and metal bucket trolley"
+     },
+     {
+      "name": "sweet box",
+      "look": "yellow cardboard box filled with round yellow ladoos"
+     }
+    ],
+    "look": "nostalgic 90s anime style, vibrant water-colour inspired background textures, soft outlines, warm lighting",
+    "backgrounds": [
+     {
+      "place": "village street daytime",
+      "layers": "sky with dust clouds / distant trees and huts / mud path and brick houses",
+      "colours": [
+       "#C6F6D5",
+       "#ED8936",
+       "#718096"
+      ],
+      "light": "warm golden sunlight filtering through tree leaves",
+      "moving": "blowing dust, moving truck, walking villagers"
+     },
+     {
+      "place": "construction site twilight",
+      "layers": "night sky with crescent moon / distant village silhouettes / brick house rooftop with glowing lantern",
+      "colours": [
+       "#1A365D",
+       "#2B6CB0",
+       "#DD6B20"
+      ],
+      "light": "hanging yellow bulb and lantern light",
+      "moving": "twinkling stars, flickering lantern flame"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium shot",
+      "place": "village alley",
+      "who": "Banty and Chintu",
+      "action": "Chintu sits by broken pot with marbles, Banty points excitedly at the street",
+      "camera": "still"
+     },
+     {
+      "t": "0:02",
+      "shot": "wide shot",
+      "place": "village alley",
+      "who": "villagers and kids",
+      "action": "villagers running in the background as trucks approach",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "medium tracking shot",
+      "place": "village dirt road",
+      "who": "Banty and Chintu",
+      "action": "two boys running alongside a yellow cement truck cheering",
+      "camera": "pan right"
+     },
+     {
+      "t": "0:10",
+      "shot": "medium shot",
+      "place": "construction plot",
+      "who": "father and grandfather",
+      "action": "father points at ground blueprint while grandfather holds shovel ready",
+      "camera": "still"
+     },
+     {
+      "t": "0:14",
+      "shot": "action shot",
+      "place": "construction plot",
+      "who": "grandfather and workers",
+      "action": "grandfather strikes shovel into the ground to dig foundation",
+      "camera": "still"
+     },
+     {
+      "t": "0:17",
+      "shot": "close-up",
+      "place": "construction plot",
+      "who": "Banty and Chintu",
+      "action": "both boys cover noses and mouths as dump trucks unload dust and gravel",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:22",
+      "shot": "wide shot",
+      "place": "construction site",
+      "who": "workers and kids",
+      "action": "concrete mixer spinning while workers shovel cement and water",
+      "camera": "still"
+     },
+     {
+      "t": "0:28",
+      "shot": "over-the-shoulder",
+      "place": "next to truck wheel",
+      "who": "father, Banty, Chintu",
+      "action": "father warns kids to stay away from giant truck tire",
+      "camera": "still"
+     },
+     {
+      "t": "0:34",
+      "shot": "medium shot",
+      "place": "brick wall",
+      "who": "Chintu and Banty",
+      "action": "Chintu measures his height against the newly built brick wall",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "action shot",
+      "place": "roof construction",
+      "who": "grandfather, father, workers",
+      "action": "pulley rope gets stuck carrying cement trolley up to the roof",
+      "camera": "tilt up"
+     },
+     {
+      "t": "0:42",
+      "shot": "close-up",
+      "place": "roof pulley",
+      "who": "grandfather",
+      "action": "grandfather struggles with jammed rope creating sparks",
+      "camera": "still"
+     },
+     {
+      "t": "0:45",
+      "shot": "medium shot",
+      "place": "ground level",
+      "who": "mother, kids, father",
+      "action": "mother hugs kids anxiously as storm approaches",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "two-shot",
+      "place": "construction site",
+      "who": "father and grandfather",
+      "action": "father joins grandfather to pull the rope together with full strength",
+      "camera": "still"
+     },
+     {
+      "t": "0:51",
+      "shot": "wide shot",
+      "place": "roof",
+      "who": "workers",
+      "action": "cement trolley successfully reaches the roof platform",
+      "camera": "still"
+     },
+     {
+      "t": "0:57",
+      "shot": "high angle shot",
+      "place": "roof",
+      "who": "workers",
+      "action": "workers smooth out wet cement over iron mesh rooftop",
+      "camera": "pan"
+     },
+     {
+      "t": "0:59",
+      "shot": "medium shot",
+      "place": "roof edge",
+      "who": "Banty and grandfather",
+      "action": "Banty claps hands happily as sunlight breaks through clouds",
+      "camera": "still"
+     },
+     {
+      "t": "1:03",
+      "shot": "medium shot",
+      "place": "house doorway",
+      "who": "mother and father",
+      "action": "mother touches the finished door frame while father wipes tears of joy",
+      "camera": "push-in"
+     },
+     {
+      "t": "1:09",
+      "shot": "wide shot",
+      "place": "house entrance",
+      "who": "grandfather, father, villagers",
+      "action": "grandfather ties celebratory thread on father's wrist amidst cheering crowd",
+      "camera": "still"
+     },
+     {
+      "t": "1:14",
+      "shot": "medium shot",
+      "place": "courtyard",
+      "who": "father, kids, villagers",
+      "action": "father opens sweet box and distributes ladoos to excited children",
+      "camera": "still"
+     },
+     {
+      "t": "1:19",
+      "shot": "wide shot",
+      "place": "rooftop at night",
+      "who": "family",
+      "action": "family sitting on charpoy eating sweets under moonlight, Banty points at stars",
+      "camera": "slow pan"
+     }
+    ],
+    "why_watched": "emotional resonance of a hardworking family achieving their dream home against all odds",
+    "plot_two_lines": "A struggling rural family builds their first concrete house with village support before monsoon rains arrive. They celebrate their hard-earned success by sharing sweets together under the night sky.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-28@13": {
+   "id": "kqWEW4oznxY",
+   "title": "Motu Patlu Vs John Mayor 😱 | Battle for Mayor | Full Episode | Motu Patlu Hindi Cartoon",
+   "views": 1845049,
+   "day": "2026-12-27",
+   "blueprint": {
+    "premise_kind": "a cunning criminal impersonates a candidate in local elections, wins by making impossible promises, and is eventually exposed and driven out by the villagers and rivals",
+    "structure": [
+     "Two villagers discover a corrupt criminal has entered the mayoral race and try to stop him",
+     "The criminal boasts to everyone, promising absurd impossibilities if elected",
+     "The police chief mistakenly warns the wrong person, creating confusion",
+     "The rivals support another candidate while the imposter continues campaigning",
+     "The election debate takes place where the imposter reads out a grand speech promising gold and flying transport",
+     "Villagers get swayed by the grand promises and support the imposter",
+     "The rivals and villagers realize the imposter is a fraud who read someone else's speech",
+     "The villagers chase the imposter and his cronies out of the office",
+     "The true candidate is restored to his mayoral seat with the help of the villagers"
+    ],
+    "hook": "A vibrant 3D title screen pops up instantly with energetic upbeat music, followed by characters running urgently through a colorful village street.",
+    "setting": "a vibrant animated village town, daytime",
+    "era": "modern",
+    "mood": "comedic, energetic, chaotic",
+    "pacing": "fast-paced and slapstick",
+    "characters": [
+     {
+      "role": "motu",
+      "gender": "male",
+      "age": 40,
+      "build": "stout",
+      "height": "short",
+      "skin": "brown",
+      "hair": "black hair tufts on sides, bald top",
+      "face": "large thick moustache, round face",
+      "clothes": "red tunic with dark vest",
+      "colours": [
+       "#e53935",
+       "#1e293b"
+      ],
+      "accessories": "none",
+      "manner": "runs excitedly, makes expressive gestures, gets easily distracted by empty promises",
+      "ghost_form": null
+     },
+     {
+      "role": "patlu",
+      "gender": "male",
+      "age": 40,
+      "build": "thin",
+      "height": "tall",
+      "skin": "fair",
+      "hair": "bald with a single tuft on top, round glasses",
+      "face": "glasses, thin face, serious expression",
+      "clothes": "yellow long tunic, brown pants",
+      "colours": [
+       "#fbc02d",
+       "#d7ccc8"
+      ],
+      "accessories": "round spectacles",
+      "manner": "clever, points fingers when lecturing, guides motu",
+      "ghost_form": null
+     },
+     {
+      "role": "john the imposter",
+      "gender": "male",
+      "age": 42,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "curly black hair, beard",
+      "face": "mole on cheek, goatee, mischievous smile",
+      "clothes": "blue floral shirt, yellow inner tee, gold chains",
+      "colours": [
+       "#1e88e5",
+       "#fdd835"
+      ],
+      "accessories": "gold chains, rings",
+      "manner": "arrogant, boasts loudly, makes wild promises",
+      "ghost_form": null
+     },
+     {
+      "role": "police chief chingum",
+      "gender": "male",
+      "age": 45,
+      "build": "tall",
+      "height": "tall",
+      "skin": "brown",
+      "hair": "black moustache, police cap",
+      "face": "sunglasses, curled moustache",
+      "clothes": "khaki police uniform, medals, cap",
+      "colours": [
+       "#d7ccc8",
+       "#fbc02d"
+      ],
+      "accessories": "sunglasses, police cap, whistle",
+      "manner": "dramatic, overly confident, struts around",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "furfuri nagar village entrance",
+      "look": "large white ornate archway with yellow text, green hills, paved roads, colorful houses and trees on both sides"
+     },
+     {
+      "name": "village town square",
+      "look": "roundabout with a golden statue in the middle, surrounded by colorful shops, bus stops, and election posters on walls"
+     },
+     {
+      "name": "election stage venue",
+      "look": "large stage with blue curtains, yellow podium, chairs for candidates, and rows of plastic chairs for the audience under festive banners"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "yellow car",
+      "look": "compact vintage-style yellow hatchback driving around town"
+     },
+     {
+      "name": "police motorcycle",
+      "look": "green motorcycle decorated with yellow floral patterns and police insignia"
+     }
+    ],
+    "props": [
+     {
+      "name": "election poster",
+      "look": "rectangular paper poster with candidate photo and 'vote for john' text in red and white"
+     },
+     {
+      "name": "microphone",
+      "look": "silver handheld microphone on a yellow podium"
+     }
+    ],
+    "look": "bright cartoon 3D animation, clean thick black outlines, soft shading, vibrant saturated color palette",
+    "backgrounds": [
+     {
+      "place": "furfuri nagar street",
+      "layers": "blue sky with sun / rolling green hills / colorful single-story houses / paved road with sidewalk curbs",
+      "colours": [
+       "#64b5f6",
+       "#81c784",
+       "#ffb74d"
+      ],
+      "light": "bright daylight with sun glares",
+      "moving": "cars and villagers walking past"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:02",
+      "shot": "title screen",
+      "place": "pink gradient background",
+      "who": "none",
+      "action": "3d text 'mayor john' bounces into view",
+      "camera": "still"
+     },
+     {
+      "t": "0:07",
+      "shot": "wide shot",
+      "place": "village entrance",
+      "who": "motu and patlu",
+      "action": "motu and patlu run frantically through the village gateway",
+      "camera": "pan"
+     },
+     {
+      "t": "0:12",
+      "shot": "medium tracking shot",
+      "place": "village street",
+      "who": "motu and patlu",
+      "action": "running past houses and election posters",
+      "camera": "tracking side view"
+     },
+     {
+      "t": "0:18",
+      "shot": "close-up",
+      "place": "street wall",
+      "who": "none",
+      "action": "election poster showing john praying with text 'vote for john'",
+      "camera": "pan"
+     },
+     {
+      "t": "0:21",
+      "shot": "medium shot",
+      "place": "village street",
+      "who": "motu and patlu",
+      "action": "running and talking while looking worried",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:29",
+      "shot": "drone view",
+      "place": "town square",
+      "who": "villagers",
+      "action": "birds-eye view of the busy town square with traffic and statue",
+      "camera": "high angle zoom out"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium shot",
+      "place": "village street",
+      "who": "motu and patlu",
+      "action": "walking and discussing john's audacity",
+      "camera": "still"
+     },
+     {
+      "t": "0:42",
+      "shot": "medium shot",
+      "place": "street",
+      "who": "john and henchmen",
+      "action": "john and his supporters holding election banners boast to motu and patlu",
+      "camera": "pan"
+     },
+     {
+      "t": "0:50",
+      "shot": "close-up",
+      "place": "street",
+      "who": "motu and patlu",
+      "action": "patlu looks shocked and explains why john shouldn't win",
+      "camera": "push-in"
+     },
+     {
+      "t": "1:03",
+      "shot": "close-up",
+      "place": "street",
+      "who": "patlu",
+      "action": "patlu points finger and tells motu to tear down john's posters",
+      "camera": "close-up"
+     },
+     {
+      "t": "1:10",
+      "shot": "medium shot",
+      "place": "street",
+      "who": "john",
+      "action": "john calls someone angrily on his mobile phone",
+      "camera": "tracking"
+     },
+     {
+      "t": "1:20",
+      "shot": "medium shot",
+      "place": "statue square",
+      "who": "motu and patlu",
+      "action": "motu and patlu tear down a poster from the statue base",
+      "camera": "pan"
+     },
+     {
+      "t": "1:23",
+      "shot": "split screen",
+      "place": "street / police station",
+      "who": "john and chingum",
+      "action": "john complains on the phone while chingum answers dramatically",
+      "camera": "split screen"
+     },
+     {
+      "t": "1:30",
+      "shot": "medium shot",
+      "place": "statue square",
+      "who": "motu and patlu",
+      "action": "motu whispers a plan into patlu's ear",
+      "camera": "over-the-shoulder"
+     },
+     {
+      "t": "1:39",
+      "shot": "medium shot",
+      "place": "village alley",
+      "who": "motu and henchman",
+      "action": "motu tricks john's henchman into crashing into a tree",
+      "camera": "pan"
+     },
+     {
+      "t": "1:52",
+      "shot": "wide shot",
+      "place": "town square",
+      "who": "chingum on bike",
+      "action": "chingum arrives on his motorcycle and stops abruptly near patlu",
+      "camera": "fast pan"
+     },
+     {
+      "t": "2:00",
+      "shot": "medium shot",
+      "place": "town square",
+      "who": "chingum",
+      "action": "chingum takes off sunglasses and dramatically explains mayor john's call",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:08",
+      "shot": "medium shot",
+      "place": "town square",
+      "who": "patlu",
+      "action": "patlu explains that the imposter is a fake mayor trying to fool everyone",
+      "camera": "still"
+     },
+     {
+      "t": "2:24",
+      "shot": "medium shot",
+      "place": "town square",
+      "who": "patlu and motu",
+      "action": "patlu tells motu to go bring the imposter",
+      "camera": "tracking"
+     },
+     {
+      "t": "2:29",
+      "shot": "medium shot",
+      "place": "street",
+      "who": "chingum",
+      "action": "chingum gets confused about who the real john is",
+      "camera": "pan"
+     },
+     {
+      "t": "2:41",
+      "shot": "medium shot",
+      "place": "street",
+      "who": "chingum and john's double",
+      "action": "chingum gets confused by multiple lookalikes and arrests them",
+      "camera": "tracking"
+     },
+     {
+      "t": "2:52",
+      "shot": "wide shot",
+      "place": "village street",
+      "who": "villagers",
+      "action": "villagers march down the street with election banners chanting",
+      "camera": "panning tracking"
+     },
+     {
+      "t": "3:06",
+      "shot": "medium shot",
+      "place": "street",
+      "who": "mr. singh and motu-patlu",
+      "action": "real candidate mr. singh arrives in a red car and talks to motu-patlu",
+      "camera": "two-shot"
+     },
+     {
+      "t": "3:36",
+      "shot": "medium shot",
+      "place": "street",
+      "who": "chingum",
+      "action": "chingum explains he provided protection to john after his face healed in jail",
+      "camera": "still"
+     },
+     {
+      "t": "4:00",
+      "shot": "wide shot",
+      "place": "election stage venue",
+      "who": "crowd and candidates",
+      "action": "drone-style reveal of the grand election stage filled with seated villagers and candidates",
+      "camera": "wide pan"
+     }
+    ],
+    "why_watched": "slapstick humor, quirky colorful character designs, and absurd election promises create endless comedic chaos",
+    "plot_two_lines": "An imposter tries to win mayoral election using fake promises and stolen speeches. Eventually, the villagers and rivals expose him and restore the true candidate.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -6016,6 +6714,9 @@
   "UhL53PmbbgY",
   "VBwNlD16Crw",
   "bWPjXORoZWs",
+  "g61oACdjwro",
+  "kqWEW4oznxY",
+  "lI7ec_itUEQ",
   "rM7ixpfaiN0",
   "ulEuqnsUNCY",
   "v_8KJX-xWNI",

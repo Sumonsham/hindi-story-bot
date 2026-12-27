@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-23T10:01",
-  "kind": "children's cartoon",
-  "score": 3.0,
-  "faults": {
-   "story": 11,
-   "scale": 1,
-   "weather": 1
-  },
-  "notes": [
-   "Indoor room with bookshelf instead of cremation ground at night",
-   "Character disproportionate to indoor background",
-   "Indoor room setting instead of Tarapith cremation ground",
-   "Indoor study room background with calendar and books for outdoor night scene",
-   "Indoor room setting with door and table instead of outdoor shimul tree",
-   "Indoor painting background instead of divine manifestation scene",
-   "Indoor room with calendar and shelf instead of shimul tree",
-   "Indoor room background with calendar instead of divine seat"
-  ]
- },
- {
   "at": "2026-12-23T21:36",
   "kind": "children's cartoon",
   "score": 4.0,
@@ -113,5 +93,12 @@
   "notes": [
    "Rain effect shown indoors or awkwardly overlaid"
   ]
+ },
+ {
+  "at": "2026-12-27T22:00",
+  "kind": "children's cartoon",
+  "score": 9.0,
+  "faults": {},
+  "notes": []
  }
 ]

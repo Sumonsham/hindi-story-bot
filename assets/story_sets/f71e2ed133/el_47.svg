@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bengali-storm-clouds">
+    <!-- Base Layer - Deep turbulent background clouds -->
+    <path d="M 0,150 Q 50,110 100,140 Q 150,90 220,130 Q 280,80 350,120 Q 380,100 400,130 L 400,400 L 0,400 Z" fill="#2F855A" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Cel-shade detail for base layer -->
+    <path d="M 0,220 Q 80,180 160,210 Q 240,160 320,200 Q 370,180 400,210 L 400,400 L 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Mid Layer - Rolling dark grey and blue-green storm masses -->
+    <path d="M -10,260 Q 60,190 130,240 Q 200,170 280,220 Q 350,180 410,230 L 410,400 L -10,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Cel-shade for Mid Layer -->
+    <path d="M 0,310 Q 70,250 150,290 Q 230,240 310,280 Q 360,260 400,300 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Foreground Rolling Cumulus / Turbulence Puffs -->
+    <path d="M 20,400 Q -10,340 40,320 Q 20,290 60,270 Q 100,245 140,285 Q 170,250 210,280 Q 250,250 290,290 Q 330,265 370,305 Q 410,320 380,400 Z" fill="#CBD5E0" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Cel-shade and inner texture shapes for foreground clouds (Bengali cartoon chunky style) -->
+    <path d="M 40,340 Q 25,320 45,310 Q 55,300 70,310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    
+    <path d="M 90,325 Q 115,295 140,320" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M 180,305 Q 205,280 235,310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M 270,315 Q 300,290 330,320" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Additional chunky cloud rolling shapes at the bottom touching y=400 -->
+    <path d="M 0,370 Q 50,340 90,380 L 0,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <path d="M 110,360 Q 150,330 190,370 Q 210,350 230,380 L 110,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <path d="M 280,375 Q 320,345 360,385 L 280,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  </g>
+</svg>

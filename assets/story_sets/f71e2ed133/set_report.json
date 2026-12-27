@@ -1,0 +1,134 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "village alley on a foggy winter morning, mud houses and bamboo trees around",
+   "hour": 7.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Building site boundary near mud foundation trench, early morning",
+   "hour": 7.5,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Near giant sand piles in village alley",
+   "hour": 9.0,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Foundation site trench with mud wall base",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Village path leading to construction site",
+   "hour": 8.0,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Haran's carpenter workshop courtyard with three wooden logs",
+   "hour": 10.0,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Brick kiln yard with giant coal piles and iron trolley",
+   "hour": 12.0,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Construction site yard with yellow concrete mixer machine",
+   "hour": 14.0,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Roof scaffolding structure with bamboo frame and iron rods",
+   "hour": 14.5,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Edge of roof slab under darkening sky",
+   "hour": 15.5,
+   "weather": "rain",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Muddy courtyard beneath scaffold frame",
+   "hour": 16.0,
+   "weather": "rain",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Roof casting level under sun breaking through clouds",
+   "hour": 16.5,
+   "weather": "rain",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Newly cast smooth concrete roof slab",
+   "hour": 17.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Veranda of the mud house in warm winter afternoon sun",
+   "hour": 17.5,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Newly built concrete porch of house in afternoon sun",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 22,
+  "procedural": 54
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/f71e2ed133",
+ "vehicles": [
+  "cement trucks",
+  "dumper trucks",
+  "concrete mixer machine",
+  "bullock cart",
+  "iron trolley"
+ ],
+ "props": [
+  "shovel",
+  "iron bucket",
+  "red steel bucket",
+  "hurricane lantern",
+  "wooden planks",
+  "bamboo poles",
+  "pulley and rope",
+  "brass serving plate",
+  "wooden trowel"
+ ],
+ "reference": true
+}

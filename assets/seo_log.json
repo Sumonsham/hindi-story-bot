@@ -1,117 +1,5 @@
 [
  {
-  "platform": "youtube",
-  "score": 77,
-  "notes": [
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [
-   "#হাড়িকাঠ",
-   "#জুতারবাড়ি",
-   "#ডাকবাংলা"
-  ],
-  "tags": 23,
-  "keywords": [
-   "হাড়িকাঠ",
-   "জুতার বাড়ি",
-   "ডাকবাংলা",
-   "ইস্পাত",
-   "জাদুর টেবিল"
-  ],
-  "title": "জাদুকরী ট্রাঙ্ক ও কনকনে শীতের রহস্য! ❄️ | bangla cartoon golpo",
-  "thumb_click": 7.6,
-  "checklist_score": 57,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-21T02:51"
- },
- {
-  "platform": "youtube",
-  "score": 74,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "no thumbnail"
-  ],
-  "added_hashtags": [],
-  "tags": 15,
-  "keywords": [
-   "হাড়িকাঠ",
-   "জুতার বাড়ি",
-   "ডাকবাংলা",
-   "ইস্পাত",
-   "জাদুর টেবিল"
-  ],
-  "title": "জাদুকরী ট্রাঙ্ক ও কনকনে শীতের রহস্য! ❄️ #Shorts | Bangla Cartoon | Bengali Carto",
-  "thumb_click": null,
-  "checklist_score": 21,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    false
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    false
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-21T02:52"
- },
- {
   "platform": "facebook",
   "score": 100,
   "notes": [
@@ -2798,5 +2686,90 @@
    ]
   ],
   "at": "2026-12-27T12:20"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-27T22:00"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 32,
+  "keywords": [
+   "পাকা বাড়ির ছাদের ডিজাইন",
+   "পাকা ঘরের ছাদের ডিজাইন",
+   "ছাদের গরম থেকে বাঁচার উপায়",
+   "ঘরের ছাদের ডিজাইন",
+   "ছাদ ঠান্ডা রাখার উপায়"
+  ],
+  "title": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️ | bang",
+  "thumb_click": 7.9,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-27T22:02"
  }
 ]

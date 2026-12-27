@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Village Huts Silhouette for Stormy Day Background -->
+  <g stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- Base Ground / Earth mound -->
+    <path d="M0 400 L0 340 Q100 320 200 335 T400 325 L400 400 Z" fill="#6e5440" />
+    <path d="M0 355 Q100 335 200 350 T400 340 L400 400 L0 400 Z" fill="#8e5e44" />
+
+    <!-- Hut 1: Left Back Mud House -->
+    <!-- Walls -->
+    <path d="M40 400 L40 280 L140 260 L140 400 Z" fill="#cdb592" />
+    <!-- Wall Shadow/Cel-shade -->
+    <path d="M100 268 L140 260 L140 400 L110 400 Z" fill="#A0AEC0" />
+    <!-- Thatch Roof (Sloped) -->
+    <path d="M20 290 Q90 230 160 270 L150 300 Q90 260 30 310 Z" fill="#6e5440" />
+    <!-- Thatch Overhang / Layers -->
+    <path d="M25 295 L155 275 L160 290 L30 310 Z" fill="#8e5e44" />
+    <!-- Wooden Door -->
+    <path d="M70 400 L70 330 L105 323 L105 400 Z" fill="#4f7a4a" />
+
+    <!-- Hut 2: Center-Right Main Thatched Hut (Larger) -->
+    <!-- Back wall extension -->
+    <path d="M130 400 L130 230 L270 200 L270 400 Z" fill="#cdb592" />
+    <!-- Wall Cel-shade -->
+    <path d="M210 215 L270 200 L270 400 L220 400 Z" fill="#A0AEC0" />
+    
+    <!-- Verandah / Mud Plinth (Olinda) -->
+    <path d="M110 400 L110 320 L290 290 L290 400 Z" fill="#8e5e44" />
+    <path d="M110 335 L290 305 L290 325 L110 355 Z" fill="#6e5440" />
+
+    <!-- Large Sloped Thatch Roof for Hut 2 -->
+    <path d="M100 250 Q200 150 300 230 L290 270 Q200 190 110 285 Z" fill="#6e5440" />
+    <!-- Roof Thatch Texture / Overhang layer -->
+    <path d="M105 255 L295 235 L300 255 L110 280 Z" fill="#8e5e44" />
+    <path d="M120 275 L285 245 L290 260 L125 290 Z" fill="#cdb592" />
+
+    <!-- Wooden Support Pillars -->
+    <line x1="140" y1="320" x2="140" y2="400" stroke-width="6" />
+    <line x1="210" y1="310" x2="210" y2="400" stroke-width="6" />
+
+    <!-- Hut 3: Right Side Kitchen / Smaller Hut -->
+    <!-- Walls -->
+    <path d="M280 400 L280 290 L370 275 L370 400 Z" fill="#cdb592" />
+    <!-- Wall Cel-shade -->
+    <path d="M330 282 L370 275 L370 400 L340 400 Z" fill="#A0AEC0" />
+    <!-- Roof -->
+    <path d="M260 305 Q320 240 390 285 L380 315 Q320 265 270 330 Z" fill="#6e5440" />
+    <path d="M265 310 L385 290 L390 305 L270 325 Z" fill="#8e5e44" />
+
+    <!-- Foliage / Bushes around huts (Bengali village greenery) -->
+    <path d="M0 400 Q15 350 45 365 Q75 330 115 360 Q130 390 130 400 Z" fill="#2F855A" />
+    <path d="M15 375 Q35 345 55 365 Q75 340 100 370 Z" fill="#4f7a4a" />
+
+    <path d="M250 400 Q270 350 300 370 Q330 335 365 365 Q390 385 400 400 Z" fill="#2F855A" />
+    <path d="M280 375 Q310 340 340 370 Q370 350 385 385 Z" fill="#4f7a4a" />
+
+    <!-- Clay Pots (Patil/Kolshi) stacked near verandah -->
+    <circle cx="125" cy="385" r="12" fill="#8e5e44" />
+    <circle cx="125" cy="365" r="9" fill="#cdb592" />
+    <circle cx="125" cy="350" r="7" fill="#8e5e44" />
+
+    <!-- Hanging Jute / Straw bundle or detail on roof apex -->
+    <path d="M195 185 Q200 160 205 185 Z" fill="#cdb592" />
+
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Giant Wooden Logs - Bengali 2D Cartoon Style -->
+  <g id="giant-sal-logs">
+    
+    <!-- === BACKGROUND SHADOW / GROUND CONTACT === -->
+    <path d="M 20 400 L 380 400 L 390 380 L 10 380 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- === LOG 3: BOTTOM / BACK LOG (Horizontal, slightly rolling) === -->
+    <!-- Log Body -->
+    <path d="M 15 390 C 80 340, 320 340, 385 390 L 390 350 C 320 300, 80 300, 10 350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Cel-shade bottom under-curve -->
+    <path d="M 15 390 C 80 340, 320 340, 385 390 L 385 375 C 320 325, 80 325, 15 375 Z" fill="#584333" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Texture Barks / Grooves -->
+    <path d="M 100 322 Q 130 355, 110 375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 220 318 Q 240 348, 210 372" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 300 325 Q 320 355, 290 378" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <!-- Left Cut End (Visible) -->
+    <ellipse cx="12" cy="370" rx="6" ry="20" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="12" cy="370" rx="3" ry="12" fill="#bfa37b" stroke="#1b1410" stroke-width="4" />
+
+    <!-- === LOG 2: RIGHT LOG (Massive diagonal trunk stacked on top) === -->
+    <!-- Log Body -->
+    <path d="M 210 360 C 230 260, 270 140, 290 80 L 365 110 C 345 170, 305 280, 285 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Cel-shade right side -->
+    <path d="M 287 230 C 295 170, 315 115, 330 95 L 365 110 C 350 140, 325 210, 310 270 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Bark Texture Grooves -->
+    <path d="M 240 290 Q 270 270, 255 220" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 255 200 Q 285 180, 270 130" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 320 170 Q 340 150, 330 115" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <!-- Top Cut End (Diagonal ellipse) -->
+    <ellipse cx="328" cy="95" rx="37" ry="18" transform="rotate(25, 328, 95)" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+    <!-- Tree Rings (Inner Grain) -->
+    <ellipse cx="328" cy="95" rx="25" ry="11" transform="rotate(25, 328, 95)" fill="none" stroke="#8e5e44" stroke-width="4" />
+    <ellipse cx="328" cy="95" rx="12" ry="5" transform="rotate(25, 328, 95)" fill="none" stroke="#8e5e44" stroke-width="4" />
+    <circle cx="325" cy="93" r="3" fill="#1b1410" />
+
+    <!-- === LOG 1: LEFT LOG (The giant primary sal wood trunk leaning/resting) === -->
+    <!-- Log Body -->
+    <path d="M 30 380 C 60 270, 110 130, 140 40 L 220 70 C 190 140, 140 270, 110 395 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Cel-shade left/under side -->
+    <path d="M 70 230 C 95 160, 115 100, 130 65 L 155 75 C 140 110, 120 170, 95 240 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Rough Bark Splits & Knots -->
+    <path d="M 90 320 Q 120 300, 100 250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 110 210 Q 140 190, 125 140" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 140 110 Q 165 95, 155 65" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <!-- Wooden Knot (Gol-gout) -->
+    <circle cx="155" cy="180" r="16" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <circle cx="155" cy="180" r="8" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <circle cx="155" cy="180" r="3" fill="#1b1410" />
+    <!-- Top Cut End (Main giant circular stump face) -->
+    <ellipse cx="180" cy="55" rx="42" ry="20" transform="rotate(20, 180, 55)" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+    <!-- Inner Growth Rings for Top Stump -->
+    <ellipse cx="180" cy="55" rx="30" ry="13" transform="rotate(20, 180, 55)" fill="none" stroke="#8e5e44" stroke-width="4" />
+    <ellipse cx="180" cy="55" rx="16" ry="7" transform="rotate(20, 180, 55)" fill="none" stroke="#8e5e44" stroke-width="4" />
+    <circle cx="178" cy="53" r="3" fill="#1b1410" />
+
+    <!-- === FOREGROUND VEGETATION / TROPICAL LEAVES (Bengali style grass & bushes) === -->
+    <!-- Leaf Cluster Bottom Left -->
+    <path d="M 0 400 C 15 360, 40 350, 60 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 20 400 C 40 340, 70 340, 95 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Leaf Cluster Middle (Between Logs) -->
+    <path d="M 160 400 C 175 350, 200 350, 215 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 180 400 C 200 330, 230 340, 245 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 140 400 C 150 365, 170 360, 180 400 Z" fill="#FAF089" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Leaf Cluster Right Bottom -->
+    <path d="M 330 400 C 350 350, 380 360, 400 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 300 400 C 320 335, 350 340, 370 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Additional individual cartoon leaves overlapping the logs -->
+    <path d="M 120 350 C 130 330, 150 335, 145 360 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 240 330 C 255 315, 275 325, 265 350 Z" fill="#FAF089" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 270 340 C 290 325, 305 340, 295 365 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  </g>
+</svg>

@@ -5910,7 +5910,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -5958,7 +5958,7 @@
    "yt_views": 1,
    "yt_avg_s": 26,
    "yt_avg_pct": 3.4,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6241,7 +6241,7 @@
    "yt_views": 2,
    "yt_avg_s": 22,
    "yt_avg_pct": 2.2,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6272,7 +6272,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   }
  },
  {
@@ -6689,13 +6689,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 179,
+   "views": 184,
    "length_s": 898,
-   "yt_views": 172,
-   "yt_avg_s": 68,
-   "yt_avg_pct": 7.6,
+   "yt_views": 180,
+   "yt_avg_s": 69,
+   "yt_avg_pct": 7.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6742,13 +6742,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 543,
+   "views": 556,
    "length_s": 1027,
-   "yt_views": 523,
-   "yt_avg_s": 114,
+   "yt_views": 546,
+   "yt_avg_s": 115,
    "yt_avg_pct": 11.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6786,13 +6786,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 84,
+   "views": 85,
    "length_s": 919,
-   "yt_views": 81,
-   "yt_avg_s": 146,
-   "yt_avg_pct": 15.8,
+   "yt_views": 85,
+   "yt_avg_s": 149,
+   "yt_avg_pct": 16.1,
    "yt_drop_at": 3,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7382,13 +7382,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 52,
+   "views": 60,
    "length_s": 1016,
-   "yt_views": 31,
-   "yt_avg_s": 108,
-   "yt_avg_pct": 10.7,
+   "yt_views": 60,
+   "yt_avg_s": 90,
+   "yt_avg_pct": 8.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7430,13 +7430,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 142,
+   "views": 160,
    "length_s": 839,
-   "yt_views": 69,
-   "yt_avg_s": 56,
-   "yt_avg_pct": 6.7,
+   "yt_views": 154,
+   "yt_avg_s": 75,
+   "yt_avg_pct": 9.0,
    "yt_drop_at": 3,
-   "checked": "2026-12-24T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7864,11 +7864,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 110,
+   "views": 118,
    "length_s": 1108,
-   "yt_views": 110,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-26T19:36+00:00"
+   "yt_views": 29,
+   "yt_avg_s": 200,
+   "yt_avg_pct": 18.1,
+   "yt_drop_at": 4,
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7909,11 +7911,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 43,
+   "views": 48,
    "length_s": 514,
-   "yt_views": 43,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-26T19:36+00:00"
+   "yt_views": 11,
+   "yt_avg_s": 57,
+   "yt_avg_pct": 11.2,
+   "yt_drop_at": 3,
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7996,13 +8000,13 @@
   "fb_story": "1495023999248154",
   "yt_short": "NZ2lGCXNBN4",
   "stats": {
-   "likes": 0,
+   "likes": 1,
    "comments": 1,
-   "views": 6,
+   "views": 63,
    "length_s": 716,
-   "yt_views": 6,
+   "yt_views": 63,
    "yt_analytics_wait": true,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8043,11 +8047,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 33,
+   "views": 42,
    "length_s": 819,
-   "yt_views": 33,
+   "yt_views": 42,
    "yt_analytics_wait": true,
-   "checked": "2026-12-26T19:36+00:00"
+   "checked": "2026-12-27T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8129,7 +8133,20 @@
   "youtube": "GE2SE0LGoQc",
   "fb_reel": "1546881064167434",
   "fb_story": "1060474613756191",
-  "yt_short": "TdATgZbJEdQ"
+  "yt_short": "TdATgZbJEdQ",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 59,
+   "length_s": 833,
+   "yt_views": 59,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-27T19:38+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 59
+  }
  },
  {
   "date": "2026-12-26T22:38+00:00",
@@ -8161,7 +8178,16 @@
   "fb_reel": "1842020823723621",
   "fb_story": "2082205289833600",
   "fb_reel2": "2849896318862372",
-  "coloring": "122144168510735948"
+  "coloring": "122144168510735948",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 16,
+   "length_s": 775,
+   "yt_views": 16,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-27T19:38+00:00"
+  }
  },
  {
   "date": "2026-12-27T01:01+00:00",
@@ -8229,5 +8255,59 @@
   "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
   "facebook": "29267806566231727",
   "youtube": "-0qFYRaVS7M"
+ },
+ {
+  "date": "2026-12-27T22:03+00:00",
+  "lang": "bn",
+  "slot": "2026-12-28@7",
+  "pending_comments": [
+   {
+    "id": "2577249926090239",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1211490721221687"
+   },
+   {
+    "id": "1194575093119162",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1211490721221687"
+   },
+   {
+    "id": "1211490721221687",
+    "text": "তোমাদের পাড়ায় কি কেউ এমন বিপদে কারোর পাশে দাঁড়িয়েছে? কমেন্টে বলো তো! 🏠✨\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2577249926090239",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1211490721221687"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "পাকা ছাদের লড়াই | Paka Chhad Construction Golpo | Bangla Cartoon ২০২৬ 🏠❄️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "সবাই মিলে একতা ও সাহায্য করা"
+  },
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "অহংকার বিভেদ আনে, কিন্তু ভালোবাসা আর একতাই যেকোনো বড় বাধা জয় করে নতুন পাকা ছাদ গড়ে তোলে।",
+  "title_b": "নতুন ছাদের স্বপ্ন ও হরেন কাকার রাগ! ❄️🔨",
+  "question_post": null,
+  "facebook": "1211490721221687",
+  "youtube": "xciP2wNRyiU",
+  "fb_reel": "2577249926090239",
+  "fb_story": "2380223666146557",
+  "fb_reel2": "1194575093119162",
+  "coloring": "122144268284735948",
+  "riddle_post": "122144268386735948",
+  "riddle": {
+   "q": "পা নাই কিন্তু চলতে পারে, মুখ নাই কিন্তু কথা বলে না তবু খবর পৌঁছে দেয়! জিনিসটা কী?",
+   "a": "চিঠি"
+  }
  }
 ]

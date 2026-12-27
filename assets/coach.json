@@ -1,5 +1,5 @@
 {
- "day": "2026-12-27",
+ "day": "2026-12-28",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -180,6 +180,10 @@
   "2026-12-27": {
    "yt": 18,
    "fb": 213
+  },
+  "2026-12-28": {
+   "yt": 18,
+   "fb": 213
   }
  },
  "openings": {},
@@ -200,34 +204,33 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-27",
+  "day": "2026-12-28",
   "rows": 20,
   "rules": [
-   "Hook the viewer within the first 5 seconds with an intriguing visual dialogue or question, avoiding slow sound-only intros.",
-   "Limit story length strictly between 6 to 9 minutes to improve average percentage viewed above 30%.",
-   "Stop repeating near-identical titles and keywords like 'কুয়াশা', 'নলেন গুড়', and 'অলৌকিক উপহার' across consecutive days.",
-   "Do not publish duplicated storylines under different titles (e.g., EP 145/146 Christmas specials within hours)."
+   "Hook viewers within the first 5 seconds with strong visual action or dialogue, replacing low-retention sound-only intros.",
+   "Limit video duration to 5-7 minutes and reduce upload frequency to 1 video per day to focus on visual quality.",
+   "Create unique titles and thumbnails for every video, avoiding serial numbers like 'Episode 145' or repetitive patterns.",
+   "Test new high-demand categories such as 'gopal', 'panchatantra', and 'bhootmoja' to broaden viewer interest."
   ],
   "more": [
    "gopal",
+   "moral",
    "panchatantra",
-   "funny",
-   "rohosyo"
+   "bhootmoja"
   ],
   "fewer": [
    "bamakhepa",
-   "kahani",
-   "bedtime"
+   "kahani"
   ],
   "diagnosis_bn": [
-   "ভিডিও শুরু হতেই দর্শকরা চলে যাচ্ছে; অধিকাংশ ভিডিওতেই yt_drop_at_pct মাত্র ৩% থেকে ৫% এর মধ্যে, অর্থাৎ প্রথম কয়েক সেকেন্ডেই বড় ড্রপ হচ্ছে।",
-   "গড় দেখার সময় (yt_avg_pct) ভয়ানক কম—১০৩ মিনিটের ভিডিওতে মাত্র ০.৮% এবং অধিকাংশ ১৫ মিনিটের ভিডিওতে ৫% থেকে ১৩%-এর বেশি এগোচ্ছে না।",
-   "ইউটিউবে ভিউ খুব কম (১৮ সাবস্ক্রাইবার, অধিকাংশ ভিডিওতে ৩০-৭০ ভিউ), তবে সকাল ৭টা ও দুপুর ১টার স্লটে 'নলেন গুড়' ও ট্রেনের গল্পে তুলনামূলক বেশি ভিউ (১৫৯ ও ১৮৬) এসেছে।",
-   "প্রতিদিন ৩টি করে ভিডিও আপলোড করা হচ্ছে, কিন্তু দর্শক এনগেজমেন্ট (লাইক ০-৩ এবং কমেন্ট মাত্র ১) একদমই বাড়ছে না।"
+   "দর্শকরা ভিডিওর শুরুতেই ছেড়ে যাচ্ছেন, প্রায় সব ভিডিওতেই প্রথম ৩% থেকে ৫% সময়ের মধ্যেই বড় ড্রপ দেখা যাচ্ছে (yt_drop_at_pct: 3-5%)।",
+   "১৪ মিনিটের দীর্ঘ ভিডিও হলেও গড় দেখার সময় (retention) মাত্র ৫৬ সেকেন্ড বা ৬.৭% (যেমন বামাক্ষ্যাপা পর্ব ৬), যা অ্যালগরিদমে নেতিবাচক প্রভাব ফেলছে।",
+   "দিনে ৩ থেকে ৪টি করে ভিডিও আপলোড করা সত্ত্বেও ভিউ সংখ্যা অত্যন্ত কম (সর্বোচ্চ ১৮৬ ভিউ এবং সর্বনিম্ন মাত্র ৬ ভিউ)।",
+   "চ্যানেলে বর্তমানে শুধু 'bamakhepa' ও 'kahani' এই দুটি ক্যাটাগরিই বারবার দেওয়া হচ্ছে, কিন্তু দর্শকদের ধরে রাখতে পারছে না।"
   ],
   "policy_bn": [
-   "একই দিনে একই থিম বা গল্প বার বার আপলোড করার কারণে YouTube 'Repetitive / Mass-produced content' হিসেবে মনিটাইজেশন বাতিল করতে পারে।",
-   "গল্পের কন্টেন্ট ছোটদের জন্য হলেও যদি সঠিক 'Made for Kids' বা 'AI-generated content' ডিসক্লোজার না থাকে তবে প্ল্যাটফর্ম স্ট্রাইক দিতে পারে।"
+   "একই দিনে একাধিক প্রায় একই ধরনের ভিডিও এবং একই ধাঁচের শিরোনাম আপলোড করায় YouTube-এর 'repetitive/mass-produced content' নীতি লঙ্ঘনের ঝুঁকি রয়েছে।",
+   "অতিরিক্ত দ্রুত গণ-উৎপাদিত কন্টেন্ট প্রকাশ করার কারণে Facebook-এর 'unoriginal/low-effort content' নিয়মে পেজের মনিটাইজেশন ব্লক হতে পারে।"
   ],
   "data_enough": true
  }

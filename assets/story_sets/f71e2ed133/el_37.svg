@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Neighboring Mud House (Bengali Rural Cottage) -->
+  <g id="mud-house">
+    
+    <!-- Base Mud Platform / Courtyard Edge (Uthan plinth) -->
+    <path d="M30 400 L370 400 L350 360 L50 360 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M45 360 L355 360 L345 348 L55 348 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Main Mud Walls (Lower Body) -->
+    <path d="M80 348 L80 230 L320 230 L320 348 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Wall Cel Shading (Right side shadow) -->
+    <path d="M260 230 L320 230 L320 348 L260 348 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wooden Doorway Frame -->
+    <path d="M160 348 L160 260 L240 260 L240 348 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wooden Door Panels (Ajar) -->
+    <path d="M165 348 L165 265 L195 265 L195 348 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M205 348 L205 265 L235 265 L235 348 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Clay Tile Roof (Chala) - Overhang -->
+    <path d="M50 240 L200 130 L350 240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Roof Shadow / Dimension -->
+    <path d="M200 130 L350 240 L320 240 L200 148 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Terracotta Clay Tiles (Individual styled rows for rich cartoon look) -->
+    <!-- Row 1 -->
+    <path d="M75 222 L110 215 L115 228 L80 235 Z" fill="#FEFCBF" stroke="#1b1410" stroke-width="4" />
+    <path d="M115 214 L150 205 L155 218 L120 227 Z" fill="#FEFCBF" stroke="#1b1410" stroke-width="4" />
+    <path d="M155 204 L190 195 L195 208 L160 217 Z" fill="#FEFCBF" stroke="#1b1410" stroke-width="4" />
+    <path d="M195 195 L230 204 L225 217 L190 208 Z" fill="#FEFCBF" stroke="#1b1410" stroke-width="4" />
+    <path d="M231 205 L266 214 L261 227 L226 218 Z" fill="#FEFCBF" stroke="#1b1410" stroke-width="4" />
+    <path d="M267 215 L302 222 L297 235 L262 228 Z" fill="#FEFCBF" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Row 2 -->
+    <path d="M65 231 L95 224 L100 237 L70 244 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M101 223 L135 215 L140 228 L106 236 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M141 214 L175 205 L180 218 L146 227 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M176 205 L210 214 L205 227 L171 218 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M211 215 L245 223 L240 236 L206 228 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M246 224 L280 231 L275 244 L241 237 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M281 232 L315 240 L310 253 L276 245 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Roof Ridge Line Cap -->
+    <path d="M185 133 L215 133 L210 142 L190 142 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Hanging Clay Pitcher (Motka) on Wall -->
+    <circle cx="110" cy="265" r="14" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M106 250 L114 250 L112 254 L108 254 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <!-- Pitcher Rope -->
+    <line x1="110" y1="230" x2="110" y2="251" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Lush Bush / Foliage beside the house (Bengali village greenery) -->
+    <path d="M15 400 Q10 330 55 320 Q30 300 70 280 Q50 260 90 260 Q120 260 130 300 Q160 300 160 350 L160 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Foliage Cel Shading -->
+    <path d="M70 280 Q50 260 90 260 Q120 260 130 300 Q100 320 70 280 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Small Banana Leaf / Plant detail -->
+    <path d="M330 400 Q310 350 360 320 Q330 380 340 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M310 400 Q290 330 340 300 Q310 370 320 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Sun Rays (Background elements, behind clouds) -->
+  <polygon points="200,80 60,400 120,400" fill="#FEFCBF" stroke="#1b1410" stroke-width="5" />
+  <polygon points="200,80 160,400 240,400" fill="#FEFCBF" stroke="#1b1410" stroke-width="5" />
+  <polygon points="200,80 280,400 340,400" fill="#FEFCBF" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Secondary subtle rays for richness -->
+  <polygon points="200,80 20,400 70,400" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+  <polygon points="200,80 330,400 390,400" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Cloud Layer 1: Dark Back Clouds -->
+  <path d="M 0 150 Q 50 120 100 160 Q 150 110 220 150 Q 280 100 340 140 Q 380 120 400 160 L 400 220 L 0 220 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+  <!-- Cel-shade for Back Clouds -->
+  <path d="M 0 170 Q 50 150 100 180 Q 150 140 220 170 Q 280 130 340 160 Q 380 150 400 180 L 400 220 L 0 220 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Cloud Layer 2: Main Parting Clouds -->
+  <path d="M -10 100 Q 60 40 140 90 Q 210 20 300 80 Q 360 40 410 90 L 410 170 Q 350 130 290 160 Q 200 120 130 160 Q 50 130 -10 170 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+  <!-- Cel-shade for Main Clouds -->
+  <path d="M -10 130 Q 60 80 140 120 Q 210 60 300 110 Q 360 80 410 120 L 410 170 Q 350 130 290 160 Q 200 120 130 160 Q 50 130 -10 170 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Foreground Foliage / Canopy Elements framing the bottom to anchor the scene -->
+  <path d="M 0 400 L 0 320 Q 40 300 80 340 Q 120 300 160 350 Q 200 310 250 360 Q 300 320 350 370 Q 380 340 400 380 L 400 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="6" />
+  
+  <!-- Cel-shade for Foliage -->
+  <path d="M 0 400 L 0 350 Q 40 330 80 370 Q 120 330 160 380 Q 200 340 250 390 Q 300 350 350 400 L 400 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Distinct Leaf/Bush Shapes for Richness -->
+  <circle cx="50" cy="350" r="30" fill="#38A169" stroke="#1b1410" stroke-width="5" />
+  <circle cx="40" cy="340" r="20" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+  
+  <circle cx="130" cy="360" r="35" fill="#38A169" stroke="#1b1410" stroke-width="5" />
+  <circle cx="140" cy="345" r="22" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+  <circle cx="220" cy="370" r="40" fill="#38A169" stroke="#1b1410" stroke-width="5" />
+  <circle cx="210" cy="355" r="25" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+  <circle cx="320" cy="365" r="35" fill="#38A169" stroke="#1b1410" stroke-width="5" />
+  <circle cx="335" cy="350" r="22" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+</svg>

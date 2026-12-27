@@ -1726,5 +1726,91 @@
    }
   },
   "facebook": {}
+ },
+ "hPqGKKUepXE": {
+  "title": "ভুতুড়ে ধাবা ও জাদুকরী টিফিন বাক্স ❄️👻 | Episode ১৪৫",
+  "date": "2026-12-23T21:40",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 91,
+   "watch_min": 81,
+   "avg_s": 53,
+   "avg_pct": 6.8,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 90.1,
+    "SUBSCRIBER": 7.7,
+    "YT_OTHER_PAGE": 2.2,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 5.4,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 8.1
+   }
+  },
+  "facebook": {}
+ },
+ "-_iLYzl31O8": {
+  "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨",
+  "date": "2026-12-24T00:46",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 46,
+   "watch_min": 90,
+   "avg_s": 106,
+   "avg_pct": 14.6,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 84.8,
+    "YT_OTHER_PAGE": 8.7,
+    "SUBSCRIBER": 4.3,
+    "NO_LINK_OTHER": 2.2
+   },
+   "curve_points": 100,
+   "at_25pct": 12.2,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 7.3
+   }
+  },
+  "facebook": {}
+ },
+ "tuBq1jQpESY": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ৯: তারাপীঠের প্রধান সাধক 🌺",
+  "date": "2026-12-24T11:45",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 29,
+   "watch_min": 86,
+   "avg_s": 200,
+   "avg_pct": 18.1,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 93.1,
+    "SUBSCRIBER": 6.9,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 20.0,
+   "biggest_drop": {
+    "at_pct": 19,
+    "lost_pct": 4.0
+   }
+  },
+  "facebook": {}
  }
 }

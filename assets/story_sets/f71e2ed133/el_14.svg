@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Style: Wooden Scaffolding Poles (Sal Wood) leaning against a wall during Day -->
+  
+  <g id="scaffolding-poles">
+    <!-- Background wall patch behind the poles -->
+    <path d="M40,20 L380,50 L380,400 L20,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wall cel-shade -->
+    <path d="M220,50 L380,64 L380,400 L220,400 Z" fill="#bfa37d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Foliage / Creepers growing on the wall (#38A169 & #4f7a4a) -->
+    <!-- Leaf cluster 1 (top left) -->
+    <path d="M50,70 Q40,50 60,40 Q80,50 70,70 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M55,60 Q50,52 62,48 Z" fill="#4f7a4a" stroke="none" />
+    
+    <!-- Leaf cluster 2 -->
+    <path d="M80,100 Q65,85 85,75 Q105,85 95,100 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M85,90 Q80,82 92,79 Z" fill="#38A169" stroke="none" />
+
+    <!-- Leaf cluster 3 (mid right) -->
+    <path d="M330,150 Q315,130 340,120 Q365,130 350,150 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M338,140 Q333,132 345,128 Z" fill="#4f7a4a" stroke="none" />
+
+    <!-- Pole 1: Main thick Sal wood pole leaning heavily to the right -->
+    <g id="pole-1">
+      <polygon points="120,400 90,400 170,30 200,30" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+      <!-- Cel-shade inner split for 3D round illusion -->
+      <polygon points="170,30 200,30 200,30 155,400" fill="#584333" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+      <!-- Wood grain / knot lines -->
+      <path d="M145,150 Q150,155 155,150" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+      <path d="M125,280 Q130,285 135,280" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+      <path d="M185,80 Q190,85 195,80" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    </g>
+
+    <!-- Pole 2: Second thick Sal wood pole crossing over -->
+    <g id="pole-2">
+      <polygon points="280,400 250,400 130,20 160,20" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+      <!-- Cel-shade inner split -->
+      <polygon points="130,20 160,20 190,400 160,400" fill="#754c36" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+      <!-- Wood knots -->
+      <circle cx="150" cy="120" r="6" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+      <circle cx="210" cy="260" r="5" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+    <!-- Pole 3: Shorter leaning prop pole -->
+    <g id="pole-3">
+      <polygon points="60,400 40,400 110,180 130,180" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+      <polygon points="110,180 130,180 95,400 75,400" fill="#584333" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    </g>
+
+    <!-- Horizontal tying rope (Jute rope typical in Bengali scaffolding) -->
+    <g id="rope-bindings">
+      <path d="M130,120 Q150,110 170,125" fill="none" stroke="#FFFBEB" stroke-width="6" stroke-linecap="round" />
+      <path d="M132,120 Q150,110 168,125" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+      <path d="M135,128 Q150,118 165,133" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+      <path d="M90,260 Q110,250 120,270" fill="none" stroke="#FFFBEB" stroke-width="6" stroke-linecap="round" />
+      <path d="M90,260 Q110,250 120,270" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    </g>
+
+    <!-- More leaves wrapping around the poles -->
+    <path d="M150,90 Q130,80 145,65 Q165,75 160,95 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M190,240 Q175,225 195,215 Q215,225 205,245 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    
+    <!-- Ground line / base details -->
+    <rect x="0" y="385" width="400" height="15" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Small tufts of grass on the ground -->
+    <path d="M20,385 L15,365 L25,375 L35,360 L40,385 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M320,385 L315,368 L328,378 L340,362 L345,385 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

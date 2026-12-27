@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="village-boundary-wall">
+    
+    <!-- Ground Base / Earth mound behind and under wall -->
+    <path d="M 0 350 Q 200 330 400 350 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 0 365 Q 200 345 400 365 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Lush Green Bushes & Weeds growing along the base -->
+    <!-- Bush 1 (Left) -->
+    <path d="M 20 400 C 10 370, 30 350, 50 360 C 65 345, 95 350, 100 375 C 115 375, 125 390, 120 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 35 400 C 30 375, 50 360, 55 365 C 70 355, 90 365, 95 385 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Bush 2 (Center-Left) -->
+    <path d="M 130 400 C 130 370, 150 355, 170 365 C 185 350, 215 355, 220 380 C 235 385, 245 395, 240 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 150 400 C 145 380, 165 365, 190 370 C 205 360, 220 375, 225 390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Bush 3 (Right) -->
+    <path d="M 270 400 C 265 370, 285 350, 310 365 C 330 350, 365 355, 375 380 C 390 385, 400 395, 400 400 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 290 400 C 285 375, 310 365, 325 375 C 345 360, 370 370, 375 390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main Low Red Brick Boundary Wall -->
+    <!-- Wall Body Base (Slightly irregular/hand-drawn feel) -->
+    <path d="M 10 380 L 10 240 Q 200 230 390 240 L 390 380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 10 380 L 10 240 Q 200 230 390 240 L 390 255 Q 200 245 10 255 Z" fill="#FFF5F5" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Individual Brick Rows & Details -->
+    <!-- Row 1 (Top) -->
+    <line x1="20" y1="255" x2="380" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="60" y1="242" x2="60" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="120" y1="243" x2="120" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="180" y1="244" x2="180" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="240" y1="244" x2="240" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="243" x2="300" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="350" y1="242" x2="350" y2="255" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Row 2 -->
+    <line x1="15" y1="275" x2="385" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="30" y1="255" x2="30" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="90" y1="255" x2="90" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="150" y1="255" x2="150" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="210" y1="255" x2="210" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="270" y1="255" x2="270" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="330" y1="255" x2="330" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Row 3 -->
+    <line x1="15" y1="295" x2="385" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="60" y1="275" x2="60" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="120" y1="275" x2="120" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="180" y1="275" x2="180" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="240" y1="275" x2="240" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="275" x2="300" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="360" y1="275" x2="360" y2="295" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Row 4 -->
+    <line x1="15" y1="315" x2="385" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="30" y1="295" x2="30" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="90" y1="295" x2="90" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="150" y1="295" x2="150" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="210" y1="295" x2="210" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="270" y1="295" x2="270" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="330" y1="295" x2="330" y2="315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Row 5 -->
+    <line x1="15" y1="335" x2="385" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="60" y1="315" x2="60" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="120" y1="315" x2="120" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="180" y1="315" x2="180" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="240" y1="315" x2="240" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="315" x2="300" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="360" y1="315" x2="360" y2="335" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Row 6 -->
+    <line x1="15" y1="355" x2="385" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="30" y1="335" x2="30" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="90" y1="335" x2="90" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="150" y1="335" x2="150" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="210" y1="335" x2="210" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="270" y1="335" x2="270" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="330" y1="335" x2="330" y2="355" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Bottom Wall Skirt / Plinth -->
+    <path d="M 5 355 L 395 355 L 395 385 L 5 385 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <line x1="10" y1="370" x2="390" y2="370" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Wall Weathering / Cel-shade patches on bricks -->
+    <path d="M 20 260 L 50 260 L 40 290 L 15 290 Z" fill="#bfa582" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 160 280 L 200 280 L 190 320 L 155 320 Z" fill="#bfa582" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 310 265 L 345 265 L 340 300 L 305 300 Z" fill="#bfa582" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Moss patches on the wall (typical in rural Bengal damp weather) -->
+    <!-- Moss 1 -->
+    <path d="M 75 355 C 70 340, 95 335, 105 355 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Moss 2 -->
+    <path d="M 230 355 C 220 335, 250 330, 260 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Moss 3 (Top edge) -->
+    <path d="M 145 240 C 140 230, 170 230, 175 242 Z" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 285 240 C 280 232, 305 232, 310 241 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Overhanging Tropical Foliage (Banana leaves / Shrub branches from behind) -->
+    <!-- Leaf 1 (Left hanging down) -->
+    <path d="M 80 235 C 70 190, 40 170, 20 180 C 40 200, 60 220, 75 238 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 50 185 C 45 195, 35 205, 25 210" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 2 (Center overlapping top) -->
+    <path d="M 180 232 C 170 180, 195 150, 220 160 C 215 190, 200 215, 185 235 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 200 165 C 205 185, 205 205, 195 225" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 3 (Right hanging) -->
+    <path d="M 320 238 C 340 190, 370 180, 385 195 C 365 215, 340 230, 325 240 Z" fill="#38A169" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 360 195 C 355 205, 345 220, 335 230" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Additional Foreground Grass Blades -->
+    <path d="M 70 400 L 65 375 L 75 400" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 185 400 L 195 370 L 200 400" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 255 400 L 250 375 L 260 400" fill="#38A169" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 340 400 L 345 370 L 350 400" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+  </g>
+</svg>

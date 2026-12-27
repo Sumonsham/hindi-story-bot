@@ -610,6 +610,8 @@ def _pal(sp):
 
 SWAY = None          # (19 Dec 2026) the set's sway map while a set is composed: R weight, G phase, B kind
 HAZE = None          # the air's colour (aerial perspective)
+DEPTH = None         # (27 Dec 2026) the set's TRUE depth map (near = 255): every element one flat depth, so nothing bends
+DEPTH_HZ = [0]
 SWAY_AMP = {"tree": 1.0, "palm": 1.0, "banana": 0.8, "bamboo": 1.0, "bush": 0.45, "grass": 0.7, "cloud": 0.0}
 
 
@@ -633,6 +635,17 @@ def _paste(canvas, rgba, cx, base_y, height, flip=False, dark=1.0, kind=None, ha
     if haze > 0 and HAZE is not None:                 # far things take the air's colour - lighter, never darker
         rgb = rgb * (1 - haze) + np.array(HAZE, np.float32) * haze
     canvas[ya:yb, xa:xb] = (canvas[ya:yb, xa:xb] * (1 - a) + rgb * a).astype(np.uint8)
+    if DEPTH is not None and kind not in (None, "cloud"):          # one flat depth per element, from where it stands
+        try:
+            hz_, H_ = DEPTH_HZ[0], canvas.shape[0]
+            dv = 0.12 + 0.80 * max(0.0, min(1.0, (base_y - hz_) / max(1.0, H_ - hz_)))
+            if kind in ("house", "hut", "temple", "gate", "shop", "wall"):
+                dv = min(dv, 0.34)                                   # a building is a flat wall at its own distance
+            reg_ = DEPTH[ya:yb, xa:xb]
+            mm_ = a[..., 0] > 0.35
+            reg_[mm_] = np.maximum(reg_[mm_], int(dv * 255)) if kind in ("bush", "grass") else int(dv * 255)
+        except Exception:
+            pass
     if SWAY is not None and kind is not None:
         amp = SWAY_AMP.get(kind, 0.0) if kind != "pond" else 0.0
         rows = (1.0 - (np.arange(ya - y0, yb - y0, dtype=np.float32) / max(1, h))) ** 1.5    # 0 at the root
@@ -709,13 +722,17 @@ def _pond(img, sp, pal, rng, hz, W, H, open_l, open_r, night):
 def compose(sp, arts, out_path, seed=0, W=W0, H=H0):
     """one set picture from the plan + its element drawings {layer: [(rgba, count), ...]}"""
     import cv2
-    global SWAY, HAZE
+    global SWAY, HAZE, DEPTH
     rng = random.Random(seed)
     pal = _pal(sp)
     night = float(sp.get("hour") or 21.5) >= 19 or float(sp.get("hour") or 21.5) < 5
     SWAY = np.zeros((H, W, 3), np.uint8)
     HAZE = tuple(float(v) * 255 for v in _rgb(pal["sky_bot"]))
     hz = int(H * rng.uniform(0.62, 0.67))      # the horizon (19 Dec 2026: lower - houses / trees behind the heads in close shots)
+    DEPTH_HZ[0] = hz
+    DEPTH = np.zeros((H, W), np.uint8)                              # sky = far; the ground gets nearer toward the bottom
+    _yy = np.arange(H, dtype=np.float32)
+    DEPTH[:] = (np.where(_yy > hz, 0.12 + 0.80 * np.clip((_yy - hz) / max(1.0, H - hz), 0, 1), 0.04)[:, None] * 255).astype(np.uint8)
     img = np.zeros((H, W, 3), np.uint8)
     top, bot = np.array(_rgb(pal["sky_top"])) * 255, np.array(_rgb(pal["sky_bot"])) * 255
     for y in range(hz + 40):
@@ -834,8 +851,12 @@ def compose(sp, arts, out_path, seed=0, W=W0, H=H0):
         try:
             import set_art as SA
             art_ = SA.landmark(lm["kind"], night=night, old=bool(lm.get("old")), gate=bool(lm.get("gate")), seed=seed)
-            _paste(img, art_, W * 0.5 + rng.uniform(-W * 0.06, W * 0.06), hz + H * 0.07, H * 0.52, rng.random() < 0.5,
-                   1.0, "house", 0.12, rng)
+            _lx = W * 0.5 + rng.uniform(-W * 0.06, W * 0.06)
+            _paste(img, art_, _lx, hz + H * 0.07, H * 0.52, rng.random() < 0.5, 1.0, "house", 0.12, rng)
+            _cols = np.where(art_[..., 3].max(axis=0) > 40)[0]          # (27 Dec 2026) the building's real width on the set
+            if len(_cols):
+                _sc = H * 0.52 / art_.shape[0]
+                lm["_x0"], lm["_x1"] = _lx + (_cols[0] - art_.shape[1] / 2) * _sc, _lx + (_cols[-1] - art_.shape[1] / 2) * _sc
             arts = {k_: [it for it in (v_ or []) if not (len(it) > 2 and it[2] in ("house", "hut", "temple", "gate"))]
                     for k_, v_ in arts.items()}
         except Exception:
@@ -856,6 +877,8 @@ def compose(sp, arts, out_path, seed=0, W=W0, H=H0):
             for x in xs(n, sides, name == "near"):                  # never in front of the people
                 if lm and name == "mid" and abs(x - W * 0.5) < W * 0.27:
                     continue                                        # nor through the building the place is
+                if lm and name in ("mid", "ground") and lm.get("_x0") is not None and lm["_x0"] - H * 0.12 < x < lm["_x1"] + H * 0.12:
+                    continue                                        # (27 Dec 2026) no tree / bush stands on the building's veranda
                 k = rng.uniform(0.85, 1.15)
                 by_ = base_y + rng.uniform(-H * 0.02, H * 0.02)
                 _paste(img, rgba, x, by_, real_size(kind_, by_, hz, H, size) * k, rng.random() < 0.5,
@@ -875,6 +898,12 @@ def compose(sp, arts, out_path, seed=0, W=W0, H=H0):
         pass
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     cv2.imwrite(out_path, img[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 93])
+    if DEPTH is not None:
+        try:
+            cv2.imwrite(out_path + ".depth.png", cv2.GaussianBlur(DEPTH, (0, 0), 2.0))
+        except Exception:
+            pass
+    DEPTH = None
     if SWAY is not None and SWAY.any():                             # every element sways on its own (tvtoon/livebg)
         cv2.imwrite(out_path + ".sway.png", SWAY)
     SWAY = None

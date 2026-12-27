@@ -1,0 +1,24 @@
+{
+ "era": "old",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": true,
+   "throne": true,
+   "hour": null,
+   "weather": "",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "",
+   "show": [],
+   "variant": 31,
+   "angle": 0
+  }
+ ],
+ "by": "rules",
+ "key": "8136e251fca176d8"
+}

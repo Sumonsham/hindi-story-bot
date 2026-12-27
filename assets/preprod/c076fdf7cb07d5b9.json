@@ -1,0 +1,24 @@
+{
+ "era": "modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "",
+   "show": [],
+   "variant": 82,
+   "angle": 0
+  }
+ ],
+ "by": "rules",
+ "key": "c076fdf7cb07d5b9"
+}

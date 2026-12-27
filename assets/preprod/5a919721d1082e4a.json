@@ -1,0 +1,24 @@
+{
+ "era": "modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "",
+   "show": [],
+   "variant": 7,
+   "angle": 0
+  }
+ ],
+ "by": "rules",
+ "key": "5a919721d1082e4a"
+}

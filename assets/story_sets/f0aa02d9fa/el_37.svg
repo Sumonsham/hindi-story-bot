@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="shiva-lingam-shrine">
+    <!-- Tree Trunk Background Base -->
+    <path d="M120 400 L110 220 L150 180 L200 170 L250 180 L290 220 L280 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Tree Trunk Cel-shade -->
+    <path d="M160 400 L155 230 L180 200 L200 195 L210 400 Z" fill="#543e2e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Tree Roots -->
+    <path d="M120 400 Q100 370 70 380 L65 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M280 400 Q310 365 340 385 L345 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Hanging Tree Branches & Foliage -->
+    <!-- Back foliage layer -->
+    <path d="M 60 180 Q 20 140 80 110 Q 120 80 170 120 Q 220 80 270 110 Q 330 140 310 190 Q 250 200 200 170 Q 120 210 60 180 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Separate leaf clusters (Bengali animation style - bold, distinct shapes) -->
+    <path d="M50 140 Q30 110 70 100 Q90 120 70 140 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M110 80 Q130 50 160 80 Q140 110 110 80 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M220 75 Q250 50 270 90 Q240 110 220 75 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M310 120 Q350 140 330 180 Q290 160 310 120 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M160 120 Q200 90 230 130 Q190 160 160 120 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Altar Platform (Base / Yoni Pitha) -->
+    <!-- Steps / Ground Platform -->
+    <path d="M100 400 L110 340 L290 340 L300 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M110 340 L130 300 L270 300 L290 340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Step Cel-shade -->
+    <path d="M110 400 L115 350 L285 350 L290 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Main Square Altar Base -->
+    <path d="M140 300 L140 240 L260 240 L260 300 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Altar Front Face Cel-shade -->
+    <path d="M140 300 L140 240 L180 240 L180 300 Z" fill="#b09975" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Yoni Base (Water spout basin) -->
+    <ellipse cx="200" cy="240" rx="60" ry="20" fill="#cdb592" stroke="#1b1410" stroke-width="6"/>
+    <!-- Yoni Inner Rim -->
+    <ellipse cx="200" cy="240" rx="45" ry="12" fill="#b09975" stroke="#1b1410" stroke-width="5"/>
+    <!-- Spout (Jaladhari) facing left/front -->
+    <path d="M140 240 L100 245 L140 255 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Shiva Lingam (Cylindrical with rounded top) -->
+    <path d="M180 240 L180 170 Q180 140 200 140 Q220 140 220 170 L220 240 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Lingam Cel-shade (Right side shadow) -->
+    <path d="M200 240 L200 170 Q200 145 220 140 L220 240 Z" fill="#b09975" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Chandrakanta / Tilak (Sacred marks on Lingam) -->
+    <path d="M188 180 Q200 190 212 180 Q200 160 188 180 Z" fill="#f9e79f" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="200" y1="185" x2="200" y2="210" stroke="#1b1410" stroke-width="4"/>
+    <line x1="192" y1="195" x2="208" y2="195" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Moss / Green Patches on Altar and Lingam (Cartoon style blobs) -->
+    <path d="M140 270 Q130 250 150 245 Q160 260 140 270 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M240 290 Q260 280 255 260 Q235 270 240 290 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M180 155 Q185 145 195 150 Q190 160 180 155 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M210 230 Q225 225 220 240 Q200 245 210 230 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M110 340 L125 345 L120 360 L105 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M280 345 L295 340 L290 355 L275 360 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Marigold Garland (Genda Phool) draped around Lingam -->
+    <path d="M180 185 Q200 215 220 185" fill="none" stroke="#f9e79f" stroke-width="8" stroke-linecap="round"/>
+    <path d="M180 185 Q200 215 220 185" fill="none" stroke="#1b1410" stroke-width="5" stroke-dasharray="6,6" stroke-linecap="round"/>
+
+    <!-- Foreground Grass Tufts (Bengali cartoon style sharp blades) -->
+    <path d="M 60 400 L 65 370 L 75 400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 70 400 L 82 360 L 90 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 85 400 L 95 375 L 105 400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <path d="M 295 400 L 305 370 L 315 400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 310 400 L 322 360 L 335 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 330 400 L 340 375 L 350 400 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

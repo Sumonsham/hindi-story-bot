@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Riverbank Mud Base -->
+  <path d="M 0 340 Q 120 330 220 350 T 400 335 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+  <path d="M 0 355 Q 150 345 250 365 T 400 350 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <path d="M 40 370 Q 180 360 300 380 T 400 370 L 400 400 L 0 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Background Reeds & Grass Layer (Darker) -->
+  <path d="M 20 350 Q 10 240 5 150 Q 8 240 25 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 50 355 Q 45 210 35 110 Q 42 210 60 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 90 350 Q 85 200 80 90 Q 90 200 105 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 130 355 Q 125 220 115 130 Q 128 220 145 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 180 350 Q 170 190 160 80 Q 175 190 195 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 230 355 Q 220 210 210 100 Q 225 210 245 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 270 350 Q 275 230 280 120 Q 272 230 260 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 310 355 Q 315 200 320 90 Q 310 200 295 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 350 350 Q 360 220 370 130 Q 355 220 340 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 385 355 Q 390 250 395 160 Q 380 250 370 355 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Midground Reeds & Grass Layer (Vibrant Green) -->
+  <path d="M 15 352 Q 25 220 35 120 Q 20 220 5 352 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 35 350 Q 20 180 10 70 Q 25 180 45 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 75 355 Q 70 190 65 80 Q 75 190 90 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 110 350 Q 120 170 130 60 Q 115 170 100 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 155 355 Q 145 200 135 90 Q 150 200 170 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 200 350 Q 210 160 220 50 Q 205 160 190 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 245 355 Q 240 210 235 110 Q 248 210 260 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 290 350 Q 280 190 270 80 Q 285 190 305 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 330 355 Q 340 180 350 70 Q 335 180 320 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 370 350 Q 360 230 350 140 Q 365 230 380 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Foreground Wild Grass Blades (Curved & Dynamic) -->
+  <path d="M 5 355 Q -10 250 15 140 Q 5 250 25 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 60 352 Q 40 220 20 100 Q 45 220 75 352 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 100 350 Q 80 200 50 85 Q 90 200 120 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 140 355 Q 160 230 180 110 Q 155 230 130 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 175 352 Q 195 210 215 95 Q 190 210 165 352 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 215 350 Q 195 180 170 60 Q 205 180 235 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 260 355 Q 280 220 300 100 Q 275 220 250 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 305 352 Q 285 200 265 75 Q 295 200 325 352 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+  <path d="M 355 350 Q 375 230 395 120 Q 370 230 345 350 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Cattails / Reed Seed Heads (Brown Details) -->
+  <path d="M 32 105 Q 37 80 32 55 Q 27 80 32 105 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <line x1="32" y1="55" x2="32" y2="35" stroke="#1b1410" stroke-width="4" />
+
+  <path d="M 82 85 Q 87 60 82 35 Q 77 60 82 85 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <line x1="82" y1="35" x2="82" y2="15" stroke="#1b1410" stroke-width="4" />
+
+  <path d="M 162 75 Q 167 50 162 25 Q 157 50 162 75 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <line x1="162" y1="25" x2="162" y2="8" stroke="#1b1410" stroke-width="4" />
+
+  <path d="M 218 55 Q 223 35 218 15 Q 213 35 218 55 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <line x1="218" y1="15" x2="218" y2="2" stroke="#1b1410" stroke-width="4" />
+
+  <path d="M 272 85 Q 277 60 272 35 Q 267 60 272 85 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <line x1="272" y1="35" x2="272" y2="15" stroke="#1b1410" stroke-width="4" />
+
+  <path d="M 348 75 Q 353 50 348 25 Q 343 50 348 75 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+  <line x1="348" y1="25" x2="348" y2="10" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Cel-Shading Highlights / Accents (#f9e79f golden day highlights on select blades) -->
+  <path d="M 18 350 Q 10 250 20 150 L 23 152 Q 13 250 21 350 Z" fill="#f9e79f" stroke="#1b1410" stroke-width="4" />
+  <path d="M 105 350 Q 85 200 55 90 L 58 88 Q 88 200 108 350 Z" fill="#f9e79f" stroke="#1b1410" stroke-width="4" />
+  <path d="M 218 350 Q 198 180 173 65 L 176 63 Q 201 180 221 350 Z" fill="#f9e79f" stroke="#1b1410" stroke-width="4" />
+  <path d="M 308 352 Q 288 200 268 80 L 271 78 Q 291 200 311 352 Z" fill="#f9e79f" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Small Tufted Grass Details at Base -->
+  <path d="M 10 355 Q 15 330 25 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" />
+  <path d="M 45 352 Q 52 325 60 352 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 95 355 Q 105 320 115 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" />
+  <path d="M 140 353 Q 148 332 155 353 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 190 355 Q 198 322 205 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" />
+  <path d="M 235 352 Q 245 328 255 352 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 285 355 Q 292 325 300 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" />
+  <path d="M 335 353 Q 345 330 355 353 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+  <path d="M 375 355 Q 382 335 390 355 Z" fill="#27ae60" stroke="#1b1410" stroke-width="4" />
+</svg>

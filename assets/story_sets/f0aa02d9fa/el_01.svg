@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Cremation Pyre Wood Stacks (Daytime) -->
+  <g id="pyre-wood-stacks">
+    
+    <!-- Ground / Base shadow and soil -->
+    <path d="M 20 400 Q 200 370 380 400 Z" fill="#2e422c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Background Pile (Lower logs, dark burnt wood) -->
+    <!-- Log 1 (Back left) -->
+    <path d="M 60 400 L 70 300 L 140 310 L 150 400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 70 300 L 140 310 L 135 330 L 65 320 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Log 2 (Back right) -->
+    <path d="M 240 400 L 250 290 L 330 305 L 340 400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 250 290 L 330 305 L 320 325 L 245 310 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Center back stack connection -->
+    <path d="M 130 400 L 150 260 L 260 270 L 280 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 150 260 L 260 270 L 255 290 L 155 285 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Mid-layer stacked logs (Horizontal and criss-cross) -->
+    <!-- Log 3 (Horizontal mid-left) -->
+    <path d="M 40 360 L 180 345 L 185 375 L 45 390 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 40 360 L 180 345 L 178 357 L 42 372 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Log 4 (Horizontal mid-right) -->
+    <path d="M 170 350 L 350 335 L 355 365 L 175 380 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 170 350 L 350 335 L 348 347 L 172 362 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stack ends (round wood cross-sections) -->
+    <ellipse cx="50" cy="375" rx="10" ry="15" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="345" cy="350" rx="10" ry="15" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Diagonal criss-cross logs (Burnt/Glowing highlights) -->
+    <!-- Log 5 -->
+    <path d="M 90 400 L 130 220 L 165 230 L 125 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Cel-shade edge -->
+    <path d="M 130 220 L 165 230 L 155 260 L 120 250 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    
+    <!-- Log 6 -->
+    <path d="M 210 400 L 245 210 L 280 225 L 245 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 245 210 L 280 225 L 270 255 L 235 240 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Log 7 (Crossing top center) -->
+    <path d="M 110 280 L 290 260 L 295 290 L 115 310 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110 280 L 290 260 L 285 272 L 112 292 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Glowing ember/fire sections (Yellow-orange #7c5c1d accents on black/burnt wood) -->
+    <path d="M 135 300 Q 145 285 160 295 Q 150 310 135 300 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 225 280 Q 240 265 255 275 Q 240 295 225 280 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180 320 Q 195 305 215 315 Q 195 330 180 320 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 95 350 Q 110 335 125 345 Q 110 365 95 350 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 270 330 Q 290 315 305 325 Q 290 345 270 330 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Foreground stacked logs (Main large piles, rich detailing) -->
+    <!-- Left foreground stack -->
+    <path d="M 30 400 L 80 250 L 160 270 L 130 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wood grain / plank separation -->
+    <path d="M 80 250 L 160 270 L 150 300 L 70 280 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 70 280 L 150 300 L 140 330 L 60 310 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Right foreground stack -->
+    <path d="M 230 400 L 220 240 L 310 260 L 350 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wood grain / plank separation -->
+    <path d="M 220 240 L 310 260 L 300 290 L 210 270 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 210 270 L 300 290 L 290 320 L 200 300 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Center top peak log stack -->
+    <path d="M 150 210 L 230 200 L 240 240 L 140 250 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 150 210 L 230 200 L 225 218 L 155 228 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    
+    <!-- End grain circles (Stacked timber look) -->
+    <ellipse cx="85" cy="255" rx="8" ry="12" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="115" cy="262" rx="7" ry="10" fill="#2e422c" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="225" cy="245" rx="9" ry="12" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="255" cy="252" rx="7" ry="10" fill="#2e422c" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="160" cy="215" rx="8" ry="10" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Scattered small firewood / kindling at base -->
+    <polygon points="50,395 110,380 115,390 55,405" fill="#5e4636" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="280,385 340,395 335,405 275,395" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="140,385 200,390 195,400 135,395" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Extra glowing ember details on top stacks -->
+    <path d="M 175 225 Q 185 215 195 220 Q 185 235 175 225 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 100 270 Q 110 260 120 265 Q 110 280 100 270 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 270 265 Q 280 255 290 260 Q 280 275 270 265 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  </g>
+</svg>

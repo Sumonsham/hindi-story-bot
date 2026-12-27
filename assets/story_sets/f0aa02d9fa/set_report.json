@@ -1,0 +1,101 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Tarapith Cremation Ground",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Tarapith Temple Yard",
+   "hour": 10.0,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Tarapith Cremation Ground",
+   "hour": 7.0,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Tarapith Village Road near the cremation ground boundary",
+   "hour": 15.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Tarapith Cremation Ground boundary",
+   "hour": 16.5,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Tarapith Temple Yard",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Tarapith Village Road near the cremation ground",
+   "hour": 18.5,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Surreal Vision Space",
+   "hour": 19.0,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Tarapith Temple Yard",
+   "hour": 9.0,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Tarapith Cremation Ground",
+   "hour": 12.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Tarapith Village Path",
+   "hour": 20.0,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Tarapith Road under moonlight",
+   "hour": 21.0,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 17,
+  "procedural": 31
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/f0aa02d9fa",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern"
+ ],
+ "reference": false
+}

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="kalash_background_element">
+    <!-- Drop Shadow / Ground Base Shadow -->
+    <ellipse cx="200" cy="385" rx="85" ry="15" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Mango Leaves (Back Layer) -->
+    <path d="M 200 160 C 170 120 120 100 90 110 C 110 135 150 160 200 160 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200 160 C 230 120 280 100 310 110 C 290 135 250 160 200 160 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Mango Leaves (Front Layer / Details) -->
+    <path d="M 200 165 C 160 140 100 130 70 150 C 90 175 140 180 200 165 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200 165 C 240 140 300 130 330 150 C 310 175 260 180 200 165 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200 165 C 190 110 170 70 150 50 C 165 75 185 120 200 165 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200 165 C 210 110 230 70 250 50 C 235 75 215 120 200 165 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200 170 C 200 120 200 80 200 45 C 200 80 200 120 200 170 Z" fill="#27ae60" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Leaf Center Veins -->
+    <path d="M 150 50 C 160 85 180 130 200 165" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 250 50 C 240 85 220 130 200 165" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 90 110 C 120 130 160 150 200 160" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 310 110 C 280 130 240 150 200 160" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 70 150 C 110 160 160 165 200 165" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 330 150 C 290 160 240 165 200 165" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Coconut / Purna Kalash Top (Placed centrally among leaves) -->
+    <circle cx="200" cy="155" r="28" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 180 140 Q 200 135 220 140" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 175 160 Q 200 150 225 160" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Kalash Rim / Neck Base -->
+    <ellipse cx="200" cy="175" rx="45" ry="12" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 155 175 C 155 190 170 195 200 195 C 230 195 245 190 245 175" fill="none" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Kalash Upper Lip -->
+    <ellipse cx="200" cy="168" rx="50" ry="10" fill="#fef9e7" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Kalash Main Body (Polished Brass Pot) -->
+    <path d="M 155 195 
+             C 110 210 80 270 115 320 
+             C 140 355 175 385 200 385 
+             C 225 385 260 355 285 320 
+             C 320 270 290 210 245 195 
+             Z" 
+          fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+
+    <!-- Kalash Cel-Shading (Shadow Side / Depth) -->
+    <path d="M 200 195
+             C 230 195 245 220 255 260
+             C 265 300 260 340 235 370
+             C 255 350 275 320 285 320
+             C 320 270 290 210 245 195
+             Z"
+          fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Kalash Highlight / Polished Shine -->
+    <path d="M 130 250 C 120 280 135 310 155 335 C 150 310 140 280 148 255 Z" fill="#fef9e7" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Traditional Swastika / Motif on Kalash (Simplified Graphic) -->
+    <g id="kalash_symbol" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Background circle for motif -->
+      <circle cx="200" cy="285" r="32" fill="#fef9e7" />
+      
+      <!-- Swastika Arms -->
+      <line x1="200" y1="260" x2="200" y2="310" />
+      <line x1="175" y1="285" x2="225" y2="285" />
+      
+      <!-- Hooks -->
+      <line x1="200" y1="260" x2="225" y2="260" />
+      <line x1="225" y1="285" x2="225" y2="310" />
+      <line x1="200" y1="310" x2="175" y2="310" />
+      <line x1="175" y1="285" x2="175" y2="260" />
+    </g>
+
+    <!-- Base Ring / Stiff Support (Gaddi) -->
+    <path d="M 135 375 Q 200 405 265 375 Q 285 395 200 405 Q 115 395 135 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 140 378 Q 200 402 260 378" fill="none" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

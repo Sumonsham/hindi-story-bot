@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-23T00:23",
-  "kind": "children's cartoon",
-  "score": 9.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-23T10:01",
   "kind": "children's cartoon",
   "score": 3.0,
@@ -109,5 +102,16 @@
   "score": 9.0,
   "faults": {},
   "notes": []
+ },
+ {
+  "at": "2026-12-27T10:00",
+  "kind": "children's cartoon",
+  "score": 8.0,
+  "faults": {
+   "weather": 1
+  },
+  "notes": [
+   "Rain effect shown indoors or awkwardly overlaid"
+  ]
  }
 ]

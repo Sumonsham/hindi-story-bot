@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Funeral pyre smoke element for Bengali 2D TV cartoon -->
+  <g id="funeral-pyre-smoke">
+    
+    <!-- Base Wood / Pyre Embers at bottom -->
+    <path d="M120 400 L140 370 L260 370 L280 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M140 370 L170 340 L230 340 L260 370 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Burning Logs (Horizontal/Crossed) -->
+    <path d="M130 385 Q170 375 210 390 L205 400 Q165 385 130 400 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M180 375 Q210 365 250 380 L245 395 Q215 380 180 395 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Ember glows / highlights on logs -->
+    <path d="M160 380 L180 375 L185 385 L165 390 Z" fill="#7c5c1d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M210 365 L230 360 L235 370 L215 375 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- SMOKE PLUME - Layer 1 (Back / Darker dense smoke) -->
+    <path d="M150 340 Q110 290 140 240 Q100 200 150 150 Q120 100 180 60 Q150 30 200 10 Q250 30 220 60 Q280 100 250 150 Q300 200 260 240 Q290 290 250 340 Z" fill="#2e422c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Cel-shading / Inner darker shapes on Back Smoke -->
+    <path d="M160 310 Q140 280 155 250 Q130 220 160 180 Q145 140 185 100 Q170 70 205 50 Q235 70 220 100 Q255 140 240 180 Q270 220 245 250 Q260 280 240 310 Z" fill="#1b1410" opacity="0.35" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- SMOKE PLUME - Layer 2 (Mid-tone massive billows overlapping) -->
+    <path d="M165 345 Q135 310 165 270 Q125 230 170 185 Q135 140 190 95 Q160 65 210 35 Q260 65 230 95 Q285 140 250 185 Q295 230 255 270 Q285 310 235 345 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Cel-shading for Layer 2 -->
+    <path d="M175 320 Q155 295 170 270 Q145 235 180 200 Q155 160 200 120 Q180 90 215 70 Q245 90 225 120 Q270 160 245 200 Q280 235 255 270 Q270 295 250 320 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- SMOKE PLUME - Layer 3 (Foreground billows, swirling upwards) -->
+    <path d="M180 350 Q160 320 190 285 Q150 250 195 210 Q165 170 215 130 Q185 95 225 70 Q265 95 235 130 Q285 170 255 210 Q300 250 260 285 Q290 320 220 350 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Inner Cel-shading / Highlights for Layer 3 -->
+    <path d="M190 325 Q175 305 195 280 Q165 250 200 220 Q180 185 220 150 Q195 120 225 100 Q255 120 230 150 Q270 185 250 220 Q285 250 255 280 Q275 305 230 325 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Swirling Smoke Puffs (Detailed distinct cartoon shapes) -->
+    <!-- Puff Left 1 -->
+    <path d="M140 280 Q105 270 120 235 Q95 210 130 195 Q115 170 150 170 Q165 190 155 220 Q180 240 160 270 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M135 260 Q120 250 130 235 Q115 220 135 210 Q145 225 140 245 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Puff Right 1 -->
+    <path d="M260 280 Q295 270 280 235 Q305 210 270 195 Q285 170 250 170 Q235 190 245 220 Q220 240 240 270 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M265 260 Q280 250 270 235 Q285 220 265 210 Q255 225 260 245 Z" fill="#2e422c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Puff Left 2 (Higher) -->
+    <path d="M160 190 Q130 175 145 150 Q125 130 155 115 Q145 95 175 100 Q185 120 175 140 Q195 160 170 185 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Puff Right 2 (Higher) -->
+    <path d="M240 190 Q270 175 255 150 Q275 130 245 115 Q255 95 225 100 Q215 120 225 140 Q205 160 230 185 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Top wisps / billows breaking apart -->
+    <path d="M185 110 Q165 90 180 70 Q165 50 195 40 Q205 60 195 80 Q215 95 190 105 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M215 110 Q235 90 220 70 Q235 50 205 40 Q195 60 205 80 Q185 95 210 105 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <path d="M190 60 Q180 35 200 20 Q220 35 210 60 Q200 45 190 60 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Inner details / swirls for cartoon texture -->
+    <circle cx="200" cy="150" r="12" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="170" cy="220" r="15" fill="#2e422c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="230" cy="220" r="15" fill="#2e422c" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="190" cy="280" r="18" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="210" cy="280" r="18" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="clay-water-pitcher">
+    <!-- Ground / Base Shadow -->
+    <ellipse cx="200" cy="385" rx="110" ry="15" fill="#3a4a35" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="200" cy="380" rx="90" ry="10" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Main Pot Body (Kalshi / Kolshi) -->
+    <!-- Base/Bottom Shape -->
+    <path d="M 130 310 C 130 375, 270 375, 270 310 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 130 310 C 130 375, 270 375, 270 310 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" clip-path="polygon(0 0, 200 0, 200 400, 0 400)" opacity="0.6"/> <!-- Cel shade left -->
+
+    <!-- Widest Belly Shape -->
+    <path d="M 100 240 C 70 300, 120 360, 200 360 C 280 360, 330 300, 300 240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 100 240 C 70 300, 120 360, 200 360 C 240 360, 270 340, 285 310 C 240 350, 150 340, 125 280 C 115 260, 110 248, 100 240 Z" fill="#6e5440" stroke="none"/> <!-- Cel shade -->
+
+    <!-- Upper Shoulder and Neck Shape -->
+    <path d="M 100 240 C 100 180, 150 160, 170 150 L 170 120 C 170 105, 160 95, 175 90 L 225 90 C 240 95, 230 105, 230 120 L 230 150 C 250 160, 300 180, 300 240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 100 240 C 100 180, 150 160, 170 150 L 170 120 C 170 105, 160 95, 175 90 L 200 90 L 200 160 C 170 170, 130 190, 115 220 Z" fill="#6e5440" stroke="none"/> <!-- Cel shade -->
+
+    <!-- Rim of the Pot -->
+    <path d="M 160 85 C 160 75, 170 70, 200 70 C 230 70, 240 75, 240 85 C 240 95, 230 100, 200 100 C 170 100, 160 95, 160 85 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 160 85 C 160 75, 170 70, 200 70 L 200 100 C 170 100, 160 95, 160 85 Z" fill="#8e5e44" stroke="none"/> <!-- Rim shade -->
+
+    <!-- Pot Opening (Inner Dark) -->
+    <ellipse cx="200" cy="85" rx="35" ry="9" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Water Inside (Half filled, visible from top opening/cutaway illusion if viewed from slightly above, here styled as flat water plane sitting inside the upper belly neck section or visible lip) -->
+    <!-- Water surface line inside neck -->
+    <ellipse cx="200" cy="180" rx="48" ry="12" fill="#e0e6ed" stroke="#1b1410" stroke-width="5"/>
+    <!-- Water inner reflection details -->
+    <path d="M 165 180 C 180 190, 220 190, 235 180 C 220 195, 180 195, 165 180 Z" fill="#ffffff" stroke="none"/>
+
+    <!-- Terracotta Decorative Rings / Texture Lines -->
+    <path d="M 112 215 C 150 205, 250 205, 288 215" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 108 225 C 150 215, 250 215, 292 225" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <path d="M 120 300 C 150 290, 250 290, 280 300" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Highlights (Cartoons style bold highlights) -->
+    <path d="M 125 260 C 120 280, 130 310, 145 330" fill="none" stroke="#cdb592" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 185 105 L 185 140" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round"/>
+
+  </g>
+</svg>

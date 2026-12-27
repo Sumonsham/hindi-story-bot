@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Village Thatched Mud Huts - Day -->
+
+  <!-- GROUND / BASE -->
+  <!-- Back yard base green -->
+  <path d="M 0 320 Q 150 300 400 320 L 400 400 L 0 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Front mud courtyard floor -->
+  <path d="M 0 350 Q 200 330 400 350 L 400 400 L 0 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Courtyard shadow/texture patch -->
+  <path d="M 50 370 Q 120 360 200 375 Q 120 400 50 370 Z" fill="#bfa378" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- BACKDROP FOLIAGE / BUSHES -->
+  <path d="M 20 330 Q 30 280 70 290 Q 100 270 140 290 Q 180 275 210 305 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 30 330 Q 50 300 80 310 Q 110 295 130 325 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  
+  <path d="M 250 325 Q 280 280 320 290 Q 360 270 390 310 L 390 350 L 250 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 280 330 Q 310 300 340 315 Q 370 300 385 330 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- HUT 1: BACK RIGHT HUT (Smaller, slightly offset) -->
+  <!-- Mud Walls -->
+  <rect x="230" y="240" width="130" height="90" rx="4" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Mud wall shadow/cel-shade -->
+  <path d="M 230 240 L 255 240 L 255 330 L 230 330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Wooden Door -->
+  <rect x="270" y="270" width="35" height="60" rx="3" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="287" y1="270" x2="287" y2="330" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Thatched Roof for Hut 1 -->
+  <!-- Roof overhang base / shadow -->
+  <polygon points="215,245 375,245 350,175 240,175" fill="#d4aa37" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Thatch main layers (overlapping straw segments) -->
+  <path d="M 215 245 Q 295 235 375 245 L 360 210 Q 295 200 230 210 Z" fill="#ffeb3b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 225 215 Q 295 205 365 215 L 350 185 Q 295 175 240 185 Z" fill="#ffeb3b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Roof peak cap -->
+  <path d="M 240 185 Q 295 175 350 185 Q 295 165 240 185 Z" fill="#d4aa37" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+
+  <!-- HUT 2: MAIN FRONT-LEFT HUT (Larger, prominent) -->
+  <!-- Mud Walls -->
+  <rect x="50" y="210" width="170" height="135" rx="6" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Mud wall cel-shade right side -->
+  <path d="M 180 210 L 220 210 L 220 345 L 180 345 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Wall Plinth / Alpona base band -->
+  <path d="M 50 325 L 220 325 L 220 345 L 50 345 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="60" y1="335" x2="210" y2="335" stroke="#6e5440" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Wooden Window with Frame -->
+  <rect x="75" y="240" width="40" height="45" rx="3" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="95" y1="240" x2="95" y2="285" stroke="#1b1410" stroke-width="4"/>
+  <line x1="75" y1="262" x2="115" y2="262" stroke="#1b1410" stroke-width="4"/>
+  <!-- Window lintel decoration (mud arch) -->
+  <path d="M 70 238 Q 95 225 120 238 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Main Wooden Door -->
+  <rect x="140" y="250" width="55" height="95" rx="4" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Door panels & planks -->
+  <line x1="167" y1="250" x2="167" y2="345" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="155" cy="300" r="4" fill="#ffeb3b" stroke="#1b1410" stroke-width="3"/>
+
+  <!-- Thatched Roof for Hut 2 (Massive curved Bengali "Chala" style) -->
+  <!-- Roof shadow/under layer -->
+  <polygon points="30,220 240,220 210,120 60,120" fill="#d4aa37" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  
+  <!-- Thatch Layer 1 (Bottom) -->
+  <path d="M 30 220 Q 135 205 240 220 L 225 180 Q 135 165 45 180 Z" fill="#ffeb3b" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Thatch Layer 1 texture strokes (individual straw bundles) -->
+  <line x1="70" y1="195" x2="60" y2="210" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="110" y1="190" x2="105" y2="212" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="150" y1="190" x2="155" y2="212" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="190" y1="195" x2="200" y2="210" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Thatch Layer 2 (Middle) -->
+  <path d="M 45 180 Q 135 165 225 180 L 210 140 Q 135 125 60 140 Z" fill="#ffeb3b" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Thatch Layer 2 texture strokes -->
+  <line x1="90" y1="155" x2="85" y2="172" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="135" y1="150" x2="135" y2="172" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="175" y1="155" x2="180" y2="172" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Thatch Layer 3 (Top Ridge) -->
+  <path d="M 60 140 Q 135 125 210 140 Q 135 105 60 140 Z" fill="#d4aa37" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- FOREGROUND DETAILS -->
+  <!-- Clay pitchers (Kolshi) stacked near the mud wall -->
+  <circle cx="205" cy="335" r="14" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  <ellipse cx="205" cy="321" rx="6" ry="3" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="225" cy="340" r="11" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  <ellipse cx="225" cy="330" rx="4" ry="2" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Banana leaf / bush creeping into foreground left -->
+  <path d="M 0 380 Q 45 350 75 390 Q 40 400 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 0 380 Q 45 350 75 390" fill="none" stroke="#1b1410" stroke-width="4"/>
+  
+  <path d="M 10 400 Q 30 365 60 360 Q 40 390 10 400 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+</svg>

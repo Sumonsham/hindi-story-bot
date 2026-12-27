@@ -7816,11 +7816,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 52,
+   "views": 53,
    "length_s": 728,
-   "yt_views": 52,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-25T23:37+00:00"
+   "yt_views": 46,
+   "yt_avg_s": 106,
+   "yt_avg_pct": 14.6,
+   "yt_drop_at": 3,
+   "checked": "2026-12-27T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7950,11 +7952,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 4,
+   "views": 27,
    "length_s": 974,
-   "yt_views": 4,
+   "yt_views": 27,
    "yt_analytics_wait": true,
-   "checked": "2026-12-25T23:37+00:00"
+   "checked": "2026-12-27T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8046,6 +8048,12 @@
    "yt_views": 33,
    "yt_analytics_wait": true,
    "checked": "2026-12-26T19:36+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 37,
+   "at": "2026-12-27T07:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -8086,6 +8094,10 @@
    "yt_views": 48,
    "yt_analytics_wait": true,
    "checked": "2026-12-26T22:43+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 73
   }
  },
  {
@@ -8178,5 +8190,49 @@
   "fb_reel": "1540758071247322",
   "fb_story": "1848672179725320",
   "yt_short": "3ijo42dX548"
+ },
+ {
+  "date": "2026-12-27T10:07+00:00",
+  "lang": "bn",
+  "slot": "2026-12-27@19",
+  "pending_comments": [
+   {
+    "id": "1183501454170967",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1762294708662535"
+   },
+   {
+    "id": "1762294708662535",
+    "text": "আপনাদের কি এমন কোনো অলৌকিক বিশ্বাসের কথা জানা আছে? কমেন্ট করে জানান! 🌺\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1183501454170967",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1762294708662535"
+   }
+  ],
+  "pub_off": 90,
+  "category": "bamakhepa",
+  "idea": "the healings devotees tell of",
+  "episode": 12,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১২: ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "নন্দ হাড়ি"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অহংকার দূরে সরিয়ে যার মনে শিশুর মতো সরল ভক্তি থাকে, মা তারা নিজে তার জীবন রক্ষা করেন।",
+  "title_b": "বামাক্ষ্যাপার অলৌকিক লীলা ও ভক্তদের বিশ্বাস ✨",
+  "question_post": null,
+  "facebook": "1762294708662535",
+  "youtube": "xQ2arTr4rxA",
+  "fb_reel": "1183501454170967",
+  "fb_story": "1486483530363579",
+  "yt_short": "bQ2Q5OEjBos"
  }
 ]

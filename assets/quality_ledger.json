@@ -239,5 +239,16 @@
   "faults": {},
   "vs_last": 1.0,
   "best10": 10.0
+ },
+ {
+  "at": "2026-12-28T22:33",
+  "kind": "children's cartoon",
+  "score": 8.0,
+  "severe": 0.06,
+  "faults": {
+   "frame": 1
+  },
+  "vs_last": -2.0,
+  "best10": 10.0
  }
 ]

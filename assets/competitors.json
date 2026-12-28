@@ -1,73 +1,73 @@
 {
- "day": "2026-12-22",
+ "day": "2026-12-28",
  "n": 12,
- "median_len_min": 12.1,
- "median_title_len": 87,
+ "median_len_min": 13.2,
+ "median_title_len": 85,
  "hours_ist": [
   7,
-  8,
-  9,
-  10,
+  11,
+  12,
   14,
-  17,
-  18,
-  20,
-  21
+  15,
+  16,
+  20
  ],
  "words": [
-  "bengali",
   "bangla",
-  "cartoon",
-  "golpo"
+  "bengali",
+  "golpo",
+  "shorts",
+  "horror",
+  "cartoon"
  ],
  "top": [
   {
-   "title": "\"নিজের বাড়ি\"। #bengalistory #2danimation #বাংলা_গল্প #বাংলাগল্প #emotionalstory",
-   "views": 1643820,
-   "len_s": 174,
-   "hour_ist": 10,
-   "title_len": 80,
-   "channel": "মৌসুমীর গল্পো "
+   "title": "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story",
+   "views": 1983740,
+   "len_s": 1185,
+   "hour_ist": 7,
+   "title_len": 93,
+   "channel": "Story Bird"
   },
   {
-   "title": "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts",
-   "views": 1053623,
-   "len_s": 180,
-   "hour_ist": 10,
-   "title_len": 76,
-   "channel": "Golpo Lab"
-  },
-  {
-   "title": "An IAS Officer, a Bicycle Mechanic & an Unforgettable Wedding 🚲❤️ | Bengali Friendship Story",
-   "views": 920910,
+   "title": "After 2 Years, Her Dog Didn't Respond to Her Voice 🥺 | Bengali Emotional Story #Shorts",
+   "views": 813633,
    "len_s": 180,
    "hour_ist": 20,
-   "title_len": 92,
+   "title_len": 86,
    "channel": "Dearlife Bengali"
   },
   {
-   "title": "দোয়েল মায়ের ফেরা 🐦 ঝড়ে হারানো মা আর তিন ছানার গল্প | বাংলা কার্টুন ২০২৭",
-   "views": 844672,
-   "len_s": 1481,
-   "hour_ist": 9,
-   "title_len": 74,
-   "channel": "Learn With Roza Moni"
+   "title": "সেই বিড়ালটা | হাড় কাঁপানো ভয়ের গল্প | Bengali Horror Stories | Vuther Golpo | Bhoot Ghar",
+   "views": 712656,
+   "len_s": 1617,
+   "hour_ist": 11,
+   "title_len": 88,
+   "channel": "Bhoot Ghar"
   },
   {
-   "title": "বোনাপেটি | Bon Appétit in Bengali | @BengaliFairyTales",
-   "views": 787528,
-   "len_s": 937,
-   "hour_ist": 17,
-   "title_len": 54,
-   "channel": "Bengali Fairy Tales"
-  },
-  {
-   "title": "নতুন বউয়ের পিঠা বানানো | Shiter Pitha Utsob | Bengali Animated Story | Bangla Cartoon Golpo",
-   "views": 724630,
-   "len_s": 1064,
+   "title": "দাদুবাড়িতে শীতের পিকনিক | Bangla Cartoon Golpo | Bengali Village Story | গল্প কন্যা",
+   "views": 627480,
+   "len_s": 1071,
    "hour_ist": 7,
-   "title_len": 91,
-   "channel": "ধাঁধা Point"
+   "title_len": 84,
+   "channel": "গল্প কন্যা"
+  },
+  {
+   "title": "উল্টো পায়ের ভূত! 😱 | Bangla Horror Story | Bengali Ghost Story #Shorts",
+   "views": 572843,
+   "len_s": 145,
+   "hour_ist": 12,
+   "title_len": 71,
+   "channel": "GigNexora"
+  },
+  {
+   "title": "\"জামাই আসেনি?\" | একা বাপের বাড়ি গেলে যা হয় | Bangla Animation Story #shorts",
+   "views": 557717,
+   "len_s": 178,
+   "hour_ist": 14,
+   "title_len": 77,
+   "channel": "Golpo Lab"
   }
  ]
 }

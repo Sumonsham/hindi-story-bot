@@ -1,5 +1,5 @@
 {
- "day": "2026-12-28",
+ "day": "2026-12-29",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -184,6 +184,10 @@
   "2026-12-28": {
    "yt": 18,
    "fb": 213
+  },
+  "2026-12-29": {
+   "yt": 19,
+   "fb": 214
   }
  },
  "openings": {},
@@ -192,9 +196,9 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 18 subscriber (+0 আজ, +2 এই সপ্তাহে)",
-   "📘 Facebook: 213 follower (+0 আজ, +2 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 8% দেখা হচ্ছে",
+   "▶️ YouTube: 19 subscriber (+1 আজ, +3 এই সপ্তাহে)",
+   "📘 Facebook: 214 follower (+1 আজ, +3 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 9% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
    "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 145)"
   ],
@@ -204,33 +208,32 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "rows": 20,
   "rules": [
-   "Hook viewers within the first 5 seconds with strong visual action or dialogue, replacing low-retention sound-only intros.",
-   "Limit video duration to 5-7 minutes and reduce upload frequency to 1 video per day to focus on visual quality.",
-   "Create unique titles and thumbnails for every video, avoiding serial numbers like 'Episode 145' or repetitive patterns.",
-   "Test new high-demand categories such as 'gopal', 'panchatantra', and 'bhootmoja' to broaden viewer interest."
+   "Start every video with a strong Bengali voice hook within the first 3 seconds instead of a silent sound effect opening.",
+   "Limit uploads to a maximum of 1 high-quality video per day to avoid audience exhaustion and algorithm suppression.",
+   "Never re-upload or publish slightly edited versions of the same story plot across consecutive days.",
+   "Keep standard story lengths between 8 to 10 minutes until average retention exceeds 25%."
   ],
   "more": [
-   "gopal",
-   "moral",
-   "panchatantra",
+   "kahani",
+   "rohosyo",
+   "jadu",
    "bhootmoja"
   ],
   "fewer": [
-   "bamakhepa",
-   "kahani"
+   "bamakhepa"
   ],
   "diagnosis_bn": [
-   "দর্শকরা ভিডিওর শুরুতেই ছেড়ে যাচ্ছেন, প্রায় সব ভিডিওতেই প্রথম ৩% থেকে ৫% সময়ের মধ্যেই বড় ড্রপ দেখা যাচ্ছে (yt_drop_at_pct: 3-5%)।",
-   "১৪ মিনিটের দীর্ঘ ভিডিও হলেও গড় দেখার সময় (retention) মাত্র ৫৬ সেকেন্ড বা ৬.৭% (যেমন বামাক্ষ্যাপা পর্ব ৬), যা অ্যালগরিদমে নেতিবাচক প্রভাব ফেলছে।",
-   "দিনে ৩ থেকে ৪টি করে ভিডিও আপলোড করা সত্ত্বেও ভিউ সংখ্যা অত্যন্ত কম (সর্বোচ্চ ১৮৬ ভিউ এবং সর্বনিম্ন মাত্র ৬ ভিউ)।",
-   "চ্যানেলে বর্তমানে শুধু 'bamakhepa' ও 'kahani' এই দুটি ক্যাটাগরিই বারবার দেওয়া হচ্ছে, কিন্তু দর্শকদের ধরে রাখতে পারছে না।"
+   "ভিডিওর শুরুতেই দর্শক ড্রপ করছে, যেমন বেশিরভাগ ভিডিওতে প্রথম ৩% থেকে ৫% সময়ের মধ্যেই প্রচুর দর্শক দেখা বন্ধ করে দিচ্ছে।",
+   "গড় দেখার সময় অত্যন্ত কম; উদাহরণস্বরূপ ১৩.১ মিনিটের ভিডিও 'ভুতুড়ে ধাবা' মাত্র ১৯ সেকেন্ড (২.৫%) দেখা হয়েছে।",
+   "একই দিনে ৩টি করে ভিডিও পোস্ট করা সত্ত্বেও ভিউ কমছে, যেমন 'বামাক্ষ্যাপা' সিরিজ পর্ব ৭-এ ৭৬ ভিউ থেকে পর্ব ১২-তে মাত্র ২০ ভিউতে নেমে এসেছে।",
+   "একই বিষয়বস্তুর পুনরাবৃত্তি ঘটেছে; ২৪ ও ২৫ ডিসেম্বরে প্রায় একই গল্প 'ক্রিসমাসের অলৌকিক উপহার' দুবার আপলোড করা হয়েছে যা ভিউ ভাগ করে দিয়েছে (১১ ও ১৭ ভিউ)।"
   ],
   "policy_bn": [
-   "একই দিনে একাধিক প্রায় একই ধরনের ভিডিও এবং একই ধাঁচের শিরোনাম আপলোড করায় YouTube-এর 'repetitive/mass-produced content' নীতি লঙ্ঘনের ঝুঁকি রয়েছে।",
-   "অতিরিক্ত দ্রুত গণ-উৎপাদিত কন্টেন্ট প্রকাশ করার কারণে Facebook-এর 'unoriginal/low-effort content' নিয়মে পেজের মনিটাইজেশন ব্লক হতে পারে।"
+   "একই গল্প সামান্য বদলে দুবার আপলোড করায় YouTube-এর 'Inauthentic/Repetitive content' এবং Facebook-এর 'Unoriginal Content' পলিসি লঙ্ঘনের ঝুঁকি তৈরি হয়েছে।",
+   "প্রতিদিন ৩টি করে একই ফরম্যাটের ভিডিও দেওয়া অ্যালগরিদমের কাছে 'Mass-produced content' হিসেবে চিহ্নিত হতে পারে।"
   ],
   "data_enough": true
  }

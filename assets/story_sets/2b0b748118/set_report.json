@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "sets": [],
+ "elements": {
+  "gemini": 0,
+  "procedural": 0
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/2b0b748118",
+ "vehicles": [],
+ "props": [
+  "water tank",
+  "bedside lamp",
+  "hurricane lantern",
+  "clay jars",
+  "iron pipes",
+  "magic tiffin box"
+ ],
+ "reference": true
+}

@@ -1812,5 +1812,83 @@
    }
   },
   "facebook": {}
+ },
+ "2iQyu6vS2Gg": {
+  "title": "ক্রিসমাসের অলৌকিক উপহার ❄️🎁 | Shoeshine Boy Special ২০২৬",
+  "date": "2026-12-24T21:25",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": "change",
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 39,
+   "watch_min": 35,
+   "avg_s": 53,
+   "avg_pct": 10.3,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 92.3,
+    "NO_LINK_OTHER": 2.6,
+    "SUBSCRIBER": 2.6,
+    "YT_SEARCH": 2.6
+   },
+   "curve_points": 100,
+   "at_25pct": 9.1,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 6.1
+   }
+  },
+  "facebook": {}
+ },
+ "7oDT680woP4": {
+  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬",
+  "date": "2026-12-25T00:59",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 17,
+   "watch_min": 20,
+   "avg_s": 77,
+   "avg_pct": 7.8,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 100.0,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 100,
+   "at_25pct": 6.2,
+   "biggest_drop": {
+    "at_pct": 9,
+    "lost_pct": 6.2
+   }
+  },
+  "facebook": {}
+ },
+ "pHVdWrdwCqs": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন 🌺",
+  "date": "2026-12-25T10:30",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 20,
+   "watch_min": 4,
+   "avg_s": 17,
+   "avg_pct": 2.5,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 80.0,
+    "YT_SEARCH": 20.0,
+    "NO_LINK_OTHER": 0.0
+   }
+  },
+  "facebook": {}
  }
 }

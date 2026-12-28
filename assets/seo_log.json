@@ -1,91 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 74,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "more than 10 hashtags - cut to 10"
-  ],
-  "added_hashtags": [],
-  "tags": 28,
-  "keywords": [
-   "কুয়াশা",
-   "কুয়াশা রাতে অজানা ভয়",
-   "কুয়াশা রাতে অজানা ভয় পাট ২",
-   "কুয়াশা রাতে মাছ ধরা",
-   "কুয়াশা রাতের আঁধার নাটক"
-  ],
-  "title": "কুয়াশা রাতে চতুর্থ ছায়া ও জাদুকরী সিন্দুক! 👻❄️ | Bangla moral story | Bangla Car",
-  "thumb_click": 8.4,
-  "checklist_score": 57,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-21T22:29"
- },
- {
-  "platform": "facebook",
-  "score": 95,
-  "notes": [],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৭: মহাশ্মশানের সাধক বামাখ্যাপা! 🕉️",
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ]
-  ],
-  "at": "2026-12-22T09:25"
- },
- {
-  "platform": "youtube",
   "score": 84,
   "notes": [
    "title over 70 letters: the end is hidden in search",
@@ -2791,5 +2706,86 @@
    ]
   ],
   "at": "2026-12-28T10:32"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "রহস্যময় বাথরুমের জল | কল থেকে ভুতুড়ে চুল! 😱",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-28T22:33"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 29,
+  "keywords": [
+   "বাথরুমের দুর্গন্ধ দূর করার উপায়",
+   "রহস্যময় দরজা",
+   "রহস্যময় বাড়ি"
+  ],
+  "title": "রহস্যময় বাথরুমের জল | কল থেকে ভুতুড়ে চুল! 😱 | bangla moral stories | Bangla Ca",
+  "thumb_click": 8.4,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-28T22:36"
  }
 ]

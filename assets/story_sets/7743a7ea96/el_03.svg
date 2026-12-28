@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Foliage background elements (greenery around the base/stool) -->
+  <path d="M30 400 C30 350, 70 340, 90 400 Z" fill="#2e8b2e" stroke="#1b1410" stroke-width="5" />
+  <path d="M60 400 C60 360, 80 350, 100 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  
+  <path d="M370 400 C370 330, 320 320, 300 400 Z" fill="#2e8b2e" stroke="#1b1410" stroke-width="5" />
+  <path d="M340 400 C340 350, 310 340, 290 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Wooden Stool (Peere) -->
+  <!-- Stool Legs -->
+  <rect x="120" y="360" width="25" height="40" fill="#6e5440" stroke="#1b1410" stroke-width="5" rx="4" />
+  <rect x="255" y="360" width="25" height="40" fill="#6e5440" stroke="#1b1410" stroke-width="5" rx="4" />
+  
+  <!-- Stool Seat (Low wooden platform, slightly angled/oval) -->
+  <path d="M 100 350 Q 200 330 300 350 Q 310 375 200 380 Q 90 375 100 350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" />
+  <!-- Stool Seat Thickness / Cel Shade -->
+  <path d="M 105 363 Q 200 390 295 363 Q 290 375 200 380 Q 110 375 105 363 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Clay Water Pitcher (Kolshi) -->
+  <!-- Pitcher Shadow/Base contact -->
+  <ellipse cx="200" cy="340" rx="75" ry="18" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Main Rounded Body -->
+  <path d="M 140 260 
+           C 110 260, 115 340, 200 340 
+           C 285 340, 290 260, 260 260 
+           Z" 
+        fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+
+  <!-- Pitcher Cel-Shading (Right side shadow) -->
+  <path d="M 200 340 
+           C 285 340, 290 260, 260 260
+           C 260 300, 240 340, 200 340
+           Z" 
+        fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Pitcher Neck -->
+  <path d="M 170 215 
+           L 175 260 
+           L 225 260 
+           L 230 215 
+           Z" 
+        fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+
+  <!-- Neck Cel-Shading -->
+  <path d="M 200 215 L 200 260 L 225 260 L 230 215 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Pitcher Rim -->
+  <ellipse cx="200" cy="215" rx="32" ry="10" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+  <!-- Rim inner opening -->
+  <ellipse cx="200" cy="215" rx="22" ry="6" fill="#1b1410" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Traditional Painted Motif on Pitcher (White/Cream line art typical of Bengali clay pots) -->
+  <!-- Wavy neck band -->
+  <path d="M 174 240 Q 187 245 200 240 Q 213 235 226 240" fill="none" stroke="#fff5cc" stroke-width="4" stroke-linecap="round" />
+  
+  <!-- Center belly motif lines -->
+  <path d="M 140 295 Q 200 315 260 295" fill="none" stroke="#fff5cc" stroke-width="5" />
+  <path d="M 148 307 Q 200 327 252 307" fill="none" stroke="#fff5cc" stroke-width="4" />
+
+  <!-- Foreground banana/plant leaves adding to the rich Bengali rural setting -->
+  <path d="M 50 400 C 50 380, 110 390, 130 400 Z" fill="#2e8b2e" stroke="#1b1410" stroke-width="5" />
+  <path d="M 320 400 C 330 375, 280 385, 270 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+</svg>

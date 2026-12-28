@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="cremation-soil-background">
+    <!-- Base Dark Soil Mound -->
+    <path d="M0 400 L0 320 Q60 270 140 290 Q230 310 300 275 Q360 245 400 280 L400 400 Z" fill="#111d10" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M0 400 L0 350 Q90 310 180 335 Q270 360 400 310 L400 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Soil Cel-Shade Layers -->
+    <path d="M45 400 Q80 340 135 345 Q190 350 215 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M230 400 Q270 330 340 335 Q380 340 400 370 L400 400 Z" fill="#111d10" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M0 400 L0 375 Q70 350 140 380 Q190 395 210 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Scattered Ritual Potsherds (Broken Terracotta / Earthenware) -->
+    <!-- Sherd 1: Large curved rim -->
+    <path d="M75 325 Q85 315 105 320 L115 340 Q95 345 75 325 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M80 327 Q88 320 100 324 L108 338 Q96 340 80 327 Z" fill="#ffb703" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Sherd 2: Flat shard base -->
+    <polygon points="170,360 195,350 205,370 175,375" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <polygon points="175,363 192,355 198,368 180,371" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Sherd 3: Triangular pointed shard -->
+    <polygon points="290,305 315,295 305,325" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <polygon points="294,308 311,300 302,320" fill="#ffb703" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Sherd 4: Curved handle/rim fragment -->
+    <path d="M330 365 Q350 350 365 370 Q350 385 330 365 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M336 367 Q348 356 358 370 Q348 378 336 367 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Sherd 5: Small scattered fragment left -->
+    <polygon points="35,385 50,375 55,390 40,395" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Sherd 6: Small scattered fragment mid-right -->
+    <polygon points="235,335 255,330 250,345 230,345" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Ritual Ash / Charcoal Patches -->
+    <ellipse cx="140" cy="370" rx="25" ry="10" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="260" cy="315" rx="30" ry="12" fill="#111d10" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Ritual Fire Embers / Glow on Soil -->
+    <circle cx="250" cy="313" r="6" fill="#ffb703" stroke="#1b1410" stroke-width="4" />
+    <circle cx="272" cy="318" r="4" fill="#ffb703" stroke="#1b1410" stroke-width="4" />
+    <circle cx="132" cy="368" r="5" fill="#ffb703" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional Small Potsherd Bits -->
+    <polygon points="110,390 120,380 128,388 118,396" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="315,380 325,372 332,382 320,388" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

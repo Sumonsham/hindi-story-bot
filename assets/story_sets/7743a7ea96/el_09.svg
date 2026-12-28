@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Distant Funeral Pyre Smoke Element for Bengali 2D Cartoon Background -->
+  <!-- Base touches y=400, stands on bottom edge, fills the frame -->
+
+  <g id="smoke-pyre-element">
+    
+    <!-- Base ground / riverbank edge -->
+    <path d="M 0 380 Q 200 370 400 380 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 50 385 Q 200 375 350 388 L 350 400 L 50 400 Z" fill="#2d4a22" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Distant pyre logs / structure at the base -->
+    <rect x="170" y="360" width="60" height="20" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <line x1="175" y1="365" x2="225" y2="365" stroke="#1b1410" stroke-width="4" />
+    <line x1="180" y1="375" x2="220" y2="375" stroke="#1b1410" stroke-width="4" />
+    <polygon points="180,360 200,340 220,360" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Cel shade on pyre -->
+    <polygon points="200,340 220,360 210,360" fill="#6e5440" />
+
+    <!-- Wispy White & Soft Ochre Smoke Plumes rising against evening sky (#f4a261 theme) -->
+    
+    <!-- Plume 1: Lower base smoke -->
+    <path d="M 185 340 Q 170 300 200 270 Q 220 250 205 220" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 185 340 Q 170 300 200 270 Q 220 250 205 220 Z" fill="#cdb592" />
+    <!-- Cel-shade inner smoke -->
+    <path d="M 192 320 Q 182 295 202 275" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Plume 2: Center main rising smoke -->
+    <path d="M 215 345 Q 230 310 200 280 Q 180 250 195 200 Q 210 150 180 100" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 215 345 Q 230 310 200 280 Q 180 250 195 200 Q 210 150 180 100 Z" fill="#f4f4f0" />
+    <!-- Cel-shade inner smoke -->
+    <path d="M 210 320 Q 220 295 202 275 Q 188 240 198 200" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Plume 3: Right billowing smoke curl -->
+    <path d="M 200 270 Q 230 240 240 210 Q 250 180 225 150 Q 200 120 230 70" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 200 270 Q 230 240 240 210 Q 250 180 225 150 Q 200 120 230 70 Z" fill="#cdb592" />
+    <!-- Cel-shade inner smoke -->
+    <path d="M 210 250 Q 230 225 235 200" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Plume 4: High wispy tendrils dispersing into evening sky -->
+    <path d="M 180 100 Q 150 70 170 40 Q 190 20 160 10" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 180 100 Q 150 70 170 40 Q 190 20 160 10 Z" fill="#f4f4f0" />
+
+    <path d="M 230 70 Q 260 50 245 20 Q 230 5 250 0" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 230 70 Q 260 50 245 20 Q 230 5 250 0 Z" fill="#cdb592" />
+
+    <!-- Additional floating smoke puffs for richness -->
+    <circle cx="150" cy="180" r="18" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <path d="M 150 162 A 18 18 0 0 1 168 180 L 150 180 Z" fill="#a39074" />
+
+    <circle cx="260" cy="120" r="22" fill="#f4f4f0" stroke="#1b1410" stroke-width="5" />
+    <path d="M 260 98 A 22 22 0 0 1 282 120 L 260 120 Z" fill="#cdb592" />
+
+    <circle cx="190" cy="60" r="15" fill="#f4f4f0" stroke="#1b1410" stroke-width="5" />
+    <path d="M 190 45 A 15 15 0 0 1 205 60 L 190 60 Z" fill="#cdb592" />
+
+  </g>
+</svg>

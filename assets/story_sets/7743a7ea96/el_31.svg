@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="tarapith-temple-spire">
+    <!-- Background Trees Layer (Back) -->
+    <path d="M 20 400 L 20 300 C 35 270, 55 270, 70 300 C 90 265, 120 265, 140 305 C 160 270, 190 270, 210 310 C 230 265, 260 265, 280 305 C 300 270, 330 270, 350 310 C 370 275, 390 285, 400 310 L 400 400 Z" fill="#38b000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 50 400 L 50 315 C 65 295, 85 295, 100 315 C 115 285, 145 285, 160 320 C 185 290, 215 290, 235 325 C 255 290, 285 290, 305 325 C 325 295, 355 295, 370 325 L 380 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Foreground Trees Layer -->
+    <path d="M 0 400 L 0 330 C 20 300, 45 300, 60 335 C 80 295, 115 295, 135 340 C 160 305, 195 305, 220 345 C 245 305, 280 305, 305 340 C 330 305, 365 310, 385 345 L 400 400 Z" fill="#38b000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 25 400 L 25 350 C 40 320, 65 320, 80 355 C 105 320, 135 325, 155 355 C 180 325, 210 325, 230 360 C 260 325, 290 330, 310 365 L 330 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Temple Base / Drum (Peeking Over Trees) -->
+    <path d="M 160 350 L 160 280 L 240 280 L 240 350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 160 315 L 240 315" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 175 280 L 175 350" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 225 280 L 225 350" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Terracotta Relief / Panel Details on Drum -->
+    <rect x="185" y="295" width="30" height="25" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="295" x2="200" y2="320" stroke="#1b1410" stroke-width="3" />
+    <line x1="185" y1="307" x2="215" y2="307" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Curved Bengali Temple Roof (Chala Style - Lower Tier) -->
+    <path d="M 130 280 C 130 260, 160 250, 200 250 C 240 250, 270 260, 270 280 C 240 275, 160 275, 130 280 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 140 280 C 140 270, 165 262, 200 262 C 235 262, 260 270, 260 280 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Second Tier Roof -->
+    <path d="M 150 250 C 150 235, 170 225, 200 225 C 230 225, 250 235, 250 250 C 230 246, 170 246, 150 250 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 160 250 C 160 242, 175 235, 200 235 C 225 235, 240 242, 240 250 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Third Tier Roof -->
+    <path d="M 165 225 C 165 212, 180 205, 200 205 C 220 205, 235 212, 235 225 C 220 221, 180 221, 165 225 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Upper Spire / Apex Cone -->
+    <path d="M 180 205 L 200 130 L 220 205 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Spire Ribs / Cel-shade detail -->
+    <path d="M 200 205 L 200 130" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 200 130 L 200 130 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Horizontal Ridge Details on Spire -->
+    <path d="M 188 185 L 212 185" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 191 165 L 209 165" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 195 145 L 205 145" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Metal Finial / Trishula Base at the very top -->
+    <circle cx="200" cy="122" r="8" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <path d="M 200 114 L 200 95" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 192 105 L 208 105" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 194 98 C 196 95, 204 95, 206 98" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- White Religious Flag (Nishan) fluttering from top -->
+    <path d="M 200 100 C 220 90, 240 110, 260 95 C 240 120, 220 105, 200 115 Z" fill="#ffffff" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

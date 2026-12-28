@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Background/Sky layer (no rect covering whole box, just the visible top sky) -->
+  <path d="M0,0 L400,0 L400,120 L0,120 Z" fill="#87ceeb" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Distant vegetation line behind the courtyard -->
+  <path d="M-10,120 Q50,90 120,115 Q200,85 280,110 Q350,95 410,120 L410,140 L-10,140 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M30,120 Q80,100 130,125 Q210,105 270,120 Q330,105 380,125 L380,135 L30,135 Z" fill="#38b000" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Cremation boundary wall (left/back edge marker) -->
+  <path d="M0,130 L90,130 L90,210 L0,210 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+  <!-- Wall bricks detail -->
+  <path d="M10,145 L80,145 M10,165 L80,165 M10,185 L80,185 M40,130 L40,145 M20,145 L20,165 M60,145 L60,165 M35,165 L35,185 M65,165 L65,185 M25,185 L25,210 M55,185 L55,210" fill="none" stroke="#1b1410" stroke-width="4"/>
+  <path d="M0,125 L90,125 L90,130 L0,130 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Main Clean Dry Soil Courtyard Area (Base at y=400) -->
+  <path d="M0,210 Q150,195 400,210 L400,400 L0,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6"/>
+
+  <!-- Soil texture / dry patches and variation (Flat cel-shade / tone) -->
+  <path d="M20,240 Q60,230 110,245 Q70,270 20,240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  <path d="M250,230 Q320,225 360,250 Q290,270 250,230 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  <path d="M80,320 Q160,300 220,330 Q140,360 80,320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  <path d="M280,335 Q350,320 390,350 Q320,380 280,335 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Boundary marker line separating sacred/cremation side from clean earthly courtyard -->
+  <path d="M90,210 L140,400" fill="none" stroke="#1b1410" stroke-width="6"/>
+
+  <!-- Small clumps of dry stubborn grass / weeds on the clean soil (drawn with separate rich shapes) -->
+  <!-- Clump 1 (left) -->
+  <path d="M120,280 Q115,260 110,250 Q122,265 125,280 Z" fill="#38b000" stroke="#1b1410" stroke-width="4"/>
+  <path d="M123,282 Q130,265 138,255 Q132,270 126,282 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+  <path d="M118,284 Q110,270 102,262 Q112,275 120,284 Z" fill="#38b000" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Clump 2 (right mid) -->
+  <path d="M300,295 Q305,275 310,260 Q298,278 295,295 Z" fill="#38b000" stroke="#1b1410" stroke-width="4"/>
+  <path d="M297,297 Q288,280 280,270 Q290,285 298,297 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+  <path d="M303,298 Q315,282 325,270 Q315,286 305,298 Z" fill="#38b000" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Clump 3 (foreground bottom right) -->
+  <path d="M350,370 Q345,345 340,330 Q352,350 355,370 Z" fill="#38b000" stroke="#1b1410" stroke-width="5"/>
+  <path d="M353,372 Q362,352 370,340 Q362,358 355,372 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Small rustic earthen ridge / foot track contour -->
+  <path d="M0,350 Q180,330 400,370" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <path d="M0,354 Q180,334 400,374" fill="none" stroke="#6e5440" stroke-width="4"/>
+</svg>

@@ -100,6 +100,20 @@
    "03c307e6efba976d: blessing hand"
   ]
  },
+ "shivering boy": {
+  "n": 2,
+  "examples": [
+   "3584519dde9ba4ce: shivering boy",
+   "3584519dde9ba4ce: shivering boy"
+  ]
+ },
+ "mud brick walls": {
+  "n": 2,
+  "examples": [
+   "aa00bdc57b35ec79: mud brick walls",
+   "aa00bdc57b35ec79: mud brick walls"
+  ]
+ },
  "ancient carved wooden chest": {
   "n": 1,
   "examples": [
@@ -1802,18 +1816,6 @@
   "n": 1,
   "examples": [
    "928030b2ad793e32: steaming rice"
-  ]
- },
- "angry gestures from priests": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: angry gestures from priests"
-  ]
- },
- "stone pillars of kitchen entrance": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: stone pillars of kitchen entrance"
   ]
  }
 }

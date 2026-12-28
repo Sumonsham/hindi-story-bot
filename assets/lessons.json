@@ -1,25 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-27T01:30+00:00",
+  "made": "2026-12-29T01:35+00:00",
   "lessons": [
-   "Keep introductions very short since the majority of viewers leave around chapter 3 across most videos.",
-   "Standalone and relatable themed stories like greed or simple village plots perform better than complex multi-part series with low engagement.",
-   "Maintain high pacing and conflict early in chapter 3 to prevent viewer drop-off.",
-   "Shorter narrative formats tend to retain attention better than overly long compilation or sleepy audios which suffer high immediate drop-offs.",
-   "Focus on emotional and moral conflicts involving common folk, as these generate higher interaction and stable viewership."
+   "Focus on high-stakes emotional or supernatural conflict in the first 30 seconds to prevent the consistent drop-off at the 3-4% mark.",
+   "Bamakhepa series performs best when focusing on specific, relatable miracles rather than broad biographical summaries.",
+   "Keep stories tighter; the 100+ minute compilations have significantly lower retention than shorter, episodic narrative arcs.",
+   "Introduce a clear 'problem-solving' character early in the story, as audience engagement increases when a protagonist uses wit to overcome a mystery.",
+   "Ensure the middle chapter (where most viewers leave) contains a 'hook' or a shift in the mystery to maintain interest beyond the initial setup."
   ],
   "titles": [
-   "Titles featuring direct emotional or mystery hooks (e.g., specific warnings, secret objects, or clear consequences) drive better click-through rates.",
-   "Including recognizable seasonal elements (such as winter or festival tags) alongside dramatic words increases curiosity.",
-   "Clear, punchy titles perform significantly better than vague or overly descriptive episodic headers."
+   "Use high-contrast emotional triggers like 'Mystery', 'Miracle', or 'Secret' combined with a specific character name.",
+   "Titles that pose a direct question or promise a specific outcome (e.g., 'Why did he stay?') perform better than generic descriptive titles.",
+   "Include emojis that match the theme (e.g., ❄️ for winter stories, 🕉️ for spiritual stories) to improve visual click-through rates."
   ],
   "requests": [
-   "Stories featuring ghosts or haunted locations",
-   "Village-based traditional folk and moral tales",
-   "Devotional and biographical accounts of saints like Bamakhepa",
-   "Interactive quiz elements within the storyline",
-   "Characters facing moral dilemmas with valuable life lessons",
-   "Magical objects and mysterious items like old trunks or pots"
+   "Viewers want to participate in interactive quizzes (A/B/C options) related to the story's outcome.",
+   "Audience interest in sharing personal anecdotes regarding 'miraculous beliefs' or spiritual experiences.",
+   "Requests for stories featuring characters who help others in their local neighborhood/community.",
+   "Interest in discussing the morality of characters (e.g., 'What would you do if you encountered a fake saint?').",
+   "Engagement with questions about favorite characters and the reasons behind their choices.",
+   "Preference for content that asks for personal input on the story's moral lesson."
   ]
  }
 }

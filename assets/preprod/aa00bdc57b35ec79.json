@@ -1,0 +1,528 @@
+{
+ "era": "modern rural bengal",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of the family sitting around the lantern in the foggy courtyard",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "red hurricane lantern",
+    "mud brick walls",
+    "dense winter fog",
+    "clay ground"
+   ],
+   "variant": 89,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "ghar",
+   "room": "office",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of the doctor writing at his desk with oil lamps glowing",
+   "staging": {
+    "people": {
+     "ডাক্তার অনির্বাণ": {
+      "where": "at_counter",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "wooden desk",
+    "three oil lamps",
+    "medicine bottles",
+    "red shawl"
+   ],
+   "variant": 25,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "office",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.5,
+   "weather": "wind",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide shot as the window flies open and the kettle falls",
+   "staging": {
+    "people": {
+     "ডাক্তার অনির্বাণ": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "swinging window",
+    "brass kettle on floor",
+    "wooden chair"
+   ],
+   "variant": 37,
+   "angle": 1
+  },
+  {
+   "i": 3,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "tracking shot down the dark hospital corridor towards the ghost nurse",
+   "staging": {
+    "people": {
+     "নার্স চারুলতা": {
+      "where": "doorway",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "dim oil light",
+    "long hallway",
+    "old nurse shadow"
+   ],
+   "variant": 46,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.1,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "close-up of nurse charulata pointing towards the dark shelf",
+   "staging": {
+    "people": {
+     "নার্স চারুলতা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "dark shelves",
+    "pale finger",
+    "old register"
+   ],
+   "variant": 90,
+   "angle": 1
+  },
+  {
+   "i": 5,
+   "world": "ghar",
+   "room": "office",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.2,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of the doctor fumbling with drawers and knocking over bowls",
+   "staging": {
+    "people": {
+     "ডাক্তার অনির্বাণ": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "wooden drawers",
+    "bitter cough medicine bottle",
+    "brass kettle",
+    "bronze bowls"
+   ],
+   "variant": 25,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "ghar",
+   "room": "hospital",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.3,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot of Sayan and Sumon entering the doorway",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "সুমন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "entrance doorway",
+    "shawl",
+    "lantern light"
+   ],
+   "variant": 4,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.4,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up of Sayan examining the old register book with a lantern",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "old register book",
+    "hurricane lantern"
+   ],
+   "variant": 46,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "hospital",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Sumon gently speaking to Charulata",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "নার্স চারুলতা": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "warm soft lighting",
+    "wooden pillars"
+   ],
+   "variant": 4,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.6,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "close-up of Charulata shedding a tear in the dim corridor",
+   "staging": {
+    "people": {
+     "নার্স চারুলতা": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "tearful eyes",
+    "magical tiffin box"
+   ],
+   "variant": 46,
+   "angle": 0
+  },
+  {
+   "i": 10,
+   "world": "ghar",
+   "room": "office",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.7,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Sayan opening the tiffin box filled with sweets",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "metal tiffin box",
+    "nolen gur naadu sweets"
+   ],
+   "variant": 25,
+   "angle": 0
+  },
+  {
+   "i": 11,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot of the group walking through the foggy bamboo grove",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "lantern"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "tall bamboo trees",
+    "dense white mist",
+    "glowing moonlight"
+   ],
+   "variant": 88,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.9,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of Dr. Anirban tripping over his coat and the kettle rolling",
+   "staging": {
+    "people": {
+     "ডাক্তার অনির্বাণ": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "dry tree stump",
+    "brass kettle rolling",
+    "grass patch"
+   ],
+   "variant": 44,
+   "angle": 1
+  },
+  {
+   "i": 13,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "shrine",
+   "shot_style": "reverent",
+   "camera": "medium shot of Sayan offering sweets at the ancient memorial pillar",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "নার্স চারুলতা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "mossy brick memorial arch",
+    "nolen gur sweets",
+    "moonlight"
+   ],
+   "variant": 86,
+   "angle": 0
+  },
+  {
+   "i": 14,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "shrine",
+   "shot_style": "epic",
+   "camera": "close-up of the bronze badge left on the grass as golden mist fades",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "golden mist",
+    "bronze nurse badge on grass",
+    "memorial arch"
+   ],
+   "variant": 20,
+   "angle": 1
+  },
+  {
+   "i": 15,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Sayan and Sumon smiling in the bright morning courtyard",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bright morning sunlight",
+    "mud brick walls",
+    "green trees"
+   ],
+   "variant": 89,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "aa00bdc57b35ec79"
+}

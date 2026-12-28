@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 58
+  "stories": 61
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 43
+  "stories": 46
  },
  "mithu": {
   "motif": "low cello drone",
@@ -757,7 +757,7 @@
  },
  "bamakhepa": {
   "motif": "single piano note reverb",
-  "stories": 9
+  "stories": 10
  },
  "kailashpati": {
   "motif": "gentle santoor melody",
@@ -893,11 +893,11 @@
  },
  "devotee1": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "devotee2": {
   "motif": "soft ghostly choir",
-  "stories": 1
+  "stories": 2
  },
  "haripada": {
   "motif": "soft ghostly choir",
@@ -1089,6 +1089,34 @@
  },
  "tarakhepa": {
   "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "orko": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "minati devi": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "tanti ginni": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "bikram": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "karuna": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "anirban": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "charulata": {
+  "motif": "soft ghostly choir",
   "stories": 1
  }
 }

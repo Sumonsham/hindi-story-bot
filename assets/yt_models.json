@@ -6695,6 +6695,409 @@
     "plot_two_lines": "An imposter tries to win mayoral election using fake promises and stolen speeches. Eventually, the villagers and rivals expose him and restore the true candidate.",
     "not_our_kind": false
    }
+  },
+  "2026-12-29@7": {
+   "id": "l15o4-5JriI",
+   "title": "पानी की टंकी वाली चुड़ैल 😱 | Bhoot Wala Cartoon | Bhutiya Cartoon | Horror Story Hindi",
+   "views": 2096336,
+   "day": "2026-12-28",
+   "blueprint": {
+    "premise_kind": "a person discovers supernatural occurrences in their house involving water sources and hair",
+    "structure": [
+     "Protagonist turns on bathroom tap and black hair pours out instead of water",
+     "Protagonist goes to rooftop water tank and hears a crying woman",
+     "A ghost's white hands grab protagonist's face from inside the tank",
+     "Protagonist runs downstairs, shuts bathroom door, and hair creeps out from underneath",
+     "Protagonist flees to mother's room and tells her about the tank",
+     "Mother reveals their house has no water tank on the roof",
+     "Water starts pouring from protagonist's mouth",
+     "A witch crawls out of protagonist's open mouth"
+    ],
+    "hook": "water turning into a thick cascade of long black hair from a bathroom tap immediately",
+    "setting": "city apartment / house, night time",
+    "era": "modern",
+    "mood": "creepy, suspenseful, surreal horror",
+    "pacing": "fast-paced, rapid escalation of eerie events",
+    "characters": [
+     {
+      "role": "protagonist",
+      "gender": "male",
+      "age": 20,
+      "build": "thin",
+      "height": "average",
+      "skin": "fair",
+      "hair": "short brown, messy",
+      "face": "round face with big expressive eyes",
+      "clothes": "yellow t-shirt, red trousers",
+      "colours": [
+       "#F4D03F",
+       "#C0392B"
+      ],
+      "accessories": "none",
+      "manner": "panics easily, runs around in shock",
+      "ghost_form": ""
+     },
+     {
+      "role": "mother",
+      "gender": "female",
+      "age": 45,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "black hair tied in a bun",
+      "face": "oval face, sharp nose",
+      "clothes": "green saree",
+      "colours": [
+       "#16A085",
+       "#2C3E50"
+      ],
+      "accessories": "none",
+      "manner": "calm at first, then shocked",
+      "ghost_form": ""
+     },
+     {
+      "role": "witch / ghost",
+      "gender": "female",
+      "age": 100,
+      "build": "thin",
+      "height": "short",
+      "skin": "pale blue-white",
+      "hair": "long messy black hair",
+      "face": "scary red eyes, sharp vampire teeth",
+      "clothes": "grey rags",
+      "colours": [
+       "#BDC3C7",
+       "#34495E"
+      ],
+      "accessories": "none",
+      "manner": "creepy, crawling out of body",
+      "ghost_form": "pale blue skin, glowing red eyes, sharp fangs"
+     }
+    ],
+    "places": [
+     {
+      "name": "bathroom",
+      "look": "grey tiled walls, modern silver tap, white washbasin, large mirror"
+     },
+     {
+      "name": "rooftop",
+      "look": "dark concrete floor, large black plastic water tank, background city skyline under a crescent moon"
+     },
+     {
+      "name": "mother's bedroom",
+      "look": "dimly lit room with a bed, red patterned bedsheet, bedside lamp, window showing night sky"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "water tank",
+      "look": "large cylindrical black plastic tank with lid"
+     },
+     {
+      "name": "bedside lamp",
+      "look": "yellow shaded table lamp"
+     }
+    ],
+    "look": "2D vector cartoon style, bold black outlines, simple flat shading with gradient background highlights",
+    "backgrounds": [
+     {
+      "place": "bathroom interior",
+      "layers": "dark grey tiled wall / mirror / sink and tap",
+      "colours": [
+       "#5D6D7E",
+       "#34495E",
+       "#85929E"
+      ],
+      "light": "indoor ceiling light",
+      "moving": "flowing hair/water"
+     },
+     {
+      "place": "rooftop at night",
+      "layers": "dark blue sky / crescent moon / city silhouette / rooftop floor",
+      "colours": [
+       "#1B2631",
+       "#212F3D",
+       "#F4F6F7"
+      ],
+      "light": "moonlight",
+      "moving": "none"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "bathroom",
+      "who": "protagonist",
+      "action": "protagonist looks at tap with a droplet falling",
+      "camera": "still"
+     },
+     {
+      "t": "0:01",
+      "shot": "close-up",
+      "place": "bathroom",
+      "who": "protagonist",
+      "action": "tap opens, thick black hair spills out instead of water",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:03",
+      "shot": "medium",
+      "place": "bathroom",
+      "who": "protagonist",
+      "action": "protagonist steps back in utter shock with wide eyes and open mouth",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "wide",
+      "place": "staircase",
+      "who": "protagonist",
+      "action": "protagonist hurriedly runs up the stairs in the dark",
+      "camera": "pan"
+     },
+     {
+      "t": "0:07",
+      "shot": "wide",
+      "place": "rooftop",
+      "who": "protagonist",
+      "action": "protagonist stands in front of a large black water tank under the crescent moon",
+      "camera": "still"
+     },
+     {
+      "t": "0:11",
+      "shot": "medium",
+      "place": "rooftop",
+      "who": "protagonist",
+      "action": "protagonist opens the lid of the water tank",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:13",
+      "shot": "close-up",
+      "place": "rooftop",
+      "who": "protagonist and ghost hands",
+      "action": "two pale hands suddenly shoot out of the tank and grab protagonist's face",
+      "camera": "still"
+     },
+     {
+      "t": "0:16",
+      "shot": "wide",
+      "place": "staircase",
+      "who": "protagonist",
+      "action": "protagonist breaks free and scrambles back down the stairs",
+      "camera": "pan"
+     },
+     {
+      "t": "0:18",
+      "shot": "medium",
+      "place": "corridor",
+      "who": "protagonist",
+      "action": "protagonist rushes to the bathroom door and slams it shut",
+      "camera": "still"
+     },
+     {
+      "t": "0:21",
+      "shot": "close-up",
+      "place": "corridor floor",
+      "who": "none",
+      "action": "wet black hair starts slithering out from underneath the closed door",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:28",
+      "shot": "medium",
+      "place": "mother's bedroom",
+      "who": "protagonist and mother",
+      "action": "protagonist runs into mother's room and explains frantically",
+      "camera": "still"
+     },
+     {
+      "t": "0:34",
+      "shot": "wide",
+      "place": "rooftop",
+      "who": "none",
+      "action": "flashback view of the empty rooftop showing no water tank exists",
+      "camera": "still"
+     },
+     {
+      "t": "0:36",
+      "shot": "close-up",
+      "place": "mother's bedroom",
+      "who": "protagonist",
+      "action": "water suddenly starts pouring out from protagonist's open mouth",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:40",
+      "shot": "close-up",
+      "place": "mother's bedroom",
+      "who": "protagonist and witch",
+      "action": "a demonic witch crawls out from inside protagonist's mouth while mother watches in horror",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "builds intense supernatural horror with shocking surreal transformations and fast pacing",
+    "plot_two_lines": "A boy finds hair instead of water coming from his tap, discovers a spirit in his rooftop tank, and ultimately realizes the entity has possessed him entirely.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-29@13": {
+   "id": "R9uDjs64woI",
+   "title": "👻True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi",
+   "views": 1884809,
+   "day": "2026-12-28",
+   "blueprint": {
+    "premise_kind": "A professional working late at night encounters a supernatural entity that seeks help, leading to a jump scare.",
+    "structure": [
+     "Protagonist is working alone in a quiet, dimly lit professional setting.",
+     "A strange sound or occurrence draws the protagonist's attention.",
+     "Protagonist investigates the source of the disturbance.",
+     "Protagonist encounters a mysterious figure in a restricted area.",
+     "The figure reveals a terrifying, supernatural appearance.",
+     "The figure makes a desperate, eerie plea for help.",
+     "A sudden, violent supernatural event occurs.",
+     "The protagonist is incapacitated or disappears, leaving behind personal items."
+    ],
+    "hook": "The contrast between a mundane, quiet workspace and the sudden, jarring appearance of a terrifying figure in the dark.",
+    "setting": "A hospital corridor at night.",
+    "era": "Modern.",
+    "mood": "Suspenseful, eerie, and terrifying.",
+    "pacing": "Slow and tense initially, followed by a rapid, chaotic climax.",
+    "characters": [
+     {
+      "role": "Doctor",
+      "gender": "male",
+      "age": 30,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "clean-shaven, expressive eyes",
+      "clothes": "white doctor's coat over a dark blue shirt",
+      "colours": [
+       "#ffffff",
+       "#00008b"
+      ],
+      "accessories": "stethoscope",
+      "manner": "cautious, inquisitive",
+      "ghost_form": null
+     },
+     {
+      "role": "Ghost Nurse",
+      "gender": "female",
+      "age": 40,
+      "build": "thin",
+      "height": "tall",
+      "skin": "pale, greyish",
+      "hair": "hidden under a nurse's cap",
+      "face": "sunken eyes, dark circles, eerie expression",
+      "clothes": "vintage white nurse's uniform",
+      "colours": [
+       "#ffffff"
+      ],
+      "accessories": "nurse's cap",
+      "manner": "slow, deliberate movements",
+      "ghost_form": "hollow, dark eyes, pale skin, menacing expression"
+     }
+    ],
+    "places": [
+     {
+      "name": "Doctor's office",
+      "look": "Desk with a lamp, medical files, dark background, blue-tinted lighting."
+     },
+     {
+      "name": "Hospital corridor",
+      "look": "Long, dark hallway, peeling paint, flickering lights, numbered doors."
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "Flashlight",
+      "look": "Silver, metallic, handheld."
+     },
+     {
+      "name": "Stethoscope",
+      "look": "Standard medical tool, black tubing."
+     }
+    ],
+    "look": "Dark, moody color palette with heavy blue and grey tones, sharp outlines, dramatic lighting.",
+    "backgrounds": [
+     {
+      "place": "Hospital corridor",
+      "layers": "Dark hallway, doors on both sides, dim lighting from overhead fixtures.",
+      "colours": [
+       "#2f4f4f",
+       "#000000"
+      ],
+      "light": "Flickering overhead lights, flashlight beam.",
+      "moving": "Flickering lights, shadows."
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "Doctor's office",
+      "who": "Doctor",
+      "action": "Doctor is sitting at his desk, looking thoughtful while reading files.",
+      "camera": "still"
+     },
+     {
+      "t": "0:01",
+      "shot": "medium",
+      "place": "Hospital corridor",
+      "who": "Doctor",
+      "action": "Doctor walks down the dark corridor, holding a flashlight.",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:02",
+      "shot": "medium",
+      "place": "Hospital corridor",
+      "who": "Doctor, Ghost Nurse",
+      "action": "Doctor approaches door 303, the door opens to reveal the ghost nurse.",
+      "camera": "still"
+     },
+     {
+      "t": "0:03",
+      "shot": "close-up",
+      "place": "Hospital corridor",
+      "who": "Ghost Nurse",
+      "action": "Ghost nurse speaks to the doctor with a pleading expression.",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "close-up",
+      "place": "Hospital corridor",
+      "who": "Ghost Nurse",
+      "action": "Ghost nurse's face transforms into a terrifying supernatural form.",
+      "camera": "still"
+     },
+     {
+      "t": "0:06",
+      "shot": "wide",
+      "place": "Hospital corridor",
+      "who": "Doctor",
+      "action": "Doctor is thrown back by a supernatural force.",
+      "camera": "still"
+     },
+     {
+      "t": "0:07",
+      "shot": "wide",
+      "place": "Hospital corridor",
+      "who": "Security Guard",
+      "action": "Security guard enters, finds the flashlight on the floor.",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "It uses effective jump scares and a classic horror trope to maintain high viewer engagement.",
+    "plot_two_lines": "A doctor working late is lured into a dark hospital corridor by a ghostly nurse. She pleads for help before attacking him, leaving only his flashlight behind.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -6711,11 +7114,13 @@
   "HYiwRHFsFdY",
   "LNUuyKG0-e8",
   "LOLWQNlXR-k",
+  "R9uDjs64woI",
   "UhL53PmbbgY",
   "VBwNlD16Crw",
   "bWPjXORoZWs",
   "g61oACdjwro",
   "kqWEW4oznxY",
+  "l15o4-5JriI",
   "lI7ec_itUEQ",
   "rM7ixpfaiN0",
   "ulEuqnsUNCY",

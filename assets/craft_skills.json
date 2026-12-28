@@ -10,9 +10,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 14,
+   "used": 15,
    "score": 5.4,
-   "last_used": "2026-12-26@7"
+   "last_used": "2026-12-29@13"
   },
   {
    "id": "1fe1ab7b70",
@@ -25,7 +25,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 16,
-   "score": 5.4,
+   "score": 6.4,
    "last_used": "2026-12-27@13"
   },
   {
@@ -39,7 +39,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 9,
-   "score": 3.6,
+   "score": 4.6,
    "last_used": "2026-12-27@13"
   },
   {
@@ -52,9 +52,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 6,
+   "used": 7,
    "score": 2.2,
-   "last_used": "2026-12-26@7"
+   "last_used": "2026-12-29@13"
   },
   {
    "id": "4d50c305b2",
@@ -66,9 +66,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 6,
+   "used": 7,
    "score": 3.2,
-   "last_used": "2026-12-25@13"
+   "last_used": "2026-12-29@7"
   },
   {
    "id": "b421253e40",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 32,
-   "score": 15.2,
-   "last_used": "2026-12-28@13"
+   "used": 34,
+   "score": 15.8,
+   "last_used": "2026-12-29@13"
   },
   {
    "id": "cfe29132bc",
@@ -94,9 +94,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 6,
+   "used": 7,
    "score": 4.6,
-   "last_used": "2026-12-24@13"
+   "last_used": "2026-12-29@7"
   },
   {
    "id": "e90806ae47",
@@ -123,7 +123,7 @@
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
    "used": 19,
-   "score": 11.4,
+   "score": 11.0,
    "last_used": "2026-12-27@7"
   },
   {
@@ -137,7 +137,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 5,
-   "score": 3.0,
+   "score": 2.6,
    "last_used": "2026-12-27@7"
   },
   {
@@ -151,7 +151,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 5,
-   "score": 1.2,
+   "score": 2.2,
    "last_used": "2026-12-27@13"
   },
   {
@@ -193,7 +193,7 @@
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
    "used": 4,
-   "score": 0.2,
+   "score": -0.2,
    "last_used": "2026-12-27@7"
   },
   {
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 18,
-   "score": 5.0,
-   "last_used": "2026-12-28@13"
+   "used": 20,
+   "score": 5.6,
+   "last_used": "2026-12-29@13"
   },
   {
    "id": "79848a6727",
@@ -248,9 +248,9 @@
    "source_title": "Cumulative tale",
    "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
    "day": "2026-12-28",
-   "used": 2,
+   "used": 4,
    "score": 0.0,
-   "last_used": "2026-12-28@13"
+   "last_used": "2026-12-29@13"
   }
  ],
  "days": {
@@ -363,6 +363,10 @@
     "wikipedia"
    ],
    "new": 3
+  },
+  "2026-12-29": {
+   "sources": [],
+   "new": 0
   }
  },
  "uses": {
@@ -600,6 +604,20 @@
    "c825eae158",
    "06e06a158c",
    "a57c31926b"
+  ],
+  "2026-12-29@7": [
+   "cfe29132bc",
+   "b421253e40",
+   "c825eae158",
+   "06e06a158c",
+   "4d50c305b2"
+  ],
+  "2026-12-29@13": [
+   "c9d8fcb9e0",
+   "b421253e40",
+   "c825eae158",
+   "06e06a158c",
+   "91fefaadeb"
   ]
  },
  "credited": [
@@ -634,7 +652,9 @@
   "2026-12-25@13",
   "2026-12-25@7",
   "2026-12-26@13",
-  "2026-12-26@7"
+  "2026-12-26@7",
+  "2026-12-27@13",
+  "2026-12-27@7"
  ],
  "studied": [
   "wiki:Children's literature",

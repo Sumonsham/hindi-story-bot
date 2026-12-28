@@ -1,0 +1,515 @@
+{
+ "era": "modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot pushing in on the tap",
+   "staging": {
+    "people": {
+     "অর্ক": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মা": {
+      "where": "",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "iron water pipe",
+    "tangled black hair spilling from tap",
+    "red sticky fluid",
+    "wide-eyed terrified face"
+   ],
+   "variant": 72,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 22.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide tracking shot of rooftop",
+   "staging": {
+    "people": {
+     "অর্ক": {
+      "where": "open_ground",
+      "posture": "run",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "dense winter fog",
+    "rooftop water tank",
+    "ghostly pale hands",
+    "shivering boy"
+   ],
+   "variant": 9,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "panning shot down the stairs",
+   "staging": {
+    "people": {
+     "অর্ক": {
+      "where": "on_floor",
+      "posture": "run",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "staircase steps",
+    "black hair slithering under closed door",
+    "panicking boy"
+   ],
+   "variant": 45,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot focusing on mother and son",
+   "staging": {
+    "people": {
+     "অর্ক": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মা": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "wooden bedroom door",
+    "warm lamp lighting",
+    "frantic boy shivering"
+   ],
+   "variant": 72,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.8,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up on mother's reassuring face",
+   "staging": {
+    "people": {
+     "মিনতি দেবী": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "অর্ক": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "cozy wooden furniture",
+    "warm bed",
+    "smiling mother"
+   ],
+   "variant": 9,
+   "angle": 1
+  },
+  {
+   "i": 5,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot panning to the wall shadows",
+   "staging": {
+    "people": {
+     "অর্ক": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "মা": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "three clay jars",
+    "three tree branch shadows on the wall",
+    "shivering boy"
+   ],
+   "variant": 85,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide establishing shot of the doorway",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "doorway",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "মিনতি দেবী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "অর্ক": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "winter shawl",
+    "open courtyard doorway",
+    "visitors entering"
+   ],
+   "variant": 74,
+   "angle": 1
+  },
+  {
+   "i": 7,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up shot on the pipe wall",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "squat",
+      "holds": "torch"
+     },
+     "অর্ক": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": true
+   },
+   "show": [
+    "three old iron pipes",
+    "sticky date palm jaggery",
+    "goat wool tufts"
+   ],
+   "variant": 45,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 21.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "wide cinematic shot of rooftop",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "pale winter moon",
+    "fog-draped terrace",
+    "shadow figure with shawl"
+   ],
+   "variant": 72,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.2,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium two-shot of Sayan and the figure",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "clear moonlit night",
+    "rooftop floor",
+    "conversing group"
+   ],
+   "variant": 9,
+   "angle": 1
+  },
+  {
+   "i": 10,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot revealing the unmasked woman",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "winter shawl being pulled off",
+    "elderly neighbor woman's face",
+    "rooftop terrace"
+   ],
+   "variant": 51,
+   "angle": 2
+  },
+  {
+   "i": 11,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "village_courtyard",
+   "establish": true,
+   "throne": false,
+   "hour": 21.8,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "action tracking shot",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "run",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "rooftop stairs",
+    "escaping elderly woman",
+    "running figures"
+   ],
+   "variant": 37,
+   "angle": 3,
+   "_again": true
+  },
+  {
+   "i": 12,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of the sweet falling",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "bag"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "magical tiffin box",
+    "palm jaggery sesame laddoos",
+    "courtyard ground"
+   ],
+   "variant": 85,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 22.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide warm group shot",
+   "staging": {
+    "people": {
+     "অর্ক": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "মিনতি দেবী": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "glowing lantern lights",
+    "winter pitha and laddoos",
+    "happy family gathering"
+   ],
+   "variant": 74,
+   "angle": 1
+  }
+ ],
+ "by": "gemini",
+ "key": "3584519dde9ba4ce"
+}

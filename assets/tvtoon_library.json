@@ -18827,6 +18827,432 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_orko_92ff5": {
+   "spec": {
+    "name_bn": "Orko",
+    "name_en": "lib_k_orko_92ff5",
+    "category": "boy",
+    "age": 15,
+    "cast": "story_lib",
+    "personality": "Abhishek's younger cousin; believes every ghost story, sees things first, freezes with fear",
+    "voice": "teenage boy",
+    "height": 0.734,
+    "heads": 4.2,
+    "head": {
+     "shape": "heart",
+     "w": 0.825,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.101,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "broad",
+     "nose_size": 0.99,
+     "mouth_w": 0.95,
+     "brow_thick": 0.95,
+     "child": 0.5
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.576,
+     "chest": 0.6,
+     "waist": 0.54,
+     "hip": 0.54,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.45,
+     "arm": 0.42,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#8a5a32",
+     "tshirt": "#f9c02a",
+     "stripe": "#c5e1a5",
+     "shorts": "#c62828",
+     "shoe": "#333333",
+     "lip": "#9a5040"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Orko"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "20 year old thin young man, average height, fair skin, messy short brown hair, round expressive face, wearing bright yellow t-shirt and red trousers.",
+    "doing": [],
+    "gender": "male",
+    "age": "young adult",
+    "kind": "human"
+   },
+   "story": "রহস্যময় বাথরুমের জল | কল থেকে ভুতুড়ে চুল! 😱",
+   "key": "",
+   "made": "2026-12-28T16:10+00:00",
+   "check": {
+    "front_side_pixels": [
+     39715,
+     19093
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_minati_devi_d35cb": {
+   "spec": {
+    "name_bn": "Minati Devi",
+    "name_en": "lib_k_minati_devi_d35cb",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.945,
+    "heads": 5.0,
+    "head": {
+     "shape": "heart",
+     "w": 0.832,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.082,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "broad",
+     "nose_size": 0.88,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "saree": "#2e7d32",
+     "border": "#8a4a2a",
+     "blouse": "#2f3e5c",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Minati Devi"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "45 year old woman, average height and build, wheatish skin, neat black hair tied in a tight bun, sharp nose, wearing a deep green traditional saree.",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "রহস্যময় বাথরুমের জল | কল থেকে ভুতুড়ে চুল! 😱",
+   "key": "",
+   "made": "2026-12-28T16:10+00:00",
+   "check": {
+    "front_side_pixels": [
+     78904,
+     37036
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_tanti_ginni_e4b0a": {
+   "spec": {
+    "name_bn": "Tanti Ginni",
+    "name_en": "lib_k_tanti_ginni_e4b0a",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.713,
+    "heads": 4.3,
+    "head": {
+     "shape": "heart",
+     "w": 0.832,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.066,
+     "eye_spacing": 0.4,
+     "iris": "#3a2a1a",
+     "nose": "long",
+     "nose_size": 0.97,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.558,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#d8d8d0",
+     "saree": "#2e6a3a",
+     "border": "#2e6a3a",
+     "blouse": "#8a4a2a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Tanti Ginni"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "65 year old thin short old woman, pale skin, wearing messy black wig overlay and draped in grey tattered woollen shawl over a dark saree.",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "রহস্যময় বাথরুমের জল | কল থেকে ভুতুড়ে চুল! 😱",
+   "key": "",
+   "made": "2026-12-28T16:10+00:00",
+   "check": {
+    "front_side_pixels": [
+     41248,
+     21746
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_anirban_986fc": {
+   "spec": {
+    "name_bn": "Anirban",
+    "name_en": "lib_k_anirban_986fc",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.891,
+    "heads": 5.0,
+    "head": {
+     "shape": "long",
+     "w": 0.786,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.069,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "pointed",
+     "nose_size": 0.87,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "shirt": "#f2f0e8",
+     "trousers": "#c0603a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Anirban"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "male doctor age 30, average build and height, wheatish skin, short black hair, clean-shaven face with expressive frightened eyes, wearing a white doctor's coat over a dark blue shirt, stethoscope around neck | Doctor; male; age 30; build: average; height: average; skin: wheatish; hair: short black; face: clean-shaven, expressive eyes; clothes: white doctor's coat over a dark blue shirt; accessories: stethoscope; manner: cautious, inquisitive",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "কুয়াশা হাসপাতালে অলৌকিক নার্স | EP 148 | শীতের গোপন রহস্য ❄️👻",
+   "key": "",
+   "made": "2026-12-28T16:55+00:00",
+   "check": {
+    "front_side_pixels": [
+     56308,
+     25811
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_charulata_fe4be": {
+   "spec": {
+    "name_bn": "Charulata",
+    "name_en": "lib_k_charulata_fe4be",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 1.016,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.812,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.081,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "button",
+     "nose_size": 0.91,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "braid_long"
+    },
+    "body": {
+     "shoulder": 0.594,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.0,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#2a1a10",
+     "saree": "#f2f0e8",
+     "border": "#f2f0e8",
+     "blouse": "#c0603a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Charulata"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "ghost nurse female age 40, thin tall build, pale greyish skin, hair hidden under a vintage nurse's cap, sunken hollow eyes with dark circles, vintage white nurse's uniform, floating misty aura | Ghost Nurse; female; age 40; build: thin; height: tall; skin: pale, greyish; hair: hidden under a nurse's cap; face: sunken eyes, dark circles, eerie expression; clothes: vintage white nurse's uniform; accessories: nurse's cap; manner: slow, deliberate movements; ghost_form: hollow, dark eyes, pale skin, menacing expression",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "কুয়াশা হাসপাতালে অলৌকিক নার্স | EP 148 | শীতের গোপন রহস্য ❄️👻",
+   "key": "",
+   "made": "2026-12-28T16:55+00:00",
+   "check": {
+    "front_side_pixels": [
+     85386,
+     40826
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Village Thatched Hut - Day (Flat 2D Cartoon Style) -->
+  <g id="thatched-hut">
+    
+    <!-- Ground / Base -->
+    <path d="M 0,380 C 100,370 300,375 400,380 L 400,400 L 0,400 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0,385 C 150,380 250,390 400,385 L 400,400 L 0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Mud Plinth (Bheti) -->
+    <path d="M 60,380 L 80,330 L 320,330 L 340,380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Plinth Shadow/Texture -->
+    <path d="M 80,330 L 320,330 L 320,340 L 80,340 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Main Hut Walls (Mud Wall) -->
+    <path d="M 95,330 L 105,210 L 295,210 L 305,330 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wall Shading (Right side) -->
+    <path d="M 230,210 L 295,210 L 305,330 L 260,330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Wooden Door -->
+    <path d="M 160,330 L 160,250 C 160,240 180,240 180,250 L 180,330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Door Planks / Details -->
+    <line x1="170" y1="250" x2="170" y2="330" stroke="#1b1410" stroke-width="4" />
+    <circle cx="175" cy="295" r="3" fill="#fff1c8" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Wooden Window -->
+    <rect x="220" y="240" width="45" height="45" rx="5" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <line x1="242" y1="240" x2="242" y2="285" stroke="#1b1410" stroke-width="4" />
+    <line x1="220" y1="262" x2="265" y2="262" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Thatched Roof - Overhang Background / Base -->
+    <path d="M 60,225 L 200,100 L 340,225 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Thatched Roof - Main Layer -->
+    <path d="M 50,220 C 50,220 200,80 350,220 C 360,235 345,245 330,235 C 250,170 150,170 70,235 C 55,245 40,235 50,220 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Roof Texture (Thatch overlapping strokes/shapes) -->
+    <path d="M 80,220 L 100,190 L 120,223 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 125,215 L 145,182 L 165,218 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 170,210 L 190,175 L 210,213 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 215,210 L 235,175 L 255,213 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 260,215 L 280,182 L 300,218 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional Thatch Layer (Lower part) -->
+    <path d="M 45,230 C 100,200 300,200 355,230 C 370,245 350,260 335,245 C 280,215 120,215 65,245 C 50,260 30,245 45,230 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Ridge Cap (Roof Top Cover) -->
+    <path d="M 170,115 L 200,95 L 230,115 L 200,125 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Hanging Jute / Straw details on roof edge -->
+    <path d="M 90,238 L 95,255 L 100,238 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <path d="M 140,227 L 147,248 L 153,228 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <path d="M 250,227 L 256,248 L 262,228 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <path d="M 300,238 L 305,255 L 310,238 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Banana Tree / Foliage on Left (Bengali Village Vibe) -->
+    <path d="M 20,400 L 20,270 C 20,250 60,240 70,260 L 60,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Banana Leaf 1 -->
+    <path d="M 50,250 C 20,220 -10,250 0,280 C 10,310 40,280 50,250 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Banana Leaf 2 -->
+    <path d="M 60,240 C 70,180 30,150 10,180 C -10,210 30,220 60,240 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 40,210 L 25,185" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Bush / Shrub on Right -->
+    <path d="M 320,400 C 310,360 340,340 370,350 C 400,360 410,390 390,400 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 295,400 C 290,370 320,350 340,370 C 360,390 340,400 330,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Clay Pot (Kolshi) near plinth -->
+    <circle cx="320" cy="365" r="16" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 312,351 L 328,351 L 326,345 L 314,345 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <circle cx="320" cy="365" r="10" fill="#6e5440" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Warm sunlight accent highlight on roof -->
+    <path d="M 120,160 L 180,120 L 195,135 L 135,180 Z" fill="#fff1c8" opacity="0.4" />
+
+  </g>
+</svg>

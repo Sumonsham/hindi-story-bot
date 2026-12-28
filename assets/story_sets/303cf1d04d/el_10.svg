@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Bengali 2D TV Cartoon Style Pond Background -->
+  <!-- Base Ground & Bank -->
+  <path d="M0,280 Q200,260 400,280 L400,400 L0,400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <!-- Muddy Slopes / Ghat sides -->
+  <path d="M30,320 Q100,290 180,310 L190,400 L0,400 L0,360 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M30,320 Q100,290 180,310 L175,325 Q100,305 38,335 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Pond Water Body -->
+  <path d="M60,310 Q200,280 370,310 Q390,350 370,390 Q200,420 30,390 Q10,350 60,310 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+  
+  <!-- Water Ripple 1 -->
+  <path d="M120,340 Q180,330 240,350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  <path d="M130,344 Q180,334 230,354" fill="none" stroke="#fff1c8" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Water Ripple 2 -->
+  <path d="M160,370 Q210,360 280,375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  <path d="M170,374 Q210,364 270,379" fill="none" stroke="#fff1c8" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Muddy Bank Right -->
+  <path d="M350,330 Q300,310 260,340 L280,400 L400,400 L400,350 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M350,330 Q300,310 260,340 L265,350 Q305,322 345,342 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Clay Ghat Steps (Ponds often have brick/mud steps) -->
+  <path d="M320,335 L345,342 L340,352 L315,345 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M305,348 L335,356 L330,366 L300,358 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M290,362 L320,370 L315,382 L285,374 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Lush Bushes and Weeds on Banks (Left) -->
+  <path d="M15,350 Q25,320 45,335 Q60,310 75,340 Q90,320 105,350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M45,335 Q55,320 65,335" fill="none" stroke="#1b1410" stroke-width="4" />
+  
+  <path d="M70,330 Q85,300 100,325 Q115,305 130,335 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M100,325 Q110,310 120,325" fill="none" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Lush Bushes on Banks (Right) -->
+  <path d="M240,340 Q255,315 270,335 Q290,310 310,340 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Water Lilies / Lotus Leaves on Pond -->
+  <!-- Lily Leaf 1 -->
+  <path d="M80,370 Q110,355 120,375 Q115,395 85,390 Q75,380 80,370 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M100,367 L120,375" fill="none" stroke="#1b1410" stroke-width="3" />
+
+  <!-- Lily Leaf 2 -->
+  <path d="M220,380 Q250,365 265,385 Q250,405 225,395 Q215,390 220,380 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M245,376 L265,385" fill="none" stroke="#1b1410" stroke-width="3" />
+
+  <!-- Lotus Flower -->
+  <path d="M235,360 Q240,340 250,330 Q260,340 265,360 Z" fill="#fff1c8" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M225,365 Q237,345 245,335 Q235,360 225,370 Z" fill="#fff1c8" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M275,365 Q263,345 255,335 Q265,360 275,370 Z" fill="#fff1c8" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M230,375 Q250,365 270,375 Q250,390 230,375 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Reeds / Cattails -->
+  <!-- Reed 1 -->
+  <path d="M30,335 Q25,280 20,230" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M15,225 Q12,190 20,180 Q28,190 25,225 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Reed 2 -->
+  <path d="M45,340 Q45,290 42,250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M38,245 Q35,215 42,205 Q49,215 46,245 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Reed 3 (Right) -->
+  <path d="M355,350 Q365,300 375,260" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M370,255 Q368,225 375,215 Q382,225 380,255 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+</svg>

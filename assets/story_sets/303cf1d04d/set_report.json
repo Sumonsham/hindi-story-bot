@@ -1,0 +1,118 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Tea stall by the misty roadside lit by warm fire light",
+   "hour": 21.5,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "Village square with three pomegranate trees in daylight",
+   "hour": 9.0,
+   "weather": "clear",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "Near village market stage crowded with curious villagers",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Village square street daytime",
+   "hour": 12.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Market place food stalls beside three sweet pots",
+   "hour": 13.5,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Behind market food stalls afternoon",
+   "hour": 14.5,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Old tea stall backyard under three pine trees",
+   "hour": 15.5,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Election debate stage entrance under three colourful arches",
+   "hour": 16.0,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Election debate stage with microphone",
+   "hour": 16.5,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Front of election stage crowd",
+   "hour": 17.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Beside old blue rice warehouse",
+   "hour": 17.3,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "On the election stage",
+   "hour": 17.6,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "On the election stage climax",
+   "hour": 17.8,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Village street outside stage venue",
+   "hour": 18.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "Village Square Stage decorated with flower garlands",
+   "hour": 18.5,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 6,
+  "procedural": 9
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/303cf1d04d",
+ "vehicles": [],
+ "props": [],
+ "reference": true
+}

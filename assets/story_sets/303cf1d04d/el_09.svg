@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bengali-cartoon-lamp-post-day">
+    
+    <!-- Base concrete mount / ground patch -->
+    <path d="M 160 400 L 240 400 L 250 375 L 150 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 165 387 L 235 387 L 230 380 L 170 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Main Pole Shaft -->
+    <path d="M 175 375 L 185 85 L 215 85 L 225 375 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Pole highlight / cel-shade (left side inner) -->
+    <path d="M 179 375 L 187 90 L 195 90 L 187 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Decorative bands on the pole -->
+    <rect x="180" y="300" width="40" height="15" rx="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <rect x="182" y="200" width="36" height="15" rx="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <rect x="183" y="120" width="34" height="12" rx="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Lamp Bracket / Arm -->
+    <path d="M 200 85 L 200 50 L 260 30 L 275 45 L 265 55 L 215 70 L 215 85 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Bracket shadow/dimension -->
+    <path d="M 215 65 L 260 50 L 267 44 L 258 37 L 215 53 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Lantern Body (Classic vintage street lantern shape) -->
+    <!-- Top cap -->
+    <path d="M 275 42 L 250 65 L 300 65 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 275 42 L 262 65 L 275 65 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Lantern glass/frame middle section -->
+    <path d="M 253 65 L 260 105 L 290 105 L 297 65 Z" fill="#fff1c8" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Inner glass cell division (right shadow pane) -->
+    <path d="M 277 65 L 282 105 L 290 105 L 297 65 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <line x1="275" y1="65" x2="275" y2="105" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Lantern bottom base -->
+    <path d="M 258 105 L 265 118 L 285 118 L 292 105 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <circle cx="275" cy="123" r="5" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Overhanging Tropical Foliage (Bengali countryside vibe) -->
+    <!-- Leaf cluster 1 (top right) -->
+    <path d="M 230 20 Q 300 -10 370 20 Q 380 60 340 70 Q 280 50 230 20 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Leaf 1 veins/cel shade -->
+    <path d="M 250 25 Q 310 5 360 30 Q 320 50 250 25 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Leaf cluster 2 (overlapping lamp) -->
+    <path d="M 290 25 Q 350 20 395 65 Q 380 110 320 90 Q 290 70 290 25 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 310 35 Q 350 40 380 70 Q 340 85 310 35 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Leaf cluster 3 (hanging down near pole top) -->
+    <path d="M 150 10 Q 200 -20 220 40 Q 190 70 160 50 Q 140 30 150 10 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 165 20 Q 190 5 205 35 Q 185 50 165 20 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional climbing vine wrapping around the pole -->
+    <path d="M 183 140 Q 165 160 190 180 Q 215 200 195 220" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 183 140 Q 165 160 190 180 Q 215 200 195 220" fill="none" stroke="#6f9a58" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Vine leaves -->
+    <path d="M 175 160 Q 150 150 160 135 Q 180 145 175 160 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 205 200 Q 230 195 220 215 Q 200 210 205 200 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  </g>
+</svg>

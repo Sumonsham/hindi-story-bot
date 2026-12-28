@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-12-23T21:36",
-  "kind": "children's cartoon",
-  "score": 4.0,
-  "faults": {
-   "story": 4,
-   "weather": 1
-  },
-  "notes": [
-   "Shows sky and divine characters instead of a village tea stall at dusk.",
-   "Random floating cloud layers in the sky.",
-   "Shows close-up of a blue four-armed deity instead of car interior.",
-   "Shows characters floating in clouds instead of dhaba interior.",
-   "Close up of a single character talking instead of the broken door scene."
-  ]
- },
- {
   "at": "2026-12-24T00:41",
   "kind": "children's cartoon",
   "score": 9.0,
@@ -98,6 +82,13 @@
   "at": "2026-12-27T22:00",
   "kind": "children's cartoon",
   "score": 9.0,
+  "faults": {},
+  "notes": []
+ },
+ {
+  "at": "2026-12-28T01:16",
+  "kind": "children's cartoon",
+  "score": 10.0,
   "faults": {},
   "notes": []
  }

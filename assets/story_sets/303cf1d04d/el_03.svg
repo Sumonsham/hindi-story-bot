@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Style Lamp Post at Night -->
+  
+  <g id="lamp-post-element">
+    <!-- Glow aura behind the light -->
+    <circle cx="200" cy="115" r="55" fill="#ffc27a" opacity="0.35" stroke="none"/>
+    <circle cx="200" cy="115" r="35" fill="#ffc27a" opacity="0.6" stroke="none"/>
+
+    <!-- Vines / Foliage wrapping around the post (Green tones) -->
+    <!-- Vine cluster left 1 -->
+    <path d="M 175 160 C 160 170 155 190 165 205 C 175 220 195 215 185 195 Z" fill="#3c6a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 165 205 C 150 215 140 230 155 245 C 170 260 185 240 175 225 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Vine cluster right 1 -->
+    <path d="M 225 240 C 240 235 255 250 250 270 C 245 290 220 280 230 260 Z" fill="#3c6a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 215 130 C 235 135 245 155 235 170 C 225 185 205 170 215 150 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Main Concrete/Iron Post (Brown tones) -->
+    <!-- Base platform -->
+    <path d="M 150 400 L 250 400 L 240 375 L 160 375 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 160 375 L 240 375 L 240 370 L 160 370 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Lower shaft -->
+    <path d="M 170 370 L 230 370 L 220 220 L 180 220 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade shadow on shaft (right side) -->
+    <path d="M 205 220 L 220 220 L 230 370 L 215 370 Z" fill="#5a4232" stroke="none"/>
+
+    <!-- Mid collar / bracket -->
+    <path d="M 172 220 L 228 220 L 232 205 L 168 205 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Upper shaft (tapered) -->
+    <path d="M 183 205 L 217 205 L 210 130 L 190 130 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade shadow on upper shaft -->
+    <path d="M 203 130 L 210 130 L 217 205 L 210 205 Z" fill="#5a4232" stroke="none"/>
+
+    <!-- Top capital/finial base -->
+    <path d="M 185 130 L 215 130 L 220 120 L 180 120 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Lantern Head (Vintage hanging style) -->
+    <!-- Top dome of lantern -->
+    <path d="M 200 70 C 230 70 245 95 245 105 L 155 105 C 155 95 170 70 200 70 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Dome cel-shade -->
+    <path d="M 200 70 C 220 70 235 85 241 100 C 220 100 200 90 200 70 Z" fill="#3c6a4a" opacity="0.4" stroke="none"/>
+
+    <!-- Glowing Bulb / Glass Chamber -->
+    <path d="M 160 105 L 240 105 L 230 140 L 170 140 Z" fill="#ffc27a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Inner bright core of bulb -->
+    <circle cx="200" cy="122" r="12" fill="#ffffff" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Bottom plate of lantern -->
+    <path d="M 168 140 L 232 140 L 225 150 L 175 150 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Finial spike on top of dome -->
+    <path d="M 197 70 L 203 70 L 201 55 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- More overlapping rich leaves/vines around the lower and middle post -->
+    <!-- Leaf 1 -->
+    <path d="M 180 320 C 150 310 140 330 155 350 C 170 370 190 350 180 320 Z" fill="#3c6a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 165 335 L 173 340" stroke="#1b1410" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Leaf 2 -->
+    <path d="M 220 290 C 250 285 265 310 250 325 C 235 340 215 320 220 290 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 238 310 L 230 315" stroke="#1b1410" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Leaf 3 (hanging near top bracket) -->
+    <path d="M 185 190 C 165 180 155 195 165 210 C 175 225 195 210 185 190 Z" fill="#3c6a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Leaf 4 (right side mid) -->
+    <path d="M 215 170 C 240 175 245 195 235 210 C 225 225 205 205 215 170 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

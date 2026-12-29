@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-10-19T05:44+00:00",
-  "category": "moral",
-  "title": "लालची चीकू और मीठे लड्डुओं की टोकरी 🐿️",
-  "post_id": "2324282248388566",
-  "stats": {
-   "likes": 0,
-   "comments": 0,
-   "views": 0,
-   "checked": "2026-11-06T22:02+00:00"
-  }
- },
- {
   "date": "2026-10-19T07:18+00:00",
   "lang": "bn",
   "category": "funny",
@@ -5828,7 +5816,7 @@
    "yt_views": 1,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.3,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6114,7 +6102,7 @@
    "yt_views": 3,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6560,13 +6548,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 69,
+   "views": 70,
    "length_s": 1033,
    "yt_views": 69,
    "yt_avg_s": 57,
    "yt_avg_pct": 5.5,
    "yt_drop_at": 3,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6607,13 +6595,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 273,
+   "views": 274,
    "length_s": 828,
-   "yt_views": 272,
-   "yt_avg_s": 124,
-   "yt_avg_pct": 15.0,
+   "yt_views": 273,
+   "yt_avg_s": 123,
+   "yt_avg_pct": 14.9,
    "yt_drop_at": 4,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7179,13 +7167,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 115,
+   "views": 118,
    "length_s": 711,
-   "yt_views": 111,
-   "yt_avg_s": 64,
-   "yt_avg_pct": 9.1,
-   "yt_drop_at": 4,
-   "checked": "2026-12-26T07:34+00:00"
+   "yt_views": 115,
+   "yt_avg_s": 62,
+   "yt_avg_pct": 8.7,
+   "yt_drop_at": 3,
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7228,11 +7216,11 @@
    "comments": 1,
    "views": 63,
    "length_s": 458,
-   "yt_views": 62,
-   "yt_avg_s": 60,
-   "yt_avg_pct": 13.3,
+   "yt_views": 63,
+   "yt_avg_s": 59,
+   "yt_avg_pct": 13.0,
    "yt_drop_at": 3,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7252,13 +7240,13 @@
   "stats": {
    "likes": 2,
    "comments": 0,
-   "views": 120,
+   "views": 123,
    "length_s": 6184,
-   "yt_views": 110,
-   "yt_avg_s": 48,
-   "yt_avg_pct": 0.8,
+   "yt_views": 122,
+   "yt_avg_s": 44,
+   "yt_avg_pct": 0.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   }
  },
  {
@@ -7636,13 +7624,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 186,
+   "views": 202,
    "length_s": 847,
-   "yt_views": 165,
-   "yt_avg_s": 52,
-   "yt_avg_pct": 6.2,
+   "yt_views": 191,
+   "yt_avg_s": 56,
+   "yt_avg_pct": 6.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7682,13 +7670,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 107,
+   "views": 129,
    "length_s": 792,
-   "yt_views": 39,
-   "yt_avg_s": 49,
-   "yt_avg_pct": 6.2,
+   "yt_views": 126,
+   "yt_avg_s": 80,
+   "yt_avg_pct": 10.1,
    "yt_drop_at": 3,
-   "checked": "2026-12-26T07:34+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8072,16 +8060,19 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 79,
+   "views": 89,
    "length_s": 833,
-   "yt_views": 79,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-28T07:35+00:00"
+   "yt_views": 73,
+   "yt_avg_s": 49,
+   "yt_avg_pct": 5.9,
+   "yt_drop_at": 3,
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
    "views": 73
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-26T11:40+00:00",
@@ -8127,7 +8118,8 @@
   "title_test": {
    "result": "kept",
    "views": 59
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-26T22:38+00:00",
@@ -8250,11 +8242,11 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 20,
+   "views": 142,
    "length_s": 535,
-   "yt_views": 20,
+   "yt_views": 142,
    "yt_analytics_wait": true,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8271,11 +8263,11 @@
   "stats": {
    "likes": 0,
    "comments": 0,
-   "views": 27,
+   "views": 56,
    "length_s": 6172,
-   "yt_views": 27,
+   "yt_views": 56,
    "yt_analytics_wait": true,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   }
  },
  {
@@ -8317,11 +8309,11 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 76,
+   "views": 88,
    "length_s": 646,
-   "yt_views": 76,
+   "yt_views": 88,
    "yt_analytics_wait": true,
-   "checked": "2026-12-28T19:35+00:00"
+   "checked": "2026-12-29T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8412,6 +8404,10 @@
    "yt_views": 17,
    "yt_analytics_wait": true,
    "checked": "2026-12-29T07:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 61
   }
  },
  {
@@ -8449,6 +8445,15 @@
   "riddle": {
    "q": "হাতে নেই, পায়ে নেই, মুখে নেই ভাষা, দিনরাত এক হয়ে করে শুধু আসা-যাওয়া! বলতো জিনিসটা কী?",
    "a": "বাতাস (Wind)"
+  },
+  "stats": {
+   "likes": 3,
+   "comments": 1,
+   "views": 449,
+   "length_s": 663,
+   "yt_views": 449,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-29T19:35+00:00"
   }
  },
  {
@@ -8508,5 +8513,55 @@
   "fb_reel": "2429517614516069",
   "fb_story": "1156792497254384",
   "yt_short": "FuKamuTPjrQ"
+ },
+ {
+  "date": "2026-12-29T21:21+00:00",
+  "lang": "bn",
+  "slot": "2026-12-30@7",
+  "pending_comments": [
+   {
+    "id": "1104910949151911",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1819756585773610"
+   },
+   {
+    "id": "1208654741735491",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1819756585773610"
+   },
+   {
+    "id": "1819756585773610",
+    "text": "মাঝরাতে এমন রহস্যময় মেসেজ পেলে আপনি কী করতেন? কমেন্টে জানান! ❄️\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1104910949151911",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1819756585773610"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশা রাতে ভুতুড়ে বার্তার রহস্য! ❄️📱",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "গরম নাড়ু"
+  },
+  "hook_style": "sound",
+  "shape": "mixup",
+  "moral": "অজানা বার্তার ভয়ে কুসংস্কার না বাড়িয়ে, যুক্তির আলোয় সত্য খোঁজা উচিত।",
+  "title_b": "শীতের রাতে ভুতুড়ে ফোন ও দাদামণির রহস্য! ❄️👻",
+  "question_post": null,
+  "facebook": "1819756585773610",
+  "youtube": "QXPp58XfeIA",
+  "fb_reel": "1104910949151911",
+  "fb_story": "1214027460969108",
+  "fb_reel2": "1208654741735491",
+  "coloring": "122144479532735948",
+  "yt_short": "n82KSTdZqdM"
  }
 ]

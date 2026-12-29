@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 5,
+   "place": "wide veranda overlooking the misty courtyard",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 3,
+  "procedural": 1
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/ce1dabfbc4",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "smartphone",
+  "cricket bat",
+  "prayer beads",
+  "brass tiffin box",
+  "winter shawl",
+  "halogens",
+  "button phone",
+  "brass vessels",
+  "clay urns"
+ ],
+ "reference": true
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Sky -->
+  <rect x="0" y="0" width="400" height="150" fill="#e2e8f0" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Background Foliage & Trees -->
+  <path d="M 0 150 Q 50 120 100 150 Q 150 110 200 150 Q 250 120 300 150 Q 350 110 400 150 L 400 200 L 0 200 Z" fill="#166534" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 40 140 Q 60 100 90 140" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 180 135 Q 210 95 240 135" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 310 140 Q 340 100 370 140" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Veranda Roof / Eaves -->
+  <polygon points="0,180 400,180 370,140 30,140" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="20,180 380,180 360,150 40,150" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Veranda Pillars -->
+  <rect x="60" y="180" width="30" height="70" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <rect x="68" y="180" width="14" height="70" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+  <rect x="310" y="180" width="30" height="70" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <rect x="318" y="180" width="14" height="70" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Veranda Floor / Raised Platform -->
+  <polygon points="0,250 400,250 400,270 0,270" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+  <line x1="0" y1="260" x2="400" y2="260" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Paved Stone Courtyard Ground -->
+  <rect x="0" y="270" width="400" height="130" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Stone Flagstones -->
+  <!-- Row 1 -->
+  <polygon points="20,285 100,285 90,325 30,325" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="110,285 190,285 180,325 120,325" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="200,285 280,285 270,325 210,325" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="290,285 380,285 370,325 300,325" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Row 2 -->
+  <polygon points="10,335 95,335 85,385 20,385" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="105,335 195,335 185,385 115,385" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="205,335 295,335 285,385 215,385" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="305,335 390,335 380,385 315,385" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Bottom Edge Stones Filling to 400 -->
+  <polygon points="0,390 100,390 90,400 0,400" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="110,390 220,390 210,400 120,400" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="230,390 340,390 330,400 240,400" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="350,390 400,390 400,400 360,400" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Mist / Fog Patches on Courtyard -->
+  <ellipse cx="150" cy="310" rx="45" ry="12" fill="#e2e8f0" stroke="#1b1410" stroke-width="4"/>
+  <ellipse cx="280" cy="355" rx="55" ry="14" fill="#e2e8f0" stroke="#1b1410" stroke-width="4"/>
+  <ellipse cx="90" cy="370" rx="35" ry="10" fill="#e2e8f0" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Additional Terracotta Flower Tub in Courtyard (Traditional Bengali Touch) -->
+  <polygon points="330,240 370,240 380,270 320,270" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="350" cy="240" rx="20" ry="6" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 350 234 Q 330 200 310 210" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 350 234 Q 360 195 380 205" fill="none" stroke="#1b1410" stroke-width="5"/>
+  <circle cx="310" cy="210" r="10" fill="#166534" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="380" cy="205" r="12" fill="#166534" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="350" cy="195" r="14" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+</svg>

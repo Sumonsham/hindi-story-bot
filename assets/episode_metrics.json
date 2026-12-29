@@ -1890,5 +1890,95 @@
    }
   },
   "facebook": {}
+ },
+ "00bVG-RBxaE": {
+  "title": "শীতের হাটে লাল দৈত্য ও সততার পরীক্ষা! ❄️🍯 | Mystery Cartoon Golpo",
+  "date": "2026-12-25T23:33",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 37,
+   "watch_min": 32,
+   "avg_s": 59,
+   "avg_pct": 7.2,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 75.7,
+    "SUBSCRIBER": 13.5,
+    "YT_SEARCH": 5.4,
+    "YT_OTHER_PAGE": 5.4,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 82,
+   "at_25pct": 10.3,
+   "biggest_drop": {
+    "at_pct": 18,
+    "lost_pct": 6.9
+   }
+  },
+  "facebook": {}
+ },
+ "uwtzaJEOZvw": {
+  "title": "কুয়াশা রাতে রাজবাড়ির গোপন রহস্য! ❄️👻",
+  "date": "2026-12-26T01:41",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 73,
+   "watch_min": 62,
+   "avg_s": 49,
+   "avg_pct": 5.9,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 89.0,
+    "SUBSCRIBER": 6.8,
+    "YT_OTHER_PAGE": 2.7,
+    "NOTIFICATION": 1.4,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 95,
+   "at_25pct": 7.5,
+   "biggest_drop": {
+    "at_pct": 6,
+    "lost_pct": 7.5
+   }
+  },
+  "facebook": {}
+ },
+ "GE2SE0LGoQc": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১১: মায়ের শেষযাত্রা - বন্যার নদী 🌊🌺 | সাধক",
+  "date": "2026-12-26T11:40",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 28,
+   "watch_min": 13,
+   "avg_s": 32,
+   "avg_pct": 3.9,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 82.1,
+    "SUBSCRIBER": 7.1,
+    "YT_SEARCH": 7.1,
+    "YT_OTHER_PAGE": 3.6,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 46,
+   "at_25pct": 4.3,
+   "biggest_drop": {
+    "at_pct": 45,
+    "lost_pct": 13.0
+   }
+  },
+  "facebook": {}
  }
 }

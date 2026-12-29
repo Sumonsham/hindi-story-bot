@@ -114,6 +114,20 @@
    "aa00bdc57b35ec79: mud brick walls"
   ]
  },
+ "children sitting in a circle": {
+  "n": 2,
+  "examples": [
+   "c8d31a25d7c6a3f7: children sitting in a circle around a glowing bonfire",
+   "adfc16e7aa80199a: children sitting in a circle"
+  ]
+ },
+ "milk canister": {
+  "n": 2,
+  "examples": [
+   "adfc16e7aa80199a: milk canister",
+   "adfc16e7aa80199a: milk canister"
+  ]
+ },
  "ancient carved wooden chest": {
   "n": 1,
   "examples": [
@@ -460,12 +474,6 @@
   "n": 1,
   "examples": [
    "c8d31a25d7c6a3f7: elderly grandfather opening an old yellow-leafed diary"
-  ]
- },
- "children sitting in a circle": {
-  "n": 1,
-  "examples": [
-   "c8d31a25d7c6a3f7: children sitting in a circle around a glowing bonfire"
   ]
  },
  "sparks rising into the cold": {
@@ -1810,12 +1818,6 @@
   "n": 1,
   "examples": [
    "928030b2ad793e32: clay floor"
-  ]
- },
- "steaming rice": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: steaming rice"
   ]
  }
 }

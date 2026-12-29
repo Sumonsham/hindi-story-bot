@@ -1,0 +1,705 @@
+{
+ "era": "19th century rural Bengal",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of children gathered tightly around a glowing hurricane lantern in a foggy courtyard",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "শিশু দল": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "burning hurricane lantern",
+    "children sitting in a circle",
+    "thick winter night fog",
+    "mud house courtyard"
+   ],
+   "variant": 35,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Tracking shot following father and son walking down a misty dirt road towards a giant banyan tree",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "lantern"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "ancient gnarled banyan tree silhouetted in fog",
+    "lit lantern",
+    "milk canister"
+   ],
+   "variant": 52,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of the witch dropping from the banyan tree branch upside down right in front of them",
+   "staging": {
+    "people": {
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "upside down hanging witch with red eyes",
+    "dangling hair",
+    "white saree with red border"
+   ],
+   "variant": 38,
+   "angle": 1
+  },
+  {
+   "i": 3,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Over-the-shoulder shot looking at the hanging witch demanding riddles under the misty canopy",
+   "staging": {
+    "people": {
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "dangling aerial roots",
+    "milk canister",
+    "hanging clay pots"
+   ],
+   "variant": 96,
+   "angle": 2
+  },
+  {
+   "i": 4,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Close-up of Sayan noticing the props and ropes hidden behind the massive banyan tree base",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "three hanging clay pots",
+    "three owl nests",
+    "three thick ropes behind the trunk"
+   ],
+   "variant": 42,
+   "angle": 3
+  },
+  {
+   "i": 5,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sumon giving a very polite bow while answering the first riddle",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "old watchman's metallic whistle symbol",
+    "misty banyan trunk"
+   ],
+   "variant": 75,
+   "angle": 4
+  },
+  {
+   "i": 6,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Close-up of the hanging witch getting frustrated and swinging faster on her rope",
+   "staging": {
+    "people": {
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "dew drops on grass",
+    "frustrated angry witch expression"
+   ],
+   "variant": 61,
+   "angle": 5
+  },
+  {
+   "i": 7,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot focusing on the back of the tree trunk revealing the mechanical pulley setup",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "wooden pulley wheel and rope mechanism",
+    "blue dhoti visible under white saree"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sumon opening a tiffin box to offer the sticky nolen gur sweet to the witch",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "mysterious tiffin box",
+    "sticky nolen gur sandesh or sweets"
+   ],
+   "variant": 17,
+   "angle": 1
+  },
+  {
+   "i": 9,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Close-up of the hanging witch struggling with her mouth sealed shut by the sticky nolen gur",
+   "staging": {
+    "people": {
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "witch's mouth stuck shut with sticky gur",
+    "wide fearful eyes"
+   ],
+   "variant": 34,
+   "angle": 2
+  },
+  {
+   "i": 10,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sayan untying the base rope while the witch slips down from the branch",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "পেত্নী": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "pulley rope slipping",
+    "loosened knot at tree base"
+   ],
+   "variant": 56,
+   "angle": 3
+  },
+  {
+   "i": 11,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "comic",
+   "camera": "Wide shot of the fake witch tumbling down straight into a large haystack as villagers arrive with torches",
+   "staging": {
+    "people": {
+     "ভুবন মণ্ডল": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "গ্রামবাসী দল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "torch"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "large haystack",
+    "fallen witch with wig and mask knocked off",
+    "torches and lanterns of villagers"
+   ],
+   "variant": 30,
+   "angle": 4
+  },
+  {
+   "i": 12,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sumon and Sayan confronting the caught milk merchant Bhuvan Mandal",
+   "staging": {
+    "people": {
+     "ভুবন মণ্ডল": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "exposed milk merchant in blue dhoti",
+    "villagers laughing with torches"
+   ],
+   "variant": 44,
+   "angle": 5
+  },
+  {
+   "i": 13,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium wide shot of villagers discovering the hidden clay pots full of date palm juice behind the tree",
+   "staging": {
+    "people": {
+     "ভুবন মণ্ডল": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "গ্রামবাসী দল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "torch"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "clay pots full of stolen date palm juice",
+    "torches lighting up the scene"
+   ],
+   "variant": 18,
+   "angle": 0
+  },
+  {
+   "i": 14,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Wide shot of the village path under starry sky as everyone agrees to hold a pithe-puli festival",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভুবন মণ্ডল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "গ্রামবাসী দল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "starry night sky clearing up",
+    "villagers cheering together"
+   ],
+   "variant": 72,
+   "angle": 1
+  },
+  {
+   "i": 15,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Medium shot of father and son walking back home, discussing how wit defeats fear",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "lantern"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "foggy forest road under gentle moonlight"
+   ],
+   "variant": 37,
+   "angle": 2
+  },
+  {
+   "i": 16,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "Wide shot of the village banyan tree square packed with a joyous winter morning pithe festival",
+   "staging": {
+    "people": {
+     "ভুবন মণ্ডল": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "সুমন": {
+      "where": "",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "গ্রামবাসী দল": {
+      "where": "",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "sweet stalls",
+    "fresh nolen gur and bhapa pithe",
+    "warm morning winter sun"
+   ],
+   "variant": 12,
+   "angle": 0
+  },
+  {
+   "i": 17,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sayan and Sumon smiling warmly on their sunlit veranda concluding the story",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "clay flower pots on veranda",
+    "golden morning sun lighting up the homestead"
+   ],
+   "variant": 35,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "adfc16e7aa80199a"
+}

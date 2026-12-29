@@ -1,0 +1,556 @@
+{
+ "era": "rural bengal vintage winter morning",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "epic",
+   "camera": "Wide tracking shot pulling back as the iron chest emerges from the misty soil.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "thick morning fog covering the ground",
+    "golden sunlight piercing through trees",
+    "large ancient banyan tree in background",
+    "dry golden-brown paddy field"
+   ],
+   "variant": 79,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "Medium close-up of Sayan straining to lift the chest while Father wipes his glasses.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "heavy iron chest with antique engravings",
+    "father holding spectacles wiping dust",
+    "Sayan trying to pull the heavy chest",
+    "frost-covered dried paddy stems"
+   ],
+   "variant": 71,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium panning shot tracking Harenbabu storming into the scene wrapped in his shawl.",
+   "staging": {
+    "people": {
+     "হারেনবাবু": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বাবা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "greedy Harenbabu wearing an expensive wool shawl",
+    "heavy winter morning mist",
+    "muddy path beside the paddy field"
+   ],
+   "variant": 93,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.2,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Two-shot focusing on Sumon's calm expression versus Harenbabu's angry hand gestures.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হারেনবাবু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Harenbabu gesturing arrogantly",
+    "Sumon smiling calmly with hands crossed",
+    "rusted iron chest on muddy earth"
+   ],
+   "variant": 75,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot showing Harenbabu lifting the chest and straining his back humorously.",
+   "staging": {
+    "people": {
+     "হারেনবাবু": {
+      "where": "roadside",
+      "posture": "",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Harenbabu trying to lift the chest and struggling",
+    "pathway leading towards the village square",
+    "morning shadows on dusty road"
+   ],
+   "variant": 42,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "calm",
+   "camera": "Wide establishing shot of the village square under the banyan tree surrounded by villagers.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হারেনবাবু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "massive banyan tree providing canopy",
+    "villagers gathered around in winter clothes",
+    "iron chest placed in the center",
+    "intricate cloth symbol engraved on the chest lock"
+   ],
+   "variant": 8,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.3,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot emphasizing Harenbabu holding tightly to his shawl in panic.",
+   "staging": {
+    "people": {
+     "হারেনবাবু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Harenbabu clutching his expensive wool shawl defensively",
+    "villagers whispering and pointing fingers",
+    "locked iron chest on the soil"
+   ],
+   "variant": 76,
+   "angle": 1
+  },
+  {
+   "i": 7,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "Close-up of Sumon gently draping his soft shawl over the iron chest.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হারেনবাবু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Sumon holding his soft cream-colored shawl with gold border",
+    "tender expression on Sumon's face",
+    "curious villagers watching closely"
+   ],
+   "variant": 50,
+   "angle": 2
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.6,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "epic",
+   "camera": "Dynamic push-in shot as the chest springs open with golden light bursting out.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হারেনবাবু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "glowing golden light emanating from the chest",
+    "heavy iron lid opening automatically",
+    "villagers gasping in astonishment",
+    "sweet aroma of nolen gur spreading in the air"
+   ],
+   "variant": 40,
+   "angle": 3
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.8,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Close-up shot of the delicious glowing nolen gur naadus inside the chest.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "rows of fresh hot nolen gur naadus stacked inside the chest",
+    "steaming winter sweets emitting warmth",
+    "Sayan clapping in pure joy"
+   ],
+   "variant": 69,
+   "angle": 4
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sayan looking eagerly at the warm winter sweets.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "steam rising from freshly made sweet naadus",
+    "Sayan leaning forward excitedly",
+    "villagers smiling and chatting happily"
+   ],
+   "variant": 51,
+   "angle": 5
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.2,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium close-up shot capturing Harenbabu's startled reaction as his hand gets caught.",
+   "staging": {
+    "people": {
+     "হারেনবাবু": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Harenbabu's hand trapped as the chest lid snaps shut suddenly",
+    "Harenbabu making a comical distressed face",
+    "villagers laughing in amusement"
+   ],
+   "variant": 9,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium panning shot showing sweets being distributed happily among everyone.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হারেনবাবু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "chest lid opening back up after apology",
+    "Sumon handing warm naadus to villagers and children",
+    "Harenbabu eating a naadu with a gentle smile"
+   ],
+   "variant": 31,
+   "angle": 1
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Wide establishing shot of the school classroom bathed in soft afternoon winter sun.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "magical chest transformed into a simple wooden tray",
+    "wooden tray placed inside the village school classroom",
+    "warm afternoon winter sunlight filling the room"
+   ],
+   "variant": 16,
+   "angle": 2
+  }
+ ],
+ "by": "gemini",
+ "key": "abc100f6b7fe712e"
+}

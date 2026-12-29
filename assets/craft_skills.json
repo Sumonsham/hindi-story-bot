@@ -24,9 +24,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 16,
+   "used": 17,
    "score": 6.4,
-   "last_used": "2026-12-27@13"
+   "last_used": "2026-12-30@19"
   },
   {
    "id": "39e19ec446",
@@ -38,9 +38,9 @@
    "source_title": "Running gag",
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
-   "used": 9,
+   "used": 10,
    "score": 4.6,
-   "last_used": "2026-12-27@13"
+   "last_used": "2026-12-30@19"
   },
   {
    "id": "91fefaadeb",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 34,
-   "score": 15.8,
-   "last_used": "2026-12-29@13"
+   "used": 37,
+   "score": 15.4,
+   "last_used": "2026-12-30@19"
   },
   {
    "id": "cfe29132bc",
@@ -108,9 +108,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 6,
+   "used": 7,
    "score": 3.6,
-   "last_used": "2026-12-28@7"
+   "last_used": "2026-12-30@13"
   },
   {
    "id": "4f5d32ebb6",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 19,
+   "used": 20,
    "score": 11.0,
-   "last_used": "2026-12-27@7"
+   "last_used": "2026-12-30@13"
   },
   {
    "id": "e49d7eb49e",
@@ -136,9 +136,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 5,
+   "used": 6,
    "score": 2.6,
-   "last_used": "2026-12-27@7"
+   "last_used": "2026-12-30@13"
   },
   {
    "id": "e4f6d1756e",
@@ -150,9 +150,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 5,
+   "used": 6,
    "score": 2.2,
-   "last_used": "2026-12-27@13"
+   "last_used": "2026-12-30@19"
   },
   {
    "id": "a57c31926b",
@@ -165,7 +165,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 6,
-   "score": 4.0,
+   "score": 3.6,
    "last_used": "2026-12-28@13"
   },
   {
@@ -178,9 +178,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 5,
+   "used": 6,
    "score": 2.6,
-   "last_used": "2026-12-26@13"
+   "last_used": "2026-12-30@7"
   },
   {
    "id": "dcf34ac690",
@@ -192,9 +192,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 4,
+   "used": 5,
    "score": -0.2,
-   "last_used": "2026-12-27@7"
+   "last_used": "2026-12-30@7"
   },
   {
    "id": "c825eae158",
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 20,
-   "score": 5.6,
-   "last_used": "2026-12-29@13"
+   "used": 23,
+   "score": 5.2,
+   "last_used": "2026-12-30@19"
   },
   {
    "id": "79848a6727",
@@ -221,7 +221,7 @@
    "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
    "day": "2026-12-28",
    "used": 1,
-   "score": 0.0,
+   "score": -0.4,
    "last_used": "2026-12-28@13"
   },
   {
@@ -248,9 +248,9 @@
    "source_title": "Cumulative tale",
    "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
    "day": "2026-12-28",
-   "used": 4,
-   "score": 0.0,
-   "last_used": "2026-12-29@13"
+   "used": 5,
+   "score": -0.4,
+   "last_used": "2026-12-30@7"
   }
  ],
  "days": {
@@ -366,6 +366,12 @@
   },
   "2026-12-29": {
    "sources": [],
+   "new": 0
+  },
+  "2026-12-30": {
+   "sources": [
+    "wikipedia"
+   ],
    "new": 0
   }
  },
@@ -618,6 +624,27 @@
    "c825eae158",
    "06e06a158c",
    "91fefaadeb"
+  ],
+  "2026-12-30@7": [
+   "9a7bb2cd19",
+   "b421253e40",
+   "c825eae158",
+   "06e06a158c",
+   "dcf34ac690"
+  ],
+  "2026-12-30@13": [
+   "e49d7eb49e",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "e90806ae47"
+  ],
+  "2026-12-30@19": [
+   "e4f6d1756e",
+   "b421253e40",
+   "c825eae158",
+   "1fe1ab7b70",
+   "39e19ec446"
   ]
  },
  "credited": [
@@ -654,7 +681,9 @@
   "2026-12-26@13",
   "2026-12-26@7",
   "2026-12-27@13",
-  "2026-12-27@7"
+  "2026-12-27@7",
+  "2026-12-28@13",
+  "2026-12-28@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -678,6 +707,8 @@
   "writer:Lewis Carroll",
   "wiki:Panchatantra",
   "wiki:Cumulative tale",
-  "writer:Rudyard Kipling (Just So Stories, The Jungle Book)"
+  "writer:Rudyard Kipling (Just So Stories, The Jungle Book)",
+  "writer:Rabindranath Tagore (children's stories)",
+  "wiki:Comic timing"
  ]
 }

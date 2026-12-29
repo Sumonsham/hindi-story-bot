@@ -7098,6 +7098,862 @@
     "plot_two_lines": "A doctor working late is lured into a dark hospital corridor by a ghostly nurse. She pleads for help before attacking him, leaving only his flashlight behind.",
     "not_our_kind": false
    }
+  },
+  "2026-12-30@7": {
+   "id": "ENmCruqFoJQ",
+   "title": "Received a Message from My Late Father 😱 | Papa Typing Full Story | Animated Horror Story",
+   "views": 1662839,
+   "day": "2026-12-29",
+   "blueprint": {
+    "premise_kind": "a spooky supernatural entity impersonates a family member via chat messages late at night",
+    "structure": [
+     "late night text message from a deceased parent creates confusion and panic",
+     "protagonist discovers the phone belongs to someone who is no longer alive",
+     "protagonist receives strict warnings not to open doors or respond to knocks",
+     "a mysterious figure arrives at night wrapped in a shawl, mimicking a family member",
+     "family members uncover past secrets regarding a jinn pact from twenty years ago",
+     "the terrifying truth about who is truly writing messages is revealed",
+     "characters try to survive the night while locked inside a room",
+     "the entity's countdown and demands for breath and love reach a climax",
+     "a final confrontation exposes the deadly cost of the supernatural pact",
+     "the cycle repeats with new chat notifications as the sun rises"
+    ],
+    "hook": "An eerie notification sound at 3:07 AM on a dead person's phone immediately builds dread and tension.",
+    "setting": "an old ancestral house in a semi-urban town, during a rainy winter night",
+    "era": "modern era with smartphones",
+    "mood": "claustrophobic, suspenseful, and chilling",
+    "pacing": "slow-burn buildup turning into frantic, fast-paced horror",
+    "characters": [
+     {
+      "role": "Chhoti (protagonist)",
+      "gender": "female",
+      "age": 20,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black braid",
+      "face": "round face with frightened eyes",
+      "clothes": "teal winter sweater with white star prints and grey scarf",
+      "colours": [
+       "#115e59",
+       "#cbd5e1"
+      ],
+      "accessories": "smartphone",
+      "manner": "trembling hands, constantly checking phone, fearful glances",
+      "ghost_form": null
+     },
+     {
+      "role": "Maa (mother/ghost)",
+      "gender": "female",
+      "age": 50,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "grey tied back",
+      "face": "pale, wide unblinking eyes, wide painted smile",
+      "clothes": "white and navy patterned shawl over dark suit",
+      "colours": [
+       "#ffffff",
+       "#1e293b"
+      ],
+      "accessories": "prayer beads",
+      "manner": "stiff movements, whispering voice, sudden appearances",
+      "ghost_form": "elongated pale face, hollow black eyes, bleeding feet, glowing supernatural aura"
+     },
+     {
+      "role": "Papa (father/deceased)",
+      "gender": "male",
+      "age": 55,
+      "build": "thin",
+      "height": "tall",
+      "skin": "wheatish",
+      "hair": "grey with moustache",
+      "face": "thin wire-rimmed glasses, stern expression",
+      "clothes": "brown patterned sweater over white kurta and trousers",
+      "colours": [
+       "#78350f",
+       "#fef3c7"
+      ],
+      "accessories": "spectacles, marigold garland in portraits",
+      "manner": "stiff posture, typing meticulously on old phone",
+      "ghost_form": "shadowy figure with glowing eyes and distorted limbs"
+     },
+     {
+      "role": "Bhaiya (brother)",
+      "gender": "male",
+      "age": 25,
+      "build": "average",
+      "height": "tall",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "mustache, worried expression",
+      "clothes": "blue and grey striped night suit",
+      "colours": [
+       "#1e3a8a",
+       "#94a3b8"
+      ],
+      "accessories": "cricket bat",
+      "manner": "defensive, aggressive when panicked",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "bedroom",
+      "look": "peeling blue walls with cracks, double wooden bed with star-patterned quilt, small wooden bedside table with a water glass, window with iron bars and rain streaks"
+     },
+     {
+      "name": "hallway and stairs",
+      "look": "dark grey marble tiled floor, wooden front door with brass bolt and yellow marigold hangings, framed family portraits on walls, granite staircase with metal railing"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "smartphone (touchscreen and QWERTY)",
+      "look": "black bezels, glowing chat interface with WhatsApp-style bubbles"
+     },
+     {
+      "name": "cricket bat",
+      "look": "wooden, standard size with blue grip tape"
+     },
+     {
+      "name": "marigold garland",
+      "look": "bright orange flower garland draped around portrait frames"
+     }
+    ],
+    "look": "3D animated style with dark moody lighting, high contrast shadows, cell-shaded textures, and cinematic camera angles",
+    "backgrounds": [
+     {
+      "place": "bedroom at night",
+      "layers": "cracked blue walls / rain-streaked window / bed and quilt / floor tiles",
+      "colours": [
+       "#0f172a",
+       "#1e293b",
+       "#334155"
+      ],
+      "light": "faint moonlight through window and phone screen glow",
+      "moving": "raindrops sliding down window glass, ceiling fan rotating slowly"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:12",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "Chhoti",
+      "action": "Chhoti lying in bed under a patterned quilt, staring at her phone",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:14",
+      "shot": "close-up",
+      "place": "bedroom",
+      "who": "smartphone",
+      "action": "Notification pops up on lock screen: 'Ghar - Papa typing...'",
+      "camera": "still"
+     },
+     {
+      "t": "0:18",
+      "shot": "medium",
+      "place": "living room",
+      "who": "Papa's portrait",
+      "action": "Framed portrait of Papa decorated with marigold garland hanging on the wall",
+      "camera": "pan"
+     },
+     {
+      "t": "0:22",
+      "shot": "medium",
+      "place": "bedroom ceiling",
+      "who": "ceiling fan",
+      "action": "Old ceiling fan rotating slowly against cracked plaster ceiling",
+      "camera": "tilt-up"
+     },
+     {
+      "t": "0:28",
+      "shot": "over-the-shoulder",
+      "place": "bedroom",
+      "who": "Chhoti",
+      "action": "Chhoti types a reply to the chat, her hands trembling",
+      "camera": "over-the-shoulder"
+     },
+     {
+      "t": "0:33",
+      "shot": "close-up",
+      "place": "bedroom",
+      "who": "Chhoti",
+      "action": "Chhoti's face shows growing terror as she reads new messages",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:39",
+      "shot": "close-up",
+      "place": "smartphone",
+      "who": "smartphone",
+      "action": "Chat displays warning: 'Phone ki awaaz band kar. Ghar mein kitne log hain?'",
+      "camera": "still"
+     },
+     {
+      "t": "0:45",
+      "shot": "over-the-shoulder",
+      "place": "bedroom",
+      "who": "Chhoti",
+      "action": "Chhoti types 'Chaar' on her phone keyboard",
+      "camera": "over-the-shoulder"
+     },
+     {
+      "t": "0:51",
+      "shot": "close-up",
+      "place": "smartphone",
+      "who": "smartphone",
+      "action": "Reply appears: 'Teen. Maa aaj Mausi ke ghar ruki hai.'",
+      "camera": "still"
+     },
+     {
+      "t": "1:00",
+      "shot": "wide",
+      "place": "hallway",
+      "who": "front door",
+      "action": "Heavy knocking on the front door at 11 PM during a blackout",
+      "camera": "pan"
+     },
+     {
+      "t": "1:06",
+      "shot": "medium",
+      "place": "hallway",
+      "who": "Chhoti",
+      "action": "Chhoti opens the front door cautiously with a flashlight",
+      "camera": "push-in"
+     },
+     {
+      "t": "1:09",
+      "shot": "medium",
+      "place": "hallway",
+      "who": "Maa",
+      "action": "Maa enters wearing a red shawl, walks silently past Chhoti",
+      "camera": "tracking"
+     },
+     {
+      "t": "1:14",
+      "shot": "close-up",
+      "place": "smartphone",
+      "who": "smartphone",
+      "action": "Chhoti notices an unread message from Maa sent earlier at 10:52 PM",
+      "camera": "still"
+     },
+     {
+      "t": "1:21",
+      "shot": "close-up",
+      "place": "smartphone",
+      "who": "smartphone",
+      "action": "Message reads: 'Beta, bus choot gayi... koi bhi aaye, darwaza mat kholna.'",
+      "camera": "still"
+     },
+     {
+      "t": "1:30",
+      "shot": "top-down",
+      "place": "bedroom",
+      "who": "Chhoti and Maa",
+      "action": "Chhoti lies in bed facing the wall while Maa lies right behind her",
+      "camera": "drone"
+     },
+     {
+      "t": "1:42",
+      "shot": "close-up",
+      "place": "smartphone",
+      "who": "smartphone",
+      "action": "New notification from Papa: 'Usse pata mat chalne dena... ki tu jaag rahi hai.'",
+      "camera": "still"
+     },
+     {
+      "t": "1:51",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "Maa",
+      "action": "Maa's shadowy form rises from the bed and walks toward the door in the dark",
+      "camera": "pan"
+     },
+     {
+      "t": "2:04",
+      "shot": "close-up",
+      "place": "bedroom",
+      "who": "Maa (entity)",
+      "action": "Maa's face turns back with a wide unnatural grin, whispering 'Jaag rahi hai na, Chhoti?'",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:09",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "Chhoti and Maa",
+      "action": "Maa embraces Chhoti tightly in bed as the clock strikes 3:10 AM",
+      "camera": "still"
+     },
+     {
+      "t": "2:17",
+      "shot": "top-down",
+      "place": "bedroom",
+      "who": "Chhoti",
+      "action": "Chhoti reflects on how her mother never hugged her like this when she was alive",
+      "camera": "still"
+     },
+     {
+      "t": "2:35",
+      "shot": "close-up",
+      "place": "bedroom",
+      "who": "Maa (entity)",
+      "action": "Maa strokes Chhoti's head with cold, stiff fingers",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:48",
+      "shot": "close-up",
+      "place": "smartphone",
+      "who": "smartphone",
+      "action": "New message from Papa: 'Usko Maa hi bulana. Main aa rahi hoon.'",
+      "camera": "still"
+     },
+     {
+      "t": "2:58",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "Chhoti",
+      "action": "Chhoti gently hands her phone over to the entity",
+      "camera": "over-the-shoulder"
+     },
+     {
+      "t": "3:19",
+      "shot": "close-up",
+      "place": "bedroom",
+      "who": "Maa (entity)",
+      "action": "The entity holds a black prayer bead thread, smiling eerily",
+      "camera": "push-in"
+     },
+     {
+      "t": "3:30",
+      "shot": "wide",
+      "place": "hallway",
+      "who": "Chhoti",
+      "action": "Chhoti slips out of bed and runs quietly down the hallway with her flashlight",
+      "camera": "tracking"
+     }
+    ],
+    "why_watched": "Engaging blend of modern smartphone horror with traditional supernatural folklore and family secrets.",
+    "plot_two_lines": "A girl receives late-night text messages from her deceased father warning her about an entity in the house, leading to a horrifying revelation about a past family pact with a jinn.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-30@13": {
+   "id": "jprK0S2axhM",
+   "title": "पेड़ पर उल्टी लटकी मिली भूतनी! 😨 | bhoot wali kahani | chudail cartoon | 3d animation",
+   "views": 1671766,
+   "day": "2026-12-29",
+   "blueprint": {
+    "premise_kind": "a villager encounters a hanging witch on a tree at night and scares her away with bureaucratic absurdity",
+    "structure": [
+     "witch hangs upside down from a banyan tree threatening the village at night",
+     "a villager walks down the road carrying a milk canister at midnight",
+     "villager spots the witch hanging from the tree and points at her",
+     "witch declares herself a witch and threatens to take him",
+     "villager insults her appearance and demands her Aadhaar card for village entry",
+     "witch vanishes in a puff of smoke out of frustration",
+     "villager celebrates escaping and jokes about ghost bureaucracy"
+    ],
+    "hook": "a scary hanging witch upside down from a tree with glowing eyes and long hair under a full moon",
+    "setting": "rural village path under a banyan tree at night",
+    "era": "modern rural",
+    "mood": "creepy horror transitioning to comedy",
+    "pacing": "fast comedic timing",
+    "characters": [
+     {
+      "role": "hanging witch (ghost)",
+      "gender": "female",
+      "age": 300,
+      "build": "thin",
+      "height": "average",
+      "skin": "pale white",
+      "hair": "extremely long black hair hanging down",
+      "face": "hollow dark eyes, wide creepy smile",
+      "clothes": "white saree with red border",
+      "colours": [
+       "#ffffff",
+       "#ff0000",
+       "#111111"
+      ],
+      "accessories": "blood dripping from the tree branch rope",
+      "manner": "sways upside down, speaks menacingly",
+      "ghost_form": "upside down hanging corpse-like woman with long hair and pale skin"
+     },
+     {
+      "role": "milkman villager",
+      "gender": "male",
+      "age": 28,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black bowl cut",
+      "face": "expressive round face",
+      "clothes": "yellow kurta and white dhoti",
+      "colours": [
+       "#f4d03f",
+       "#ffffff"
+      ],
+      "accessories": "milk canister, white shoes",
+      "manner": "confident, cheeky, unfazed by danger"
+     }
+    ],
+    "places": [
+     {
+      "name": "banyan tree path",
+      "look": "large ancient banyan tree with thick hanging aerial roots, dusty mud road, traditional mud huts with thatched or tiled roofs in the background, string lights across houses, clay pots and water ox nearby"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "milk canister",
+      "look": "silver metal cylindrical milk container with handle"
+     },
+     {
+      "name": "hanging rope and pulley",
+      "look": "thick rustic rope tied around a banyan tree branch"
+     }
+    ],
+    "look": "3D animated cartoon style, vibrant colours, clean outlines, soft lighting with moonlight glow",
+    "backgrounds": [
+     {
+      "place": "village at night",
+      "layers": "dark blue night sky with bright full moon / distant mud huts and trees / banyan tree and road in foreground",
+      "colours": [
+       "#1a2639",
+       "#2e4057",
+       "#8d99ae"
+      ],
+      "light": "bright full moon overhead and string lights on huts",
+      "moving": "mist floating on the ground"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium shot",
+      "place": "banyan tree path",
+      "who": "hanging witch",
+      "action": "witch hangs upside down from tree branch talking menacingly",
+      "camera": "still"
+     },
+     {
+      "t": "0:03",
+      "shot": "wide shot",
+      "place": "banyan tree path",
+      "who": "witch and villagers in background",
+      "action": "witch threatens village weddings while villagers walk behind",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "medium shot",
+      "place": "village mud road",
+      "who": "milkman villager",
+      "action": "villager walks down the road carrying milk canister at night",
+      "camera": "tracking shot"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium wide shot",
+      "place": "banyan tree path",
+      "who": "villager and hanging witch",
+      "action": "villager stops and notices the witch hanging on the tree",
+      "camera": "still"
+     },
+     {
+      "t": "0:12",
+      "shot": "over-the-shoulder shot",
+      "place": "banyan tree path",
+      "who": "villager and ox",
+      "action": "villager points at the witch in shock asking who she is",
+      "camera": "still"
+     },
+     {
+      "t": "0:14",
+      "shot": "close-up",
+      "place": "banyan tree path",
+      "who": "hanging witch",
+      "action": "witch angrily declares she is a witch",
+      "camera": "still"
+     },
+     {
+      "t": "0:16",
+      "shot": "medium shot",
+      "place": "banyan tree path",
+      "who": "villager and witch",
+      "action": "villager mocks her and says cows will stop giving milk seeing her",
+      "camera": "still"
+     },
+     {
+      "t": "0:19",
+      "shot": "close-up",
+      "place": "banyan tree path",
+      "who": "witch",
+      "action": "witch threatens to take him along",
+      "camera": "still"
+     },
+     {
+      "t": "0:21",
+      "shot": "medium shot",
+      "place": "banyan tree path",
+      "who": "villager",
+      "action": "villager demands her Aadhaar card for village entry",
+      "camera": "still"
+     },
+     {
+      "t": "0:24",
+      "shot": "wide shot",
+      "place": "banyan tree path",
+      "who": "witch and villager",
+      "action": "witch disappears in a puff of smoke out of anger",
+      "camera": "still"
+     },
+     {
+      "t": "0:25",
+      "shot": "medium shot",
+      "place": "village road",
+      "who": "villager",
+      "action": "villager rejoices and walks away relieved",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "combines horror elements with unexpected comedic bureaucracy that subverts expectations",
+    "plot_two_lines": "a witch tries to terrorize a village at night, but a fearless milkman demands her ID card, making her vanish in frustration.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-30@19": {
+   "id": "tLnD-h0o0nQ",
+   "title": "Seat Number 7 💔 Sirf 5 Rupaye Kam The... | Emotional Hindi Story",
+   "views": 2521832,
+   "day": "2026-12-29",
+   "blueprint": {
+    "premise_kind": "a ticket conductor pays for a ghost passenger every day for years until her spirit returns to settle the debt",
+    "structure": [
+     "Conductor Shankar pays for empty seat number 7 out of his own pocket every day",
+     "Passengers mock him and wonder if a ghost sits there",
+     "Ten years ago on a rainy night, an elderly woman boarded this seat",
+     "She was five rupees short for her ticket and begged to go to the hospital for her dying son",
+     "Shankar refused her and made her get off in the heavy rain",
+     "Next morning, newspaper reported she walked all night through the rain but reached too late as her son had already died",
+     "From that day, Shankar pays for seat 7 so no one else gets stranded over five rupees",
+     "On his retirement day, an elderly woman boards and sits on seat 7",
+     "Shankar trembles, begs forgiveness, and she hands him the remaining five rupees",
+     "Shankar weeps at her feet, she comforts him, and they walk away together"
+    ],
+    "hook": "A conductor paying for an empty seat out of his own pocket and being mocked by passengers",
+    "setting": "city bus interior and streets at night",
+    "era": "modern",
+    "mood": "emotional, guilt-ridden, tragic",
+    "pacing": "fast-paced rhythm driven by rapid cuts and dramatic voiceover",
+    "characters": [
+     {
+      "role": "Shankar (Conductor)",
+      "gender": "male",
+      "age": 55,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "grey buzz cut",
+      "face": "thick grey moustache, sorrowful eyes",
+      "clothes": "khaki uniform shirt and trousers, khaki cap, brown leather bag strap",
+      "colours": [
+       "#C8A267",
+       "#5A3D28"
+      ],
+      "accessories": "ticket punching machine, money pouch, cap badge",
+      "manner": "carries immense guilt, constantly tearful, moves with heavy steps"
+     },
+     {
+      "role": "Amma (Old Woman / Ghost)",
+      "gender": "female",
+      "age": 70,
+      "build": "thin",
+      "height": "short",
+      "skin": "dark",
+      "hair": "grey bun",
+      "face": "wrinkled face, round glasses, sorrowful expression",
+      "clothes": "white saree with blue border, cloth purse",
+      "colours": [
+       "#FFFFFF",
+       "#2E4057"
+      ],
+      "accessories": "round spectacles, cloth potli bag",
+      "manner": "slow, frail, tearful, eventually forgiving"
+     }
+    ],
+    "places": [
+     {
+      "name": "bus interior",
+      "look": "red and green seats with numbers 7 and 8, metal ceiling grab handles, overhead route board 'SHUBH YATRA', glass windows showing city lights passing by"
+     },
+     {
+      "name": "hospital ward",
+      "look": "white walls, patient bed with blue sheet, IV drip stand, wall clock, heart monitor screen"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "city bus",
+      "look": "red body with yellow headlights, large front windshield, route number board on front"
+     }
+    ],
+    "props": [
+     {
+      "name": "bus ticket",
+      "look": "yellow paper slip with 'BUS TICKET SEAT 7 Rs 5' printed on it"
+     },
+     {
+      "name": "coins",
+      "look": "silver metal 1 rupee and 2 rupee coins"
+     },
+     {
+      "name": "newspaper",
+      "look": "vintage print newspaper with headline 'SUBAH KI KHABAR'"
+     }
+    ],
+    "look": "2D digital cartoon style, thick black outlines, cel shading, detailed and crowded bus interiors",
+    "backgrounds": [
+     {
+      "place": "city street at night during rain",
+      "layers": "dark blue night sky / falling rain streaks / illuminated buildings and streetlights / wet asphalt road",
+      "colours": [
+       "#1A1A2E",
+       "#0F3460",
+       "#E94560"
+      ],
+      "light": "streetlights and bus headlights",
+      "moving": "falling raindrops, moving bus"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar and passengers",
+      "action": "Shankar walks down the aisle punching tickets while passengers look on",
+      "camera": "tracking shot moving forward"
+     },
+     {
+      "t": "0:01",
+      "shot": "close-up",
+      "place": "bus seat 7",
+      "who": "Shankar's hand",
+      "action": "Shankar places a ticket for seat number 7 on the backrest",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar and female passenger",
+      "action": "Shankar touches his cap sorrowfully while female passenger watches",
+      "camera": "still"
+     },
+     {
+      "t": "0:07",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "passengers",
+      "action": "Passengers laugh and whisper pointing at seat 7",
+      "camera": "pan left"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar",
+      "action": "Shankar stands looking sad and guilt-ridden",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:10",
+      "shot": "wide",
+      "place": "night street",
+      "who": "bus",
+      "action": "Bus drives down a rainy city street at night",
+      "camera": "tracking from front"
+     },
+     {
+      "t": "0:13",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Amma",
+      "action": "Old woman stands holding a cloth bag near seat 8",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "close-up",
+      "place": "bus aisle",
+      "who": "Amma's hands",
+      "action": "Amma holds out coins (two 2s and one 1) showing 5 rupees short",
+      "camera": "still"
+     },
+     {
+      "t": "0:17",
+      "shot": "close-up",
+      "place": "bus interior",
+      "who": "Amma",
+      "action": "Amma folds hands in tears pleading",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:20",
+      "shot": "medium",
+      "place": "hospital ward",
+      "who": "sick boy",
+      "action": "Young boy lies on hospital bed breathing with oxygen mask",
+      "camera": "still"
+     },
+     {
+      "t": "0:22",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar",
+      "action": "Shankar sternly refuses and gestures her off the bus",
+      "camera": "still"
+     },
+     {
+      "t": "0:24",
+      "shot": "wide",
+      "place": "night street",
+      "who": "Amma",
+      "action": "Amma walks alone on the rainy street crying",
+      "camera": "pan"
+     },
+     {
+      "t": "0:26",
+      "shot": "close-up",
+      "place": "newspaper",
+      "who": "newspaper graphic",
+      "action": "Newspaper headline shows Amma walking all night",
+      "camera": "zoom-in"
+     },
+     {
+      "t": "0:28",
+      "shot": "medium",
+      "place": "night street",
+      "who": "Amma",
+      "action": "Amma walks desperately through city streets",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:30",
+      "shot": "medium",
+      "place": "hospital ward",
+      "who": "Amma",
+      "action": "Amma arrives at hospital and collapses in grief as son is gone",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:32",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar",
+      "action": "Shankar cries holding the newspaper",
+      "camera": "still"
+     },
+     {
+      "t": "0:33",
+      "shot": "close-up",
+      "place": "ticket box",
+      "who": "collection of tickets",
+      "action": "Montage of 10 years worth of seat 7 tickets",
+      "camera": "pan"
+     },
+     {
+      "t": "0:35",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar and schoolgirl",
+      "action": "Shankar hands seat 7 ticket to a young schoolgirl so no one else gets stranded",
+      "camera": "still"
+     },
+     {
+      "t": "0:38",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar",
+      "action": "Calendar shows 'Aakhri Din 31' as Shankar salutes on his last day",
+      "camera": "still"
+     },
+     {
+      "t": "0:40",
+      "shot": "medium",
+      "place": "bus stop",
+      "who": "Amma",
+      "action": "An elderly woman boards the bus with a walking stick",
+      "camera": "still"
+     },
+     {
+      "t": "0:42",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Amma",
+      "action": "Amma walks straight and sits on seat number 7",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:44",
+      "shot": "close-up",
+      "place": "bus interior",
+      "who": "Shankar",
+      "action": "Shankar's hands tremble as he holds the ticket machine in tears",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:46",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar",
+      "action": "Shankar cries out 'Amma, mujhe maaf kar do'",
+      "camera": "still"
+     },
+     {
+      "t": "0:48",
+      "shot": "close-up",
+      "place": "bus aisle",
+      "who": "Amma and Shankar's hands",
+      "action": "Amma places a 5-rupee coin on Shankar's palm",
+      "camera": "still"
+     },
+     {
+      "t": "0:51",
+      "shot": "medium",
+      "place": "bus interior",
+      "who": "Shankar and Amma",
+      "action": "Shankar breaks down and falls at Amma's feet crying",
+      "camera": "still"
+     },
+     {
+      "t": "0:54",
+      "shot": "close-up",
+      "place": "bus interior",
+      "who": "Amma",
+      "action": "Amma places her hand on Shankar's head smiling softly",
+      "camera": "still"
+     },
+     {
+      "t": "0:58",
+      "shot": "wide",
+      "place": "bus interior",
+      "who": "Shankar and Amma",
+      "action": "Shankar and Amma walk down the bus aisle together",
+      "camera": "pan"
+     }
+    ],
+    "why_watched": "Emotional redemption arc with a supernatural twist and powerful message about guilt and forgiveness.",
+    "plot_two_lines": "A bus conductor who once turned away a poor mother over five rupees spends ten years buying tickets for her empty seat out of guilt. On his retirement day, her spirit returns to pay the fare and forgive him.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -7110,6 +7966,7 @@
   "DOUwU06a-bU",
   "DYCx9julXKc",
   "DwkzSDLLZok",
+  "ENmCruqFoJQ",
   "GdcGdnY6nUM",
   "HYiwRHFsFdY",
   "LNUuyKG0-e8",
@@ -7119,10 +7976,12 @@
   "VBwNlD16Crw",
   "bWPjXORoZWs",
   "g61oACdjwro",
+  "jprK0S2axhM",
   "kqWEW4oznxY",
   "l15o4-5JriI",
   "lI7ec_itUEQ",
   "rM7ixpfaiN0",
+  "tLnD-h0o0nQ",
   "ulEuqnsUNCY",
   "v_8KJX-xWNI",
   "zBcCqfNWyiU"

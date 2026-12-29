@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 61
+  "stories": 66
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 46
+  "stories": 51
  },
  "mithu": {
   "motif": "low cello drone",
@@ -201,7 +201,7 @@
  },
  "dadu": {
   "motif": "eerie flute melody",
-  "stories": 3
+  "stories": 4
  },
  "indra": {
   "motif": "gentle santoor melody",
@@ -541,7 +541,7 @@
  },
  "haradhan": {
   "motif": "soft ghostly choir",
-  "stories": 7
+  "stories": 8
  },
  "shopper1": {
   "motif": "dark sitar drone",
@@ -637,7 +637,7 @@
  },
  "villagers": {
   "motif": "gentle santoor melody",
-  "stories": 2
+  "stories": 3
  },
  "shanto": {
   "motif": "bansuri flute soft",
@@ -741,7 +741,7 @@
  },
  "riya": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "auto driver": {
   "motif": "single piano note reverb",
@@ -785,7 +785,7 @@
  },
  "subal": {
   "motif": "slow harmonium chord",
-  "stories": 2
+  "stories": 3
  },
  "beena": {
   "motif": "soft ghostly choir",
@@ -997,7 +997,7 @@
  },
  "haren": {
   "motif": "distant temple bell",
-  "stories": 1
+  "stories": 2
  },
  "pritam": {
   "motif": "low cello drone",
@@ -1105,7 +1105,7 @@
  },
  "bikram": {
   "motif": "eerie flute melody",
-  "stories": 1
+  "stories": 2
  },
  "karuna": {
   "motif": "bansuri flute soft",
@@ -1117,6 +1117,34 @@
  },
  "charulata": {
   "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "falguni": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "morol": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "bhuvan": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "kalu": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "poran": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "bhoju": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "khoka": {
+  "motif": "slow harmonium chord",
   "stories": 1
  }
 }

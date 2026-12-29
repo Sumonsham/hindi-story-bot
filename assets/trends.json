@@ -1,146 +1,143 @@
 {
  "cartoon_bn": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "topics": [
-   "A remote village riverbank where a poor fisherman finds a talking golden fish that demands a bizarre daily sacrifice, testing his greed.",
-   "A dimly lit village courtyard in winter where a neglected youngest daughter-in-law discovers a magical cooking pot that exposes family lies.",
-   "An ancient banyan tree at the edge of a paddy field where a mischievous local ghost plays tricks on a proud landlord every full moon.",
-   "A bustling rural marketplace where a clever young court jester outwits a corrupt tax collector using only a basket of rotten mangoes.",
-   "A dark, rain-soaked village alley where an arrogant wealthy merchant refuses shelter to a weary traveler, leading to a sudden overnight curse.",
-   "A quiet courtyard of a mud-brick house where a dedicated grandmother secretly finishes her grandson's school project using an ancient folk riddle."
+   "A remote village in rural Bengal during a winter night, featuring a greedy village milkman and a mysterious shape-shifting fox that steals all the milk, with th",
+   "A bustling village marketplace in Bengal, featuring an honest young wooden-toy maker and a proud merchant, with the hook of a magical wooden doll that cries rea",
+   "A dense bamboo forest near a rural homestead, featuring two curious sibling children and a clever talking duck, with the hook of a hidden underground tunnel gua",
+   "An old ancestral courtyard in a Bengali village during a chilly winter morning, featuring a proud grandmother and her lazy grandson, with the hook of a cooking ",
+   "A misty riverbank at twilight in rural Bengal, featuring a village boatman and a mysterious traveler seeking a ride, with the hook of the passenger leaving behi",
+   "A traditional village schoolhouse under a banyan tree, featuring a strict village teacher and a mischievous student, with the hook of a magical slate that autom"
   ],
   "hashtags": [
-   "#BanglaMoralStories",
-   "#BengaliCartoon",
-   "#BanglaGolpo",
-   "#MoralStories",
-   "#BanglaAnimation",
-   "#GopalBhar",
+   "#BanglaCartoon",
+   "#BanglaMoralStory",
+   "#BengaliGhostStory",
    "#ThakurmarJhuli",
-   "#AnimatedStories",
-   "#BanglaCartoonNatok",
-   "#BengaliGhostStory"
+   "#GopalBhar",
+   "#BanglaGolpo",
+   "#AnimatedStory",
+   "#BhooterGolpo",
+   "#MoralStories",
+   "#KidsCartoon"
   ],
   "keywords": [
    "bangla moral stories",
-   "bengali cartoon story",
-   "bangla animated golpo",
+   "bengali ghost story cartoon",
+   "bangla cartoon golpo",
+   "bangla animated story",
    "gopal bhar new episode",
    "thakurmar jhuli golpo",
-   "bangla ghost story cartoon",
-   "bangla didibhai golpo",
-   "bengali fairy tales"
+   "bengali horror cartoon",
+   "bangla natok"
   ],
   "style": {
    "tags": [],
-   "hashtags": [],
-   "title_style": "Titles are moderately long and structured with vertical bars '|' to separate show names, episode numbers, and cast details. They use high-curiosity Bengali phrases related to relationships, moral lessons, and suspense, often highlighted with numbers or release years.",
-   "thumb_style": "Thumbnails feature multiple characters arranged in promotional poster layouts with high-contrast lighting and soft glowing backgrounds. Expressions range from warm smiles to dramatic side-glances, complemented by prominent floating episode badges and view counts in bold rectangular boxes.",
-   "thumb_text_style": "3 to 6 words of clean, bold Bengali or English text placed inside contrasting rectangular banners to highlight titles, episodes, or view counts."
+   "hashtags": []
   },
   "real": [
    {
     "id": "g61oACdjwro",
     "title": "Fire Ashar Golpo | Episode 26 | MM Kamal Raz | Basar | Totini | Faizul | New Series 2026",
-    "views": 10823927,
-    "age": "4d ago"
+    "views": 11472415,
+    "age": "5d ago"
    },
    {
     "id": "UhL53PmbbgY",
     "title": "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 18 | Niloy Alamgir | Heme | Preeti | Shahed |NAF",
-    "views": 6269414,
-    "age": "6d ago"
+    "views": 6446786,
+    "age": "7d ago"
    },
    {
     "id": "cQ-nuZsCJWY",
     "title": "আলাপ | Alap | Bangla Natok 2026 | Rohan & Pallabi | Moner Moto TV Video",
-    "views": 4498354,
-    "age": "5d ago"
-   },
-   {
-    "id": "DwkzSDLLZok",
-    "title": "পরীক্ষার আগে ১১০০ টাকা দেয় নাই চাচা, চাকরির পরে চায় ১০ লাখ | চাচার সোফা (পুরা গল্প)",
-    "views": 1992785,
-    "age": "7d ago"
-   },
-   {
-    "id": "DOUwU06a-bU",
-    "title": "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story",
-    "views": 1956110,
-    "age": "5d ago"
+    "views": 4880478,
+    "age": "6d ago"
    },
    {
     "id": "ALJL9PiyJQU",
     "title": "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story",
-    "views": 1934365,
-    "age": "5d ago"
-   },
-   {
-    "id": "3zMOr7Jh4S4",
-    "title": "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts",
-    "views": 1912971,
-    "age": "7d ago"
-   },
-   {
-    "id": "J1ctayLxins",
-    "title": "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation",
-    "views": 1497142,
-    "age": "7d ago"
-   },
-   {
-    "id": "jO76ZJSs1qw",
-    "title": "পাত্রী আমারে কইলো, \"একটু হাঁইটা দেখান তো\" | পাত্রী দেখার গল্প | আঠারো নম্বর বাড়ি (পর্ব ১-৩)",
-    "views": 1119310,
+    "views": 2122236,
     "age": "6d ago"
    },
    {
-    "id": "ctJk9OvkgsI",
-    "title": "Haunted Christmas Night | Horror Stories in Hindi | सच्ची कहानी | Khooni Monday E357🔥🔥🔥",
-    "views": 1074495,
-    "age": "7d ago"
+    "id": "DOUwU06a-bU",
+    "title": "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story",
+    "views": 1957677,
+    "age": "6d ago"
    },
    {
     "id": "hNXAxwYO3po",
     "title": "Take pride in your work. Just don't mistake it for the whole world #lesson #mindset #selfimprovement",
-    "views": 1068918,
-    "age": "5d ago"
+    "views": 1153446,
+    "age": "6d ago"
    },
    {
-    "id": "AhNiPIwGFFY",
-    "title": "Gopal Bhar 1101",
-    "views": 1023994,
-    "age": "7d ago"
-   },
-   {
-    "id": "xsniIRaBq6U",
-    "title": "Mother Crane Trapped, Three Chicks Waiting at Home | The Return of Mother Crane | Bengali Cartoon...",
-    "views": 919748,
-    "age": "7d ago"
-   },
-   {
-    "id": "yTi7kQNjiQ8",
-    "title": "ভরা রাজসভায় মন্ত্রীকে গ্রেফতার করলেন গোপাল দাদা | Gopal Bhar | গোপালভাঁড় | New Episode 2026",
-    "views": 885059,
+    "id": "jO76ZJSs1qw",
+    "title": "পাত্রী আমারে কইলো, \"একটু হাঁইটা দেখান তো\" | পাত্রী দেখার গল্প | আঠারো নম্বর বাড়ি (পর্ব ১-৩)",
+    "views": 1130609,
     "age": "7d ago"
    },
    {
     "id": "LhX8zZjQBtw",
     "title": "একটু পানি চাইতে এসে সব পানি নিয়ে গেল 😱 |Bangla Moral Story",
-    "views": 831235,
+    "views": 880663,
+    "age": "5d ago"
+   },
+   {
+    "id": "tDhvMCforX4",
+    "title": "সেই বিড়ালটা | হাড় কাঁপানো ভয়ের গল্প | Bengali Horror Stories | Vuther Golpo | Bhoot Ghar",
+    "views": 744277,
+    "age": "6d ago"
+   },
+   {
+    "id": "OSzqtSiJYxU",
+    "title": "Bangla Ghost Cartoon Ep 22 #ghostcartoon #horror #horrorstories",
+    "views": 723870,
+    "age": "6d ago"
+   },
+   {
+    "id": "04hU6RsvmQE",
+    "title": "লোভী শেয়াল ও বুদ্ধিমান হাঁসের গল্প | Duck And Fox | Bangla Animal Story | Animated Story",
+    "views": 694916,
+    "age": "7d ago"
+   },
+   {
+    "id": "YeQdtks3UEE",
+    "title": "উদ্দেশ্যে | Gopal Bhar (Bengali) | Double Gopal",
+    "views": 692816,
+    "age": "2d ago"
+   },
+   {
+    "id": "CooIHcXzgCQ",
+    "title": "দাদুবাড়িতে শীতের পিকনিক | Bangla Cartoon Golpo | Bengali Village Story | গল্প কন্যা",
+    "views": 692011,
     "age": "4d ago"
+   },
+   {
+    "id": "LCDBGzRIPFQ",
+    "title": "তেলে জল | Gopal Bhar Trending | Best Episodes",
+    "views": 641710,
+    "age": "6d ago"
+   },
+   {
+    "id": "8FtR5nS_NBU",
+    "title": "The Ghost with Backward Feet! 😱 | Bangla Horror Story | Bengali Ghost Story #Shorts",
+    "views": 630761,
+    "age": "5d ago"
    }
   ],
   "youtube_top": [
-   "Fire Ashar Golpo | Episode 26 | MM Kamal Raz | Basar | Totini | Faizul | New Series 2026 (10,823,927)",
-   "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 18 | Niloy Alamgir | Heme | Preeti | Shahed |NAF (6,269,414)",
-   "আলাপ | Alap | Bangla Natok 2026 | Rohan & Pallabi | Moner Moto TV Video (4,498,354)",
-   "পরীক্ষার আগে ১১০০ টাকা দেয় নাই চাচা, চাকরির পরে চায় ১০ লাখ | চাচার সোফা (পুরা গল্প) (1,992,785)",
-   "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story (1,956,110)",
-   "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story (1,934,365)",
-   "\"ক'দিন থাকবি?\" বাপের বাড়ি এসে প্রথম প্রশ্ন | Bangla Animation Story #shorts (1,912,971)",
-   "Krishna Caught Eating Butter by Maa Kali! 🧈❄️  #shorts #krishna #maakali #fuunyshorts #3danimation (1,497,142)",
-   "পাত্রী আমারে কইলো, \"একটু হাঁইটা দেখান তো\" | পাত্রী দেখার গল্প | আঠারো নম্বর বাড়ি (পর্ব ১-৩) (1,119,310)",
-   "Haunted Christmas Night | Horror Stories in Hindi | सच्ची कहानी | Khooni Monday E357🔥🔥🔥 (1,074,495)"
+   "Fire Ashar Golpo | Episode 26 | MM Kamal Raz | Basar | Totini | Faizul | New Series 2026 (11,472,415)",
+   "Prothom Premer Golpo | প্রথম প্রেমের গল্প | Episode 18 | Niloy Alamgir | Heme | Preeti | Shahed |NAF (6,446,786)",
+   "আলাপ | Alap | Bangla Natok 2026 | Rohan & Pallabi | Moner Moto TV Video (4,880,478)",
+   "মুরগি চোর দুই পেয়ে শিয়াল! আসল চোর কে? | Bangla Animated Mystery Story | Bengali Ghost Story (2,122,236)",
+   "সততার কাঠেই আসল বরকত! 😲 একই পরিবারের ৩টা পরীক্ষা | Bangla Moral Story (1,957,677)",
+   "Take pride in your work. Just don't mistake it for the whole world #lesson #mindset #selfimprovement (1,153,446)",
+   "পাত্রী আমারে কইলো, \"একটু হাঁইটা দেখান তো\" | পাত্রী দেখার গল্প | আঠারো নম্বর বাড়ি (পর্ব ১-৩) (1,130,609)",
+   "একটু পানি চাইতে এসে সব পানি নিয়ে গেল 😱 |Bangla Moral Story (880,663)",
+   "সেই বিড়ালটা | হাড় কাঁপানো ভয়ের গল্প | Bengali Horror Stories | Vuther Golpo | Bhoot Ghar (744,277)",
+   "Bangla Ghost Cartoon Ep 22 #ghostcartoon #horror #horrorstories (723,870)"
   ],
   "from": "youtube"
  },

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D TV Cartoon Golden-lit Stone Paved Courtyard -->
+  <g id="courtyard-stones">
+    
+    <!-- Base Fill Layer (Deep Moss/Earth Background) -->
+    <path d="M 0 400 L 0 200 L 400 200 L 400 400 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Row 1 (Back - Smallest stones) -->
+    <!-- Stone 1-1 -->
+    <path d="M 0 200 L 65 200 L 55 240 L 0 240 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 10 208 L 55 208 M 15 224 L 45 224" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 1-2 -->
+    <path d="M 65 200 L 135 200 L 125 240 L 55 240 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 75 208 L 125 208" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 1-3 -->
+    <path d="M 135 200 L 210 200 L 200 240 L 125 240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 145 208 L 200 208 M 140 220 L 195 225" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 1-4 -->
+    <path d="M 210 200 L 285 200 L 275 240 L 200 240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 220 208 L 275 208" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 1-5 -->
+    <path d="M 285 200 L 350 200 L 340 240 L 275 240 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 295 208 L 340 208" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 1-6 -->
+    <path d="M 350 200 L 400 200 L 400 240 L 340 240 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 360 208 L 390 208" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 2 (Medium-back) -->
+    <!-- Stone 2-1 -->
+    <path d="M 0 240 L 55 240 L 45 285 L 0 285 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 8 248 L 48 248 M 12 265 L 38 265" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 2-2 -->
+    <path d="M 55 240 L 125 240 L 115 285 L 45 285 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 65 248 L 115 248 M 70 262 L 105 262" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 2-3 -->
+    <path d="M 125 240 L 200 240 L 185 285 L 115 285 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 135 248 L 190 248 M 140 266 L 175 266" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 2-4 -->
+    <path d="M 200 240 L 275 240 L 260 285 L 185 285 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 210 248 L 265 248 M 215 264 L 250 264" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 2-5 -->
+    <path d="M 275 240 L 340 240 L 330 285 L 260 285 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 285 248 L 330 248 M 290 264 L 320 264" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 2-6 -->
+    <path d="M 340 240 L 400 240 L 400 285 L 330 285 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 350 248 L 390 248 M 355 264 L 385 264" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 3 (Medium-front) -->
+    <!-- Stone 3-1 -->
+    <path d="M 0 285 L 45 285 L 35 340 L 0 340 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 8 295 L 38 295 M 10 315 L 30 315" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 3-2 -->
+    <path d="M 45 285 L 115 285 L 100 340 L 35 340 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 55 295 L 105 295 M 65 315 L 90 315" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 3-3 -->
+    <path d="M 115 285 L 185 285 L 170 340 L 100 340 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 125 295 L 175 295 M 130 312 L 160 312" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 3-4 -->
+    <path d="M 185 285 L 260 285 L 245 340 L 170 340 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 195 295 L 250 295 M 205 315 L 235 315" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 3-5 -->
+    <path d="M 260 285 L 330 285 L 315 340 L 245 340 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 270 295 L 320 295 M 280 315 L 305 315" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 3-6 -->
+    <path d="M 330 285 L 400 285 L 400 340 L 315 340 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 340 295 L 390 295 M 350 315 L 380 315" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Row 4 (Foreground - Largest stones) -->
+    <!-- Stone 4-1 -->
+    <path d="M 0 340 L 35 340 L 25 400 L 0 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 5 352 L 25 352 M 8 375 L 20 375" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 4-2 -->
+    <path d="M 35 340 L 100 340 L 85 400 L 25 400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 45 352 L 90 352 M 55 375 L 75 375" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 4-3 -->
+    <path d="M 100 340 L 170 340 L 155 400 L 85 400 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 112 352 L 158 352 M 120 375 L 145 375" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 4-4 -->
+    <path d="M 170 340 L 245 340 L 230 400 L 155 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 182 352 L 232 352 M 190 375 L 215 375" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 4-5 -->
+    <path d="M 245 340 L 315 340 L 300 400 L 230 400 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 255 352 L 305 352 M 265 375 L 290 375" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Stone 4-6 -->
+    <path d="M 315 340 L 400 340 L 400 400 L 300 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6"/>
+    <path d="M 325 352 L 390 352 M 340 375 L 375 375" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Organic Mossy Patches between stones (Cartoon style) -->
+    <path d="M 55 240 Q 60 235 65 242 Q 58 245 55 240 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 125 240 Q 130 232 138 240 Q 128 244 125 240 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 200 240 Q 206 236 212 241 Q 204 246 200 240 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 115 285 Q 122 280 128 286 Q 120 290 115 285 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 185 285 Q 192 279 198 286 Q 190 291 185 285 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 100 340 Q 108 335 115 342 Q 106 346 100 340 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 170 340 Q 178 336 185 342 Q 175 347 170 340 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 245 340 Q 252 336 260 341 Q 250 346 245 340 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="bg-altar-garland">
+    <!-- STONE ALTAR BASE -->
+    <!-- Altar background/shadow base -->
+    <path d="M50 390 L350 390 L340 330 L60 330 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Altar upper block -->
+    <path d="M40 330 L360 330 L350 260 L50 260 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade right side altar upper -->
+    <path d="M220 330 L360 330 L350 260 L220 260 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Altar top surface -->
+    <polygon points="30,260 370,260 350,240 50,240" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="200,260 370,260 350,240 200,240" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Altar carved brick lines and details -->
+    <line x1="100" y1="330" x2="110" y2="390" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="200" y1="330" x2="200" y2="390" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="330" x2="290" y2="390" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    
+    <line x1="120" y1="260" x2="130" y2="330" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="240" y1="260" x2="250" y2="330" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- HIBISCUS GARLAND (Swag hanging across the altar front) -->
+    <!-- Garland string / sagging line shadow -->
+    <path d="M 50 250 Q 200 350 350 250" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Mango leaves / Green leaves mixed in garland -->
+    <!-- Left side leaves -->
+    <path d="M 60 255 Q 50 280 75 290 Q 75 265 60 255 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 80 270 Q 75 300 100 305 Q 100 280 80 270 Z" fill="#1d361d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 105 285 Q 105 315 130 315 Q 125 290 105 285 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Right side leaves -->
+    <path d="M 340 255 Q 350 280 325 290 Q 325 265 340 255 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 320 270 Q 325 300 300 305 Q 300 280 320 270 Z" fill="#1d361d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 295 285 Q 295 315 270 315 Q 275 290 295 285 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 250 298 Q 255 328 230 325 Q 235 300 250 298 Z" fill="#1d361d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Crimson Hibiscus Flowers (Fresh red/orange #e87b35 with cel-shading) -->
+    <!-- Flower 1 (Left) -->
+    <g id="hibiscus-1">
+      <path d="M 75 262 Q 60 240 85 235 Q 95 250 75 262 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 85 265 Q 90 240 110 255 Q 100 270 85 265 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 90 275 Q 110 280 105 300 Q 85 290 90 275 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 75 270 Q 55 275 60 295 Q 80 290 75 270 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Petal center / stamen -->
+      <circle cx="85" cy="270" r="6" fill="#e87b35" stroke="#1b1410" stroke-width="3"/>
+      <path d="M 85 270 L 95 260" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="97" cy="258" r="3" fill="#1b1410"/>
+    </g>
+
+    <!-- Flower 2 (Mid-Left) -->
+    <g id="hibiscus-2">
+      <path d="M 125 292 Q 110 270 135 265 Q 145 280 125 292 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 135 295 Q 140 270 160 285 Q 150 300 135 295 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 140 305 Q 160 310 155 330 Q 135 320 140 305 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 125 300 Q 105 305 110 325 Q 130 320 125 300 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="135" cy="300" r="6" fill="#e87b35" stroke="#1b1410" stroke-width="3"/>
+      <path d="M 135 300 L 145 290" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="147" cy="288" r="3" fill="#1b1410"/>
+    </g>
+
+    <!-- Flower 3 (Center - Lowest point of garland) -->
+    <g id="hibiscus-3">
+      <path d="M 190 322 Q 175 300 200 295 Q 210 310 190 322 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 200 325 Q 205 300 225 315 Q 215 330 200 325 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 205 335 Q 225 340 220 360 Q 200 350 205 335 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 190 330 Q 170 335 175 355 Q 195 350 190 330 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="200" cy="330" r="6" fill="#e87b35" stroke="#1b1410" stroke-width="3"/>
+      <path d="M 200 330 L 210 320" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="212" cy="318" r="3" fill="#1b1410"/>
+    </g>
+
+    <!-- Flower 4 (Mid-Right) -->
+    <g id="hibiscus-4">
+      <path d="M 255 298 Q 240 276 265 271 Q 275 286 255 298 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 265 301 Q 270 276 290 291 Q 280 306 265 301 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 270 311 Q 290 316 285 336 Q 265 326 270 311 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 255 306 Q 235 311 240 331 Q 260 326 255 306 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="265" cy="306" r="6" fill="#e87b35" stroke="#1b1410" stroke-width="3"/>
+      <path d="M 265 306 L 275 296" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="277" cy="294" r="3" fill="#1b1410"/>
+    </g>
+
+    <!-- Flower 5 (Right) -->
+    <g id="hibiscus-5">
+      <path d="M 310 262 Q 295 240 320 235 Q 330 250 310 262 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 320 265 Q 325 240 345 255 Q 335 270 320 265 Z" fill="#e87b35" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 325 275 Q 345 280 340 300 Q 320 290 325 275 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 310 270 Q 290 275 295 295 Q 315 290 310 270 Z" fill="#c2591e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="320" cy="270" r="6" fill="#e87b35" stroke="#1b1410" stroke-width="3"/>
+      <path d="M 320 270 L 330 260" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="332" cy="258" r="3" fill="#1b1410"/>
+    </g>
+
+    <!-- Additional background foliage peeking behind the altar -->
+    <path d="M 20 250 Q 10 220 35 210 Q 40 235 20 250 Z" fill="#1d361d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 35 245 Q 30 215 55 205 Q 65 230 35 245 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 370 250 Q 380 220 355 210 Q 350 235 370 250 Z" fill="#1d361d" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 355 245 Q 360 215 335 205 Q 325 230 355 245 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

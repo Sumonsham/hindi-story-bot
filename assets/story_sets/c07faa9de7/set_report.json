@@ -1,0 +1,57 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 3,
+   "place": "Tarapith Ashram courtyard near Dwarka river",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Panchamundi seat facing Tara Temple",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Dwarka Riverbank Ashram Tarapith",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Tarapith temple courtyard",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "Tarapith Temple complex glowing in golden sunset light",
+   "hour": 18.2,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 18,
+  "procedural": 20
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/c07faa9de7",
+ "vehicles": [],
+ "props": [
+  "brass puja thali",
+  "red hibiscus flowers (jaba)",
+  "earthen diya (pradeep)",
+  "iron chimta trident",
+  "dhunachi incense burner",
+  "copper kamandalu",
+  "conch shell (shankha)",
+  "brass temple bell"
+ ],
+ "reference": false
+}

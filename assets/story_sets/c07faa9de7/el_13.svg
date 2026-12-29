@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bg-elements">
+    <!-- Base background foliage / ground patches -->
+    <path d="M 0 350 Q 50 320 100 340 T 200 330 T 300 350 T 400 330 L 400 400 L 0 400 Z" fill="#1d361d" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0 370 Q 70 350 150 365 T 300 360 T 400 365 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Left Brick Stack -->
+    <!-- Brick base/shadows -->
+    <polygon points="30,400 30,320 130,335 130,400" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Individual bricks (stacked) -->
+    <!-- Row 1 (bottom) -->
+    <rect x="35" y="375" width="42" height="20" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="80" y="375" width="45" height="20" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <!-- Row 2 -->
+    <rect x="33" y="352" width="30" height="21" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <rect x="66" y="352" width="35" height="21" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="104" y="352" width="23" height="21" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Row 3 (top of stack) -->
+    <rect x="35" y="330" width="38" height="20" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="76" y="330" width="48" height="20" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Right Brick Stack -->
+    <polygon points="260,400 260,330 370,320 370,400" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Row 1 (bottom) -->
+    <rect x="265" y="375" width="48" height="20" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <rect x="316" y="375" width="48" height="20" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Row 2 -->
+    <rect x="268" y="352" width="35" height="21" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="306" y="352" width="40" height="21" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <rect x="349" y="352" width="18" height="21" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Row 3 (top of stack) -->
+    <rect x="265" y="330" width="44" height="20" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <rect x="312" y="330" width="52" height="20" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Left Pradip (Clay Lamp on Left Bricks) -->
+    <!-- Lamp body base -->
+    <path d="M 50 330 Q 80 300 110 330 Q 95 345 65 345 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Lamp rim / opening -->
+    <ellipse cx="80" cy="327" rx="30" ry="9" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <!-- Oil surface inside rim -->
+    <ellipse cx="80" cy="328" rx="23" ry="5" fill="#e87b35" stroke="#1b1410" stroke-width="4" />
+    <!-- Wick & Flame -->
+    <path d="M 77 325 L 83 318" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <!-- Flame outer -->
+    <path d="M 80 318 Q 72 305 80 292 Q 88 305 80 318 Z" fill="#e87b35" stroke="#1b1410" stroke-width="5" />
+    <!-- Flame inner detail (cel-shade) -->
+    <path d="M 80 315 Q 76 307 80 298 Q 84 307 80 315 Z" fill="#cdb592" stroke="none" />
+
+    <!-- Right Pradip (Clay Lamp on Right Bricks) -->
+    <!-- Lamp body base -->
+    <path d="M 285 330 Q 315 300 345 330 Q 330 345 300 345 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Lamp rim / opening -->
+    <ellipse cx="315" cy="327" rx="30" ry="9" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <!-- Oil surface inside rim -->
+    <ellipse cx="315" cy="328" rx="23" ry="5" fill="#e87b35" stroke="#1b1410" stroke-width="4" />
+    <!-- Wick & Flame -->
+    <path d="M 312 325 L 318 318" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <!-- Flame outer -->
+    <path d="M 315 318 Q 307 305 315 292 Q 323 305 315 318 Z" fill="#e87b35" stroke="#1b1410" stroke-width="5" />
+    <!-- Flame inner detail (cel-shade) -->
+    <path d="M 315 315 Q 311 307 315 298 Q 319 307 315 315 Z" fill="#cdb592" stroke="none" />
+
+    <!-- Foreground decorative foliage tufts (matching cartoon style) -->
+    <path d="M 120 400 Q 125 370 140 360 Q 145 390 135 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 135 400 Q 145 365 160 355 Q 165 385 150 400 Z" fill="#1d361d" stroke="#1b1410" stroke-width="5" />
+    
+    <path d="M 230 400 Q 235 370 220 360 Q 215 390 225 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 215 400 Q 205 365 190 355 Q 185 385 200 400 Z" fill="#1d361d" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Additional background leaf elements to fill space -->
+    <path d="M 10 400 Q 5 350 25 340 Q 35 380 20 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 380 400 Q 390 350 370 340 Q 360 380 375 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  </g>
+</svg>

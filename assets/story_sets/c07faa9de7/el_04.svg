@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="dwarka-river-bank">
+    <!-- River Water Background Base (Day Sky/Water reflection tone #ffbb66 mixed with river green) -->
+    <path d="M 0 180 Q 200 170 400 190 L 400 400 L 0 400 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Distant opposite bank slip -->
+    <path d="M 0 190 Q 200 175 400 195 L 400 215 L 0 215 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- River Water Ripples -->
+    <path d="M 50 250 Q 90 240 130 250" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220 280 Q 270 270 320 280" fill="none" stroke="#1b1410" stroke-width="4" />
+    <path d="M 100 330 Q 150 320 200 330" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Main Sloping Mud Riverbank (Right to Left slope typical of Dwarka river) -->
+    <path d="M 0 215 Q 180 200 400 240 L 400 400 L 0 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+
+    <!-- Mud Bank Cel-Shading / Terraced Layers -->
+    <path d="M 120 400 Q 220 320 400 310 L 400 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <path d="M 280 400 Q 340 370 400 365 L 400 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Grass Patches on Bank (Top Edge) -->
+    <path d="M 0 215 L 20 205 L 30 218 L 45 202 L 60 217 L 80 200 L 95 218 L 115 204 L 130 220 L 150 205 L 170 222 L 190 208 L 210 225 L 235 212 L 260 230 L 290 218 L 320 235 L 360 224 L 400 240 L 400 255 L 0 255 Z" fill="#33612f" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Grass Cel-Shading / Details -->
+    <path d="M 20 205 L 25 240 L 35 242 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 60 217 L 70 245 L 85 248 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 130 220 L 140 255 L 155 255 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 210 225 L 220 260 L 235 260 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 320 235 L 330 275 L 350 275 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Bush cluster mid bank -->
+    <path d="M 240 290 Q 230 260 260 255 Q 280 240 305 255 Q 335 250 340 275 Q 360 290 340 310 Q 300 320 260 310 Z" fill="#33612f" stroke="#1b1410" stroke-width="5" />
+    <path d="M 260 270 Q 280 255 300 270 Q 320 280 305 300 Q 270 310 260 270 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wooden Mooring Peg / Stake driven into bank -->
+    <polygon points="170,300 185,295 190,340 175,345" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <line x1="172" y1="305" x2="187" y2="300" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Small Wooden Country Boat Moored (Flat 2D Cartoon Style) -->
+    <!-- Mooring Rope tied from peg to boat -->
+    <path d="M 180 320 Q 140 335 115 305" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Boat Hull (Traditional Bengali Nouka) -->
+    <path d="M 60 320 L 110 300 L 190 315 L 210 355 C 210 355 130 370 75 355 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Boat Hull Shadow/Plank line -->
+    <path d="M 75 330 L 110 315 L 180 325 L 195 348 C 195 348  130 358  85 348 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Boat Inside / Interior Bench -->
+    <line x1="115" y1="310" x2="125" y2="335" stroke="#1b1410" stroke-width="4" />
+    <line x1="155" y1="318" x2="165" y2="343" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Separate distinct reeds / Kans grass (Kash phul stalks) on the left bank -->
+    <path d="M 40 240 L 30 140" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 50 242 L 45 155" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 60 245 L 70 160" fill="none" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Reeds Feathery Tops (Kash Phul) -->
+    <ellipse cx="30" cy="135" rx="6" ry="18" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="45" cy="150" rx="5" ry="15" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="70" cy="155" rx="6" ry="16" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional foreground tufts of grass -->
+    <path d="M 120 370 L 125 350 L 133 372" fill="#33612f" stroke="#1b1410" stroke-width="4" />
+    <path d="M 130 373 L 138 355 L 145 375" fill="#33612f" stroke="#1b1410" stroke-width="4" />
+    <path d="M 310 340 L 318 320 L 325 342" fill="#33612f" stroke="#1b1410" stroke-width="4" />
+    <path d="M 322 343 L 332 325 L 338 345" fill="#33612f" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

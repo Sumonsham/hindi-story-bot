@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Dwarka River Water Element for Bengali 2D TV Cartoon -->
+  <g id="river-water-element">
+    
+    <!-- River Bank / Earth Foundation (Left and Right) -->
+    <!-- Left Bank -->
+    <path d="M0,280 L80,290 L120,320 L100,400 L0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M0,280 L75,290 L110,320 L95,380 L0,380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Left Bank Grass Tufts -->
+    <path d="M40,295 Q45,275 55,290" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M70,302 Q78,285 85,305" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="15,310 25,285 30,312" fill="#3d7e2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="85,325 95,300 102,328" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Right Bank -->
+    <path d="M400,260 L320,275 L280,310 L300,400 L400,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M400,260 L325,275 L290,310 L310,380 L400,380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Right Bank Grass Tufts -->
+    <path d="M330,278 Q338,258 345,280" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="360,270 372,245 378,275" fill="#3d7e2e" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="300,305 312,280 318,310" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Sandy River Bed / Shallows (Muddy Ochre Tone) -->
+    <path d="M90,340 C150,325 250,325 310,340 C330,350 340,400 340,400 L60,400 C60,400 70,350 90,340 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade on Sand -->
+    <path d="M100,360 C150,350 240,350 300,360 C305,370 310,400 310,400 L90,400 C90,400 95,370 100,360 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Main Flowing River Water (Bright Blue with Cel-shade) -->
+    <!-- Base Water Shape -->
+    <path d="M75,250 C150,230 250,230 325,250 C300,310 280,350 250,360 C190,375 140,350 100,320 C85,295 78,270 75,250 Z" fill="#3a9bdc" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Water Cel-Shade (Darker Blue Tone for depth) -->
+    <path d="M105,270 C160,255 240,255 295,270 C280,315 260,340 235,348 C185,360 145,340 120,320 C110,300 107,285 105,270 Z" fill="#287bc4" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Soft White Ripple Outlines & Waves -->
+    <!-- Wave 1 (Upper Left) -->
+    <path d="M110,265 Q130,250 155,265" fill="none" stroke="#fffae8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M110,265 Q130,250 155,265" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 10"/>
+
+    <!-- Wave 2 (Upper Right) -->
+    <path d="M220,255 Q250,242 275,260" fill="none" stroke="#fffae8" stroke-width="5" stroke-linecap="round"/>
+    
+    <!-- Wave 3 (Center Flow) -->
+    <path d="M140,290 Q170,275 205,290" fill="none" stroke="#fffae8" stroke-width="5" stroke-linecap="round"/>
+    
+    <!-- Wave 4 (Right Center) -->
+    <path d="M245,295 Q275,285 295,305" fill="none" stroke="#fffae8" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Wave 5 (Lower Center Curving) -->
+    <path d="M165,325 Q200,310 235,330" fill="none" stroke="#fffae8" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Small Splash / Ripple Loops (Cartoon Style) -->
+    <path d="M185,270 Q190,260 195,272" fill="none" stroke="#fffae8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M185,270 Q190,260 195,272" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/>
+
+    <path d="M220,315 Q225,305 230,317" fill="none" stroke="#fffae8" stroke-width="4" stroke-linecap="round"/>
+    
+    <path d="M130,305 Q138,295 142,308" fill="none" stroke="#fffae8" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Additional Rich Detail: Water Foam Patches near Banks -->
+    <circle cx="100" cy="285" r="8" fill="#fffae8" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="112" cy="278" r="5" fill="#fffae8" stroke="#1b1410" stroke-width="4"/>
+    
+    <circle cx="295" cy="280" r="7" fill="#fffae8" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="285" cy="290" r="5" fill="#fffae8" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Foreground Reed / Water Plant Elements (Left Bank Base) -->
+    <path d="M70,360 Q60,320 65,280" fill="none" stroke="#3d7e2e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M70,360 Q60,320 65,280" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 100"/>
+    
+    <path d="M85,370 Q80,335 90,300" fill="none" stroke="#4f7a4a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M85,370 Q80,335 90,300" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 100"/>
+
+    <!-- Foreground Reed / Water Plant Elements (Right Bank Base) -->
+    <path d="M325,350 Q335,310 325,270" fill="none" stroke="#3d7e2e" stroke-width="6" stroke-linecap="round"/>
+    <path d="M325,350 Q335,310 325,270" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 100"/>
+
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Row of clay dipas on a brick parapet for a Bengali 2D cartoon -->
+  <g id="brick-parapet-and-dipas">
+    
+    <!-- Base wall shadow/back layer -->
+    <path d="M 0,220 L 400,220 L 400,400 L 0,400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0,220 L 400,220 L 400,240 L 0,240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Brick pattern row 1 -->
+    <g fill="#7c5640" stroke="#1b1410" stroke-width="5">
+      <rect x="0" y="240" width="50" height="35" />
+      <rect x="50" y="240" width="50" height="35" />
+      <rect x="100" y="240" width="50" height="35" />
+      <rect x="150" y="240" width="50" height="35" />
+      <rect x="200" y="240" width="50" height="35" />
+      <rect x="250" y="240" width="50" height="35" />
+      <rect x="300" y="240" width="50" height="35" />
+      <rect x="350" y="240" width="50" height="35" />
+    </g>
+
+    <!-- Brick pattern row 2 (offset) -->
+    <g fill="#b0906c" stroke="#1b1410" stroke-width="5">
+      <rect x="-25" y="275" width="50" height="35" />
+      <rect x="25" y="275" width="50" height="35" />
+      <rect x="75" y="275" width="50" height="35" />
+      <rect x="125" y="275" width="50" height="35" />
+      <rect x="175" y="275" width="50" height="35" />
+      <rect x="225" y="275" width="50" height="35" />
+      <rect x="275" y="275" width="50" height="35" />
+      <rect x="325" y="275" width="50" height="35" />
+      <rect x="375" y="275" width="50" height="35" />
+    </g>
+
+    <!-- Brick pattern row 3 -->
+    <g fill="#7c5640" stroke="#1b1410" stroke-width="5">
+      <rect x="0" y="310" width="50" height="35" />
+      <rect x="50" y="310" width="50" height="35" />
+      <rect x="100" y="310" width="50" height="35" />
+      <rect x="150" y="310" width="50" height="35" />
+      <rect x="200" y="310" width="50" height="35" />
+      <rect x="250" y="310" width="50" height="35" />
+      <rect x="300" y="310" width="50" height="35" />
+      <rect x="350" y="310" width="50" height="35" />
+    </g>
+
+    <!-- Brick pattern row 4 -->
+    <g fill="#b0906c" stroke="#1b1410" stroke-width="5">
+      <rect x="-25" y="345" width="50" height="55" />
+      <rect x="25" y="345" width="50" height="55" />
+      <rect x="75" y="345" width="50" height="55" />
+      <rect x="125" y="345" width="50" height="55" />
+      <rect x="175" y="345" width="50" height="55" />
+      <rect x="225" y="345" width="50" height="55" />
+      <rect x="275" y="345" width="50" height="55" />
+      <rect x="325" y="345" width="50" height="55" />
+      <rect x="375" y="345" width="50" height="55" />
+    </g>
+
+    <!-- Parapet top ledge -->
+    <path d="M -10,205 C 100,195 300,195 410,205 L 410,220 L -10,220 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+    <path d="M -10,215 C 100,205 300,205 410,215 L 410,220 L -10,220 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Foliage creeping at the base -->
+    <path d="M 0,400 L 0,370 C 20,360 40,380 60,365 C 80,350 90,380 120,360 C 150,340 160,380 200,365 C 240,350 260,390 290,360 C 320,330 350,370 400,350 L 400,400 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0,400 L 0,385 C 15,375 30,390 50,380 C 70,370 100,390 130,375 C 160,360 190,385 220,375 C 250,365 280,390 310,375 C 340,360 370,380 400,370 L 400,400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" />
+
+    <!-- DIPAS (Clay Earthen Oil Lamps) -->
+    <!-- Dipa 1 (x = 60) -->
+    <g transform="translate(60, 185)">
+      <ellipse cx="0" cy="15" rx="16" ry="6" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+      <path d="M -15,15 C -15,28 15,28 15,15 C 15,15 -2,12 -15,15 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+      <path d="M -5,17 C -5,25 5,25 5,17 C 5,17 0,15 -5,17 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <path d="M 12,15 L 22,12 L 15,18 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+      <path d="M 1,13 L 1,4 C 5,2 3,-4 0,-7 C -3,-4 -5,2 -1,4 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+    <!-- Dipa 2 (x = 140) -->
+    <g transform="translate(140, 180)">
+      <ellipse cx="0" cy="15" rx="17" ry="6" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+      <path d="M -16,15 C -16,29 16,29 16,15 C 16,15 -2,12 -16,15 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+      <path d="M -5,18 C -5,26 5,26 5,18 C 5,18 0,16 -5,18 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+      <path d="M -13,15 L -22,11 L -15,18 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <path d="M 0,13 L 0,3 C 4,1 2,-6 0,-9 C -2,-6 -4,1 0,3 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+    <!-- Dipa 3 (x = 220) -->
+    <g transform="translate(220, 183)">
+      <ellipse cx="0" cy="15" rx="16" ry="6" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+      <path d="M -15,15 C -15,28 15,28 15,15 C 15,15 -2,12 -15,15 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+      <path d="M -5,17 C -5,25 5,25 5,17 C 5,17 0,15 -5,17 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <path d="M 12,15 L 22,12 L 15,18 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+      <path d="M 1,13 L 1,5 C 5,3 3,-3 0,-6 C -3,-3 -5,3 -1,5 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+    <!-- Dipa 4 (x = 300) -->
+    <g transform="translate(300, 181)">
+      <ellipse cx="0" cy="15" rx="17" ry="6" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+      <path d="M -16,15 C -16,29 16,29 16,15 C 16,15 -2,12 -16,15 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" />
+      <path d="M -5,18 C -5,26 5,26 5,18 C 5,18 0,16 -5,18 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+      <path d="M -13,15 L -22,11 L -15,18 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+      <path d="M 0,13 L 0,4 C 4,2 2,-5 0,-8 C -2,-5 -4,2 0,4 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="4" />
+    </g>
+
+  </g>
+</svg>

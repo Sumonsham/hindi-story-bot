@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Temple Brass Pinnacle Kalasha (Bengali 2D TV Cartoon Style) -->
+  <g id="temple-kalasha">
+    
+    <!-- Base Temple Roof Top / Amalaka Platform -->
+    <path d="M 80,400 L 120,330 L 280,330 L 320,400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 120,330 L 140,300 L 260,300 L 280,330 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel shade on roof base -->
+    <path d="M 120,330 L 140,300 L 200,300 L 180,400 L 80,400 Z" fill="#5e4636" opacity="0.4"/>
+
+    <!-- Main Kalasha Bulbous Base / Kumbha -->
+    <path d="M 160,300 C 140,270 140,230 170,210 L 230,210 C 260,230 260,270 240,300 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Kalasha Shadow / Cel-shade -->
+    <path d="M 200,210 C 230,230 260,270 240,300 C 240,300 220,300 200,280 C 190,270 185,250 185,210 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Mango Leaves Ring (Pallav) around Kalasha Neck -->
+    <path d="M 175,210 Q 200,225 225,210 L 235,190 Q 200,200 165,190 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Individual Mango Leaves pointing out -->
+    <path d="M 165,190 Q 140,180 130,195 Q 140,210 165,210 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 235,190 Q 260,180 270,195 Q 260,210 235,210 Z" fill="#2d4d23" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 185,195 Q 170,170 190,165 Q 205,180 195,200 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 215,195 Q 230,170 210,165 Q 195,180 205,200 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Kalasha Neck -->
+    <path d="M 180,190 L 180,165 L 220,165 L 220,190 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200,165 L 200,190 L 220,190 L 220,165 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Kalasha Rim / Mouth -->
+    <path d="M 170,165 Q 200,155 230,165 L 225,150 Q 200,140 175,150 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Upper Dome / Amalaka & Disc Rings -->
+    <path d="M 185,140 L 215,140 L 220,125 L 180,125 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 180,125 L 220,125 L 225,110 L 175,110 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Golden Finial Base & Spire (Tricula / Chakra base) -->
+    <path d="M 190,110 L 210,110 L 215,80 L 185,80 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200,110 L 200,80 L 215,80 L 215,110 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Tall Golden Spire / Tip -->
+    <path d="M 195,80 L 205,80 L 208,20 L 200,10 L 192,20 Z" fill="#ffb04f" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Intense Sunset Ray Reflection on Spire -->
+    <path d="M 200,10 L 208,20 L 205,80 L 200,80 Z" fill="#ffffff" opacity="0.4"/>
+
+    <!-- Fluttering Red Triangular Flag (Dhwaja) -->
+    <path d="M 203,30 C 240,15 275,45 310,25 C 275,55 240,40 203,55 Z" fill="#d9381e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Flag Fold / Cel-shade detail -->
+    <path d="M 203,42 C 230,32 255,45 280,35 C 260,45 235,40 203,48 Z" fill="#a02010" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

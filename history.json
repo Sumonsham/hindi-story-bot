@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-10-19T03:09+00:00",
-  "category": "animal",
-  "title": "जादुई बुलबुले और नन्हा गप्पू हाथी 🐘",
-  "post_id": "1740856410338585",
-  "stats": {
-   "likes": 0,
-   "comments": 0,
-   "views": 0,
-   "checked": "2026-11-07T03:02+00:00"
-  }
- },
- {
   "date": "2026-10-19T05:44+00:00",
   "category": "moral",
   "title": "लालची चीकू और मीठे लड्डुओं की टोकरी 🐿️",
@@ -7100,13 +7088,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 78,
+   "views": 84,
    "length_s": 639,
-   "yt_views": 76,
-   "yt_avg_s": 57,
-   "yt_avg_pct": 9.0,
+   "yt_views": 79,
+   "yt_avg_s": 56,
+   "yt_avg_pct": 8.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-25T23:37+00:00"
+   "checked": "2026-12-29T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7147,11 +7135,11 @@
    "comments": 1,
    "views": 68,
    "length_s": 740,
-   "yt_views": 66,
+   "yt_views": 68,
    "yt_avg_s": 24,
-   "yt_avg_pct": 3.4,
+   "yt_avg_pct": 3.3,
    "yt_drop_at": 3,
-   "checked": "2026-12-25T23:37+00:00"
+   "checked": "2026-12-29T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7312,13 +7300,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 159,
+   "views": 160,
    "length_s": 880,
-   "yt_views": 159,
+   "yt_views": 160,
    "yt_avg_s": 109,
    "yt_avg_pct": 12.3,
    "yt_drop_at": 4,
-   "checked": "2026-12-25T23:37+00:00"
+   "checked": "2026-12-29T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7747,13 +7735,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 99,
+   "views": 110,
    "length_s": 784,
-   "yt_views": 33,
-   "yt_avg_s": 19,
-   "yt_avg_pct": 2.5,
-   "yt_drop_at": 5,
-   "checked": "2026-12-25T23:37+00:00"
+   "yt_views": 108,
+   "yt_avg_s": 54,
+   "yt_avg_pct": 6.9,
+   "yt_drop_at": 3,
+   "checked": "2026-12-29T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8378,6 +8366,12 @@
    "yt_views": 4,
    "yt_analytics_wait": true,
    "checked": "2026-12-28T22:46+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 24,
+   "at": "2026-12-29T07:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -8409,7 +8403,16 @@
   "youtube": "fwghnSZNk5w",
   "fb_reel": "1197230859961051",
   "fb_story": "1810346363403761",
-  "yt_short": "dRtEyZlPnhk"
+  "yt_short": "dRtEyZlPnhk",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 17,
+   "length_s": 932,
+   "yt_views": 17,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-29T07:33+00:00"
+  }
  },
  {
   "date": "2026-12-28T22:37+00:00",
@@ -8477,5 +8480,46 @@
   "youtube": "rhZj7tDdRq8",
   "fb_reel": "1907327783617562",
   "fb_story": "1493006412387261"
+ },
+ {
+  "date": "2026-12-29T10:44+00:00",
+  "lang": "bn",
+  "slot": "2026-12-29@19",
+  "pending_comments": [
+   {
+    "id": "2429517614516069",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=4654263901520988"
+   },
+   {
+    "id": "4654263901520988",
+    "text": "সাধক বামাক্ষ্যাপার এই মহিমান্বিত শেষ যাত্রা আপনার মন ছুঁয়ে গেল তো? জয় মা তারা লিখে জানান! 🌺\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2429517614516069",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/4654263901520988"
+   }
+  ],
+  "pub_off": 60,
+  "category": "bamakhepa",
+  "idea": "his last days and his passing",
+  "episode": 14,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১৪: সাধক মহাপ্রয়াণ 🌺",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অহংকারহীন, সরল ও শিশুসুলভ ভালোবাসাই ঈশ্বরলাভের শ্রেষ্ঠ পথ।",
+  "title_b": "তারাপীঠের সিদ্ধ সাধকের অন্তিম প্রয়াণ ও অনন্ত যাত্রা 🕉️",
+  "question_post": null,
+  "facebook": "4654263901520988",
+  "youtube": "qy-1GMfdW_g",
+  "fb_reel": "2429517614516069",
+  "fb_story": "1156792497254384",
+  "yt_short": "FuKamuTPjrQ"
  }
 ]

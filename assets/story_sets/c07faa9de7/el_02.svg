@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="ashram_mud_house">
+    <!-- Base shadow / ground patch -->
+    <path d="M 40,380 Q 200,350 360,380 Q 380,400 200,400 Q 20,400 40,380 Z" fill="#33612f" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Main Hut Walls (Whitewashed Mud Wall) -->
+    <path d="M 90,210 L 310,210 L 320,385 L 80,385 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Wall Cel-Shade (Right side shadow) -->
+    <path d="M 240,210 L 310,210 L 320,385 L 260,385 Z" fill="#bfa37e" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Whitewashed patches on mud wall (traditional Bengali rural look) -->
+    <path d="M 110,240 Q 140,235 150,280 Q 130,310 105,290 Z" fill="#fff5e6" stroke="#1b1410" stroke-width="4" />
+    <path d="M 275,250 Q 295,245 300,290 Q 280,320 265,280 Z" fill="#fff5e6" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Low Wooden Door -->
+    <path d="M 165,280 L 235,280 L 235,382 L 165,382 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <!-- Door Planks & Details -->
+    <line x1="200" y1="280" x2="200" y2="382" stroke="#1b1410" stroke-width="4" />
+    <circle cx="180" cy="335" r="5" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <circle cx="220" cy="335" r="5" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Thatched Straw Roof (Overhang & layers) -->
+    <!-- Roof shadow underhang -->
+    <path d="M 60,185 L 340,185 L 360,225 L 40,225 Z" fill="#543d2b" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Main Roof Triangle -->
+    <path d="M 50,190 L 200,90 L 350,190 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" />
+    <!-- Roof Right Cel-Shade -->
+    <path d="M 200,90 L 350,190 L 320,205 L 200,120 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Individual Thatch / Straw Texture Lines (Rich, separate strokes) -->
+    <line x1="80" y1="175" x2="70" y2="195" stroke="#1b1410" stroke-width="4" />
+    <line x1="100" y1="160" x2="95" y2="185" stroke="#1b1410" stroke-width="4" />
+    <line x1="120" y1="145" x2="115" y2="170" stroke="#1b1410" stroke-width="4" />
+    <line x1="140" y1="130" x2="135" y2="155" stroke="#1b1410" stroke-width="4" />
+    <line x1="160" y1="115" x2="155" y2="140" stroke="#1b1410" stroke-width="4" />
+    <line x1="180" y1="105" x2="178" y2="125" stroke="#1b1410" stroke-width="4" />
+    
+    <line x1="220" y1="105" x2="222" y2="125" stroke="#1b1410" stroke-width="4" />
+    <line x1="240" y1="115" x2="245" y2="140" stroke="#1b1410" stroke-width="4" />
+    <line x1="260" y1="130" x2="265" y2="155" stroke="#1b1410" stroke-width="4" />
+    <line x1="280" y1="145" x2="285" y2="170" stroke="#1b1410" stroke-width="4" />
+    <line x1="300" y1="160" x2="305" y2="185" stroke="#1b1410" stroke-width="4" />
+    <line x1="320" y1="175" x2="330" y2="195" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Thatch roof texture patches (straw bundles) -->
+    <path d="M 65,190 Q 75,170 85,200 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 95,170 Q 105,150 115,180 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 125,150 Q 135,130 145,160 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 155,130 Q 165,110 175,140 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 225,130 Q 235,110 245,140 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 255,150 Q 265,130 275,160 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 285,170 Q 295,150 305,180 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+    <path d="M 315,190 Q 325,170 335,200 Z" fill="#ffbb66" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Foliage / Bushes beside the house (Bright Bengali greens) -->
+    <path d="M 20,390 Q 10,340 50,330 Q 70,360 90,390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 40,395 Q 30,315 80,310 Q 110,350 120,395 Z" fill="#33612f" stroke="#1b1410" stroke-width="5" />
+    
+    <path d="M 380,390 Q 390,340 350,330 Q 330,360 310,390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 360,395 Q 370,315 320,310 Q 290,350 280,395 Z" fill="#33612f" stroke="#1b1410" stroke-width="5" />
+  </g>
+</svg>

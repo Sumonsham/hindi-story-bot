@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Veranda Steps at Night -->
+  <g id="veranda-steps">
+    
+    <!-- Ground / Foliage around base of steps -->
+    <!-- Deep night green background foliage -->
+    <path d="M 0 400 L 0 330 Q 30 320 60 340 T 120 330 T 180 345 T 240 335 T 300 345 T 360 335 Q 380 340 400 330 L 400 400 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Lighter cel-shade foliage clumps -->
+    <path d="M 0 400 L 0 350 Q 25 340 50 355 T 100 350 T 150 365 T 200 355 T 250 365 T 300 355 T 350 365 Q 380 360 400 355 L 400 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Individual leaf shapes at the base (richness) -->
+    <path d="M 40 400 Q 30 360 50 345 Q 60 370 40 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 70 400 Q 80 365 65 350 Q 55 375 70 400 Z" fill="#173b24" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 330 400 Q 320 360 340 345 Q 350 370 330 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 360 400 Q 375 365 355 350 Q 345 375 360 400 Z" fill="#173b24" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- ==================== STEP 2 (TOP STEP) ==================== -->
+    <!-- Top step main platform structure -->
+    <!-- Side/depth of top step -->
+    <path d="M 70 240 L 70 270 L 330 270 L 330 240 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Top surface of top step -->
+    <path d="M 50 240 L 350 240 L 330 200 L 70 200 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Top step cel-shade shadow on surface -->
+    <path d="M 70 200 L 330 200 L 330 215 L 70 215 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Red Bricks on Top Step Face -->
+    <!-- Brick row 1 (Top) -->
+    <rect x="75" y="244" width="40" height="10" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="118" y="244" width="40" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="161" y="244" width="40" height="10" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="204" y="244" width="40" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="247" y="244" width="40" height="10" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="290" y="244" width="35" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Brick row 2 (Bottom) -->
+    <rect x="72" y="257" width="20" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="95" y="257" width="40" height="10" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="138" y="257" width="40" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="181" y="257" width="40" height="10" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="224" y="257" width="40" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="267" y="257" width="40" height="10" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="310" y="257" width="18" height="10" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+
+
+    <!-- ==================== STEP 1 (BOTTOM STEP) ==================== -->
+    <!-- Bottom step main platform structure -->
+    <!-- Side/depth of bottom step -->
+    <path d="M 40 330 L 40 370 L 360 370 L 360 330 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Top surface of bottom step -->
+    <path d="M 20 330 L 380 330 L 360 270 L 40 270 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Bottom step cel-shade shadow on surface -->
+    <path d="M 40 270 L 360 270 L 360 285 L 40 285 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Red Bricks on Bottom Step Face -->
+    <!-- Brick row 1 (Top) -->
+    <rect x="45" y="335" width="45" height="13" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="93" y="335" width="45" height="13" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="141" y="335" width="45" height="13" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="189" y="335" width="45" height="13" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="237" y="335" width="45" height="13" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="285" y="335" width="45" height="13" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="333" y="335" width="22" height="13" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Brick row 2 (Bottom) -->
+    <rect x="42" y="351" width="25" height="14" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="70" y="351" width="45" height="14" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="118" y="351" width="45" height="14" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="166" y="351" width="45" height="14" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="214" y="351" width="45" height="14" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+    <rect x="262" y="351" width="45" height="14" fill="#a03222" stroke="#1b1410" stroke-width="4"/>
+    <rect x="310" y="351" width="45" height="14" fill="#b53927" stroke="#1b1410" stroke-width="4"/>
+
+
+    <!-- ==================== LIGHTING / ATMOSPHERE ==================== -->
+    <!-- Warm night lantern light pooling on the steps -->
+    <path d="M 120 200 L 280 200 L 330 330 L 70 330 Z" fill="#ffea60" opacity="0.25" />
+    <ellipse cx="200" cy="270" rx="90" ry="40" fill="#ffea60" opacity="0.2" />
+
+  </g>
+</svg>

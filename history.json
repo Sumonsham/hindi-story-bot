@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-10-19T19:42+00:00",
-  "lang": "hi",
-  "category": "funny",
-  "title": "कंजूस चुन्नीलाल और उड़ने वाले आम 🥭",
-  "facebook": "1419670443566263",
-  "youtube": "AxF0BH_shgQ",
-  "stats": {
-   "likes": 1,
-   "comments": 0,
-   "views": 0,
-   "length_s": 190,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-09T22:03+00:00"
-  }
- },
- {
   "date": "2026-10-20T02:46+00:00",
   "lang": "bn",
   "category": "animal",
@@ -6146,12 +6128,12 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 2,
+   "views": 4,
    "length_s": 1022,
-   "yt_views": 2,
+   "yt_views": 3,
    "yt_avg_s": 22,
    "yt_avg_pct": 2.2,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6182,7 +6164,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   }
  },
  {
@@ -6599,13 +6581,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 184,
+   "views": 187,
    "length_s": 898,
-   "yt_views": 180,
-   "yt_avg_s": 69,
-   "yt_avg_pct": 7.7,
+   "yt_views": 184,
+   "yt_avg_s": 73,
+   "yt_avg_pct": 8.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6652,13 +6634,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 556,
+   "views": 558,
    "length_s": 1027,
-   "yt_views": 546,
-   "yt_avg_s": 115,
-   "yt_avg_pct": 11.2,
+   "yt_views": 557,
+   "yt_avg_s": 116,
+   "yt_avg_pct": 11.3,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6696,13 +6678,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 85,
+   "views": 86,
    "length_s": 919,
    "yt_views": 85,
    "yt_avg_s": 149,
    "yt_avg_pct": 16.1,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7292,13 +7274,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 60,
+   "views": 61,
    "length_s": 1016,
    "yt_views": 60,
    "yt_avg_s": 90,
    "yt_avg_pct": 8.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7340,13 +7322,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 160,
+   "views": 164,
    "length_s": 839,
-   "yt_views": 154,
-   "yt_avg_s": 75,
-   "yt_avg_pct": 9.0,
+   "yt_views": 161,
+   "yt_avg_s": 83,
+   "yt_avg_pct": 10.0,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7775,13 +7757,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 118,
+   "views": 130,
    "length_s": 1108,
-   "yt_views": 29,
-   "yt_avg_s": 200,
-   "yt_avg_pct": 18.1,
-   "yt_drop_at": 4,
-   "checked": "2026-12-27T19:38+00:00"
+   "yt_views": 124,
+   "yt_avg_s": 158,
+   "yt_avg_pct": 14.3,
+   "yt_drop_at": 7,
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7823,13 +7805,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 48,
+   "views": 51,
    "length_s": 514,
-   "yt_views": 11,
-   "yt_avg_s": 57,
-   "yt_avg_pct": 11.2,
+   "yt_views": 50,
+   "yt_avg_s": 52,
+   "yt_avg_pct": 10.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T19:38+00:00"
+   "checked": "2026-12-30T20:59+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8595,7 +8577,16 @@
   "youtube": "F2fggefLx1s",
   "fb_reel": "1186171700728778",
   "fb_story": "1821482488963588",
-  "yt_short": "oFYGUjnXPKg"
+  "yt_short": "oFYGUjnXPKg",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 25,
+   "length_s": 1133,
+   "yt_views": 25,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-30T20:59+00:00"
+  }
  },
  {
   "date": "2026-12-30T09:14+00:00",
@@ -8629,24 +8620,7 @@
   "date": "2026-12-30T20:55+00:00",
   "lang": "bn",
   "slot": "2026-12-31@7",
-  "pending_comments": [
-   {
-    "id": "1181899024248491",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=29967049042932956"
-   },
-   {
-    "id": "1116885398053570",
-    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=29967049042932956"
-   },
-   {
-    "id": "29967049042932956",
-    "text": "তুমি কি কখনো রাতে কোনো অলৌকিক অভিজ্ঞতা দেখেছ? কমেন্টে জানাও! 😱\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
-   },
-   {
-    "id": "1181899024248491",
-    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/29967049042932956"
-   }
-  ],
+  "pending_comments": [],
   "pub_off": 0,
   "category": "kahani",
   "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
@@ -8678,5 +8652,48 @@
    "q": "তিনটি অক্ষরে নাম তার, জল ছাড়া বাঁচে না সে একতিল, শেষ বর্ণ কেটে দিলে উড়ে আকাশে চিল! বলতো সে কে?",
    "a": "মাছ (মা-ছ)"
   }
+ },
+ {
+  "date": "2026-12-30T23:45+00:00",
+  "lang": "bn",
+  "slot": "2026-12-31@13",
+  "pending_comments": [
+   {
+    "id": "1832900742171808",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=2063328894223394"
+   },
+   {
+    "id": "2063328894223394",
+    "text": "তোমরা কি কখনো কুয়াশার রাতে এমন কোনো রহস্যময় দৃশ্য দেখেছ? কমেন্টে জানাও! ❄️\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1832900742171808",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/2063328894223394"
+   }
+  ],
+  "pub_off": 90,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "বিড়ালের হাঁচি"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "যতই বড় অহংকার বা শক্তি থাকুক না কেন, সামান্য বুদ্ধি ও ছোট দুর্বলতার কাছে তা পরাজিত হয়।",
+  "title_b": "কুয়াশা রাতে চালকহীন অটো ও মায়াবী ডাইনির রহস্য! 😱❄️",
+  "question_post": null,
+  "facebook": "2063328894223394",
+  "youtube": "jqh-q4YFL5E",
+  "fb_reel": "1832900742171808",
+  "fb_story": "2421778235264560"
  }
 ]

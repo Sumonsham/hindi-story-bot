@@ -1,90 +1,5 @@
 [
  {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৯: তারাপীঠের প্রধান সাধক 🌺",
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ]
-  ],
-  "at": "2026-12-24T11:40"
- },
- {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "more than 10 hashtags - cut to 10"
-  ],
-  "added_hashtags": [],
-  "tags": 27,
-  "keywords": [
-   "সাধক বামাক্ষ্যাপা",
-   "সাধক বামাক্ষ্যাপা সিরিয়াল",
-   "সাধক বামাক্ষ্যাপা ফুল মুভি",
-   "সাধক বামাক্ষ্যাপা মুভি",
-   "সাধক বামাক্ষ্যাপা সিনেমা"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ৯: তারাপীঠের প্রধান সাধক 🌺 | bangla moral story | Bangla ",
-  "thumb_click": 7.9,
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-24T11:43"
- },
- {
   "platform": "youtube",
   "score": 92,
   "notes": [
@@ -2771,5 +2686,92 @@
    ]
   ],
   "at": "2026-12-30T20:53"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-30T23:41"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 26,
+  "keywords": [
+   "আলকাতরা",
+   "ছেঁড়া জুতো",
+   "জাদুর উনুন",
+   "জাদুকরী",
+   "জাদুকর গল্প"
+  ],
+  "title": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️ | bangla moral story | Bangla Cartoon",
+  "thumb_click": 8.8,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-30T23:43"
  }
 ]

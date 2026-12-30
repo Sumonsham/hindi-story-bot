@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Distant Thatched Village Cottages at Night (Bengali 2D TV Animation Style) -->
+  <g id="village-cottages-night">
+    
+    <!-- Soft Night Mist / Atmospheric Glow behind distant huts -->
+    <ellipse cx="200" cy="300" rx="150" ry="60" fill="#284c3a" stroke="#1b1410" stroke-width="4" opacity="0.6"/>
+
+    <!-- Ground / Base Mound -->
+    <path d="M 0,400 Q 200,340 400,400 Z" fill="#143a22" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- ==================== HUT 1 (Left / Rear) ==================== -->
+    <g id="hut-left">
+      <!-- Mud Wall Shadow/Base -->
+      <polygon points="70,300 150,300 140,390 80,390" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+      <!-- Mud Wall Main -->
+      <polygon points="75,295 145,295 135,385 85,385" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+      <!-- Wall Cel Shade / Texture patch -->
+      <polygon points="90,325 125,325 120,365 95,365" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+      <!-- Warm window glow -->
+      <rect x="100" y="325" width="20" height="25" rx="3" fill="#ffbb33" stroke="#1b1410" stroke-width="4"/>
+      <!-- Window pane divider -->
+      <line x1="110" y1="325" x2="110" y2="350" stroke="#1b1410" stroke-width="4"/>
+
+      <!-- Thatch Roof Shadow / Under-layer -->
+      <polygon points="55,210 165,210 185,305 35,305" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+      <!-- Thatch Roof Main -->
+      <polygon points="60,200 160,200 175,295 45,295" fill="#64483a" stroke="#1b1410" stroke-width="6"/>
+      <!-- Thatch texture lines -->
+      <line x1="80" y1="200" x2="70" y2="295" stroke="#1b1410" stroke-width="4"/>
+      <line x1="110" y1="200" x2="110" y2="295" stroke="#1b1410" stroke-width="4"/>
+      <line x1="140" y1="200" x2="150" y2="295" stroke="#1b1410" stroke-width="4"/>
+      <!-- Roof overhang edge shading -->
+      <path d="M 45,295 Q 110,310 175,295 Q 110,305 45,295 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+    <!-- ==================== HUT 2 (Right / Foreground) ==================== -->
+    <g id="hut-right">
+      <!-- Mud Wall Shadow/Base -->
+      <polygon points="210,260 320,260 305,400 220,400" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+      <!-- Mud Wall Main -->
+      <polygon points="215,255 315,255 300,395 225,395" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+      <!-- Wall Cel Shade / Texture patch -->
+      <polygon points="240,290 285,290 280,350 245,350" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+      <!-- Wooden Door -->
+      <polygon points="255,335 285,335 285,395 255,395" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+      <line x1="270" y1="335" x2="270" y2="395" stroke="#1b1410" stroke-width="4"/>
+
+      <!-- Thatch Roof Shadow / Under-layer -->
+      <polygon points="190,165 340,165 360,270 170,270" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+      <!-- Thatch Roof Main -->
+      <polygon points="195,155 335,155 350,260 180,260" fill="#64483a" stroke="#1b1410" stroke-width="6"/>
+      <!-- Thatch texture lines -->
+      <line x1="220" y1="155" x2="210" y2="260" stroke="#1b1410" stroke-width="4"/>
+      <line x1="260" y1="155" x2="260" y2="260" stroke="#1b1410" stroke-width="4"/>
+      <line x1="300" y1="155" x2="310" y2="260" stroke="#1b1410" stroke-width="4"/>
+      <!-- Roof overhang edge shading -->
+      <path d="M 180,260 Q 265,275 350,260 Q 265,270 180,260 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+    </g>
+
+    <!-- ==================== FOLIAGE / BUSHES ==================== -->
+    <g id="foliage-bushes">
+      <!-- Bush Left -->
+      <circle cx="50" cy="380" r="35" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="30" cy="390" r="25" fill="#143a22" stroke="#1b1410" stroke-width="5"/>
+      
+      <!-- Bush Center (between huts) -->
+      <circle cx="180" cy="395" r="30" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="160" cy="400" r="25" fill="#143a22" stroke="#1b1410" stroke-width="5"/>
+
+      <!-- Bush Right -->
+      <circle cx="360" cy="385" r="40" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="380" cy="395" r="30" fill="#143a22" stroke="#1b1410" stroke-width="5"/>
+      <circle cx="330" cy="395" r="25" fill="#143a22" stroke="#1b1410" stroke-width="5"/>
+    </g>
+
+  </g>
+</svg>

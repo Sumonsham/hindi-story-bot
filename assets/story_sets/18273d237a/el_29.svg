@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="courtyard-wall">
+    <!-- Base Ground Shadow/Soil strip -->
+    <path d="M 0 385 C 100 380, 300 390, 400 380 L 400 400 L 0 400 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Night Bush behind wall left -->
+    <path d="M 20 350 C 15 310, 45 280, 80 295 C 105 275, 140 300, 135 340 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" />
+    <path d="M 40 350 C 45 320, 70 300, 95 315 C 110 300, 130 320, 120 350 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Night Bush behind wall right -->
+    <path d="M 280 340 C 270 295, 310 270, 345 290 C 375 275, 395 305, 385 350 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" />
+    <path d="M 300 350 C 305 310, 335 290, 360 310 C 375 295, 390 320, 375 350 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Main Low Whitewashed Brick Boundary Wall -->
+    <!-- Wall Base Structure -->
+    <path d="M 0 330 L 400 330 L 400 400 L 0 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Whitewash Plaster Layer -->
+    <path d="M 10 335 L 390 335 L 390 395 L 10 395 Z" fill="#ffea60" stroke="#1b1410" stroke-width="5" />
+    <!-- Cel-shade tone on wall -->
+    <path d="M 10 375 L 390 375 L 390 395 L 10 395 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Individual Brick Textures & Cracks (Showing through plaster) -->
+    <!-- Top row bricks/details -->
+    <line x1="60" y1="335" x2="60" y2="355" stroke="#1b1410" stroke-width="4" />
+    <line x1="120" y1="335" x2="120" y2="355" stroke="#1b1410" stroke-width="4" />
+    <line x1="180" y1="335" x2="180" y2="355" stroke="#1b1410" stroke-width="4" />
+    <line x1="240" y1="335" x2="240" y2="355" stroke="#1b1410" stroke-width="4" />
+    <line x1="300" y1="335" x2="300" y2="355" stroke="#1b1410" stroke-width="4" />
+    <line x1="350" y1="335" x2="350" y2="355" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Middle row bricks/details -->
+    <line x1="30" y1="355" x2="30" y2="375" stroke="#1b1410" stroke-width="4" />
+    <line x1="90" y1="355" x2="90" y2="375" stroke="#1b1410" stroke-width="4" />
+    <line x1="150" y1="355" x2="150" y2="375" stroke="#1b1410" stroke-width="4" />
+    <line x1="210" y1="355" x2="210" y2="375" stroke="#1b1410" stroke-width="4" />
+    <line x1="270" y1="355" x2="270" y2="375" stroke="#1b1410" stroke-width="4" />
+    <line x1="330" y1="355" x2="330" y2="375" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Horizontal mortar lines -->
+    <line x1="10" y1="355" x2="390" y2="355" stroke="#1b1410" stroke-width="4" />
+    <line x1="10" y1="375" x2="390" y2="375" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Weathering Patches / Damaged Plaster exposing red/brown bricks -->
+    <path d="M 75 340 L 95 340 L 90 365 L 70 365 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 210 360 L 235 360 L 240 385 L 215 385 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+    <path d="M 310 340 L 335 345 L 325 370 L 305 365 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 140 375 L 165 370 L 170 390 L 145 395 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wall Top Coping / Edge Bricks -->
+    <rect x="8" y="325" width="384" height="10" rx="3" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+    <line x1="100" y1="325" x2="100" y2="335" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="325" x2="200" y2="335" stroke="#1b1410" stroke-width="4" />
+    <line x1="300" y1="325" x2="300" y2="335" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Foreground vegetation climbing the wall -->
+    <path d="M 0 400 C 10 370, 20 350, 15 330 C 25 340, 30 360, 25 400 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" />
+    <path d="M 380 400 C 375 370, 390 350, 385 330 C 395 350, 400 370, 395 400 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" />
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="mist-haystack-base">
+    <!-- Base ground / soil patch -->
+    <path d="M 20 400 C 60 375, 120 370, 180 375 C 260 380, 320 370, 380 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 40 400 C 80 388, 140 385, 200 390 C 280 395, 330 385, 370 400 Z" fill="#153621" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Haystack Bottom/Base Structure -->
+    <path d="M 120 400 C 115 320, 130 250, 200 160 C 270 250, 285 320, 280 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Haystack Cel-Shading (Darker side) -->
+    <path d="M 200 160 C 270 250, 285 320, 280 400 C 295 400, 305 320, 275 240 C 250 190, 220 170, 200 160 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Individual Thatch / Straw Strokes (Bottom & Middle) -->
+    <path d="M 125 380 L 140 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 140 390 L 155 355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 165 395 L 175 360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 220 395 L 210 355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 245 390 L 235 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 265 385 L 255 345" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M 135 340 L 155 310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 150 325 L 170 295" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 255 335 L 235 305" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 320 L 220 290" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Haystack texture patches -->
+    <path d="M 140 360 C 150 350, 170 350, 180 365 C 160 375, 145 375, 140 360 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 220 365 C 230 350, 250 350, 260 365 C 240 375, 225 375, 220 365 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Moonlight / Warm highlight glint on haystack -->
+    <path d="M 155 240 C 165 220, 180 200, 195 185 C 190 210, 175 230, 155 240 Z" fill="#fdd835" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Low Fog Patches Swarming Around Base (Layer 1 - Back) -->
+    <path d="M 70 400 C 50 370, 90 350, 120 375 C 140 360, 170 365, 180 390 C 140 395, 100 400, 70 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" opacity="0.9"/>
+    <path d="M 230 390 C 240 365, 270 360, 290 380 C 310 365, 340 375, 335 400 C 300 400, 260 395, 230 390 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" opacity="0.9"/>
+
+    <!-- Low Fog Patches Swarming Around Base (Layer 2 - Front prominent wisps) -->
+    <path d="M 30 400 C 10 380, 50 355, 90 375 C 110 360, 150 365, 160 390 C 120 405, 70 405, 30 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" opacity="0.8"/>
+    <path d="M 250 400 C 230 375, 270 355, 310 375 C 330 355, 370 370, 375 400 C 330 405, 290 405, 250 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" opacity="0.8"/>
+
+    <!-- Swirling Mist Tendrils across the haystack base -->
+    <path d="M 105 385 C 125 365, 160 375, 175 395 C 150 405, 125 405, 105 385 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 215 395 C 235 375, 270 375, 295 390 C 270 405, 235 405, 215 395 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Detailed ground shrubs / weeds at the base -->
+    <path d="M 95 400 C 90 385, 100 375, 110 390 C 115 380, 125 385, 120 400 Z" fill="#153621" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 280 400 C 275 385, 285 375, 295 390 C 300 380, 310 385, 305 400 Z" fill="#153621" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

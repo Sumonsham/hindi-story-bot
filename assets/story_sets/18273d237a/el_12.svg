@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D Cartoon Wooden Milestone at Night -->
+  <g id="wooden-milestone">
+    
+    <!-- Night ground shadow / base patch -->
+    <ellipse cx="200" cy="385" rx="90" ry="25" fill="#163824" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Milestone main body (short cylindrical wooden block) -->
+    <!-- Base shadow/darker back part -->
+    <path d="M125 380 L125 240 C125 220 275 220 275 240 L275 380 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Cel-shade split for cylinder body -->
+    <path d="M200 384 L200 236 C235 236 265 245 272 258 L272 380 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Wooden texture grain lines -->
+    <path d="M150 260 L150 360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M225 250 L225 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M175 280 L175 340" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- White-and-black flat finish painted bands wrapped around the cylinder -->
+    <!-- Lower Black Band -->
+    <path d="M123 330 C150 345 250 345 277 330 L277 355 C250 370 150 370 123 355 Z" fill="#1b1410" stroke="#1b1410" stroke-width="5" />
+    <path d="M200 339 C235 339 260 344 274 350 L274 355 C250 370 150 370 123 355 L123 350 C140 344 170 339 200 339 Z" fill="#110c0a" stroke="none" /> <!-- cel shade -->
+
+    <!-- Middle White Band -->
+    <path d="M124 285 C150 300 250 300 276 285 L276 325 C250 340 150 340 124 325 Z" fill="#ffe066" stroke="#1b1410" stroke-width="5" /> <!-- using warm yellowish white as specified in palette -->
+    <path d="M200 294 C235 294 260 299 274 305 L274 325 C250 340 150 340 124 325 L124 305 C140 299 170 294 200 294 Z" fill="#d4bb55" stroke="none" /> <!-- cel shade -->
+
+    <!-- Top Black Band -->
+    <path d="M125 240 C150 255 250 255 275 240 L275 280 C250 295 150 295 125 280 Z" fill="#1b1410" stroke="#1b1410" stroke-width="5" />
+    <path d="M200 249 C235 249 260 254 274 260 L274 280 C250 295 150 295 125 280 L125 260 C140 254 170 249 200 249 Z" fill="#110c0a" stroke="none" />
+
+    <!-- Top Cap (Elliptical surface of the cylinder) -->
+    <ellipse cx="200" cy="240" rx="75" ry="20" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+    <!-- Top Cap Cel-shade -->
+    <path d="M200 260 C235 260 265 250 274 240 C265 250 235 260 200 260 Z" fill="#64483a" stroke="none" />
+    <ellipse cx="200" cy="237" rx="60" ry="12" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Weathering cracks / rustic cartoon details on stone/wood -->
+    <path d="M140 310 L135 318" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M255 265 L262 272" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Background night foliage (Bengali rural bush elements hugging the milestone base) -->
+    <!-- Left Bush -->
+    <path d="M80 400 C70 360 90 330 120 340 C130 320 160 320 170 345 C190 340 200 370 190 400 Z" fill="#163824" stroke="#1b1410" stroke-width="5" />
+    <path d="M120 400 C110 365 130 350 145 360 C155 350 170 360 170 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Right Bush -->
+    <path d="M320 400 C330 355 310 330 280 340 C270 320 240 320 230 345 C210 340 200 370 210 400 Z" fill="#163824" stroke="#1b1410" stroke-width="5" />
+    <path d="M270 400 C280 365 260 350 245 360 C235 350 220 360 220 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+
+  </g>
+</svg>

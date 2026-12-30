@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Cartoon House Front Porch - Night -->
+  <g id="house-porch" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- NIGHT SKY (Background fill behind roof gable) -->
+    <path d="M 60,180 L 200,60 L 340,180 Z" fill="#173b24" />
+
+    <!-- MAIN WALL -->
+    <rect x="80" y="180" width="240" height="220" fill="#284c3a" />
+
+    <!-- WALL SHADOW/CEL-SHADE (Right side) -->
+    <path d="M 240,180 L 320,180 L 320,400 L 240,400 Z" fill="#173b24" />
+
+    <!-- PORCH RECESS (Darker background behind door) -->
+    <rect x="150" y="240" width="100" height="160" fill="#173b24" />
+
+    <!-- PURPLE FRONT ENTRANCE DOOR -->
+    <!-- Double door style, distinct panels -->
+    <g id="purple-door">
+      <!-- Left Door Leaf -->
+      <rect x="156" y="250" width="42" height="150" fill="#64483a" />
+      <rect x="162" y="258" width="30" height="60" fill="#7a6650" />
+      <rect x="162" y="328" width="30" height="64" fill="#7a6650" />
+      <!-- Right Door Leaf -->
+      <rect x="202" y="250" width="42" height="150" fill="#64483a" />
+      <rect x="208" y="258" width="30" height="60" fill="#7a6650" />
+      <rect x="208" y="328" width="30" height="64" fill="#7a6650" />
+      <!-- Door Knobs -->
+      <circle cx="192" cy="325" r="4" fill="#fff176" stroke="#1b1410" stroke-width="3" />
+      <circle cx="208" cy="325" r="4" fill="#fff176" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- BRICK TERRACE STEPS (Front base) -->
+    <g id="brick-steps">
+      <!-- Bottom Step -->
+      <polygon points="50,400 350,400 340,370 60,370" fill="#5a4232" />
+      <line x1="70" y1="385" x2="100" y2="385" stroke="#1b1410" stroke-width="4" />
+      <line x1="130" y1="385" x2="160" y2="385" stroke="#1b1410" stroke-width="4" />
+      <line x1="190" y1="385" x2="220" y2="385" stroke="#1b1410" stroke-width="4" />
+      <line x1="250" y1="385" x2="280" y2="385" stroke="#1b1410" stroke-width="4" />
+      <line x1="300" y1="385" x2="330" y2="385" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Middle Step -->
+      <polygon points="70,370 330,370 320,345 80,345" fill="#7a6650" />
+      <line x1="90" y1="358" x2="120" y2="358" stroke="#1b1410" stroke-width="4" />
+      <line x1="150" y1="358" x2="180" y2="358" stroke="#1b1410" stroke-width="4" />
+      <line x1="210" y1="358" x2="240" y2="358" stroke="#1b1410" stroke-width="4" />
+      <line x1="270" y1="358" x2="300" y2="358" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Top Step Platform -->
+      <polygon points="90,345 310,345 300,320 100,320" fill="#5a4232" />
+    </g>
+
+    <!-- PORCH COLUMNS (Supports for roof overhang) -->
+    <rect x="110" y="190" width="22" height="135" fill="#7a6650" />
+    <path d="M 121,190 L 132,190 L 132,325 L 121,325 Z" fill="#5a4232" /> <!-- Column Shadow -->
+
+    <rect x="268" y="190" width="22" height="135" fill="#7a6650" />
+    <path d="M 279,190 L 290,190 L 290,325 L 279,325 Z" fill="#5a4232" /> <!-- Column Shadow -->
+
+    <!-- CLAY TILED SLOPING ROOF -->
+    <!-- Overhang eaves/gables -->
+    <polygon points="40,180 360,180 340,140 60,140" fill="#5a4232" />
+    
+    <!-- Main triangular roof section -->
+    <polygon points="40,140 360,140 200,35" fill="#7a6650" />
+    
+    <!-- Roof Cel-Shade (Right half of the triangular roof) -->
+    <polygon points="200,35 360,140 200,140" fill="#5a4232" />
+
+    <!-- CLAY TILES TEXTURE (Individual drawn tile rows & shapes) -->
+    <!-- Row 1 -->
+    <line x1="60" y1="125" x2="340" y2="125" stroke="#1b1410" stroke-width="4" />
+    <!-- Row 2 -->
+    <line x1="80" y1="105" x2="320" y2="105" stroke="#1b1410" stroke-width="4" />
+    <!-- Row 3 -->
+    <line x1="110" y1="85" x2="290" y2="85" stroke="#1b1410" stroke-width="4" />
+    <!-- Row 4 -->
+    <line x1="140" y1="65" x2="260" y2="65" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Individual curved clay tile elements along the eaves -->
+    <path d="M 45,140 Q 50,132 55,140 Q 60,132 65,140 Q 70,132 75,140 Q 80,132 85,140 Q 90,132 95,140 Q 100,132 105,140 Q 110,132 115,140 Q 120,132 125,140 Q 130,132 135,140 Q 140,132 145,140 Q 150,132 155,140 Q 160,132 165,140 Q 170,132 175,140 Q 180,132 185,140 Q 190,132 195,140 Q 200,132 205,140 Q 210,132 215,140 Q 220,132 225,140 Q 230,132 235,140 Q 240,132 245,140 Q 250,132 255,140 Q 260,132 265,140 Q 270,132 275,140 Q 280,132 285,140 Q 290,132 295,140 Q 300,132 305,140 Q 310,132 315,140 Q 320,132 325,140 Q 330,132 335,140 Q 340,132 345,140" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- WARM GLOW / LIGHTING DETAILS (Night accent) -->
+    <!-- Warm lantern glow spilling out from the porch top -->
+    <path d="M 170,240 Q 200,210 230,240 Z" fill="#fff176" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

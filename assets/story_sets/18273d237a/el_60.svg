@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="wooden-chest-night">
+    <!-- Wall background behind the chest (lower part of a room) -->
+    <rect x="30" y="80" width="340" height="240" fill="#13331d" stroke="#1b1410" stroke-width="5"/>
+    <!-- Wall cel-shade shadow -->
+    <path d="M30 260 L370 260 L370 320 L30 320 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    
+    <!-- Floor strip -->
+    <path d="M20 320 L380 320 L390 400 L10 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M20 320 L380 320 L385 340 L15 340 Z" fill="#13331d" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- HEAVY TIMBER CHEST -->
+    <!-- Chest Main Body (Positioned cleanly on the floor, not filling the whole canvas) -->
+    <rect x="65" y="210" width="270" height="155" rx="6" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+    <!-- Chest Body Cel-Shade (Right side) -->
+    <path d="M200 210 L335 210 L335 365 L200 365 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Horizontal Wood Planks & Grain lines -->
+    <line x1="65" y1="248" x2="335" y2="248" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="65" y1="287" x2="335" y2="287" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="65" y1="326" x2="335" y2="326" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Heavy Timber Lid (Domed/Arched top) -->
+    <path d="M60 210 Q200 160 340 210 L335 220 Q200 172 65 220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+    <!-- Lid Cel-shade half -->
+    <path d="M200 172 Q275 190 340 210 L335 220 Q270 200 200 184 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Iron/Brass Reinforcement Bands & Corners -->
+    <!-- Left vertical band -->
+    <rect x="85" y="195" width="22" height="170" rx="3" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <circle cp="96" cx="96" cy="230" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="96" cy="270" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="96" cy="310" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="96" cy="345" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Right vertical band -->
+    <rect x="293" y="195" width="22" height="170" rx="3" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <circle cx="304" cy="230" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="304" cy="270" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="304" cy="310" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="304" cy="345" r="4" fill="#ffca28" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Center Hasplock Plate -->
+    <path d="M182 225 L218 225 L222 280 L178 280 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <!-- Padlock -->
+    <circle cx="200" cy="285" r="16" fill="#ffca28" stroke="#1b1410" stroke-width="5"/>
+    <circle cx="200" cy="285" r="5" fill="#13331d" stroke="#1b1410" stroke-width="4"/>
+    <path d="M190 275 A 10 10 0 0 1 210 275" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Corner Brackets (Lid hinges/mounts) -->
+    <path d="M60 215 L78 215 L78 228 L65 228 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M340 215 L322 215 L322 228 L335 228 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Side Handles -->
+    <rect x="42" y="270" width="23" height="40" rx="4" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M53 260 L53 270" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <rect x="335" y="270" width="23" height="40" rx="4" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M347 260 L347 270" fill="none" stroke="#1b1410" stroke-width="5"/>
+  </g>
+</svg>

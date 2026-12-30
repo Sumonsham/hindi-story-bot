@@ -1,0 +1,100 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "house porch with courtyard under cozy evening fog",
+   "hour": 21.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "misty village earth road",
+   "hour": 21.5,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "village road corner with mystery triads",
+   "hour": 21.6,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "house yard in cold winter night",
+   "hour": 21.8,
+   "weather": "fog",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "near auto rickshaw in courtyard",
+   "hour": 22.0,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "village lane under warm streetlight",
+   "hour": 22.4,
+   "weather": "fog",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "village lane near house gate",
+   "hour": 22.5,
+   "weather": "fog",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "house yard in cold winter night",
+   "hour": 22.6,
+   "weather": "fog",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "roadside haystack in fog",
+   "hour": 22.7,
+   "weather": "fog",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "house courtyard in fog",
+   "hour": 22.8,
+   "weather": "fog",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "house porch with courtyard under cozy evening fog",
+   "hour": 23.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 19,
+  "procedural": 48
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/18273d237a",
+ "vehicles": [
+  "yellow and green three-wheeled auto rickshaw with black canvas hood, round headlights, chrome handle bars, and exposed driver seat"
+ ],
+ "props": [
+  "hurricane lantern with curved glass chimney and dark metal frame",
+  "steaming earthen clay handi pots",
+  "brass thali containing nolen gurer pithe and round brown til naru",
+  "tin school tiffin box",
+  "heavy black cast-iron gym barbell with rounded weight discs",
+  "polished bamboo walking stick",
+  "terracotta chai cups (kullad)"
+ ],
+ "reference": true
+}

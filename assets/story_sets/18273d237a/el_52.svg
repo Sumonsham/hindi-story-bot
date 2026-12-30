@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="scattered-straw-bundles">
+    <!-- Ground / Base dark green bed -->
+    <path d="M 0 350 Q 100 340, 200 345 T 400 350 L 400 400 L 0 400 Z" fill="#153621" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 0 370 Q 150 360, 400 375 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Straw Bundle 1: Left Background (Medium) -->
+    <g id="bundle-left">
+      <!-- Shadow / Dark base -->
+      <path d="M 50 370 Q 70 350, 90 365 T 70 390 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Loose stalks -->
+      <path d="M 45 385 Q 70 340, 95 380" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 45 385 Q 70 340, 95 380" fill="none" stroke="#fdd835" stroke-width="4" stroke-linecap="round"/>
+      
+      <path d="M 55 390 Q 75 345, 85 385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 55 390 Q 75 345, 85 385" fill="none" stroke="#fdd835" stroke-width="4" stroke-linecap="round"/>
+
+      <path d="M 40 375 Q 60 360, 80 375" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 40 375 Q 60 360, 80 375" fill="none" stroke="#7a6650" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Main bundle mass -->
+      <path d="M 50 375 Q 60 355, 75 360 Q 90 365, 85 385 Q 70 395, 55 385 Z" fill="#fdd835" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Cel shade -->
+      <path d="M 68 362 Q 78 366, 82 378 Q 72 388, 62 382 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Individual stray straw lines over top -->
+      <path d="M 42 390 Q 68 350, 60 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 42 390 Q 68 350, 60 395" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 70 355 Q 85 370, 92 360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 70 355 Q 85 370, 92 360" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Straw Bundle 2: Center Foreground (Large, messy pile) -->
+    <g id="bundle-center">
+      <!-- Dark under-layer/shadow -->
+      <path d="M 160 395 Q 180 340, 240 350 T 260 398 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      
+      <!-- Stray flying/resting straws bottom left -->
+      <path d="M 130 385 Q 160 360, 180 390" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 130 385 Q 160 360, 180 390" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 145 395 Q 170 375, 195 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 145 395 Q 170 375, 195 395" fill="none" stroke="#7a6650" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Main body bulk left -->
+      <path d="M 160 380 Q 175 330, 205 345 Q 220 355, 210 390 Q 180 400, 160 380 Z" fill="#fdd835" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Cel shade left -->
+      <path d="M 175 350 Q 195 340, 200 360 Q 185 375, 175 350 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+      <!-- Main body bulk right overlapping -->
+      <path d="M 190 390 Q 210 330, 245 340 Q 275 355, 260 395 Q 230 405, 190 390 Z" fill="#fdd835" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- Cel shade right -->
+      <path d="M 220 350 Q 245 345, 250 370 Q 235 385, 220 350 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+      <!-- Cross-crossing prominent straw stalks -->
+      <path d="M 150 370 Q 210 310, 260 380" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 150 370 Q 210 310, 260 380" fill="none" stroke="#fdd835" stroke-width="4" stroke-linecap="round"/>
+
+      <path d="M 170 400 Q 220 330, 270 365" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 170 400 Q 220 330, 270 365" fill="none" stroke="#7a6650" stroke-width="3" stroke-linecap="round"/>
+
+      <path d="M 230 335 Q 200 370, 180 350" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 230 335 Q 200 370, 180 350" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- protruding top/side straws -->
+      <path d="M 215 338 Q 230 310, 245 330" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 215 338 Q 230 310, 245 330" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+      <path d="M 195 340 Q 185 315, 175 335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 195 340 Q 185 315, 175 335" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Straw Bundle 3: Right Side (Medium-Small tossed clump) -->
+    <g id="bundle-right">
+      <!-- Dark base shadow -->
+      <path d="M 290 380 Q 320 360, 350 375 T 330 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      
+      <!-- Main clump body -->
+      <path d="M 300 385 Q 315 350, 340 360 Q 365 375, 345 398 Q 320 405, 300 385 Z" fill="#fdd835" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      
+      <!-- Cel shade -->
+      <path d="M 320 363 Q 345 365, 340 385 Q 325 390, 320 363 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+      <!-- Stray loose straws sticking out -->
+      <path d="M 285 395 Q 310 365, 335 390" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 285 395 Q 310 365, 335 390" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+
+      <path d="M 315 355 Q 330 335, 345 350" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 315 355 Q 330 335, 345 350" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+
+      <path d="M 335 360 Q 360 365, 370 385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 335 360 Q 360 365, 370 385" fill="none" stroke="#7a6650" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Scattered Individual Loose Strays / Bits on the Ground -->
+    <!-- Stray straw 1 (far left) -->
+    <path d="M 20 392 Q 35 380, 50 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 20 392 Q 35 380, 50 395" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Stray straw 2 (mid left) -->
+    <path d="M 95 380 Q 115 370, 130 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 95 380 Q 115 370, 130 395" fill="none" stroke="#7a6650" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Small loose clump near center -->
+    <path d="M 120 360 Q 130 350, 140 365 Q 135 375, 120 360 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 115 370 Q 130 345, 145 370" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 115 370 Q 130 345, 145 370" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Stray straw 3 (mid right) -->
+    <path d="M 265 375 Q 285 360, 295 385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 265 375 Q 285 360, 295 385" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Stray straw 4 (far right) -->
+    <path d="M 355 385 Q 375 370, 390 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 355 385 Q 375 370, 390 395" fill="none" stroke="#fdd835" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 360 392 Q 380 380, 385 398" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 360 392 Q 380 380, 385 398" fill="none" stroke="#7a6650" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Tiny leaf/dirt debris accents on ground -->
+    <circle cx="105" cy="385" r="3" fill="#5a4232" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="280" cy="380" r="2.5" fill="#5a4232" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="150" cy="390" r="3.5" fill="#284c3a" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

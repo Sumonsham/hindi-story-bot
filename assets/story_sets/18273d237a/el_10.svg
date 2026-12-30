@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Night Foliage Background Elements Behind Hut -->
+  <g id="background-bush" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-20,260 C-10,210 30,200 60,230 C90,190 150,190 170,240 C190,220 230,230 240,270 C240,320 180,360 140,360 L-20,360 Z" fill="#163824" />
+    <path d="M10,240 C30,220 60,225 70,245 C90,215 130,215 150,250 C160,265 150,290 130,300" fill="#284c3a" />
+    <path d="M-10,190 C5,150 40,150 60,170 C80,140 120,140 130,175 C150,170 170,190 170,215" fill="#163824" />
+  </g>
+
+  <!-- Mud Wall Base Structure -->
+  <g id="mud-wall" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Plinth / Base Mound -->
+    <path d="M30,400 L30,360 L380,360 L395,400 Z" fill="#5a4232" />
+    <path d="M40,375 L370,375 L385,400 L30,400 Z" fill="#3c2a1e" />
+
+    <!-- Main Mud Wall Corner (Two Facets for 2.5D Corner View) -->
+    <!-- Left Facet (Deep Shadow Side) -->
+    <polygon points="50,170 160,195 155,365 45,365" fill="#5a4232" />
+    <polygon points="50,170 100,181 95,365 45,365" fill="#3c2a1e" />
+    
+    <!-- Right Facet (Receiving Lantern/Ambient Glow) -->
+    <polygon points="160,195 365,160 360,365 155,365" fill="#7a6650" />
+    <polygon points="160,195 365,160 360,220 158,245" fill="#64483a" />
+
+    <!-- Wall Texture: Patches of Dried Mud & Chipped Plaster -->
+    <path d="M80,260 C70,260 65,280 75,295 C85,310 105,305 110,290 C115,270 95,260 80,260 Z" fill="#3c2a1e" />
+    <path d="M220,230 C200,230 190,250 205,270 C220,285 250,275 255,255 C260,235 235,230 220,230 Z" fill="#5a4232" />
+    <path d="M290,300 C280,300 275,315 280,325 C290,340 315,335 320,320 C325,305 305,300 290,300 Z" fill="#64483a" />
+    <path d="M180,310 C170,310 165,325 175,335 C185,345 200,340 205,330 C210,315 195,310 180,310 Z" fill="#5a4232" />
+
+    <!-- Corner Post (Bamboo/Wood Support embedded in mud) -->
+    <path d="M152,193 L166,196 L160,365 L148,365 Z" fill="#3c2a1e" />
+    <line x1="150" y1="240" x2="163" y2="243" />
+    <line x1="149" y1="300" x2="161" y2="303" />
+
+    <!-- Window with Wooden Bars (Dark Interior) -->
+    <rect x="220" y="270" width="55" height="55" rx="4" fill="#1b1410" />
+    <rect x="226" y="275" width="43" height="45" fill="#163824" />
+    <rect x="226" y="275" width="43" height="15" fill="#1b1410" />
+    <!-- Bamboo Bars -->
+    <path d="M236,270 L236,325" stroke-width="5" />
+    <path d="M248,270 L248,325" stroke-width="5" />
+    <path d="M260,270 L260,325" stroke-width="5" />
+  </g>
+
+  <!-- Deep Shadow Under the Eaves -->
+  <g id="eave-under-shadow" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Solid Heavy Shadow cast by Overhanging Thatch -->
+    <polygon points="35,160 160,188 380,150 370,180 160,225 35,185" fill="#1b1410" />
+    <!-- Hanging Bamboo Support Rafters -->
+    <path d="M70,170 L55,200 L68,203 L80,173 Z" fill="#3c2a1e" />
+    <path d="M110,180 L100,210 L112,213 L120,182 Z" fill="#3c2a1e" />
+    <path d="M210,195 L215,230 L228,227 L222,192 Z" fill="#5a4232" />
+    <path d="M270,185 L280,220 L292,216 L282,182 Z" fill="#5a4232" />
+    <path d="M330,170 L345,205 L356,201 L342,168 Z" fill="#5a4232" />
+  </g>
+
+  <!-- Thatched Roof Layers (Dry Straw & Grass) -->
+  <g id="thatched-roof" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Upper Main Roof Cone/Slope -->
+    <!-- Left Slope (Night side) -->
+    <path d="M160,20 L10,135 L60,170 L165,185 Z" fill="#5a4232" />
+    <path d="M160,20 L10,135 L35,150 L160,120 Z" fill="#3c2a1e" />
+
+    <!-- Right Slope -->
+    <path d="M160,20 L165,185 L385,135 L330,60 Z" fill="#7a6650" />
+    <path d="M160,20 L240,40 L230,110 L162,100 Z" fill="#64483a" />
+
+    <!-- Ridge Cap Bundle at the Very Top -->
+    <path d="M140,25 C155,10 175,10 190,25 C175,30 155,30 140,25 Z" fill="#ffe066" />
+    <path d="M150,15 L145,35 M165,12 L165,33 M180,16 L180,34" />
+
+    <!-- Middle Straw Overlap Layer (Adds stepped volume) -->
+    <!-- Shadow side middle tier -->
+    <path d="M25,140 L70,160 L160,170 L160,140 L40,125 Z" fill="#5a4232" />
+    <!-- Lit side middle tier with warm yellow highlights -->
+    <path d="M160,140 L160,170 L260,155 L370,130 L350,110 L250,128 Z" fill="#ffe066" />
+    <path d="M160,140 L160,170 L230,160 L220,133 Z" fill="#7a6650" />
+
+    <!-- Detailed Hanging Thatch Fringe / Spikes (Lower Edge of Eaves) -->
+    <!-- Left Eave Fringe (Deep Shaded) -->
+    <path d="M18,145 L25,175 L38,155 L45,180 L58,160 L68,185 L82,165 L95,190 L110,170 L125,195 L140,175 L160,200 L162,175 Z" fill="#5a4232" />
+    <path d="M25,175 L38,155 L45,180 L55,168 L48,190 L32,185 Z" fill="#3c2a1e" />
+    <path d="M68,185 L82,165 L95,190 L102,178 L90,200 L75,195 Z" fill="#3c2a1e" />
+    <path d="M125,195 L140,175 L160,200 L155,208 L138,205 L120,205 Z" fill="#3c2a1e" />
+
+    <!-- Right Eave Fringe (Crisp Bengali Cartoon Cut-outs with Yellow Casts) -->
+    <path d="M160,200 L175,178 L190,208 L208,180 L225,205 L245,175 L265,200 L285,172 L308,195 L328,168 L350,190 L368,160 L385,178 L380,140 L160,175 Z" fill="#ffe066" />
+    <!-- Cast Shadows on underside of the fringe jagged cuts -->
+    <polygon points="160,200 175,178 190,208 185,213 170,195" fill="#64483a" />
+    <polygon points="208,180 225,205 218,212 202,192" fill="#64483a" />
+    <polygon points="245,175 265,200 258,206 240,188" fill="#64483a" />
+    <polygon points="285,172 308,195 300,202 280,182" fill="#64483a" />
+    <polygon points="328,168 350,190 342,197 322,178" fill="#64483a" />
+    <polygon points="368,160 385,178 382,186 362,170" fill="#64483a" />
+
+    <!-- Individual Thatch Straw Stems Sticking Out Randomly -->
+    <path d="M135,188 L142,215 L148,213 L142,188 Z" fill="#5a4232" />
+    <path d="M182,195 L188,228 L194,226 L189,197 Z" fill="#ffe066" />
+    <path d="M235,190 L242,223 L248,221 L242,193 Z" fill="#ffe066" />
+    <path d="M275,185 L278,216 L284,214 L281,186 Z" fill="#ffe066" />
+    <path d="M335,178 L348,212 L354,209 L342,178 Z" fill="#ffe066" />
+    
+    <!-- Tied Bamboo Battens Binding the Thatch Roof -->
+    <polygon points="70,105 76,101 165,142 161,147" fill="#3c2a1e" />
+    <polygon points="115,70 121,66 163,105 158,109" fill="#3c2a1e" />
+    <polygon points="163,142 167,147 290,105 287,99" fill="#5a4232" />
+    <polygon points="162,105 166,110 250,75 246,70" fill="#5a4232" />
+  </g>
+
+  <!-- Ground Elements: Earthen Yard & Grass Tufts at Base -->
+  <g id="foreground-ground" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Spilling Thatch / Fallen Straw Near Foundation -->
+    <path d="M70,390 L95,385 L85,395 Z" fill="#7a6650" />
+    <path d="M100,392 L125,388 L115,398 Z" fill="#ffe066" />
+    
+    <!-- Flat Bengali Cartoon Grass Clumps touching bottom y=400 -->
+    <!-- Left Shadow Clump -->
+    <path d="M15,400 L20,370 L32,390 L40,360 L50,395 L62,375 L68,400 Z" fill="#163824" />
+    <path d="M25,400 L32,385 L40,400 Z" fill="#284c3a" />
+
+    <!-- Corner Center Clump -->
+    <path d="M130,400 L135,370 L145,388 L158,355 L168,390 L180,365 L188,400 Z" fill="#284c3a" />
+    <path d="M142,400 L150,378 L158,400 Z" fill="#163824" />
+
+    <!-- Right Foreground Clump -->
+    <path d="M330,400 L340,365 L352,385 L365,350 L378,382 L390,360 L398,400 Z" fill="#284c3a" />
+    <path d="M350,400 L360,375 L372,400 Z" fill="#163824" />
+
+    <!-- Earthen Pot / Pitcher (Kalsi) Resting by the Wall Corner -->
+    <ellipse cx="120" cy="375" rx="18" ry="16" fill="#64483a" />
+    <ellipse cx="120" cy="375" rx="18" ry="16" fill="#5a4232" />
+    <path d="M110,365 C110,355 130,355 130,365" fill="#5a4232" />
+    <!-- Rim -->
+    <ellipse cx="120" cy="357" rx="9" ry="3" fill="#7a6650" />
+    <ellipse cx="120" cy="356" rx="6" ry="1.5" fill="#1b1410" />
+    <!-- Shadow side of pot -->
+    <path d="M105,370 C102,380 112,390 122,391 C112,388 106,378 108,368 Z" fill="#3c2a1e" />
+  </g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="dry-leaves-fire-ring">
+    <!-- Ground Base / Earth mound around fire pit -->
+    <path d="M 0,400 L 0,330 C 80,315 160,320 200,325 C 240,320 320,315 400,330 L 400,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Inner Ground / Darker soil tone -->
+    <path d="M 40,360 C 120,340 280,340 360,360 C 370,380 370,395 400,400 L 0,400 C 30,395 30,380 40,360 Z" fill="#1b4328" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Fire Stone Ring (Left to Right bottom arrangement) -->
+    <!-- Stone 1 (Far Left) -->
+    <path d="M 80,365 C 75,345 95,335 115,345 C 130,355 125,375 105,375 C 90,375 82,375 80,365 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 90,350 C 100,345 110,350 112,360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Stone 2 (Mid Left) -->
+    <path d="M 110,380 C 105,355 130,345 155,360 C 170,370 165,395 140,395 C 120,395 112,390 110,380 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 125,360 C 140,355 150,365 145,380" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Stone 3 (Center Front) -->
+    <path d="M 155,390 C 150,365 175,355 195,360 C 220,365 235,385 215,400 C 190,405 160,405 155,390 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 175,370 C 190,365 205,375 200,390" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Stone 4 (Mid Right) -->
+    <path d="M 215,390 C 210,365 235,350 260,365 C 275,375 270,395 245,400 C 225,400 218,395 215,390 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 230,370 C 245,365 255,375 250,390" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Stone 5 (Far Right) -->
+    <path d="M 265,370 C 260,350 285,340 305,350 C 320,360 320,380 300,385 C 280,390 270,380 265,370 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 280,355 C 295,355 300,365 295,375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Glow inside the stone ring (Warm light on ground) -->
+    <ellipse cx="185" cy="380" rx="35" ry="15" fill="#ffa726" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Scattered Dry Fallen Leaves (Richly detailed individual shapes) -->
+    
+    <!-- Leaf 1 (Top Left) -->
+    <path d="M 50,340 C 70,330 85,345 75,360 C 65,375 40,365 50,340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 54,352 Q 65,350 70,358" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 2 (Mid Left) -->
+    <path d="M 25,375 C 45,365 60,385 45,395 C 30,405 15,390 25,375 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 32,382 Q 40,385 40,392" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 3 (Near Left Stone) -->
+    <path d="M 65,385 C 80,375 95,385 90,395 C 85,405 60,400 65,385 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 72,388 Q 80,390 85,396" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 4 (Under Left Stone) -->
+    <path d="M 95,340 C 110,330 115,345 105,355 C 95,365 85,350 95,340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 100,345 Q 105,348 108,352" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 5 (Foreground Left) -->
+    <path d="M 10,390 C 30,380 40,395 30,405 L 10,405 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 18,394 Q 25,395 26,402" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 6 (Center Left Ground) -->
+    <path d="M 125,335 C 145,325 155,340 145,355 C 135,370 115,355 125,335 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 132,342 Q 140,345 140,352" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 7 (Center Right Ground) -->
+    <path d="M 235,340 C 255,335 265,355 250,365 C 235,375 220,355 235,340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 242,348 Q 250,350 248,360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 8 (Near Right Stones) -->
+    <path d="M 290,345 C 310,340 315,360 300,370 C 285,380 275,355 290,345 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 295,352 Q 302,355 305,365" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 9 (Far Right Top) -->
+    <path d="M 330,335 C 350,330 365,345 355,360 C 345,375 320,360 330,335 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 338,342 Q 345,348 350,355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 10 (Far Right Bottom) -->
+    <path d="M 360,365 C 380,360 395,375 385,390 C 375,405 350,390 360,365 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 368,372 Q 375,380 380,385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 11 (Foreground Right) -->
+    <path d="M 320,380 C 340,370 355,385 345,400 L 315,400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 328,386 Q 335,390 338,396" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Leaf 12 (Curled leaf center) -->
+    <path d="M 200,345 C 215,335 225,350 215,365 C 205,380 190,365 200,345 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 206,352 Q 212,355 210,362" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Extra small leaf accents for richness -->
+    <path d="M 160,330 C 170,325 180,335 175,345 C 170,355 155,345 160,330 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 270,330 C 280,325 290,335 285,345 C 280,355 265,345 270,330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 75,325 C 85,320 95,330 90,340 C 85,350 70,340 75,325 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

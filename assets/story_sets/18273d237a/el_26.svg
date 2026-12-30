@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="bg-night-matka">
+    <!-- Ground / Base platform -->
+    <path d="M 120 370 L 280 370 L 290 400 L 110 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Ground shadow / highlight detail -->
+    <path d="M 130 380 L 270 380 L 275 390 L 125 390 Z" fill="#173b24" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Ring stand (Guri / Golok) -->
+    <path d="M 140 330 Q 200 315 260 330 Q 280 355 270 375 Q 200 385 130 375 Q 120 355 140 330 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 150 340 Q 200 330 250 340 Q 260 355 250 365 Q 200 372 150 365 Q 140 355 150 340 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Large Bulbous Red Clay Matka -->
+    <!-- Main Body -->
+    <path d="M 140 180 Q 80 250 130 330 Q 200 350 270 330 Q 320 250 260 180 Q 200 150 140 180 Z" fill="#64483a" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cel-shade tone on body (Right side shadow) -->
+    <path d="M 210 162 Q 265 190 290 250 Q 295 300 270 330 Q 200 350 270 330 Q 320 250 260 180 Q 235 160 210 162 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Decorative painted band on matka (Traditional motif) -->
+    <path d="M 134 220 Q 200 238 266 220 Q 268 235 266 245 Q 200 263 134 245 Q 132 235 134 220 Z" fill="#fff176" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 140 226 Q 200 244 260 226" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 142 239 Q 200 257 258 239" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Neck of Matka -->
+    <path d="M 160 140 L 240 140 L 245 180 L 155 180 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 140 L 240 140 L 245 180 L 200 180 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Rim of Matka -->
+    <path d="M 150 120 Q 200 110 250 120 L 255 142 Q 200 135 145 142 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 120 Q 225 121 250 125 L 252 138 Q 225 133 200 133 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Matka Opening (Dark inside) -->
+    <ellipse cx="200" cy="120" rx="45" ry="12" fill="#173b24" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Subtle night gleam / highlight on the clay curve -->
+    <path d="M 155 195 Q 140 230 152 265" fill="none" stroke="#fff176" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Background night foliage (Banana/Plantain leaves typical in Bengali village backgrounds) -->
+    <path d="M 50 120 Q 90 150 130 190 Q 110 170 70 110 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 350 140 Q 310 170 270 210 Q 290 185 330 115 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 80 270 Q 50 300 20 330 Q 50 320 90 290 Z" fill="#173b24" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 320 280 Q 350 310 380 340 Q 350 320 310 290 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

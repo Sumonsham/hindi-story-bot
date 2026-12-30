@@ -1,0 +1,518 @@
+{
+ "era": "modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": true,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "tense",
+   "camera": "Medium shot through the front windshield of the family inside the stalled car in thick fog.",
+   "staging": {
+    "people": {
+     "বাবা": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "বিকাশ": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "thick swirling fog outside windshield",
+    "smoke coming out from car engine bonnet",
+    "golden highway lamp post glowing in mist",
+    "old weathered trees lining the embankment"
+   ],
+   "variant": 62,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "Wide shot outside the car showing the eerie old man with a lantern approaching the family.",
+   "staging": {
+    "people": {
+     "বিকাশ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দাদু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "mysterious old man holding a lantern in fog",
+    "ice cold hands of the old man",
+    "lack of footprints on the ground below the old man"
+   ],
+   "variant": 32,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "Medium shot focusing on the rear trunk of the car where ice has jammed the lock.",
+   "staging": {
+    "people": {
+     "বিকাশ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "car trunk with frozen key lock",
+    "tool kit and emergency light inside boot",
+    "faraway glowing tea shop light"
+   ],
+   "variant": 38,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.5,
+   "weather": "fog",
+   "setpiece": "tea",
+   "shot_style": "comic",
+   "camera": "Medium shot of the rustic village tea stall with steam rising from the kettle in the winter chill.",
+   "staging": {
+    "people": {
+     "হারু ভাই": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": true
+   },
+   "show": [
+    "modest wooden roadside tea stall",
+    "steaming tea kettle on mud stove",
+    "piles of dry sal wood logs"
+   ],
+   "variant": 91,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.0,
+   "weather": "fog",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "Wide shot of old watchman Bhuban's hut with soft winter moonlight casting long shadows.",
+   "staging": {
+    "people": {
+     "ভুবন দাদু": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "stick"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     }
+    },
+    "light": "moon",
+    "shelter": true
+   },
+   "show": [
+    "small thatch hut under moonlight",
+    "three dry sal wood logs behind the thatch",
+    "clay box containing nolen gur naadu"
+   ],
+   "variant": 46,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 1.5,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "Close-up shot of hot water melting the ice on the car trunk lock.",
+   "staging": {
+    "people": {
+     "বিকাশ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "steaming hot water pouring on the frozen lock",
+    "melting ice crystals on the car boot",
+    "emergency torch emerging from the opened trunk"
+   ],
+   "variant": 62,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 2.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "tense",
+   "camera": "Medium action shot of the old man suddenly shoving the family away from the car boot.",
+   "staging": {
+    "people": {
+     "ভুবন দাদু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বিকাশ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "old man suddenly pushing them towards the ditch",
+    "dark embankment slope shrouded in mist",
+    "astonished expressions on family members' faces"
+   ],
+   "variant": 32,
+   "angle": 1
+  },
+  {
+   "i": 7,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.0,
+   "weather": "fog",
+   "setpiece": "shop",
+   "shot_style": "tense",
+   "camera": "Wide dynamic shot looking up from the roadside ditch as the massive truck crushes the car.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "in_water_edge",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "বিকাশ": {
+      "where": "in_water_edge",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "none",
+    "shelter": false
+   },
+   "show": [
+    "massive headlight-less killer truck crashing into the parked car",
+    "flying metal debris and shattered glass",
+    "family sliding down the muddy ditch bank"
+   ],
+   "variant": 91,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 2.5,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "Medium shot of the old man dissolving into glowing wisps of mist beside the wrecked car.",
+   "staging": {
+    "people": {
+     "ভুবন দাদু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "smoldering wreckage of the crushed car",
+    "old man's body turning translucent and fading into air",
+    "lantern dropping gently to the ground"
+   ],
+   "variant": 62,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 2.5,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "calm",
+   "camera": "Wide scenic shot of the deserted highway under the moon where the spirit vanished.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বিকাশ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "empty road shoulder with lingering fog and moonlight",
+    "faint sweet aroma of nolen gur lingering in the breeze",
+    "astonished faces looking at the empty spot"
+   ],
+   "variant": 32,
+   "angle": 1
+  },
+  {
+   "i": 10,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 3.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "intimate",
+   "camera": "Medium shot of police car lights flashing against the foggy backdrop of the accident scene.",
+   "staging": {
+    "people": {
+     "বিকাশ": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "police patrol jeep with flashing red and blue lights",
+    "police officers inspecting the completely smashed car wreck",
+    "family members standing safely near the patrol vehicle"
+   ],
+   "variant": 38,
+   "angle": 2
+  },
+  {
+   "i": 11,
+   "world": "car_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 3.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "calm",
+   "camera": "Close-up shot near the police jeep as the family explains the supernatural rescue.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "basket"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "police jeep parked on the misty highway shoulder",
+    "officer taking notes while looking at the sky",
+    "untouched nolen gur box held in hand"
+   ],
+   "variant": 84,
+   "angle": 3
+  },
+  {
+   "i": 12,
+   "world": "bus_inside",
+   "room": "",
+   "exterior": "village_road",
+   "establish": false,
+   "throne": false,
+   "hour": 3.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium interior shot of the family riding safely inside the warm police vehicle.",
+   "staging": {
+    "people": {
+     "বিকাশ": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "warm interior lights of the moving police jeep",
+    "family sitting comfortably looking out the window",
+    "scenic winter fields passing by in the background"
+   ],
+   "variant": 77,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "village_courtyard",
+   "establish": true,
+   "throne": false,
+   "hour": 4.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "comic",
+   "camera": "Wide cozy shot of the family living room glowing with warm light after returning home safely.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "বিকাশ": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "warm brightly lit family living room",
+    "winter decorations and cozy fireplace glow",
+    "happy smiling faces of the family members"
+   ],
+   "variant": 47,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "fa4162a0de5f6454"
+}

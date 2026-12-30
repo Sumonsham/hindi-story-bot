@@ -1,0 +1,572 @@
+{
+ "era": "traditional rural Bengal, timeless past",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "tense",
+   "camera": "wide shot panning slowly across the foggy bamboo grove and the children gathered around the lamps",
+   "staging": {
+    "people": {
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "lantern"
+     },
+     "শিশুরা": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "three flickering hurricane lanterns",
+    "dense winter fog swirling",
+    "children huddled together"
+   ],
+   "variant": 90,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "cart",
+   "shot_style": "tense",
+   "camera": "medium shot tracking suman and sayan approaching the courtyard as the old woman warns them",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "মোক্ষদা আম্মা": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "",
+    "shelter": false
+   },
+   "show": [
+    "broken down car stalled in mud",
+    "tulsi plant pedestal with three glowing diyas",
+    "thick winter night mist"
+   ],
+   "variant": 84,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "village_courtyard",
+   "establish": true,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "close up push-in on the heavy wooden door being locked from the outside with a loud clatter",
+   "staging": {
+    "people": {
+     "মোক্ষদা আম্মা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "heavy wooden door with large padlock",
+    "dim interior illuminated by a single lamp",
+    "mud walls"
+   ],
+   "variant": 25,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "extreme close-up on sayan's eye looking through the wooden crack at the courtyard outside",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "walk",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "crack in the wooden door",
+    "three lanterns held by amma outside",
+    "silver key tucked into amma's sari"
+   ],
+   "variant": 61,
+   "angle": 1
+  },
+  {
+   "i": 4,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of father and son whispering quietly while wrapped in shawls on the floor",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "none",
+    "shelter": true
+   },
+   "show": [
+    "warm woolen shawls wrapped around shoulders",
+    "cold earthen floor",
+    "dim shadows"
+   ],
+   "variant": 71,
+   "angle": 2
+  },
+  {
+   "i": 5,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 6.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "reverent",
+   "camera": "wide establishing shot of the misty morning courtyard as amma flings the door open",
+   "staging": {
+    "people": {
+     "মোক্ষদা আম্মা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "pale dawn sunlight breaking through fog",
+    "heavy padlock opening",
+    "muddy courtyard ground"
+   ],
+   "variant": 84,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 6.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot focusing on suman smiling confidently while villagers watch in panic",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভবানী": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "gathered village onlookers",
+    "bhavani crying in fear",
+    "morning sun rays"
+   ],
+   "variant": 23,
+   "angle": 1
+  },
+  {
+   "i": 7,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close up push-in on suman handing the bamboo sieve to a confused amma",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bamboo sieve (chaluni) held in hand",
+    "dense morning fog patches",
+    "folded dhoti of suman"
+   ],
+   "variant": 77,
+   "angle": 2
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide shot showing amma frantically shaking the bamboo sieve while villagers burst into laughter",
+   "staging": {
+    "people": {
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bamboo sieve passing empty fog",
+    "laughing villagers",
+    "frustrated expression on amma's face"
+   ],
+   "variant": 59,
+   "angle": 3
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "haystack",
+   "shot_style": "calm",
+   "camera": "medium shot panning to the courtyard corner where sayan lifts the sack revealing the hidden pots",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "three large clay pots (matir haar)",
+    "torn jute sacks hiding the pots",
+    "stolen nolen gur jars"
+   ],
+   "variant": 90,
+   "angle": 4
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide shot showing the defeated old woman surrounded by astonished villagers under bright morning sun",
+   "staging": {
+    "people": {
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "ভবানী": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bright golden sunlight flooding the courtyard",
+    "broken clay pots on the ground",
+    "villagers touching their heads in realization"
+   ],
+   "variant": 48,
+   "angle": 5
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot capturing the cheerful villagers hugging father and son in deep gratitude",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "ভবানী": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "happy villagers embracing suman and sayan",
+    "recovered belongings piled up",
+    "smiling faces"
+   ],
+   "variant": 22,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.5,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "close up push-in on sayan opening the magical tiffin box full of sweet gur naru",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "মোক্ষদা আম্মা": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "magical tiffin box filled with gur naru",
+    "sweet winter treats distributed among villagers",
+    "repentant amma accepting sweets"
+   ],
+   "variant": 68,
+   "angle": 1
+  },
+  {
+   "i": 13,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "lamppost",
+   "shot_style": "calm",
+   "camera": "wide shot tracking suman and sayan walking down the bright sunlit village road into the distance",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "bag"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "bag"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "sunlit country road flanked by bamboo trees",
+    "cleared morning sky",
+    "travel bags in hand"
+   ],
+   "variant": 66,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "11738b1ef0c7ec10"
+}

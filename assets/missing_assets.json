@@ -128,6 +128,20 @@
    "adfc16e7aa80199a: milk canister"
   ]
  },
+ "foggy courtyard": {
+  "n": 2,
+  "examples": [
+   "f8c760edfff2ebd0: foggy courtyard",
+   "f8c760edfff2ebd0: foggy courtyard"
+  ]
+ },
+ "morning sun rays": {
+  "n": 2,
+  "examples": [
+   "2a882bda67511e25: morning sun rays",
+   "11738b1ef0c7ec10: morning sun rays"
+  ]
+ },
  "ancient carved wooden chest": {
   "n": 1,
   "examples": [
@@ -396,12 +410,6 @@
   "n": 1,
   "examples": [
    "2a882bda67511e25: river bank path"
-  ]
- },
- "morning sun rays": {
-  "n": 1,
-  "examples": [
-   "2a882bda67511e25: morning sun rays"
   ]
  },
  "banyan branches": {
@@ -1812,12 +1820,6 @@
   "n": 1,
   "examples": [
    "928030b2ad793e32: banana leaf plates"
-  ]
- },
- "clay floor": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: clay floor"
   ]
  }
 }

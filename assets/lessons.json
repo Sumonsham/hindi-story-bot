@@ -1,25 +1,25 @@
 {
  "cartoon_bn": {
-  "made": "2026-12-29T01:35+00:00",
+  "made": "2026-12-31T07:31+00:00",
   "lessons": [
-   "Focus on high-stakes emotional or supernatural conflict in the first 30 seconds to prevent the consistent drop-off at the 3-4% mark.",
-   "Bamakhepa series performs best when focusing on specific, relatable miracles rather than broad biographical summaries.",
-   "Keep stories tighter; the 100+ minute compilations have significantly lower retention than shorter, episodic narrative arcs.",
-   "Introduce a clear 'problem-solving' character early in the story, as audience engagement increases when a protagonist uses wit to overcome a mystery.",
-   "Ensure the middle chapter (where most viewers leave) contains a 'hook' or a shift in the mystery to maintain interest beyond the initial setup."
+   "Keep story openings punchy and gripping, as chapter 3 is the most common drop-off point across multiple videos.",
+   "Bamakhepa biographical episodes maintain steady audience interest, especially when focusing on deep spiritual devotion and Tarapith lore.",
+   "Mystery and horror-themed winter stories (like the bathroom hair mystery) drive significantly higher view counts compared to standard plots.",
+   "Maintain moderate-length narratives to prevent viewer fatigue, given the low watch percentages on extra-long compilation formats.",
+   "Feature smart, problem-solving child characters like Sayan and Sumon, as their dynamic performs well in mystery and train-themed plots."
   ],
   "titles": [
-   "Use high-contrast emotional triggers like 'Mystery', 'Miracle', or 'Secret' combined with a specific character name.",
-   "Titles that pose a direct question or promise a specific outcome (e.g., 'Why did he stay?') perform better than generic descriptive titles.",
-   "Include emojis that match the theme (e.g., ❄️ for winter stories, 🕉️ for spiritual stories) to improve visual click-through rates."
+   "Titles featuring direct questions or urgent stakes (like bathroom horror and creepy winter settings) capture higher initial clicks.",
+   "Swapping underperforming original titles to title_b variants featuring clear emotional words or character names helps rescue low-view videos.",
+   "Including evocative emojis and high-contrast descriptors (e.g., ভুতুড়ে, জাদুকরী, রহস্য) instantly signals the exact genre to casual scrollers."
   ],
   "requests": [
-   "Viewers want to participate in interactive quizzes (A/B/C options) related to the story's outcome.",
-   "Audience interest in sharing personal anecdotes regarding 'miraculous beliefs' or spiritual experiences.",
-   "Requests for stories featuring characters who help others in their local neighborhood/community.",
-   "Interest in discussing the morality of characters (e.g., 'What would you do if you encountered a fake saint?').",
-   "Engagement with questions about favorite characters and the reasons behind their choices.",
-   "Preference for content that asks for personal input on the story's moral lesson."
+   "A ghost or supernatural encounter in a household bathroom",
+   "Winter-themed mystery stories involving gifts, food, or cold nights",
+   "Interactive quiz questions within the narrative to guess outcomes",
+   "Discussions on favorite characters and their specific moral choices",
+   "Writing 'Joy Ma Tara' in the comments for devotional spiritual episodes",
+   "Real-life style choices on how to handle scary situations intelligently"
   ]
  }
 }

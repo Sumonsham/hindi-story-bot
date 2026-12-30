@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 66
+  "stories": 70
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 51
+  "stories": 55
  },
  "mithu": {
   "motif": "low cello drone",
@@ -877,7 +877,7 @@
  },
  "police": {
   "motif": "low cello drone",
-  "stories": 1
+  "stories": 2
  },
  "kalu dakat": {
   "motif": "bansuri flute soft",
@@ -965,7 +965,7 @@
  },
  "ojha": {
   "motif": "low tanpura drone",
-  "stories": 1
+  "stories": 2
  },
  "haria": {
   "motif": "soft eerie music box melody",
@@ -997,7 +997,7 @@
  },
  "haren": {
   "motif": "distant temple bell",
-  "stories": 2
+  "stories": 3
  },
  "pritam": {
   "motif": "low cello drone",
@@ -1049,7 +1049,7 @@
  },
  "chintu": {
   "motif": "glass wind chimes",
-  "stories": 1
+  "stories": 2
  },
  "haran": {
   "motif": "slow harmonium chord",
@@ -1145,6 +1145,66 @@
  },
  "khoka": {
   "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "bhabesh": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "subhash": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "minati": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "ramesh": {
+  "motif": "slow harmonium chord",
+  "stories": 1
+ },
+ "kanai": {
+  "motif": "low cello drone",
+  "stories": 1
+ },
+ "chinki": {
+  "motif": "soft ghostly choir",
+  "stories": 1
+ },
+ "bimla petni": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "paharadar": {
+  "motif": "dark sitar drone",
+  "stories": 1
+ },
+ "jamindar": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "meena": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "rahul": {
+  "motif": "glass wind chimes",
+  "stories": 1
+ },
+ "bimla shakchunni": {
+  "motif": "bansuri flute soft",
+  "stories": 1
+ },
+ "rekha": {
+  "motif": "low tanpura drone",
+  "stories": 1
+ },
+ "mokshada amma": {
+  "motif": "soft eerie music box melody",
+  "stories": 1
+ },
+ "bhavani": {
+  "motif": "eerie flute melody",
   "stories": 1
  }
 }

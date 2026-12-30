@@ -7954,10 +7954,917 @@
     "plot_two_lines": "A bus conductor who once turned away a poor mother over five rupees spends ten years buying tickets for her empty seat out of guilt. On his retirement day, her spirit returns to pay the fare and forgive him.",
     "not_our_kind": false
    }
+  },
+  "2026-12-31@7": {
+   "id": "0gvPmf5UWaE",
+   "title": "2 AM, Car Broke Down on the Highway: Getting Out or Staying Inside? | Hindi Suspense Story",
+   "views": 7120663,
+   "day": "2026-12-30",
+   "blueprint": {
+    "premise_kind": "a family traveling by car at night faces a breakdown on a highway and encounters a mysterious stranger who seems to be a ghost",
+    "structure": [
+     "family car breaks down on a dark highway at night",
+     "family tries to fix the car while feeling watched",
+     "a mysterious stranger appears and warns them to leave the car",
+     "the family is terrified and refuses to leave the car",
+     "the stranger insists and tries to force them out",
+     "the family realizes the stranger is trying to save them from an accident",
+     "a truck approaches, and the family narrowly escapes",
+     "the stranger is revealed to be a ghost of a previous accident victim",
+     "the family is rescued by the police",
+     "the family reflects on the stranger's warning"
+    ],
+    "hook": "the sudden breakdown of the car at night and the immediate sense of danger from an unseen presence",
+    "setting": "a desolate highway at night",
+    "era": "modern",
+    "mood": "tense, suspenseful, and eerie",
+    "pacing": "fast-paced and urgent",
+    "characters": [
+     {
+      "role": "father",
+      "gender": "male",
+      "age": 45,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "short black, balding",
+      "face": "mustache, glasses",
+      "clothes": "green sweater, white shirt",
+      "colours": [
+       "#006400",
+       "#FFFFFF"
+      ],
+      "accessories": "glasses",
+      "manner": "anxious but trying to be calm"
+     },
+     {
+      "role": "mother",
+      "gender": "female",
+      "age": 40,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "black bun",
+      "face": "round face, bindi",
+      "clothes": "pink saree",
+      "colours": [
+       "#FFC0CB"
+      ],
+      "accessories": "bangles",
+      "manner": "fearful and protective"
+     },
+     {
+      "role": "mysterious stranger (ghost)",
+      "gender": "male",
+      "age": 60,
+      "build": "thin",
+      "height": "tall",
+      "skin": "pale",
+      "hair": "white, messy",
+      "face": "white beard, sunken eyes",
+      "clothes": "dark grey shawl",
+      "colours": [
+       "#808080"
+      ],
+      "accessories": "none",
+      "manner": "menacing but urgent",
+      "ghost_form": "glowing eyes, translucent skin"
+     }
+    ],
+    "places": [
+     {
+      "name": "highway at night",
+      "look": "dark, desolate road with metal railings, trees in the background, dimly lit by car headlights"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "family car",
+      "look": "boxy, light blue SUV, standard interior"
+     }
+    ],
+    "props": [
+     {
+      "name": "flashlight",
+      "look": "standard handheld, emits a bright beam"
+     }
+    ],
+    "look": "2D animation, bold outlines, flat shading, detailed backgrounds",
+    "backgrounds": [
+     {
+      "place": "highway at night",
+      "layers": "dark blue sky, silhouettes of trees, metal railings, road surface",
+      "colours": [
+       "#00008B",
+       "#000000"
+      ],
+      "light": "faint moonlight, car headlights",
+      "moving": "flickering lights, passing vehicles"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "family",
+      "action": "father driving, mother talking",
+      "camera": "still"
+     },
+     {
+      "t": "0:03",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "daughter",
+      "action": "daughter looking out the window",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "close",
+      "place": "dashboard",
+      "who": "none",
+      "action": "speedometer showing car slowing down",
+      "camera": "still"
+     },
+     {
+      "t": "0:06",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "father",
+      "action": "father explaining car is stopping",
+      "camera": "still"
+     },
+     {
+      "t": "0:09",
+      "shot": "wide",
+      "place": "outside car",
+      "who": "car",
+      "action": "car stopped on the side of the road",
+      "camera": "still"
+     },
+     {
+      "t": "0:12",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "father",
+      "action": "father trying to start the car",
+      "camera": "still"
+     },
+     {
+      "t": "0:16",
+      "shot": "wide",
+      "place": "outside car",
+      "who": "son",
+      "action": "son opening the door",
+      "camera": "still"
+     },
+     {
+      "t": "0:18",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "father",
+      "action": "father telling son to get out",
+      "camera": "still"
+     },
+     {
+      "t": "0:22",
+      "shot": "wide",
+      "place": "outside car",
+      "who": "father and son",
+      "action": "father and son pushing the car",
+      "camera": "still"
+     },
+     {
+      "t": "0:26",
+      "shot": "medium",
+      "place": "outside car",
+      "who": "son",
+      "action": "son looking at the road",
+      "camera": "still"
+     },
+     {
+      "t": "0:29",
+      "shot": "close",
+      "place": "engine",
+      "who": "father",
+      "action": "father checking the engine",
+      "camera": "still"
+     },
+     {
+      "t": "0:33",
+      "shot": "medium",
+      "place": "engine",
+      "who": "father and son",
+      "action": "son holding the flashlight",
+      "camera": "still"
+     },
+     {
+      "t": "0:35",
+      "shot": "close",
+      "place": "engine",
+      "who": "father",
+      "action": "father looking at the engine",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "wide",
+      "place": "outside car",
+      "who": "father",
+      "action": "father talking to mother",
+      "camera": "still"
+     },
+     {
+      "t": "0:43",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "mother",
+      "action": "mother talking to children",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "close",
+      "place": "engine",
+      "who": "father",
+      "action": "father working on the engine",
+      "camera": "still"
+     },
+     {
+      "t": "0:50",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "mother",
+      "action": "mother talking to father",
+      "camera": "still"
+     },
+     {
+      "t": "0:53",
+      "shot": "medium",
+      "place": "outside car",
+      "who": "son",
+      "action": "son talking to father",
+      "camera": "still"
+     },
+     {
+      "t": "0:55",
+      "shot": "close",
+      "place": "engine",
+      "who": "father",
+      "action": "father looking at the belt",
+      "camera": "still"
+     },
+     {
+      "t": "0:59",
+      "shot": "wide",
+      "place": "outside car",
+      "who": "father and son",
+      "action": "father and son working on the car",
+      "camera": "still"
+     },
+     {
+      "t": "1:01",
+      "shot": "wide",
+      "place": "road",
+      "who": "stranger",
+      "action": "stranger standing on the road",
+      "camera": "still"
+     },
+     {
+      "t": "1:05",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "mother",
+      "action": "mother looking at the stranger",
+      "camera": "still"
+     },
+     {
+      "t": "1:09",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "daughter",
+      "action": "daughter looking at the stranger",
+      "camera": "still"
+     },
+     {
+      "t": "1:12",
+      "shot": "medium",
+      "place": "inside car",
+      "who": "daughter",
+      "action": "daughter calling father",
+      "camera": "still"
+     },
+     {
+      "t": "1:15",
+      "shot": "wide",
+      "place": "outside car",
+      "who": "father",
+      "action": "father getting into the car",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "it effectively builds suspense and fear through a relatable situation and supernatural elements",
+    "plot_two_lines": "a family's car breaks down on a dark highway, and they are warned by a mysterious stranger to leave the car. they eventually realize the stranger is a ghost trying to save them from a fatal accident.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-31@13": {
+   "id": "pmDu1gAMCus",
+   "title": "ट्रेन में कमला चुड़ैल | Chintu aur Kamla Bhoot | Chintu Chinki Cartoon | pagal beta | cs bisht vines",
+   "views": 1744525,
+   "day": "2026-12-30",
+   "blueprint": {
+    "premise_kind": "kids investigate supernatural occurrences in a village during winter nights",
+    "structure": [
+     "two kids discuss feeling cold outside their house at night",
+     "an auto-rickshaw drives by on the misty road",
+     "kids warm themselves by a bonfire and hear auto sounds",
+     "an empty auto arrives near their house without a driver",
+     "kids check the auto and find no driver inside",
+     "they notice their house door is bolted from inside",
+     "looking through the window, they see a witch inside their living room",
+     "kids run for help, bringing a monkey and their mother",
+     "everyone rides in the auto to escape or investigate",
+     "they crash the auto and all characters fall out on the grass",
+     "the witch realizes someone bumped her auto and searches outside",
+     "the mother, kids, and monkey return home and find the cat sleeping peacefully"
+    ],
+    "hook": "An eerie auto-rickshaw drives itself down a misty village road at night under mysterious circumstances.",
+    "setting": "rural village neighborhood during a cold winter night",
+    "era": "modern rural",
+    "mood": "spooky yet comical",
+    "pacing": "fast-paced and chaotic",
+    "characters": [
+     {
+      "role": "Chintu (boy)",
+      "gender": "male",
+      "age": 10,
+      "build": "average",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "round face with cheerful expression",
+      "clothes": "orange t-shirt with fish print, blue shorts",
+      "colours": [
+       "#ff6600",
+       "#3399ff"
+      ],
+      "accessories": "none",
+      "manner": "energetic, talks with hand gestures",
+      "ghost_form": null
+     },
+     {
+      "role": "Chinki (girl)",
+      "gender": "male",
+      "age": 8,
+      "build": "thin",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "black ponytail",
+      "face": "round face with bindi",
+      "clothes": "pink sleeveless top, red shorts with suspenders",
+      "colours": [
+       "#ff6699",
+       "#ff3366"
+      ],
+      "accessories": "hair tie",
+      "manner": "curious and slightly fearful",
+      "ghost_form": null
+     },
+     {
+      "role": "Bimla Churail (witch)",
+      "gender": "female",
+      "age": 30,
+      "build": "average",
+      "height": "average",
+      "skin": "green",
+      "hair": "long red hair covering face",
+      "face": "green skin, sharp features",
+      "clothes": "red saree with black blouse",
+      "colours": [
+       "#ff0000",
+       "#00ff00",
+       "#000000"
+      ],
+      "accessories": "gold bangles and earrings",
+      "manner": "creepy yet comedic movements",
+      "ghost_form": null
+     },
+     {
+      "role": "Mother",
+      "gender": "female",
+      "age": 35,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "black bun",
+      "face": "traditional Indian face with bindi and earrings",
+      "clothes": "yellow and black patterned saree",
+      "colours": [
+       "#ffcc00",
+       "#000000"
+      ],
+      "accessories": "gold earrings, bangles",
+      "manner": "authoritative and surprised",
+      "ghost_form": null
+     },
+     {
+      "role": "Monkey",
+      "gender": "male",
+      "age": 5,
+      "build": "muscular",
+      "height": "short",
+      "skin": "brown",
+      "hair": "brown fur",
+      "face": "primate face with expressive eyes",
+      "clothes": "none",
+      "colours": [
+       "#a0522d"
+      ],
+      "accessories": "none",
+      "manner": "hyperactive, loves exercising",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "house porch",
+      "look": "brick wall texture, purple front door with golden handle, wooden railing, orange tiled porch floor"
+     },
+     {
+      "name": "village street",
+      "look": "dark paved road with white dashed lines, wooden fence, green trees, foggy atmosphere"
+     },
+     {
+      "name": "living room",
+      "look": "yellow walls, black and white checkered floor, green sofa, window with blinds"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "auto-rickshaw",
+      "look": "yellow and black body, 'FOR HIRE' written in orange, white headlight, three wheels"
+     }
+    ],
+    "props": [
+     {
+      "name": "bonfire",
+      "look": "stacked brown logs surrounded by grey rocks with glowing orange flames"
+     },
+     {
+      "name": "barbell",
+      "look": "red weights on both ends with a silver metal bar"
+     }
+    ],
+    "look": "3D animated cartoon style, clean black outlines, soft shading, moderately detailed backgrounds",
+    "backgrounds": [
+     {
+      "place": "night village exterior",
+      "layers": "dark sky / distant trees / farmhouses / grassy ground with bushes",
+      "colours": [
+       "#2f4f4f",
+       "#006400",
+       "#000000"
+      ],
+      "light": "dim street lights and foggy moonlight",
+      "moving": "mist floating across the road"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "village road at night",
+      "who": "witch",
+      "action": "driving an auto-rickshaw down a dark foggy road",
+      "camera": "panning"
+     },
+     {
+      "t": "0:03",
+      "shot": "medium",
+      "place": "house porch",
+      "who": "Chintu and Chinki",
+      "action": "Chintu invites Chinki inside due to cold, but Chinki suggests warming hands outside",
+      "camera": "still"
+     },
+     {
+      "t": "0:18",
+      "shot": "wide",
+      "place": "front lawn",
+      "who": "Chintu and Chinki",
+      "action": "kids sit by a bonfire warming their hands while talking about the cold",
+      "camera": "still"
+     },
+     {
+      "t": "0:30",
+      "shot": "close-up",
+      "place": "village road",
+      "who": "witch",
+      "action": "witch happily drives the auto-rickshaw singing",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:45",
+      "shot": "medium",
+      "place": "front lawn",
+      "who": "Chintu and Chinki",
+      "action": "kids hear auto sounds in the dark night and discuss it",
+      "camera": "still"
+     },
+     {
+      "t": "0:58",
+      "shot": "wide",
+      "place": "front lawn",
+      "who": "witch's auto",
+      "action": "the auto arrives near their lawn and stops automatically",
+      "camera": "pan"
+     },
+     {
+      "t": "1:17",
+      "shot": "medium",
+      "place": "auto-rickshaw",
+      "who": "Chinki",
+      "action": "Chinki looks inside the auto and finds no driver",
+      "camera": "still"
+     },
+     {
+      "t": "1:23",
+      "shot": "wide",
+      "place": "house porch",
+      "who": "witch",
+      "action": "witch enters the house through the front door",
+      "camera": "still"
+     },
+     {
+      "t": "1:25",
+      "shot": "wide",
+      "place": "front lawn",
+      "who": "Chintu and Chinki",
+      "action": "kids notice the front door is bolted from inside",
+      "camera": "still"
+     },
+     {
+      "t": "1:42",
+      "shot": "wide",
+      "place": "front lawn",
+      "who": "Chintu and Chinki",
+      "action": "kids run towards the front door to check",
+      "camera": "pan"
+     },
+     {
+      "t": "2:12",
+      "shot": "wide",
+      "place": "living room",
+      "who": "witch",
+      "action": "witch sits on the green sofa enjoying the heater",
+      "camera": "still"
+     },
+     {
+      "t": "2:29",
+      "shot": "medium",
+      "place": "outside window",
+      "who": "Chintu and Chinki",
+      "action": "kids peer through the window and spot the witch inside",
+      "camera": "still"
+     },
+     {
+      "t": "3:08",
+      "shot": "wide",
+      "place": "front lawn",
+      "who": "Chintu and Chinki",
+      "action": "kids run away from the window in panic",
+      "camera": "pan"
+     },
+     {
+      "t": "3:32",
+      "shot": "wide",
+      "place": "village road",
+      "who": "Chintu and Chinki",
+      "action": "kids board the auto to find help",
+      "camera": "still"
+     },
+     {
+      "t": "3:41",
+      "shot": "medium",
+      "place": "lawn",
+      "who": "mother and monkey",
+      "action": "monkey exercises with a barbell while mother sits on a chair",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "Combines spooky supernatural elements with quirky village humor and fast-paced slapstick chases.",
+    "plot_two_lines": "A witch hijacks a house and an auto-rickshaw on a cold night, while kids and a talking monkey try to reclaim their home.",
+    "not_our_kind": false
+   }
+  },
+  "2026-12-31@19": {
+   "id": "cHGUXF9-Mds",
+   "title": "40 थालियों में मांस, सिर्फ़ 1 में रोटी! 😨 | पिशाचों के गाँव का रहस्य | | Hindi Horror Story-Part 1",
+   "views": 1694929,
+   "day": "2026-12-30",
+   "blueprint": {
+    "premise_kind": "A person is trapped in a mysterious village where they must follow a bizarre, life-saving ritual to survive.",
+    "structure": [
+     "Protagonist arrives in a strange, isolated village at night.",
+     "Protagonist discovers a terrifying, unspoken rule about survival.",
+     "Protagonist is forced into a routine by a mysterious, protective figure.",
+     "Protagonist realizes the protective figure has a hidden, darker agenda.",
+     "The ritual is revealed to be a trap rather than a salvation.",
+     "Protagonist uncovers the truth about the village's history.",
+     "The protective figure's true nature is exposed.",
+     "Protagonist faces a life-or-death choice to break the cycle.",
+     "The cycle is broken, but at a terrible personal cost.",
+     "The protagonist escapes, but the horror follows them."
+    ],
+    "hook": "The eerie, silent atmosphere combined with a mysterious, locked door and a cryptic warning immediately creates suspense.",
+    "setting": "A remote, desolate village at night.",
+    "era": "Timeless, rural setting.",
+    "mood": "Suspenseful, eerie, and claustrophobic.",
+    "pacing": "Slow-burn, building tension through repetition and subtle revelations.",
+    "characters": [
+     {
+      "role": "Protagonist",
+      "gender": "male",
+      "age": 25,
+      "build": "thin",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short, messy black",
+      "face": "large, expressive eyes",
+      "clothes": "checkered shirt, red shawl",
+      "colours": [
+       "#8B4513",
+       "#A52A2A"
+      ],
+      "accessories": "none",
+      "manner": "anxious, observant, fearful",
+      "ghost_form": null
+     },
+     {
+      "role": "Amma (Protective Figure)",
+      "gender": "female",
+      "age": 65,
+      "build": "thin",
+      "height": "short",
+      "skin": "dark",
+      "hair": "grey, tied in a bun",
+      "face": "wrinkled, intense, glowing eyes",
+      "clothes": "dark green saree",
+      "colours": [
+       "#006400",
+       "#556B2F"
+      ],
+      "accessories": "gold bangles",
+      "manner": "calm, manipulative, eerie",
+      "ghost_form": "glowing yellow eyes, elongated fingers, unnatural movements"
+     }
+    ],
+    "places": [
+     {
+      "name": "Temple",
+      "look": "Stone structure, pyramid roof, lit by a single bell, dark, mysterious, surrounded by barren land."
+     },
+     {
+      "name": "Village Square",
+      "look": "Dirt ground, small huts, central bonfire, eerie, dark, silhouettes of villagers."
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "Hurricane Lantern",
+      "look": "Small, clay, emits a warm, flickering orange light."
+     },
+     {
+      "name": "Silver Bangle",
+      "look": "Ornate, metallic, used as a symbol of protection."
+     }
+    ],
+    "look": "3D animated style, dark, moody lighting, high contrast, detailed textures.",
+    "backgrounds": [
+     {
+      "place": "Village at night",
+      "layers": "Moonlit sky, dark trees, huts, barren ground.",
+      "colours": [
+       "#000033",
+       "#1A1A2E"
+      ],
+      "light": "Moonlight, flickering firelight, dim lanterns.",
+      "moving": "Smoke from the bonfire, swaying trees."
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "Temple",
+      "who": "Protagonist",
+      "action": "Protagonist approaches the temple.",
+      "camera": "still"
+     },
+     {
+      "t": "0:05",
+      "shot": "close",
+      "place": "Temple Door",
+      "who": "Protagonist",
+      "action": "Protagonist examines the locked door.",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:12",
+      "shot": "close",
+      "place": "Temple Door",
+      "who": "none",
+      "action": "Focus on the rusted lock.",
+      "camera": "still"
+     },
+     {
+      "t": "0:17",
+      "shot": "extreme close-up",
+      "place": "Protagonist's Eye",
+      "who": "Protagonist",
+      "action": "Protagonist's eye reflecting the light.",
+      "camera": "still"
+     },
+     {
+      "t": "0:22",
+      "shot": "wide",
+      "place": "Village Square",
+      "who": "Villagers",
+      "action": "Villagers sitting around the fire.",
+      "camera": "pan"
+     },
+     {
+      "t": "0:25",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Protagonist",
+      "action": "Protagonist sits with the villagers.",
+      "camera": "still"
+     },
+     {
+      "t": "0:29",
+      "shot": "close",
+      "place": "Village Square",
+      "who": "Protagonist",
+      "action": "Protagonist looks at their plate.",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:31",
+      "shot": "close",
+      "place": "Village Square",
+      "who": "Villagers",
+      "action": "Villagers eating meat.",
+      "camera": "still"
+     },
+     {
+      "t": "0:34",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Villagers",
+      "action": "Villagers staring blankly.",
+      "camera": "still"
+     },
+     {
+      "t": "0:37",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Protagonist",
+      "action": "Protagonist wakes up at night.",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "medium",
+      "place": "Hut",
+      "who": "Amma",
+      "action": "Amma talking to an empty plate.",
+      "camera": "still"
+     },
+     {
+      "t": "0:43",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Amma",
+      "action": "Amma whispering to the plate.",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "wide",
+      "place": "Hut",
+      "who": "Amma",
+      "action": "Amma alone in the room.",
+      "camera": "still"
+     },
+     {
+      "t": "0:51",
+      "shot": "medium",
+      "place": "Hut",
+      "who": "Amma, Protagonist",
+      "action": "Amma warns the protagonist.",
+      "camera": "still"
+     },
+     {
+      "t": "0:56",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Villager",
+      "action": "Villager staring without blinking.",
+      "camera": "still"
+     },
+     {
+      "t": "0:59",
+      "shot": "wide",
+      "place": "Village Square",
+      "who": "Villagers",
+      "action": "Villagers around the fire.",
+      "camera": "still"
+     },
+     {
+      "t": "1:03",
+      "shot": "medium",
+      "place": "Hut",
+      "who": "Amma, Protagonist",
+      "action": "Amma puts ash on the protagonist.",
+      "camera": "still"
+     },
+     {
+      "t": "1:08",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Villager",
+      "action": "Villager looking through bars.",
+      "camera": "still"
+     },
+     {
+      "t": "1:10",
+      "shot": "medium",
+      "place": "Hut",
+      "who": "Amma, Protagonist",
+      "action": "Amma measures the protagonist.",
+      "camera": "still"
+     },
+     {
+      "t": "1:19",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Amma, Protagonist",
+      "action": "Amma warns about the shawl.",
+      "camera": "still"
+     },
+     {
+      "t": "1:23",
+      "shot": "wide",
+      "place": "Village Square",
+      "who": "Mukhiya",
+      "action": "Mukhiya confronts the protagonist.",
+      "camera": "still"
+     },
+     {
+      "t": "1:26",
+      "shot": "close",
+      "place": "Village Square",
+      "who": "Mukhiya",
+      "action": "Mukhiya smiles eerily.",
+      "camera": "still"
+     },
+     {
+      "t": "1:31",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Protagonist",
+      "action": "Protagonist holds the lamp.",
+      "camera": "still"
+     },
+     {
+      "t": "1:33",
+      "shot": "close",
+      "place": "Hut",
+      "who": "Protagonist",
+      "action": "Protagonist counts.",
+      "camera": "still"
+     },
+     {
+      "t": "1:37",
+      "shot": "extreme close-up",
+      "place": "Protagonist's Eye",
+      "who": "Protagonist",
+      "action": "Tear falls from the eye.",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "The combination of a relatable, suspenseful premise and high-quality, eerie 3D animation keeps the audience engaged.",
+    "plot_two_lines": "A man trapped in a village of non-blinking creatures discovers that his 'protector' is actually measuring him for a sinister purpose. He eventually realizes the entire village is a trap and must escape before he becomes the next victim.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
   "-5QPKI-cq5o",
+  "0gvPmf5UWaE",
   "2mUj7x6TqbM",
   "6Ih2sM2Rb24",
   "ALJL9PiyJQU",
@@ -7975,11 +8882,13 @@
   "UhL53PmbbgY",
   "VBwNlD16Crw",
   "bWPjXORoZWs",
+  "cHGUXF9-Mds",
   "g61oACdjwro",
   "jprK0S2axhM",
   "kqWEW4oznxY",
   "l15o4-5JriI",
   "lI7ec_itUEQ",
+  "pmDu1gAMCus",
   "rM7ixpfaiN0",
   "tLnD-h0o0nQ",
   "ulEuqnsUNCY",

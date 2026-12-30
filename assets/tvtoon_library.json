@@ -19601,6 +19601,743 @@
     ],
     "unlike_others": 2
    }
+  },
+  "lib_k_bikash_5c614": {
+   "spec": {
+    "name_bn": "Bikash",
+    "name_en": "lib_k_bikash_5c614",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.877,
+    "heads": 5.0,
+    "head": {
+     "shape": "round",
+     "w": 0.883,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.065,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "long",
+     "nose_size": 1.07,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe"
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#d9a07a",
+     "hair": "#2a2a2a",
+     "shirt": "#f2f0e8",
+     "trousers": "#8a8a84",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "moustache": "#2a1a10"
+    },
+    "accessories": [
+     "glasses_round"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bikash"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "male, age 45, average build and height, brown skin, short black hair balding at top, thick mustache, gold round glasses, green winter sweater over white collared shirt, dark grey trousers, brown leather shoes, nervous posture",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতে অলৌকিক গাড়ি দুর্ঘটনা! 😱 | Winter Mystery Story",
+   "key": "",
+   "made": "2026-12-30T17:01+00:00",
+   "check": {
+    "front_side_pixels": [
+     54190,
+     25415
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_bhuban_1b6bb": {
+   "spec": {
+    "name_bn": "Bhuban",
+    "name_en": "lib_k_bhuban_1b6bb",
+    "category": "elderly_male",
+    "age": 80,
+    "cast": "story_lib",
+    "personality": "the old story-teller of the haunted tales; wrapped in a shawl, whispers, then shouts the scary part",
+    "voice": "very old male, husky",
+    "height": 0.991,
+    "heads": 4.5,
+    "head": {
+     "shape": "egg",
+     "w": 0.8,
+     "ear": 1.25
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.062,
+     "eye_spacing": 0.41,
+     "iris": "#3a2a1a",
+     "nose": "broad",
+     "nose_size": 0.96,
+     "mouth_w": 0.95,
+     "brow_thick": 1.2,
+     "brow_col": "#f4f4f0",
+     "wrinkles": true,
+     "beard": 1.0,
+     "eye_y": 0.52
+    },
+    "hair": {
+     "style": "bald_sides"
+    },
+    "body": {
+     "shoulder": 0.612,
+     "chest": 0.62,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.12,
+     "shoe": "sandal",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#c8c8c0",
+     "beard": "#f2f0e8",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#4a3020",
+     "lip": "#7a4a3a",
+     "shawl": "#6b4a32"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bhuban"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "mysterious old watchman ghost, male, age 60, tall and thin, pale translucent skin, messy long white hair and thick white beard, hollow glowing eyes, dark grey ragged winter shawl, holding an antique brass oil lantern emitting soft yellow light | mysterious stranger (ghost); male; age 60; build: thin; height: tall; skin: pale; hair: white, messy; face: white beard, sunken eyes; clothes: dark grey shawl; accessories: none; manner: menacing but urgent; ghost_form: glowing eyes, translucent skin",
+    "doing": [],
+    "gender": "male",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতে অলৌকিক গাড়ি দুর্ঘটনা! 😱 | Winter Mystery Story",
+   "key": "",
+   "made": "2026-12-30T17:01+00:00",
+   "check": {
+    "front_side_pixels": [
+     66410,
+     38064
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_rahul_2208c": {
+   "spec": {
+    "name_bn": "Rahul",
+    "name_en": "lib_k_rahul_2208c",
+    "category": "boy",
+    "sample": false,
+    "age": 9,
+    "personality": "a naughty, curious boy who loves football and mangoes; brave in daylight, scared at night",
+    "voice": "boy",
+    "height": 0.598,
+    "heads": 3.3,
+    "head": {
+     "shape": "oval",
+     "w": 0.972,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.098,
+     "eye_spacing": 0.42,
+     "iris": "#3a2412",
+     "nose": "broad",
+     "nose_size": 0.97,
+     "mouth_w": 0.95,
+     "brow_thick": 1.0,
+     "eye_y": 0.46,
+     "child": 1,
+     "mouth_y": 0.18
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.56,
+     "hip": 0.56,
+     "arm_r": 0.085,
+     "leg_r": 0.1,
+     "leg": 0.38,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "sandal",
+     "foot": 1.1
+    },
+    "costume": {
+     "type": "tshirt_shorts",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "tshirt": "#f57c00",
+     "stripe": "#f57c00",
+     "shorts": "#1e5aa8",
+     "shoe": "#333344",
+     "lip": "#9a5040"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Rahul"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "average build 10 year old boy, short black hair, round face with cheerful expression, wheatish skin, orange t-shirt with fish print, blue shorts. | Chintu (boy); male; age 10; build: average; height: short; skin: wheatish; hair: short black; face: round face with cheerful expression; clothes: orange t-shirt with fish print, blue shorts; accessories: none; manner: energetic, talks with hand gestures",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+   "key": "",
+   "made": "2026-12-30T17:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     36739,
+     20234
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_meena_370cf": {
+   "spec": {
+    "name_bn": "Meena",
+    "name_en": "lib_k_meena_370cf",
+    "category": "girl",
+    "sample": false,
+    "age": 8,
+    "personality": "a clever, chatty girl who asks 'why?' about everything; Bappa's best friend and rival",
+    "voice": "girl",
+    "height": 0.564,
+    "heads": 3.2,
+    "head": {
+     "shape": "egg",
+     "w": 0.977,
+     "ear": 0.95
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.102,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0e",
+     "nose": "pointed",
+     "nose_size": 1.01,
+     "mouth_w": 0.85,
+     "lashes": true,
+     "brow_thick": 0.75,
+     "eye_y": 0.46,
+     "child": 1,
+     "blush": true
+    },
+    "hair": {
+     "style": "braid_long"
+    },
+    "body": {
+     "shoulder": 0.522,
+     "chest": 0.56,
+     "waist": 0.52,
+     "hip": 0.54,
+     "arm_r": 0.08,
+     "leg_r": 0.095,
+     "leg": 0.39,
+     "arm": 0.4,
+     "neck": 0.025,
+     "shoe": "shoe",
+     "foot": 1.0,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "frock",
+     "sleeve": "puff"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "frock": "#f48fb1",
+     "trim": "#f48fb1",
+     "shoe": "#8b2e2e",
+     "lip": "#b5505a",
+     "ribbon": "#d62839"
+    },
+    "accessories": [],
+    "cast": "story_lib"
+   },
+   "names": [
+    "Meena"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "thin 8 year old girl, short black hair in a ponytail, round face with red bindi, wheatish skin, pink top, red shorts with suspenders. | Chinki (girl); male; age 8; build: thin; height: short; skin: wheatish; hair: black ponytail; face: round face with bindi; clothes: pink sleeveless top, red shorts with suspenders; accessories: hair tie; manner: curious and slightly fearful",
+    "doing": [],
+    "gender": "female",
+    "age": "child",
+    "kind": "human"
+   },
+   "story": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+   "key": "",
+   "made": "2026-12-30T17:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     36610,
+     21489
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bimla_shakchunni_08cc6": {
+   "spec": {
+    "name_bn": "Bimla Shakchunni",
+    "name_en": "lib_k_bimla_shakchunni_08cc6",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.857,
+    "heads": 5.0,
+    "head": {
+     "shape": "square",
+     "w": 0.897,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.087,
+     "eye_spacing": 0.43,
+     "iris": "#c62828",
+     "nose": "pointed",
+     "nose_size": 1.01,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true,
+     "glow": "#ff6a5a",
+     "ghost_eyes": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#4a6a4a",
+     "hair": "#2a1a10",
+     "saree": "#c62828",
+     "border": "#2e7d32",
+     "blouse": "#2a2a2a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bimla Shakchunni"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "green skin witch, long unkempt red hair covering half face, sharp features, red saree with black blouse, gold bangles and earrings. | Bimla Churail (witch); female; age 30; build: average; height: average; skin: green; hair: long red hair covering face; face: green skin, sharp features; clothes: red saree with black blouse; accessories: gold bangles and earrings; manner: creepy yet comedic movements",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+   "key": "",
+   "made": "2026-12-30T17:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     65920,
+     30950
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_rekha_44e85": {
+   "spec": {
+    "name_bn": "Rekha",
+    "name_en": "lib_k_rekha_44e85",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.936,
+    "heads": 5.0,
+    "head": {
+     "shape": "egg",
+     "w": 0.88,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "round",
+     "eye_size": 0.08,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "broad",
+     "nose_size": 0.88,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a2a2a",
+     "saree": "#f9c02a",
+     "border": "#f9c02a",
+     "blouse": "#2e6a3a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Rekha"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "35 year old Bengali mother, traditional face with bindi, neat black hair bun, wheatish skin, yellow saree with black pattern, gold bangles. | Mother; female; age 35; build: average; height: average; skin: wheatish; hair: black bun; face: traditional Indian face with bindi and earrings; clothes: yellow and black patterned saree; accessories: gold earrings, bangles; manner: authoritative and surprised",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+   "key": "",
+   "made": "2026-12-30T17:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     77821,
+     36679
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_makku_9f298": {
+   "spec": {
+    "name_bn": "Makku",
+    "category": "animal",
+    "cast": "story_lib",
+    "age": 8,
+    "animal": {
+     "species": "monkey",
+     "size": 0.75
+    },
+    "colours": {
+     "body": "#8a5a32"
+    },
+    "accessories": [],
+    "gender": "male",
+    "look": "muscular brown fur monkey, expressive bright eyes, short primates tail, clean brown coat. | Monkey; male; age 5; build: muscular; height: short; skin: brown; hair: brown fur; face: primate face with expressive eyes; clothes: none; accessories: none; manner: hyperactive, loves exercising",
+    "sample": false
+   },
+   "names": [
+    "Makku"
+   ],
+   "kind": "animal",
+   "bot": "kids",
+   "species": "monkey",
+   "brief": {
+    "look": "muscular brown fur monkey, expressive bright eyes, short primates tail, clean brown coat. | Monkey; male; age 5; build: muscular; height: short; skin: brown; hair: brown fur; face: primate face with expressive eyes; clothes: none; accessories: none; manner: hyperactive, loves exercising",
+    "doing": [],
+    "gender": "male",
+    "age": "child",
+    "kind": "animal"
+   },
+   "story": "চালকহীন জাদুকরী অটো ও শীতের শাকচুন্নি! 🛺❄️",
+   "key": "",
+   "made": "2026-12-30T17:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     11914,
+     11914
+    ],
+    "unlike_others": 99
+   }
+  },
+  "lib_k_mokshada_amma_c9e1e": {
+   "spec": {
+    "name_bn": "Mokshada Amma",
+    "name_en": "lib_k_mokshada_amma_c9e1e",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.788,
+    "heads": 4.3,
+    "head": {
+     "shape": "heart",
+     "w": 0.828,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.063,
+     "eye_spacing": 0.4,
+     "iris": "#f9c02a",
+     "nose": "round",
+     "nose_size": 1.01,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true,
+     "glow": "#ffe680"
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.558,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85,
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#c8c8c0",
+     "saree": "#2e7d32",
+     "border": "#2e7d32",
+     "blouse": "#5a3a7a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Mokshada Amma"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "female, age 65, thin, short, dark skin, grey hair tied in a bun, wrinkled face, intense glowing eyes, dark green saree, gold bangles | Amma (Protective Figure); female; age 65; build: thin; height: short; skin: dark; hair: grey, tied in a bun; face: wrinkled, intense, glowing eyes; clothes: dark green saree; accessories: gold bangles; manner: calm, manipulative, eerie; ghost_form: glowing yellow eyes, elongated fingers, unnatural movements",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতের মায়াবী আম্মা ও অসম্ভব তারার পিঠে! ❄️😱",
+   "key": "",
+   "made": "2026-12-30T17:29+00:00",
+   "check": {
+    "front_side_pixels": [
+     50101,
+     26399
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_bhavani_be4b7": {
+   "spec": {
+    "name_bn": "Bhavani",
+    "name_en": "lib_k_bhavani_be4b7",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.986,
+    "heads": 4.4,
+    "head": {
+     "shape": "square",
+     "w": 0.848,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.069,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "button",
+     "nose_size": 1.09,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "spiky"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#1e1410",
+     "kurta": "#1e5aa8",
+     "dhoti": "#8a5a32",
+     "shoe": "#6a4020",
+     "lip": "#a05a48"
+    },
+    "accessories": [
+     "shawl"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bhavani"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "male, age 40, simple Bengali villager, thin build, wheatish skin, blue shirt and brown dhoti, grey shawl",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "কুয়াশা রাতের মায়াবী আম্মা ও অসম্ভব তারার পিঠে! ❄️😱",
+   "key": "",
+   "made": "2026-12-30T17:29+00:00",
+   "check": {
+    "front_side_pixels": [
+     76017,
+     41835
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

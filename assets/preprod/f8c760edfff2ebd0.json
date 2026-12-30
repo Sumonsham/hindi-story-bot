@@ -1,0 +1,522 @@
+{
+ "era": "modern rural Bengal",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.0,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "tense",
+   "camera": "medium shot of the three friends sitting by the bonfire under dense fog",
+   "staging": {
+    "people": {
+     "রাহুলদাদা": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "মীনা": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": true
+   },
+   "show": [
+    "warm bonfire glowing",
+    "thick winter fog",
+    "clay lanterns flickering",
+    "three friends talking"
+   ],
+   "variant": 92,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide tracking shot of the driverless auto speeding through the foggy road",
+   "staging": {
+    "people": {},
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "yellow-green auto-rickshaw",
+    "steering wheel turning alone",
+    "dense white fog",
+    "headlights glowing"
+   ],
+   "variant": 74,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.6,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "tense",
+   "camera": "pan shot revealing the mysterious triad of objects by the roadside",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রাহুলদাদা": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "three bamboo trees",
+    "three burning lanterns",
+    "three clay pots emitting smoke",
+    "foggy roadside"
+   ],
+   "variant": 58,
+   "angle": 1
+  },
+  {
+   "i": 3,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 21.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of the auto stopping right in front of the courtyard",
+   "staging": {
+    "people": {
+     "মীনা": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রাহুলদাদা": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "driverless auto reversing",
+    "glowing headlights",
+    "mud house courtyard",
+    "foggy background"
+   ],
+   "variant": 92,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up shot of the empty auto seat and the swinging key",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "empty driving seat",
+    "old key hanging near handlebar",
+    "auto engine running",
+    "foggy courtyard"
+   ],
+   "variant": 36,
+   "angle": 1
+  },
+  {
+   "i": 5,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "village_courtyard",
+   "establish": true,
+   "throne": false,
+   "hour": 22.1,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot of Rahul pushing the bolted wooden door",
+   "staging": {
+    "people": {
+     "রাহুলদাদা": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "wooden door bolted from inside",
+    "lit window showing inner light",
+    "panicked children"
+   ],
+   "variant": 69,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "village_courtyard",
+   "establish": false,
+   "throne": false,
+   "hour": 22.2,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "POV shot looking through the window glass at the witch eating sweets",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "green-skinned long-haired witch",
+    "round table with pitha sweets",
+    "tiffin box filled with special nadus",
+    "glass window frame"
+   ],
+   "variant": 86,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "village_courtyard",
+   "establish": false,
+   "throne": false,
+   "hour": 22.3,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide interior shot of the living room as the witch boasts loudly",
+   "staging": {
+    "people": {},
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "shakchunni witch with messy hair",
+    "conch bangles clicking",
+    "plate of winter pitha",
+    "bursting into laughter"
+   ],
+   "variant": 82,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.4,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "medium shot of Suman smiling calmly under the warm streetlight",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "রাহুলদাদা": {
+      "where": "roadside",
+      "posture": "run",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "warm streetlight",
+    "man wearing maroon kurta and cream dhoti",
+    "shoulder bag",
+    "foggy alley"
+   ],
+   "variant": 74,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "two-shot close-up of Suman reassuring Sayan",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "Suman placing hand on Sayan's head",
+    "foggy village lane",
+    "gentle night breeze"
+   ],
+   "variant": 58,
+   "angle": 1
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.6,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide shot of Rekha Devi and Makku rushing towards the auto",
+   "staging": {
+    "people": {
+     "রেখা দেবী": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "মাক্কু": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "Rekha Devi holding a stick",
+    "pet monkey Makku",
+    "auto-rickshaw starting up",
+    "mud courtyard"
+   ],
+   "variant": 92,
+   "angle": 0
+  },
+  {
+   "i": 11,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.7,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "comic",
+   "camera": "dynamic action shot of the auto crashing into the haystack",
+   "staging": {
+    "people": {
+     "মাক্কু": {
+      "where": "on_vehicle",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "massive haystack on roadside",
+    "yellow-green auto crashing",
+    "soft straw flying in air",
+    "monkey Makku pulling handbrake"
+   ],
+   "variant": 74,
+   "angle": 0
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "low-angle shot of the witch lifting the heavy barbell angrily",
+   "staging": {
+    "people": {
+     "বিমলা শাকচুন্নি": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "witch Vimla holding a heavy iron barbell",
+    "angry facial expression",
+    "foggy courtyard"
+   ],
+   "variant": 92,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.9,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up shot of cat Mini sneezing as the witch panics",
+   "staging": {
+    "people": {
+     "বিমলা শাকচুন্নি": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "pet cat Mini sneezing",
+    "heavy barbell dropped on floor",
+    "witch trembling in fear"
+   ],
+   "variant": 36,
+   "angle": 1
+  },
+  {
+   "i": 14,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "clear",
+   "setpiece": "haystack",
+   "shot_style": "comic",
+   "camera": "wide warm shot of the family enjoying winter pithas by the bonfire",
+   "staging": {
+    "people": {
+     "রাহুলদাদা": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": true
+   },
+   "show": [
+    "bonfire lit on porch",
+    "plates of nolen gur pitha and nadu",
+    "happy family sitting together",
+    "foggy winter night"
+   ],
+   "variant": 26,
+   "angle": 2
+  }
+ ],
+ "by": "gemini",
+ "key": "f8c760edfff2ebd0"
+}

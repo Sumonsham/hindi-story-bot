@@ -1980,5 +1980,118 @@
    }
   },
   "facebook": {}
+ },
+ "50gacQQ0880": {
+  "title": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep ১৫",
+  "date": "2026-12-26T22:38",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 17,
+   "watch_min": 61,
+   "avg_s": 234,
+   "avg_pct": 30.3,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 82.4,
+    "YT_SEARCH": 11.8,
+    "NO_LINK_OTHER": 5.9
+   },
+   "curve_points": 92,
+   "at_25pct": 50.0,
+   "biggest_drop": {
+    "at_pct": 43,
+    "lost_pct": 8.3
+   }
+  },
+  "facebook": {}
+ },
+ "QEIsG6Q4wVk": {
+  "title": "কুয়াশা রাতে অলৌকিক খাঁচা ও লোভী চোরের কাণ্ড! ❄️",
+  "date": "2026-12-27T01:01",
+  "age_days": 3,
+  "kind": "kahani",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 166,
+   "watch_min": 229,
+   "avg_s": 85,
+   "avg_pct": 12.3,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 94.0,
+    "YT_OTHER_PAGE": 3.0,
+    "SUBSCRIBER": 1.8,
+    "NO_LINK_OTHER": 0.6,
+    "NOTIFICATION": 0.6
+   },
+   "curve_points": 100,
+   "at_25pct": 12.0,
+   "biggest_drop": {
+    "at_pct": 5,
+    "lost_pct": 7.8
+   }
+  },
+  "facebook": {}
+ },
+ "xQ2arTr4rxA": {
+  "title": "সাধক বামাক্ষ্যাপা পর্ব ১২: ভক্তদের বাবা - যা লোকমুখে শোনা যায় 🌺",
+  "date": "2026-12-27T10:07",
+  "age_days": 3,
+  "kind": "bamakhepa",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 24,
+   "watch_min": 31,
+   "avg_s": 71,
+   "avg_pct": 13.3,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 91.7,
+    "YT_OTHER_PAGE": 8.3,
+    "NO_LINK_OTHER": 0.0
+   },
+   "curve_points": 92,
+   "at_25pct": 13.0,
+   "biggest_drop": {
+    "at_pct": 14,
+    "lost_pct": 4.4
+   }
+  },
+  "facebook": {}
+ },
+ "-0qFYRaVS7M": {
+  "title": "🌙 ঘুমপাড়ানি গল্প | 103 মিনিটের শান্ত গল্প, ঘুমের আগে 💤",
+  "date": "2026-12-27T11:26",
+  "age_days": 3,
+  "kind": "compilation",
+  "shape": {},
+  "length_s": null,
+  "thumb": "A",
+  "youtube": {
+   "views": 30,
+   "watch_min": 256,
+   "avg_s": 512,
+   "avg_pct": 8.3,
+   "subs": 0,
+   "sources": {
+    "RELATED_VIDEO": 96.7,
+    "NO_LINK_OTHER": 3.3
+   },
+   "curve_points": 100,
+   "at_25pct": 10.7,
+   "biggest_drop": {
+    "at_pct": 15,
+    "lost_pct": 3.6
+   }
+  },
+  "facebook": {}
  }
 }

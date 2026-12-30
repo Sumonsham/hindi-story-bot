@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-10-19T15:07+00:00",
-  "lang": "bn",
-  "category": "moral",
-  "title": "মিথ্যেবাদী টিটু আর ম্যাজিক মেঘ ☁️",
-  "facebook": "4625908094294797",
-  "stats": {
-   "likes": 1,
-   "comments": 0,
-   "views": 0,
-   "length_s": 168,
-   "checked": "2026-11-09T22:03+00:00"
-  }
- },
- {
   "date": "2026-10-19T19:42+00:00",
   "lang": "hi",
   "category": "funny",
@@ -8140,6 +8126,13 @@
    "views_before": 16,
    "at": "2026-12-28T07:36+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2026-12-31",
+   "old": "লাল সোফার অলৌকিক চ্যালেঞ্জ! 🛋️✨ | Red Sofa Challenge | Winter Cartoon Golpo Ep ১৫",
+   "new": "লাল সোফার মজার শীতের চ্যালেঞ্জ! 🛋️ | Winter Cartoon Golpo Ep ১৫",
+   "views_then": 16,
+   "ok": true
   }
  },
  {
@@ -8183,7 +8176,8 @@
   "title_test": {
    "result": "kept",
    "views": 159
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-27T10:07+00:00",
@@ -8218,16 +8212,19 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 142,
+   "views": 183,
    "length_s": 535,
-   "yt_views": 142,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-29T19:35+00:00"
+   "yt_views": 24,
+   "yt_avg_s": 71,
+   "yt_avg_pct": 13.3,
+   "yt_drop_at": 3,
+   "checked": "2026-12-30T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
    "views": 85
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-27T11:26+00:00",
@@ -8239,11 +8236,13 @@
   "stats": {
    "likes": 0,
    "comments": 0,
-   "views": 56,
+   "views": 58,
    "length_s": 6172,
-   "yt_views": 56,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-29T19:35+00:00"
+   "yt_views": 30,
+   "yt_avg_s": 512,
+   "yt_avg_pct": 8.3,
+   "yt_drop_at": 3,
+   "checked": "2026-12-30T19:35+00:00"
   }
  },
  {
@@ -8285,11 +8284,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 88,
+   "views": 90,
    "length_s": 646,
-   "yt_views": 88,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-29T19:35+00:00"
+   "yt_views": 34,
+   "yt_avg_s": 57,
+   "yt_avg_pct": 8.8,
+   "yt_drop_at": 3,
+   "checked": "2026-12-30T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8425,11 +8426,11 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 449,
+   "views": 448,
    "length_s": 663,
-   "yt_views": 449,
+   "yt_views": 448,
    "yt_analytics_wait": true,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2026-12-30T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8517,6 +8518,10 @@
    "yt_views": 8,
    "yt_analytics_wait": true,
    "checked": "2026-12-30T07:34+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 66
   }
  },
  {
@@ -8550,7 +8555,16 @@
   "fb_story": "1214027460969108",
   "fb_reel2": "1208654741735491",
   "coloring": "122144479532735948",
-  "yt_short": "n82KSTdZqdM"
+  "yt_short": "n82KSTdZqdM",
+  "stats": {
+   "likes": 3,
+   "comments": 1,
+   "views": 51,
+   "length_s": 414,
+   "yt_views": 51,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-30T19:35+00:00"
+  }
  },
  {
   "date": "2026-12-30T00:53+00:00",
@@ -8610,5 +8624,59 @@
   "fb_reel": "1486534323066159",
   "fb_story": "1178245648336091",
   "yt_short": "yUjNl-21-aI"
+ },
+ {
+  "date": "2026-12-30T20:55+00:00",
+  "lang": "bn",
+  "slot": "2026-12-31@7",
+  "pending_comments": [
+   {
+    "id": "1181899024248491",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=29967049042932956"
+   },
+   {
+    "id": "1116885398053570",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=29967049042932956"
+   },
+   {
+    "id": "29967049042932956",
+    "text": "তুমি কি কখনো রাতে কোনো অলৌকিক অভিজ্ঞতা দেখেছ? কমেন্টে জানাও! 😱\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1181899024248491",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/29967049042932956"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশা রাতে রহস্যময় গাড়ি দুর্ঘটনা! | Winter Mystery Story",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "রাস্তার নিচের খাদে"
+  },
+  "hook_style": "sound",
+  "shape": "letter",
+  "moral": "বিপদের সময় সতর্কতা ও শুভ বুদ্ধিই হলো মানুষের সবচেয়ে বড় রক্ষাকবচ।",
+  "title_b": "হাইওয়েতে ভুতুড়ে লণ্ঠন ও ঘাতক ট্রাকের রহস্য! 🚗❄️",
+  "question_post": null,
+  "facebook": "29967049042932956",
+  "youtube": "dh9PKEttDxE",
+  "fb_reel": "1181899024248491",
+  "fb_story": "1214116801199634",
+  "fb_reel2": "1116885398053570",
+  "coloring": "122144588204735948",
+  "riddle_post": "122144588546735948",
+  "riddle": {
+   "q": "তিনটি অক্ষরে নাম তার, জল ছাড়া বাঁচে না সে একতিল, শেষ বর্ণ কেটে দিলে উড়ে আকাশে চিল! বলতো সে কে?",
+   "a": "মাছ (মা-ছ)"
+  }
  }
 ]

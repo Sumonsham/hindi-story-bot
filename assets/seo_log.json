@@ -1,115 +1,5 @@
 [
  {
-  "platform": "youtube",
-  "score": 74,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "more than 10 hashtags - cut to 10"
-  ],
-  "added_hashtags": [],
-  "tags": 26,
-  "keywords": [
-   "কুয়াশা ভুতের গল্প",
-   "ভয়ানক ডাইনি",
-   "কুয়াশা ভিডিও",
-   "কুয়াশা",
-   "কুয়াশা ভুতের"
-  ],
-  "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨ | bangla moral story | Bangla Cartoon | Bengali C",
-  "thumb_click": 7.4,
-  "checklist_score": 57,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-24T00:44"
- },
- {
-  "platform": "youtube",
-  "score": 74,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "no thumbnail"
-  ],
-  "added_hashtags": [],
-  "tags": 16,
-  "keywords": [
-   "কুয়াশা ভুতের গল্প",
-   "ভয়ানক ডাইনি",
-   "কুয়াশা ভিডিও",
-   "কুয়াশা",
-   "কুয়াশা ভুতের"
-  ],
-  "title": "কুয়াশা ট্রেন ও মায়াবী ডাইনি 🚂✨ #Shorts | Bangla Cartoon | Bengali Cartoon Story",
-  "thumb_click": null,
-  "checklist_score": 21,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    false
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    false
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-24T00:45"
- },
- {
   "platform": "facebook",
   "score": 100,
   "notes": [
@@ -2797,5 +2687,89 @@
    ]
   ],
   "at": "2026-12-30T09:14"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "কুয়াশা রাতে রহস্যময় গাড়ি দুর্ঘটনা! | Winter Mystery Story",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-30T20:51"
+ },
+ {
+  "platform": "youtube",
+  "score": 84,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the first 150 letters of the description do not name what people search",
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 25,
+  "keywords": [
+   "কুয়াশা",
+   "কুয়াশা ভুতের গল্প",
+   "কুয়াশা রাতে অজানা ভয়",
+   "কুয়াশা রাতে অজানা ভয় পাট ২",
+   "কুয়াশা রাতে মাছ ধরা"
+  ],
+  "title": "কুয়াশা রাতে রহস্যময় গাড়ি দুর্ঘটনা | Winter Mystery Story | bangla moral story",
+  "thumb_click": 8.5,
+  "checklist_score": 79,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-30T20:53"
  }
 ]

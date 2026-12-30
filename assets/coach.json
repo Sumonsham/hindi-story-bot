@@ -1,5 +1,5 @@
 {
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -192,6 +192,10 @@
   "2026-12-30": {
    "yt": 20,
    "fb": 214
+  },
+  "2026-12-31": {
+   "yt": 22,
+   "fb": 217
   }
  },
  "openings": {},
@@ -200,11 +204,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 20 subscriber (+1 আজ, +2 এই সপ্তাহে)",
-   "📘 Facebook: 214 follower (+0 আজ, +3 এই সপ্তাহে)",
-   "📺 গড়ে ভিডিওর 9% দেখা হচ্ছে",
+   "▶️ YouTube: 22 subscriber (+2 আজ, +4 এই সপ্তাহে)",
+   "📘 Facebook: 217 follower (+3 আজ, +6 এই সপ্তাহে)",
+   "📺 গড়ে ভিডিওর 10% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
-   "🏆 সেরা: হনুমানের কথা পর্ব ৪: হনুমানের ঋষির অভিশাপ ও শক্তির (👁 145)"
+   "🏆 সেরা: রহস্যময় বাথরুমের জল (👁 449)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -212,33 +216,35 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "rows": 20,
   "rules": [
-   "Hook viewers within the first 5 seconds using direct character dialogue or intriguing voiceover instead of slow sound effects.",
-   "Cut target video duration down to 6-8 minutes to improve average percentage viewed above 30%.",
-   "Stop posting 3 long videos every single day; reduce output to 1 high-quality story per day to avoid audience fatigue.",
-   "Eliminate repetitive titles and identical thumbnail templates featuring 'কুয়াশা' and 'অলৌকিক' in back-to-back uploads."
+   "Hook viewers in the first 5 seconds using direct character dialogue instead of ambient sound effects.",
+   "Cut down video length to 6-8 minutes until average view duration crosses at least 40%.",
+   "Reduce daily output to maximum 1 high-quality video per day instead of flooding 3 low-retention videos.",
+   "Remove repetitive filler words like 'EP ১৪৮', '২০২৬', 'Cartoon Golpo' and winter emojis from the title to look less spammy.",
+   "Test mystery and light horror themes (bhootmoja, rohosyo) with bright, curiosity-driven thumbnails."
   ],
   "more": [
    "rohosyo",
    "bhootmoja",
-   "funny",
-   "jadu"
+   "gopal",
+   "witty"
   ],
   "fewer": [
    "bamakhepa",
    "kahani"
   ],
   "diagnosis_bn": [
-   "ভিডিও শুরু হতেই দর্শকরা চলে যাচ্ছে; বেশিরভাগ ভিডিওতে yt_drop_at_pct মাত্র ৩% থেকে ৪% এবং গড় ওয়াচটাইম মাত্র ৫% থেকে ১৮% (যেমন পর্ব ১১-এ মাত্র ৩.৯% বা ৩২ সেকেন্ড)।",
-   "সাউন্ড দিয়ে শুরুর চেয়ে সরাসরি ভয়েস দিয়ে গল্প শুরু করা ভিডিওগুলোতে ওয়াচটাইম ভালো এসেছে (যেমন 'কুয়াশা ট্রেন'-এ ১৪.৬% ও ১০৬ সেকেন্ড)।",
-   "দিনে ৩টি করে দীর্ঘ ভিডিও (১০ থেকে ১৮ মিনিট) দেওয়ায় দর্শক ক্লান্ত হয়ে পড়ছে এবং বামাক্ষ্যাপার ভিউ পর্ব ৮-এর ৩৯ থেকে কমে পর্ব ১৩-তে ১৭-এ নেমেছে।",
-   "কুয়াশা বা অলৌকিক রহস্যধর্মী গল্পে দর্শক আকর্ষণ বেশি (যেমন খাঁচা ও লোভী চোরের ভিডিওতে ১৭৮ ভিউ), কিন্তু ভণ্ড প্রার্থীর মতো বিষয়ে ভিউ মাত্র ৪।"
+   "দর্শকরা ভিডিও শুরু হতেই চলে যাচ্ছে; প্রায় সব ভিডিওতেই ৩% থেকে ৪% সময়েই মারাত্মক ড্রপ (yt_drop_at_pct: 3-4%) দেখা যাচ্ছে।",
+   "গড় দেখার সময় অত্যন্ত কম, অধিকাংশ ভিডিওতে গড়ে মাত্র ৩% থেকে ১২% সময় দেখা হচ্ছে (যেমন পর্ব ১১-এ মাত্র ৩.৯% বা ৩২ সেকেন্ড)।",
+   "দৈনিক ৩টি করে ভিডিও আপলোড করা হচ্ছে, কিন্তু ভিউ সংখ্যা খুবই নগণ্য (সর্বনিম্ন ০ থেকে সর্বোচ্চ ৪৪৯ ভিউ)। অতিরিক্ত ভিডিও ছাড়ার কারণে কোয়ালিটি মার খাচ্ছে।",
+   "হরর বা রহস্যধর্মী টপিক কিছুটা ভালো ভিউ টানছে, যেমন 'রহস্যময় বাথরুমের জল' পেয়েছে ৪৪৯ ভিউ এবং 'অলৌকিক খাঁচা' পেয়েছে ১৬৬ ভিউ।",
+   "একটানা 'সাধক বামাক্ষ্যাপা' সিরিজ পোস্ট করার পরও অডিয়েন্স রিটেনশন ও ভিউ বাড়েনি (পর্ব ১৪-এ ভিউ নেমে এসেছে মাত্র ৮-এ)।"
   ],
   "policy_bn": [
-   "প্রতিদিন ৩টি প্রায় একই ধরনের দীর্ঘ ভিডিও এবং সিরিজ পর্ব আপলোড করায় ইউটিউব এটিকে 'Repetitive / Mass-produced content' হিসেবে ফ্ল্যাগ করতে পারে।",
-   "থাম্বনেল ও শিরোনামে অতিমাত্রায় হরর বা ভুতুড়ে ভীতি দেখালে 'Made for Kids' ক্যাটাগরির সুরক্ষানীতি লঙ্ঘনের ঝুঁকি থাকে।"
+   "একই ফরম্যাট ও বারবার 'EP ১৪৬, ১৪৭' দিয়ে দিনে একাধিক ভিডিও আপলোড করায় YouTube 'repetitive / mass-produced content' হিসেবে চ্যানেল ফ্ল্যাগ করতে পারে।",
+   "বাচ্চাদের চ্যানেল হিসেবে ট্যাগ থাকলে হরর বা 'ভুতুড়ে চুল/পেত্নী' টাইটেল 'Made for Kids' পলিসির মিসলিডিং বা অনুপযুক্ত কনটেন্ট নীতিতে পড়তে পারে।"
   ],
   "data_enough": true
  }

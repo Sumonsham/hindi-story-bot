@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-26T01:37",
-  "kind": "children's cartoon",
-  "score": 10.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-26T11:32",
   "kind": "children's cartoon",
   "score": 8.0,
@@ -92,5 +85,18 @@
    "weather": 1
   },
   "notes": []
+ },
+ {
+  "at": "2026-12-30T09:10",
+  "kind": "children's cartoon",
+  "score": 7.0,
+  "faults": {
+   "frame": 3
+  },
+  "notes": [
+   "The character on the right is cut off by the top edge so that only a headless body is visible",
+   "Sayan is cut off by the top edge without a head",
+   "The adult on the right is cut off at the top edge leaving only the body without head"
+  ]
  }
 ]

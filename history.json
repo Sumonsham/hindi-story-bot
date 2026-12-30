@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-10-19T09:18+00:00",
-  "lang": "hi",
-  "category": "animal",
-  "title": "गायक टिंकू और समझदार नन्हीं चींटी 🦗🐜",
-  "facebook": "2359180814824654",
-  "stats": {
-   "likes": 0,
-   "comments": 0,
-   "views": 0,
-   "length_s": 255,
-   "checked": "2026-11-09T22:03+00:00"
-  }
- },
- {
   "date": "2026-10-19T15:07+00:00",
   "lang": "bn",
   "category": "moral",
@@ -6134,7 +6120,7 @@
    "yt_views": 2,
    "yt_avg_s": 2,
    "yt_avg_pct": 0.2,
-   "checked": "2026-12-26T22:43+00:00"
+   "checked": "2026-12-30T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7755,13 +7741,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 53,
+   "views": 54,
    "length_s": 728,
-   "yt_views": 46,
-   "yt_avg_s": 106,
-   "yt_avg_pct": 14.6,
+   "yt_views": 54,
+   "yt_avg_s": 114,
+   "yt_avg_pct": 15.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T07:33+00:00"
+   "checked": "2026-12-30T07:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8143,9 +8129,11 @@
    "comments": 1,
    "views": 16,
    "length_s": 775,
-   "yt_views": 16,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-28T22:46+00:00"
+   "yt_views": 17,
+   "yt_avg_s": 234,
+   "yt_avg_pct": 30.3,
+   "yt_drop_at": 3,
+   "checked": "2026-12-30T07:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8184,11 +8172,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 178,
+   "views": 223,
    "length_s": 686,
-   "yt_views": 178,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-28T22:46+00:00"
+   "yt_views": 166,
+   "yt_avg_s": 85,
+   "yt_avg_pct": 12.3,
+   "yt_drop_at": 3,
+   "checked": "2026-12-30T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8339,11 +8329,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 4,
+   "views": 51,
    "length_s": 855,
-   "yt_views": 4,
+   "yt_views": 51,
    "yt_analytics_wait": true,
-   "checked": "2026-12-28T22:46+00:00"
+   "checked": "2026-12-30T07:34+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8385,11 +8375,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 17,
+   "views": 79,
    "length_s": 932,
-   "yt_views": 17,
+   "yt_views": 79,
    "yt_analytics_wait": true,
-   "checked": "2026-12-29T07:33+00:00"
+   "checked": "2026-12-30T07:34+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8440,6 +8430,10 @@
    "yt_views": 449,
    "yt_analytics_wait": true,
    "checked": "2026-12-29T19:35+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 449
   }
  },
  {
@@ -8480,6 +8474,12 @@
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
    "checked": "2026-12-29T21:26+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 0,
+   "at": "2026-12-30T07:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -8508,7 +8508,16 @@
   "youtube": "qy-1GMfdW_g",
   "fb_reel": "2429517614516069",
   "fb_story": "1156792497254384",
-  "yt_short": "FuKamuTPjrQ"
+  "yt_short": "FuKamuTPjrQ",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 8,
+   "length_s": 842,
+   "yt_views": 8,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-30T07:34+00:00"
+  }
  },
  {
   "date": "2026-12-29T21:21+00:00",
@@ -8573,5 +8582,46 @@
   "fb_reel": "1186171700728778",
   "fb_story": "1821482488963588",
   "yt_short": "oFYGUjnXPKg"
+ },
+ {
+  "date": "2026-12-30T09:14+00:00",
+  "lang": "bn",
+  "slot": "2026-12-30@19",
+  "pending_comments": [
+   {
+    "id": "1486534323066159",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1139820965756567"
+   },
+   {
+    "id": "1139820965756567",
+    "text": "আপনারাও কি বন্ধুদের সাথে খাবার ভাগ করে খান? কমেন্টে জানান! 🥟\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1486534323066159",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1139820965756567"
+   }
+  ],
+  "pub_off": 60,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশার মাঠে রহস্যময় সিন্দুক ও সোনার নাড়ু! ❄️✨",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": null,
+  "hook_style": "voice",
+  "shape": null,
+  "moral": "লোভ ত্যাগ করে আনন্দ ভাগ করে নিলেই জীবনের আসল সার্থকতা পাওয়া যায়।",
+  "title_b": "কুয়াশার সিন্দুক ও জাদুকরী নাড়ুর রহস্য! 🎁",
+  "question_post": null,
+  "facebook": "1139820965756567",
+  "youtube": "qXVp6EB74qM",
+  "fb_reel": "1486534323066159",
+  "fb_story": "1178245648336091",
+  "yt_short": "yUjNl-21-aI"
  }
 ]

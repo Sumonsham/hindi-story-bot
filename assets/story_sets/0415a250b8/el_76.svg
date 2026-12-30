@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="sal-leaf-plates-and-clay-oven">
+    
+    <!-- Ground Base / Earth Floor -->
+    <path d="M 0 350 Q 200 330 400 350 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Ground Shadow/Details -->
+    <path d="M 30 370 Q 150 360 270 375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 280 385 Q 340 375 380 390" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- ================= CLAY OVEN (UNU / UFAUN) ================= -->
+    <!-- Oven Base/Shadow -->
+    <path d="M 240 400 L 370 400 Q 380 340 350 290 Q 300 270 250 290 Q 220 340 240 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Oven Cel-shade -->
+    <path d="M 315 295 Q 355 330 360 380 L 370 400 Q 380 340 350 290 Q 330 282 315 295 Z" fill="#4f7a4a" opacity="0.3"/> <!-- Using allowed darker tone context, or mix with brown -->
+    <path d="M 315 295 Q 355 330 360 380 L 370 400 Q 380 340 350 290 Q 330 282 315 295 Z" fill="#523a28" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Oven Body Texture/Band -->
+    <path d="M 233 345 Q 300 360 373 340" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 238 360 Q 300 375 368 355" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Oven Mouth (Fire Box) -->
+    <path d="M 270 340 Q 265 375 305 380 Q 335 375 330 340 Z" fill="#1b1410" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Glowing Ashes inside Oven -->
+    <ellipse cx="300" cy="368" rx="22" ry="8" fill="#fef08a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 290 370 Q 300 360 310 370" fill="none" stroke="#8e5e44" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Top Opening of Oven (Chimney/Pot seat) -->
+    <ellipse cx="300" cy="285" rx="35" ry="12" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="300" cy="283" rx="22" ry="7" fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- ================= STACKED SAL LEAF PLATES (Bhoger Thala) ================= -->
+    <!-- Large Bottom Stack -->
+    <!-- Base shadow for stack 1 -->
+    <ellipse cx="130" cy="390" rx="95" ry="18" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+    
+    <!-- Individual Leaves/Rim of bottom stack (Back to front layering) -->
+    <path d="M 35 385 Q 130 405 225 385 Q 235 365 225 350 Q 130 370 35 350 Q 25 365 35 385 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Plate 1 (Bottom) -->
+    <path d="M 40 375 Q 130 395 220 375 Q 220 360 130 360 Q 40 360 40 375 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 40 375 Q 130 395 220 375" fill="none" stroke="#1b1410" stroke-width="5"/>
+    <!-- Cel-shade bottom stack -->
+    <path d="M 130 360 Q 220 360 220 375 Q 130 395 130 360 Z" fill="#4f7a4a" opacity="0.5" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Plate 2 -->
+    <path d="M 45 355 Q 130 375 215 355 Q 215 340 130 340 Q 45 340 45 355 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 130 340 Q 215 340 215 355 Q 130 375 130 340 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Plate 3 -->
+    <path d="M 50 335 Q 130 355 210 335 Q 210 320 130 320 Q 50 320 50 335 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 130 320 Q 210 320 210 335 Q 130 355 130 320 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Plate 4 -->
+    <path d="M 55 315 Q 130 335 205 315 Q 205 300 130 300 Q 55 300 55 315 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 130 300 Q 205 300 205 315 Q 130 335 130 300 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Plate 5 -->
+    <path d="M 60 295 Q 130 315 200 295 Q 200 280 130 280 Q 60 280 60 295 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 130 280 Q 200 280 200 295 Q 130 315 130 280 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Plate 6 (Top of main stack) -->
+    <path d="M 65 275 Q 130 295 195 275 Q 195 260 130 260 Q 65 260 65 275 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Sal Leaf Stitching / Details (Toothpicks holding leaves together) -->
+    <line x1="75" y1="365" x2="85" y2="370" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    <line x1="175" y1="365" x2="185" y2="370" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    
+    <line x1="80" y1="345" x2="90" y2="350" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    <line x1="170" y1="345" x2="180" y2="350" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+    <line x1="85" y1="325" x2="95" y2="330" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    <line x1="165" y1="325" x2="175" y2="330" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+    <line x1="90" y1="305" x2="100" y2="310" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    <line x1="160" y1="305" x2="170" y2="310" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+    <line x1="95" y1="285" x2="105" y2="290" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    <line x1="155" y1="285" x2="165" y2="290" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+    <line x1="100" y1="265" x2="110" y2="270" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    <line x1="150" y1="265" x2="160" y2="270" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+
+    <!-- ================= SECOND SMALLER LEANING STACK ================= -->
+    <g transform="translate(40, 40)">
+      <!-- Plate A -->
+      <path d="M 140 330 Q 185 345 230 330 Q 230 315 185 315 Q 140 315 140 330 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 185 315 Q 230 315 230 330 Q 185 345 185 315 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+      
+      <!-- Plate B -->
+      <path d="M 145 310 Q 185 325 225 310 Q 225 295 185 295 Q 145 295 145 310 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 185 295 Q 225 295 225 310 Q 185 325 185 295 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+      <!-- Plate C -->
+      <path d="M 150 290 Q 185 305 220 290 Q 220 275 185 275 Q 150 275 150 290 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+      
+      <!-- Toothpick stitch -->
+      <line x1="155" y1="300" x2="165" y2="303" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+
+    <!-- ================= STEAM EFFECT ================= -->
+    <!-- Soft curvy rising steam lines from the warm plates / oven -->
+    <path d="M 115 250 Q 100 210 130 180 Q 150 160 130 130" fill="none" stroke="#fef08a" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 115 250 Q 100 210 130 180 Q 150 160 130 130" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 16"/>
+
+    <path d="M 155 240 Q 170 200 145 170 Q 130 150 155 115" fill="none" stroke="#fef08a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 155 240 Q 170 200 145 170 Q 130 150 155 115" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/>
+
+    <!-- Stray loose individual sal leaf on the ground -->
+    <path d="M 195 375 Q 220 370 240 385 Q 235 400 210 395 Q 190 390 195 375 Z" fill="#22c55e" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 195 385 Q 215 385 235 390" fill="none" stroke="#4f7a4a" stroke-width="4" stroke-linecap="round"/>
+    <line x1="200" y1="382" x2="208" y2="387" stroke="#cdb592" stroke-width="4" stroke-linecap="round"/>
+
+  </g>
+</svg>

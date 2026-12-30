@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Scattered Loose Straw Background Element for Bengali 2D Cartoon (Night) -->
+  
+  <!-- Base Ground Mound (Deep Night Green-Blue) -->
+  <path d="M0 320 Q200 280 400 320 L400 400 L0 400 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  
+  <!-- Ground Foreground Slope -->
+  <path d="M0 360 Q150 330 400 355 L400 400 L0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Straw Pile Base Clumps (Rich Browns) -->
+  <path d="M40 370 Q60 340 100 365 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M260 380 Q290 345 330 375 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M150 350 Q190 320 230 355 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Scattered Loose Golden Straw Blades (Thick, Distinct Shapes, Golden #f59e0b and #7a6650) -->
+  
+  <!-- Group 1: Bottom Left Straws -->
+  <path d="M10 390 Q35 375 60 395 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M25 365 Q45 350 70 380 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M50 395 Q70 360 95 385 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M80 370 Q110 380 130 395 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M15 345 Q40 370 55 355 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M65 350 Q90 330 115 360 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M95 385 Q115 355 140 370 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Group 2: Center-Left Straws -->
+  <path d="M110 340 Q135 365 160 350 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M130 375 Q150 390 180 375 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M120 395 Q145 370 170 390 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M155 330 Q175 360 195 345 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M185 365 Q205 350 225 380 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M140 355 Q165 380 190 360 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Group 3: Center-Right Straws -->
+  <path d="M200 335 Q225 360 250 340 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M210 380 Q235 365 260 390 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M235 350 Q265 375 285 355 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M250 395 Q275 370 300 390 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M275 335 Q295 365 320 350 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M220 340 Q240 325 270 350 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Group 4: Far Right Straws -->
+  <path d="M305 375 Q325 350 350 370 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M290 355 Q315 385 340 360 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M330 385 Q355 365 380 390 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M355 350 Q375 370 395 355 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M315 330 Q340 355 365 335 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Foreground Overlapping Loose Straw Pieces (Crisp, Highlighting Details) -->
+  <path d="M30 380 Q80 390 120 375 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M90 355 Q130 335 170 365 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M160 385 Q210 360 250 385 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M230 350 Q270 330 310 360 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M280 375 Q330 395 370 375 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Tiny Dynamic Straw Bits for Richness -->
+  <path d="M60 340 Q70 330 80 345 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M180 330 Q195 320 205 335 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M320 340 Q335 325 350 345 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M100 395 Q110 380 125 390 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  <path d="M210 390 Q225 375 240 395 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+</svg>

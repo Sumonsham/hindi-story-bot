@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Clay yard ground base -->
+  <path d="M 0 320 Q 200 290 400 320 L 400 400 L 0 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  
+  <!-- Clay ground darker cel-shading band -->
+  <path d="M 0 350 Q 200 330 400 350 L 400 400 L 0 400 Z" fill="#433024" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Background night tone shadow patches on ground -->
+  <path d="M 40 340 Q 90 330 130 360 Q 70 390 30 360 Z" fill="#1c3829" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 270 330 Q 330 320 370 350 Q 320 380 260 360 Z" fill="#1c3829" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Scattered Dry Straw Bits - Rich, separate shapes across the swept yard -->
+  
+  <!-- Straw cluster 1 (bottom left) -->
+  <path d="M 30 380 Q 50 365 70 385 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 40 390 Q 60 380 85 395 Z" fill="#d97706" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 20 395 Q 45 385 55 375 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 60 370 Q 75 360 90 380 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Straw cluster 2 (lower mid-left) -->
+  <path d="M 120 360 Q 140 345 165 370 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 105 375 Q 130 365 150 385 Z" fill="#d97706" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 135 380 Q 155 370 180 390 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 110 350 Q 130 340 145 365 Z" fill="#e28743" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Straw cluster 3 (center ground) -->
+  <path d="M 190 335 Q 210 320 235 345 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 180 350 Q 205 340 225 365 Z" fill="#d97706" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 215 355 Q 235 345 260 365 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 195 370 Q 220 360 240 385 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 230 330 Q 250 325 270 350 Z" fill="#e28743" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Straw cluster 4 (right side) -->
+  <path d="M 290 365 Q 315 355 335 380 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 310 350 Q 330 340 355 365 Z" fill="#d97706" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 280 380 Q 305 370 325 395 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 330 375 Q 350 365 375 390 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Individual scattered stray straws & bits (rich detailing) -->
+  <path d="M 75 345 Q 90 340 100 355 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 155 330 Q 170 325 185 345 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 245 385 Q 260 375 275 395 Z" fill="#d97706" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 95 390 Q 115 385 125 398 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 350 335 Q 365 330 380 350 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  
+  <path d="M 15 335 Q 25 330 35 345 Z" fill="#d97706" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 160 392 Q 175 385 190 398 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 265 340 Q 280 335 295 355 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Small dry leaves and twigs mixed in -->
+  <path d="M 100 365 Q 110 355 115 370 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 230 345 Q 240 338 245 352 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 305 355 Q 315 348 320 362 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 50 355 Q 60 348 65 362 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="sleeping-village-hut">
+    <!-- Ground / Base mound -->
+    <path d="M 30 400 C 100 375, 300 375, 370 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main mud wall background (darker tone) -->
+    <path d="M 90 260 L 310 260 L 320 400 L 80 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Mud wall foreground fill -->
+    <path d="M 100 270 L 300 270 L 310 400 L 90 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Wall texture / patches (cel-shade / mud clumps) -->
+    <path d="M 110 320 Q 130 310, 150 330 T 130 370 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 250 300 Q 280 290, 290 330 T 240 350 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Wooden door (closed for the night) -->
+    <path d="M 175 320 L 225 320 L 225 400 L 175 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <line x1="200" y1="320" x2="200" y2="400" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Small dark square window (sleeping / dark inside) -->
+    <path d="M 115 295 L 145 295 L 145 325 L 115 325 Z" fill="#14281d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Wooden crossbar on window -->
+    <line x1="130" y1="295" x2="130" y2="325" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="115" y1="310" x2="145" y2="310" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Thatched roof overhang shadow layer (darker tone) -->
+    <path d="M 50 170 L 350 170 L 375 270 L 25 270 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main thatched roof body -->
+    <path d="M 60 160 L 340 160 L 365 260 L 35 260 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Thatch texture lines / straw bundles (richly drawn, separate shapes) -->
+    <path d="M 65 160 L 50 200" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 90 160 L 80 220" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 120 160 L 115 240" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 150 160 L 150 250" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 180 160 L 190 250" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 210 160 L 210 250" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 160 L 245 240" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 270 160 L 280 220" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 300 160 L 315 200" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 330 160 L 345 190" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Roof ridge / peak cap -->
+    <path d="M 70 160 L 330 160 L 340 145 L 60 145 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Night glow highlights / rim light reflecting moon -->
+    <path d="M 62 165 L 338 165" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 38 262 L 362 262" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="mud-house-wall">
+    <!-- Main Wall Base (Deep mud brown with dark cel-shade tone) -->
+    <path d="M 40,400 L 40,160 C 40,140 60,120 80,120 L 320,120 C 340,120 360,140 360,160 L 360,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Wall Cel-Shading / Shadow Side -->
+    <path d="M 40,400 L 40,160 C 40,140 60,120 80,120 L 140,120 L 140,400 Z" fill="#3e2d22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Rounded Clay Base (Plinth / Bhite) at the bottom -->
+    <path d="M 20,400 L 380,400 C 380,380 370,360 350,360 L 50,360 C 30,360 20,380 20,400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Clay Base Highlight / Texture curve -->
+    <path d="M 30,385 C 100,370 300,370 370,385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Mud Texture Patches & Cracks (Rich detailing) -->
+    <path d="M 70,200 Q 90,190 110,210" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 280,280 Q 300,260 320,290" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 120,320 Q 150,310 140,340" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Subtle mud lump variations -->
+    <path d="M 60,250 C 70,240 90,250 85,270 C 70,280 50,270 60,250 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 310,180 C 330,170 345,190 335,210 C 320,220 300,200 310,180 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- White Chalk Floral Alpana (Traditional Bengali Folk Motif) -->
+    <!-- Center Lotus/Sun motif -->
+    <g id="alpana-motif">
+      <!-- Outer Petals -->
+      <circle cx="200" cy="240" r="35" fill="none" stroke="#1b1410" stroke-width="4" />
+      <path d="M 200,200 C 180,200 170,220 200,240 C 230,220 220,200 200,200 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <path d="M 200,280 C 180,280 170,260 200,240 C 230,260 220,280 200,280 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <path d="M 160,240 C 160,220 180,210 200,240 C 180,270 160,260 160,240 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <path d="M 240,240 C 240,220 220,210 200,240 C 220,270 240,260 240,240 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <!-- Diagonal Petals -->
+      <path d="M 172,212 C 160,200 160,220 200,240 C 180,260 160,280 172,268 C 185,255 185,225 172,212 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <path d="M 228,212 C 240,200 240,220 200,240 C 220,260 240,280 228,268 C 215,255 215,225 228,212 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <!-- Center Bindu -->
+      <circle cx="200" cy="240" r="10" fill="#1c3829" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Rice-paste scrollwork / dots surrounding alpana -->
+      <circle cx="200" cy="180" r="5" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <circle cx="200" cy="300" r="5" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <circle cx="140" cy="240" r="5" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      <circle cx="260" cy="240" r="5" fill="#f59e0b" stroke="#1b1410" stroke-width="4" />
+      
+      <!-- Decorative curved lines (Alpana strokes) -->
+      <path d="M 130,210 Q 150,180 170,190" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" />
+      <path d="M 130,210 Q 150,180 170,190" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+      <path d="M 270,210 Q 250,180 230,190" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" />
+      <path d="M 270,210 Q 250,180 230,190" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+      <path d="M 130,270 Q 150,300 170,290" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" />
+      <path d="M 130,270 Q 150,300 170,290" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+      <path d="M 270,270 Q 250,300 230,290" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" />
+      <path d="M 270,270 Q 250,300 230,290" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    </g>
+
+    <!-- Hanging Night Foliage overlapping top edge (#1c3829 & #284c3a) -->
+    <path d="M 30,120 Q 50,150 70,110 Q 90,140 110,120" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    
+    <!-- Individual leaf shapes (rich, not a blob) -->
+    <path d="M 50,125 C 40,150 65,160 70,135 C 75,110 60,110 50,125 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 85,120 C 75,145 100,155 105,130 C 110,105 95,105 85,120 Z" fill="#1c3829" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 280,120 C 270,145 295,155 300,130 C 305,105 290,105 280,120 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 320,125 C 310,150 335,160 340,135 C 345,110 330,110 320,125 Z" fill="#1c3829" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

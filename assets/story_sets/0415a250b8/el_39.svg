@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D TV Cartoon Mud Hut Wall in Torchlight -->
+  <g id="mud-hut-wall">
+    
+    <!-- Base wall structure (Main clay wall) -->
+    <path d="M 20,400 L 20,110 Q 200,85 380,110 L 380,400 Z" fill="#64483a" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Cel-shade shadow on the right side of the wall -->
+    <path d="M 220,105 Q 300,100 380,110 L 380,400 L 220,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Torchlight warm glow wash overlay (polygon shapes for flat cartoon style) -->
+    <polygon points="20,400 160,200 220,240 380,400" fill="#f59e0b" opacity="0.3" stroke="none" />
+    <polygon points="60,400 160,230 200,260 320,400" fill="#f59e0b" opacity="0.25" stroke="none" />
+
+    <!-- Wall texture patches (clay application marks/bumps) -->
+    <!-- Patch 1 -->
+    <path d="M 40,160 Q 70,140 100,170 Q 80,210 50,190 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 50,170 Q 70,160 85,180 Q 70,195 55,185 Z" fill="#64483a" stroke="none" />
+
+    <!-- Patch 2 (center glow zone) -->
+    <path d="M 130,220 Q 180,190 220,210 Q 240,250 190,280 Q 140,260 130,220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 150,230 Q 180,210 200,230 Q 190,260 160,255 Z" fill="#64483a" stroke="none" />
+
+    <!-- Patch 3 -->
+    <path d="M 250,140 Q 290,130 320,160 Q 300,200 260,180 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Patch 4 (lower left) -->
+    <path d="M 50,300 Q 110,280 130,320 Q 90,370 40,340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Patch 5 (lower right) -->
+    <path d="M 260,310 Q 320,290 350,330 Q 330,380 270,360 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Traditional Bengali hut bamboo/cane framework ribs embedded in mud -->
+    <!-- Vertical Rib 1 -->
+    <path d="M 110,100 L 115,395" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 112,110 L 112,390" fill="none" stroke="#64483a" stroke-width="2" />
+
+    <!-- Vertical Rib 2 -->
+    <path d="M 280,105 L 275,395" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 278,115 L 273,390" fill="none" stroke="#64483a" stroke-width="2" />
+
+    <!-- Horizontal structural band -->
+    <path d="M 20,240 Q 200,225 380,245 L 380,265 Q 200,245 20,260 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 25,248 Q 200,233 375,253" fill="none" stroke="#7a6650" stroke-width="3" />
+
+    <!-- Cow dung drying circle patterns (Traditional rural touch) -->
+    <!-- Pattern 1 -->
+    <circle cx="80" cy="115" r="16" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+    <circle cx="80" cy="115" r="8" fill="#7a6650" stroke="#1b1410" stroke-width="3" />
+    
+    <!-- Pattern 2 -->
+    <circle cx="320" cy="120" r="14" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+    <circle cx="320" cy="120" r="7" fill="#7a6650" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Pattern 3 -->
+    <circle cx="205" cy="165" r="18" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+    <circle cx="205" cy="165" r="9" fill="#7a6650" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Pattern 4 -->
+    <circle cx="150" cy="340" r="15" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="150" cy="340" r="7" fill="#5a4232" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Wall cracks (Detailed cartoon lines) -->
+    <path d="M 170,105 L 165,130 L 175,145" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 310,210 L 325,235 L 315,250" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 85,270 L 70,295 L 80,310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Thatch roof overhang dripping down onto top of wall -->
+    <path d="M 15,115 Q 40,95 70,115 Q 100,95 130,115 Q 160,95 190,115 Q 220,95 250,115 Q 280,95 310,115 Q 340,95 370,115 L 385,110 L 380,85 L 20,85 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Individual straw/thatch hanging shapes -->
+    <polygon points="35,112 45,135 55,112" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="95,112 105,140 115,112" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="175,112 185,135 195,112" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="255,112 265,140 275,112" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+    <polygon points="325,112 335,135 345,112" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Night foliage (Banana / Bush leaves) creeping up the bottom left of the wall -->
+    <!-- Leaf 1 -->
+    <path d="M 20,380 Q 40,320 80,300 Q 60,360 20,380 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 25,370 Q 50,335 75,308" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Leaf 2 -->
+    <path d="M 20,400 Q 60,350 110,360 Q 80,390 20,400 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 30,395 Q 65,370 102,362" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Leaf 3 (Right side small shrub) -->
+    <path d="M 380,390 Q 350,340 310,350 Q 330,380 380,390 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 375,385 Q 345,355 318,352" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    
+  </g>
+</svg>

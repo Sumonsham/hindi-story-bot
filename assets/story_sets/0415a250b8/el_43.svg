@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bg-wheel-straw-pile">
+    
+    <!-- Straw Pile Base and Background Thatch -->
+    <path d="M 120 400 C 130 350, 100 280, 130 230 C 150 200, 180 180, 220 170 C 270 160, 330 200, 360 260 C 390 320, 395 360, 400 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 140 400 C 150 330, 130 270, 160 220 C 190 170, 240 160, 290 180 C 340 200, 370 280, 385 400 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Individual Straw Stalks and Texture Shapes (Vivid Gold/Orange and Deep Greens) -->
+    <path d="M 240 170 C 245 220, 230 300, 260 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 240 170 C 245 220, 230 300, 260 400" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Straw bundle highlights & individual blades -->
+    <path d="M 160 250 L 190 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 160 250 L 190 400" fill="none" stroke="#f59e0b" stroke-width="2" />
+    
+    <path d="M 320 220 L 360 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 320 220 L 360 400" fill="none" stroke="#f59e0b" stroke-width="2" />
+
+    <path d="M 200 190 L 150 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 200 190 L 150 400" fill="none" stroke="#f59e0b" stroke-width="2" />
+
+    <path d="M 290 185 L 330 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 290 185 L 330 400" fill="none" stroke="#284c3a" stroke-width="3" />
+
+    <path d="M 180 210 C 210 250, 200 320, 220 400" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 180 210 C 210 250, 200 320, 220 400" fill="none" stroke="#f59e0b" stroke-width="2" />
+
+    <path d="M 270 175 C 290 220, 310 300, 300 400" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 270 175 C 290 220, 310 300, 300 400" fill="none" stroke="#f59e0b" stroke-width="2" />
+
+    <!-- Foreground Straw Tufts -->
+    <path d="M 130 360 Q 150 330, 170 400 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 330 340 Q 350 370, 375 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 200 370 Q 220 350, 240 400 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+
+    <!-- Wooden Cart Wheel (Leaning, skewed slightly via positioning and shape) -->
+    <!-- Group translated and rotated slightly for the leaning effect -->
+    <g transform="translate(145, 230) rotate(-15)">
+      
+      <!-- Outer Wooden Rim (Double layered for chunkiness) -->
+      <circle cx="0" cy="0" r="130" fill="none" stroke="#1b1410" stroke-width="6" />
+      <circle cx="0" cy="0" r="130" fill="none" stroke="#5a4232" stroke-width="14" />
+      <circle cx="0" cy="0" r="116" fill="none" stroke="#1b1410" stroke-width="5" />
+      <circle cx="0" cy="0" r="116" fill="none" stroke="#64483a" stroke-width="12" />
+
+      <!-- Inner Void -->
+      <circle cx="0" cy="0" r="104" fill="#1a3826" stroke="#1b1410" stroke-width="5" />
+
+      <!-- Wooden Spokes (12 Spokes radiating from center) -->
+      <!-- Cel-shaded split on spokes or solid rich brown -->
+      <line x1="0" y1="0" x2="0" y2="-104" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="0" y2="-104" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="52" y2="-90" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="52" y2="-90" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="90" y2="-52" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="90" y2="-52" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="104" y2="0" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="104" y2="0" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="90" y2="52" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="90" y2="52" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="52" y2="90" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="52" y2="90" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="0" y2="104" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="0" y2="104" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="-52" y2="90" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="-52" y2="90" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="-90" y2="52" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="-90" y2="52" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="-104" y2="0" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="-104" y2="0" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="-90" y2="-52" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="-90" y2="-52" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <line x1="0" y1="0" x2="-52" y2="-90" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="-52" y2="-90" stroke="#7a6650" stroke-width="3" stroke-linecap="round" />
+
+      <!-- Center Hub / Nave -->
+      <circle cx="0" cy="0" r="26" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+      <circle cx="0" cy="0" r="16" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+      <circle cx="-3" cy="-3" r="5" fill="#1b1410" />
+
+      <!-- Iron/Wooden Reinforcement Bands on Rim (Segments) -->
+      <path d="M 124 -38 A 130 130 0 0 1 130 0 L 116 0 A 116 116 0 0 0 110 -34 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <path d="M 38 124 A 130 130 0 0 1 0 130 L 0 116 A 116 116 0 0 0 34 110 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <path d="M -124 38 A 130 130 0 0 1 -130 0 L -116 0 A 116 116 0 0 0 -110 34 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <path d="M -38 -124 A 130 130 0 0 1 0 -130 L 0 -116 A 116 116 0 0 0 -34 -110 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+
+    </g>
+
+    <!-- Additional overlapping straw tufts in front of wheel base -->
+    <path d="M 50 400 C 60 360, 80 340, 95 400 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 80 400 C 90 350, 110 330, 130 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110 400 C 120 370, 135 350, 150 400 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  </g>
+</svg>

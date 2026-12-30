@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Ground Base -->
+  <path d="M 0 320 Q 100 310, 200 325 T 400 315 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+  
+  <!-- Ground Cel-Shade / Patch -->
+  <path d="M 0 350 Q 150 340, 300 360 T 400 350 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Background Vegetation Tufts (Bengali Cartoon style) -->
+  <path d="M 20 330 L 15 280 L 35 320 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 30 325 L 45 270 L 55 320 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5" />
+  
+  <path d="M 120 335 L 110 285 L 130 330 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 130 330 L 145 275 L 155 325 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5" />
+
+  <path d="M 280 340 L 270 290 L 290 335 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+  <path d="M 295 338 L 310 280 L 320 330 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5" />
+
+  <path d="M 370 330 L 360 275 L 380 325 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Scattered Loose Straw - Layer 1 (Back/Darker tones) -->
+  <path d="M 40 370 Q 80 360, 120 375" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 40 370 Q 80 360, 120 375" fill="none" stroke="#8e5e44" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 180 355 Q 220 370, 270 350" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 180 355 Q 220 370, 270 350" fill="none" stroke="#8e5e44" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 290 380 Q 330 370, 380 385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 290 380 Q 330 370, 380 385" fill="none" stroke="#8e5e44" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Scattered Loose Straw - Layer 2 (Golden Thick Straws) -->
+  <!-- Straw Group Left -->
+  <path d="M 20 360 L 90 340" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 20 360 L 90 340" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 60 385 L 140 360" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 60 385 L 140 360" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 10 395 L 80 370" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 10 395 L 80 370" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 80 345 L 50 390" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 80 345 L 50 390" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Straw Group Center-Left -->
+  <path d="M 110 365 L 170 390" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 110 365 L 170 390" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 130 340 L 190 365" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 130 340 L 190 365" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 150 380 L 110 395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 150 380 L 110 395" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Straw Pile Center -->
+  <path d="M 170 330 Q 200 320, 240 340 L 220 370 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  <path d="M 180 340 Q 200 335, 220 345 L 210 360 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+  <path d="M 160 360 L 230 395" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 160 360 L 230 395" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 210 350 L 150 390" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 210 350 L 150 390" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Straw Group Right -->
+  <path d="M 240 370 L 320 345" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 240 370 L 320 345" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 270 390 L 340 360" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 270 390 L 340 360" fill="none" stroke="#cdb592" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 290 350 L 250 385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 290 350 L 250 385" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 320 375 L 390 395" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+  <path d="M 320 375 L 390 395" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M 350 340 L 300 380" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 350 340 L 300 380" fill="none" stroke="#cdb592" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Random short crossing straws for rich texture -->
+  <path d="M 85 375 L 105 355" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 85 375 L 105 355" fill="none" stroke="#cdb592" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 195 385 L 215 365" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 195 385 L 215 365" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 255 355 L 275 375" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 255 355 L 275 375" fill="none" stroke="#cdb592" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 330 360 L 350 380" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+  <path d="M 330 360 L 350 380" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Extra small straw bits foreground -->
+  <path d="M 45 350 L 65 358" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  <path d="M 45 350 L 65 358" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 135 350 L 145 365" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  <path d="M 135 350 L 145 365" fill="none" stroke="#cdb592" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 225 380 L 240 375" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  <path d="M 225 380 L 240 375" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+
+  <path d="M 365 370 L 380 360" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  <path d="M 365 370 L 380 360" fill="none" stroke="#cdb592" stroke-width="2" stroke-linecap="round" />
+
+</svg>

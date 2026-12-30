@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-25T23:27",
-  "kind": "children's cartoon",
-  "score": 9.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-26T01:37",
   "kind": "children's cartoon",
   "score": 10.0,
@@ -89,6 +82,15 @@
   "kind": "children's cartoon",
   "score": 9.0,
   "faults": {},
+  "notes": []
+ },
+ {
+  "at": "2026-12-30T00:49",
+  "kind": "children's cartoon",
+  "score": 8.0,
+  "faults": {
+   "weather": 1
+  },
   "notes": []
  }
 ]

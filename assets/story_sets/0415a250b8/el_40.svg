@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali Cartoon Style Night Haystack -->
+  <g>
+    <!-- Base Ground Shadow/Soil -->
+    <path d="M 40 400 L 360 400 C 350 380 50 380 40 400 Z" fill="#1a3826" stroke="#1b1410" stroke-width="5"/>
+    
+    <!-- Background Foliage Tufts behind haystack -->
+    <path d="M 50 390 C 20 370 30 330 60 350 C 70 320 100 330 110 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 350 390 C 380 370 370 330 340 350 C 330 320 300 330 290 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Main Haystack Outer Shape (Tall Dome / Conical) -->
+    <path d="M 200 40 
+             C 270 70, 310 180, 290 300 
+             C 285 350, 280 390, 275 400 
+             L 125 400 
+             C 120 390, 115 350, 110 300 
+             C 90 180, 130 70, 200 40 Z" 
+          fill="#5a4232" stroke="#1b1410" stroke-width="6"/>
+
+    <!-- Shading / Cel-Shade on Right Side -->
+    <path d="M 200 40 
+             C 270 70, 310 180, 290 300 
+             C 285 350, 280 390, 275 400 
+             L 200 400 
+             C 230 300, 230 150, 200 40 Z" 
+          fill="#443024" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Indented Hollow / Cavity in the Center (Deep Shadow) -->
+    <path d="M 160 180 
+             C 200 170, 240 180, 250 230 
+             C 255 260, 230 290, 200 295 
+             C 170 290, 145 260, 150 230 
+             C 155 190, 158 185, 160 180 Z" 
+          fill="#2d1e16" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Inside Hollow Golden Straw Highlight Rim -->
+    <path d="M 165 190 
+             C 200 182, 235 190, 242 225 
+             C 247 248, 225 275, 200 280 
+             C 175 275, 153 248, 158 225 
+             C 160 205, 163 195, 165 190 Z" 
+          fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Deepest recess inside hollow -->
+    <path d="M 180 220 C 195 210, 210 210, 220 220 C 225 235, 210 250, 200 255 C 190 250, 175 235, 180 220 Z" 
+          fill="#1b1410" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stacked Rice Straw Texture Patches (Golden-brown & highlights) -->
+    <!-- Top Cap Straws -->
+    <path d="M 190 50 C 200 45, 210 45, 215 55 C 205 60, 195 60, 190 50 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 175 70 C 190 65, 215 65, 225 75 C 210 85, 190 85, 175 70 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Mid Left Thatch Layers -->
+    <path d="M 130 130 C 150 120, 175 130, 180 145 C 160 155, 140 145, 130 130 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 115 170 C 140 160, 165 170, 170 185 C 145 195, 130 185, 115 170 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 125 220 C 145 210, 160 220, 155 235 C 140 240, 130 230, 125 220 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Mid Right Thatch Layers -->
+    <path d="M 270 130 C 250 120, 225 130, 220 145 C 240 155, 260 145, 270 130 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 285 170 C 260 160, 235 170, 230 185 C 255 195, 270 185, 285 170 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 275 220 C 255 210, 240 220, 245 235 C 260 240, 270 230, 275 220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Lower Section Straw Bands -->
+    <path d="M 110 280 C 140 270, 170 280, 180 295 C 150 305, 130 295, 110 280 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 290 280 C 260 270, 230 280, 220 295 C 250 305, 270 295, 290 280 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 125 330 C 155 320, 190 330, 200 345 C 170 355, 140 345, 125 330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 275 330 C 245 320, 210 330, 200 345 C 230 355, 260 345, 275 330 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Bottom Base Skirt Straws -->
+    <path d="M 125 380 C 160 370, 200 380, 210 395 C 170 400, 140 395, 125 380 Z" fill="#f59e0b" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 275 380 C 240 370, 200 380, 190 395 C 230 400, 260 395, 275 380 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Stray Straw Blades / Individual Thatch Lines for richness -->
+    <path d="M 105 150 L 90 145" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 112 200 L 95 198" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 295 150 L 310 145" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 288 200 L 305 198" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 120 310 L 100 315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 280 310 L 300 315" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Top tip stray straw -->
+    <path d="M 197 38 L 190 25" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 203 38 L 210 28" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

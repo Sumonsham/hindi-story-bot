@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Bengali 2D Cartoon Night Flagstone Floor -->
+  
+  <!-- Base background fill for the entire floor area -->
+  <path d="M0,180 L400,180 L400,400 L0,400 Z" fill="#1B4332" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Back/Upper layer stones (darker night cool-greens and deep greys) -->
+  <path d="M-10,180 L80,180 L60,230 L-10,225 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M75,180 L180,180 L160,235 L70,230 Z" fill="#1B4332" stroke="#1b1410" stroke-width="5" />
+  <path d="M175,180 L280,180 L270,240 L155,235 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+  <path d="M275,180 L410,180 L410,245 L265,240 Z" fill="#1B4332" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Mid-distance large smooth flagstones (warm browns, muted earth tones under night sky) -->
+  <path d="M-5,228 L65,230 L50,300 L-10,295 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+  <path d="M68,232 L152,237 L140,310 L45,302 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+  <path d="M155,237 L268,242 L250,315 L135,310 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+  <path d="M271,242 L410,247 L410,320 L245,315 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Foreground large smooth flagstones (bold, rich earthy tones catching moonlight #F1FAEE highlights) -->
+  <path d="M-10,298 L40,304 L25,400 L-10,400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+  <path d="M43,304 L138,312 L115,400 L20,400 Z" fill="#64483a" stroke="#1b1410" stroke-width="6" />
+  <path d="M141,313 L245,318 L220,400 L110,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6" />
+  <path d="M248,318 L345,322 L335,400 L215,400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+  <path d="M348,322 L410,325 L410,400 L330,400 Z" fill="#64483a" stroke="#1b1410" stroke-width="6" />
+
+  <!-- Cel-shading & organic cracks/grout lines for Bengali cartoon texture -->
+  <!-- Inner cell-shading patches to give cartoon volume -->
+  <path d="M75,320 L110,325 L100,380 L65,375 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+  <path d="M160,330 L210,335 L200,385 L150,380 Z" fill="#432f24" stroke="#1b1410" stroke-width="4" />
+  <path d="M270,335 L310,338 L300,380 L260,375 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+  
+  <!-- Moonlight glints on smooth wet/worn stone surfaces -->
+  <path d="M85,250 L110,252 L105,265 L80,263 Z" fill="#F1FAEE" stroke="#1b1410" stroke-width="4" />
+  <path d="M185,260 L220,263 L215,275 L180,272 Z" fill="#F1FAEE" stroke="#1b1410" stroke-width="4" />
+  <path d="M60,340 L80,342 L75,350 L55,348 Z" fill="#F1FAEE" stroke="#1b1410" stroke-width="4" />
+  <path d="M170,345 L195,347 L190,358 L165,356 Z" fill="#F1FAEE" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Distinct mortar/grout cracks -->
+  <path d="M138,312 L141,313 L135,310 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" />
+  <path d="M245,318 L248,318" fill="none" stroke="#1b1410" stroke-width="5" />
+  <path d="M43,304 L45,302" fill="none" stroke="#1b1410" stroke-width="5" />
+  <path d="M68,232 L70,230" fill="none" stroke="#1b1410" stroke-width="5" />
+  <path d="M175,180 L180,180" fill="none" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Edge decorative moss/night weeds typical in rural Bengal courtyard floors -->
+  <path d="M25,400 Q30,385 40,390 Q45,375 55,385 L60,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+  <path d="M120,400 Q125,380 135,385 Q140,370 150,382 L155,400 Z" fill="#1B4332" stroke="#1b1410" stroke-width="4" />
+  <path d="M230,400 Q238,382 245,388 Q252,372 260,385 L265,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+</svg>

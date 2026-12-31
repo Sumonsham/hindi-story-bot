@@ -1,0 +1,122 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "village earth road beside paddy fields",
+   "hour": 22.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "village courtyard with cowshed",
+   "hour": 6.0,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "village crossroads under jamrul tree",
+   "hour": 7.5,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "dusty lane beside village lotus pond",
+   "hour": 8.0,
+   "weather": "fog",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "bamboo grove crossing",
+   "hour": 8.5,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "edge of forest at twilight",
+   "hour": 17.5,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "mist-covered bamboo forest at midnight",
+   "hour": 0.0,
+   "weather": "fog",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "abandoned brick kiln at edge of forest",
+   "hour": 0.5,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "ancient shiva temple courtyard",
+   "hour": 1.5,
+   "weather": "fog",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "shiva temple stairs and courtyard",
+   "hour": 2.0,
+   "weather": "fog",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "in front of the temple shrine",
+   "hour": 2.5,
+   "weather": "fog",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "temple compound under early morning light",
+   "hour": 5.0,
+   "weather": "fog",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "village choupai at sunrise",
+   "hour": 8.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 44,
+  "procedural": 59
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/80fb8c0245",
+ "vehicles": [
+  "bullock cart",
+  "police jeep",
+  "bicycle"
+ ],
+ "props": [
+  "hurricane lantern",
+  "smartphone",
+  "wooden cane",
+  "white mask",
+  "santa hat",
+  "black cloak",
+  "wooden clogs",
+  "bluetooth speaker",
+  "brass donation box",
+  "metal temple bell",
+  "clay earthen pot",
+  "jute gunny sack",
+  "burning torch"
+ ],
+ "reference": true
+}

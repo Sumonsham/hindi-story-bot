@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="night-stone-pilasters">
+    <!-- Background Night Sky / Wall Backing -->
+    <path d="M 60 400 L 60 30 L 340 30 L 340 400 Z" fill="#3A86FF" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Darker cel-shade on sky/back wall -->
+    <path d="M 60 400 L 60 30 L 140 30 L 140 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Vines / Foliage creeping on the left pillar top (Vivid green #284c3a) -->
+    <path d="M 60 80 Q 80 70 90 90 Q 75 100 60 95 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 85 90 Q 110 85 105 110 Q 90 100 85 90 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 60 120 Q 75 115 80 135 Q 65 140 60 120 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Vines / Foliage creeping on the right pillar top -->
+    <path d="M 340 80 Q 320 70 310 90 Q 325 100 340 95 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 315 90 Q 290 85 295 110 Q 310 100 315 90 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Main Archway Structure (Traditional Bengali terracotta/stucco architectural style) -->
+    <!-- Arch opening (Night sky visible inside) -->
+    <path d="M 120 400 L 120 180 Q 200 110 280 180 L 280 400 Z" fill="#3A86FF" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Arch recess shadow/cel-shade -->
+    <path d="M 120 400 L 120 180 Q 160 145 200 145 L 200 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Left Pilaster Base / Shaft -->
+    <rect x="60" y="80" width="60" height="320" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Left Pilaster Cel-shade -->
+    <rect x="60" y="80" width="20" height="320" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Right Pilaster Base / Shaft -->
+    <rect x="280" y="80" width="60" height="320" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Right Pilaster Cel-shade -->
+    <rect x="320" y="80" width="20" height="320" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Decorative Horizontal Stone Band 1 (Left) -->
+    <rect x="55" y="140" width="70" height="25" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="55" y="140" width="25" height="25" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Decorative Horizontal Stone Band 1 (Right) -->
+    <rect x="275" y="140" width="70" height="25" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="275" y="140" width="25" height="25" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Decorative Horizontal Stone Band 2 (Left) -->
+    <rect x="55" y="270" width="70" height="25" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="55" y="270" width="25" height="25" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Decorative Horizontal Stone Band 2 (Right) -->
+    <rect x="275" y="270" width="70" height="25" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="275" y="270" width="25" height="25" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Pilaster Capitals (Top ornamentation) -->
+    <path d="M 50 80 L 130 80 L 120 50 L 60 50 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 50 80 L 90 80 L 90 50 L 60 50 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <path d="M 270 80 L 350 80 L 340 50 L 280 50 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 270 80 L 310 80 L 310 50 L 280 50 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Arch Top Ornament / Keystone with Magenta Accent (#F72585) -->
+    <path d="M 185 50 L 215 50 L 220 85 L 180 85 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="200" cy="67" r="10" fill="#F72585" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Additional Terracotta Floral/Geometric Relief Blocks on Pillars -->
+    <!-- Left pillar middle motif -->
+    <rect x="75" y="190" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="90" cy="210" r="8" fill="#F72585" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Right pillar middle motif -->
+    <rect x="295" y="190" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="310" cy="210" r="8" fill="#F72585" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Left pillar lower motif -->
+    <rect x="75" y="320" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="90" cy="340" r="8" fill="#F72585" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Right pillar lower motif -->
+    <rect x="295" y="320" width="30" height="40" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="310" cy="340" r="8" fill="#F72585" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Pilaster Bases (Plinths at bottom) -->
+    <rect x="45" y="375" width="90" height="25" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="45" y="375" width="35" height="25" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <rect x="265" y="375" width="90" height="25" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="265" y="375" width="35" height="25" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Ground Line / Floor base -->
+    <line x1="0" y1="400" x2="400" y2="400" stroke="#1b1410" stroke-width="6"/>
+  </g>
+</svg>

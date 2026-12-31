@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="reed-beds">
+    {/* Muddy Bank / Pond Edge at Bottom */}
+    <path d="M 0 350 Q 120 330 220 345 T 400 340 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 365 Q 150 350 280 360 T 400 355 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    {/* Small grass tufts on bank */}
+    <path d="M 30 350 L 35 325 L 45 352 Z" fill="#38B000" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 120 348 L 128 320 L 138 350 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 240 352 L 248 328 L 255 355 Z" fill="#38B000" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 330 345 L 340 315 L 350 348 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Background Reeds (Darker/Distant Layer) */}
+    <path d="M 60 350 Q 50 200 40 80" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 60 350 Q 50 200 40 80" fill="none" stroke="#4f7a4a" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 150 350 Q 130 180 110 60" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 150 350 Q 130 180 110 60" fill="none" stroke="#4f7a4a" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 260 348 Q 280 190 290 70" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 260 348 Q 280 190 290 70" fill="none" stroke="#4f7a4a" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 350 345 Q 365 210 375 90" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 350 345 Q 365 210 375 90" fill="none" stroke="#4f7a4a" stroke-width="5" stroke-linecap="round" />
+
+    {/* Midground Reeds and Stems */}
+    <path d="M 90 350 Q 95 160 85 40" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 90 350 Q 95 160 85 40" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 190 350 Q 180 150 170 30" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 190 350 Q 180 150 170 30" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 300 348 Q 295 170 285 50" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 300 348 Q 295 170 285 50" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    {/* Foreground Reeds (Main vibrant layer) */}
+    <path d="M 20 352 Q 10 190 5 50" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 20 352 Q 10 190 5 50" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 125 350 Q 135 150 145 20" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 125 350 Q 135 150 145 20" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 220 348 Q 210 140 200 15" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 220 348 Q 210 140 200 15" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    <path d="M 360 345 Q 355 180 340 40" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 360 345 Q 355 180 340 40" fill="none" stroke="#38B000" stroke-width="5" stroke-linecap="round" />
+
+    {/* Reed Leaves (Drooping blades) */}
+    <path d="M 20 280 Q 0 310 -10 330 Q 15 310 25 290 Z" fill="#38B000" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 125 220 Q 95 240 70 260 Q 100 240 130 230 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 190 200 Q 220 220 245 240 Q 215 220 185 210 Z" fill="#38B000" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 300 250 Q 330 280 350 310 Q 320 280 295 260 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 90 180 Q 60 190 40 205 Q 70 195 95 185 Z" fill="#38B000" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Cattail Seed Heads (Kachur / Brown cigar-like flowers) */}
+    {/* Head 1 */}
+    <path d="M 81 70 Q 75 110 81 130 Q 89 110 89 70 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 81 70 Q 85 100 89 70 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Head 2 */}
+    <path d="M 166 45 Q 160 85 166 105 Q 174 85 174 45 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 166 45 Q 170 75 174 45 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Head 3 */}
+    <path d="M 281 60 Q 275 100 281 120 Q 289 100 289 60 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 281 60 Q 285 90 289 60 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Head 4 */}
+    <path d="M 37 90 Q 31 130 37 150 Q 45 130 45 90 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 37 90 Q 41 120 45 90 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Head 5 (Distant smaller) */}
+    <path d="M 107 70 Q 103 100 107 115 Q 113 100 113 70 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Head 6 */}
+    <path d="M 337 55 Q 331 90 337 110 Q 345 90 345 55 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 337 55 Q 341 80 345 55 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    {/* Additional Decorative Lilpads / Water details at base */}
+    <ellipse cx="70" cy="370" rx="22" ry="10" fill="#38B000" stroke="#1b1410" stroke-width="4" />
+    <path d="M 48 370 L 70 370 Z" stroke="#1b1410" stroke-width="4" />
+    
+    <ellipse cx="290" cy="380" rx="28" ry="12" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 262 380 L 290 380 Z" stroke="#1b1410" stroke-width="4" />
+
+    <ellipse cx="160" cy="385" rx="18" ry="8" fill="#38B000" stroke="#1b1410" stroke-width="4" />
+    <path d="M 142 385 L 160 385 Z" stroke="#1b1410" stroke-width="4" />
+
+    {/* Highlights / Cel-shading patches on bank */}
+    <path d="M 40 370 Q 100 360 180 370" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round" />
+    <path d="M 220 375 Q 280 365 350 372" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round" />
+  </g>
+</svg>

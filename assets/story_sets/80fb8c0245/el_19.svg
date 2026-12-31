@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="wooden-fence-post">
+    <!-- Ground / Base mound behind the post -->
+    <path d="M 120 400 L 280 400 L 290 370 L 110 370 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 140 370 L 260 370 L 250 350 L 150 350 Z" fill="#606C38" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Main Weathered Wooden Post (slanted/rustic Bengali village style) -->
+    <path d="M 160 60 L 240 60 L 250 400 L 150 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Post Cel-Shading (Right side shadow) -->
+    <path d="M 210 60 L 240 60 L 250 400 L 210 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Top flat/broken bevel of the post -->
+    <polygon points="160,60 240,60 220,50 180,50" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wood Grain / Weathered Cracks & Knots -->
+    <path d="M 175 90 L 180 200 L 173 310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 220 120 L 215 250 L 223 350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Wood Knot 1 -->
+    <ellipse cx="195" cy="150" rx="12" ry="8" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <path d="M 195 145 C 190 145 190 155 195 155" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Wood Knot 2 -->
+    <ellipse cx="210" cy="280" rx="15" ry="9" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    <circle cx="210" cy="280" r="4" fill="#6e5440" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Weathered horizontal crack lines -->
+    <path d="M 167 210 L 190 215" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 210 180 L 235 185" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 170 330 L 205 335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Rustic Iron Band / Wire wrapped around the post -->
+    <path d="M 154 100 L 246 100 L 244 118 L 156 118 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <circle cx="200" cy="109" r="4" fill="#FFFFFF" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Climbing Vines / Creepers wrapping the post (Bengali village aesthetic) -->
+    <!-- Leaf 1 -->
+    <path d="M 158 230 C 130 220 135 190 152 210 Z" fill="#606C38" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 158 230 Q 142 215 152 210" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Vine Stem Left -->
+    <path d="M 165 370 C 130 310 180 250 158 230 C 145 215 160 140 180 80" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Leaf 2 -->
+    <path d="M 170 160 C 140 150 145 120 165 140 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 170 160 Q 155 145 165 140" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Leaf 3 (Top right) -->
+    <path d="M 230 80 C 260 70 270 100 245 95 Z" fill="#606C38" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 230 80 Q 250 82 245 95" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Vine Stem Right -->
+    <path d="M 230 80 C 255 120 210 200 235 240 C 250 260 210 320 225 400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Leaf 4 (Lower right) -->
+    <path d="M 235 240 C 270 240 265 270 240 260 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 235 240 Q 255 250 240 260" fill="none" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Moss patch at the base -->
+    <path d="M 150 375 C 135 370 130 390 148 400 Z" fill="#606C38" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 250 365 C 270 360 275 385 252 400 Z" fill="#606C38" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="scattered-pebbles-night">
+    <!-- Base Dirt / Road Ground Shape -->
+    <path d="M 0 310 Q 80 290 200 305 Q 320 295 400 310 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 330 Q 150 315 280 330 Q 350 325 400 330 L 400 400 L 0 400 Z" fill="#2D6A4F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Tiny Moonlit Ground Glow Highlights (Using #FFB703) -->
+    <path d="M 60 340 Q 80 335 95 345 Q 80 355 60 340 Z" fill="#FFB703" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 230 350 Q 250 345 270 355 Q 250 365 230 350 Z" fill="#FFB703" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 320 320 Q 335 315 350 325 Q 335 335 320 320 Z" fill="#FFB703" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Pebble Group 1: Bottom Left Large Cluster -->
+    <!-- Stone 1 (Brown/Tan) -->
+    <path d="M 30 365 Q 40 340 70 345 Q 95 350 90 380 Q 85 400 45 400 Q 25 395 30 365 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 45 355 Q 65 350 80 360 Q 75 385 55 390 Q 40 385 45 355 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 2 (Darker Brown) -->
+    <path d="M 15 335 Q 30 320 55 325 Q 70 335 65 355 Q 50 365 25 360 Q 10 350 15 335 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 25 332 Q 40 328 50 335 Q 45 350 30 352 Q 20 345 25 332 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 3 (Small accent) -->
+    <path d="M 80 330 Q 95 320 110 335 Q 115 350 95 355 Q 80 350 80 330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Pebble Group 2: Center-Left Mid Ground -->
+    <!-- Stone 4 -->
+    <path d="M 120 375 Q 130 355 160 360 Q 185 365 180 390 Q 175 405 135 405 Q 115 395 120 375 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 135 368 Q 155 362 170 370 Q 165 390 145 395 Q 130 385 135 368 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 5 -->
+    <path d="M 150 335 Q 170 325 195 335 Q 210 350 195 370 Q 175 375 155 365 Q 140 350 150 335 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 162 340 Q 180 335 190 345 Q 185 360 168 362 Q 155 355 162 340 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 6 (Small flat pebble) -->
+    <path d="M 100 355 Q 115 345 135 350 Q 140 360 120 365 Q 100 365 100 355 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Pebble Group 3: Center-Right Foreground -->
+    <!-- Stone 7 -->
+    <path d="M 210 365 Q 230 340 270 350 Q 295 360 290 385 Q 280 405 235 405 Q 205 395 210 365 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 230 355 Q 260 350 275 360 Q 270 385 245 390 Q 220 380 230 355 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 8 -->
+    <path d="M 270 325 Q 285 315 315 320 Q 330 330 325 350 Q 310 365 285 360 Q 265 350 270 325 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 285 328 Q 305 325 315 332 Q 310 350 290 352 Q 278 340 285 328 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 9 (Small round) -->
+    <path d="M 195 345 Q 210 335 225 345 Q 230 360 215 365 Q 195 360 195 345 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Pebble Group 4: Right Edge -->
+    <!-- Stone 10 -->
+    <path d="M 330 360 Q 350 335 385 345 Q 410 355 405 385 Q 400 405 355 405 Q 325 395 330 360 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 345 352 Q 370 348 390 358 Q 385 380 360 388 Q 338 375 345 352 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 11 (Small accent) -->
+    <path d="M 310 380 Q 325 370 340 380 Q 345 395 325 400 Q 310 395 310 380 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Scattered Tiny Pebbles & Gravel (Rich Details) -->
+    <path d="M 95 315 Q 105 310 115 318 Q 110 325 100 322 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180 320 Q 190 315 200 322 Q 195 330 185 328 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 255 335 Q 265 330 272 338 Q 265 345 255 342 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 140 325 Q 148 320 155 326 Q 150 332 142 330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 305 305 Q 315 300 322 308 Q 315 315 305 312 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 50 320 Q 58 315 65 322 Q 60 330 52 328 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 365 325 Q 375 320 382 328 Q 375 335 365 332 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 200 385 Q 210 380 218 388 Q 210 395 202 392 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 95 385 Q 102 380 110 387 Q 105 395 97 392 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 280 390 Q 288 385 295 392 Q 290 400 282 398 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

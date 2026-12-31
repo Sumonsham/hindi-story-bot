@@ -1,5 +1,5 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "counts": {
   "2026-11-13": {
    "yt": 3,
@@ -196,6 +196,10 @@
   "2026-12-31": {
    "yt": 22,
    "fb": 217
+  },
+  "2027-01-01": {
+   "yt": 22,
+   "fb": 217
   }
  },
  "openings": {},
@@ -204,11 +208,11 @@
  },
  "last_report": {
   "lines": [
-   "▶️ YouTube: 22 subscriber (+2 আজ, +4 এই সপ্তাহে)",
-   "📘 Facebook: 217 follower (+3 আজ, +6 এই সপ্তাহে)",
+   "▶️ YouTube: 22 subscriber (+0 আজ, +4 এই সপ্তাহে)",
+   "📘 Facebook: 217 follower (+0 আজ, +6 এই সপ্তাহে)",
    "📺 গড়ে ভিডিওর 10% দেখা হচ্ছে",
    "📉 বেশিরভাগ লোক চলে যান ভিডিওর ~3%-এ",
-   "🏆 সেরা: রহস্যময় বাথরুমের জল (👁 449)"
+   "🏆 সেরা: রহস্যময় বাথরুমের জল (👁 448)"
   ],
   "did": [
    "লোকে তাড়াতাড়ি চলে যাচ্ছেন - প্রথম ভয় এখন গল্পের আরও আগে আসবে, শুরুর বর্ণনা ছোট হবে"
@@ -216,35 +220,33 @@
   "todo": []
  },
  "doctor": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "rows": 20,
   "rules": [
-   "Hook viewers in the first 5 seconds using direct character dialogue instead of ambient sound effects.",
-   "Cut down video length to 6-8 minutes until average view duration crosses at least 40%.",
-   "Reduce daily output to maximum 1 high-quality video per day instead of flooding 3 low-retention videos.",
-   "Remove repetitive filler words like 'EP ১৪৮', '২০২৬', 'Cartoon Golpo' and winter emojis from the title to look less spammy.",
-   "Test mystery and light horror themes (bhootmoja, rohosyo) with bright, curiosity-driven thumbnails."
+   "Hook the viewer within the first 5 seconds using direct dialogue or dramatic action instead of ambient sound or slow intro music.",
+   "Ban repetitive title formulas; completely avoid starting titles with 'কুয়াশা রাতে' or 'সাধক বামাক্ষ্যাপা পর্ব X'.",
+   "Keep video length strictly between 7 to 9 minutes until retention improves above 25%.",
+   "Ensure the thumbnail visually shows a single, clear conflict or punchline character rather than crowded generic scenes."
   ],
   "more": [
-   "rohosyo",
    "bhootmoja",
+   "rohosyo",
    "gopal",
-   "witty"
+   "funny"
   ],
   "fewer": [
    "bamakhepa",
    "kahani"
   ],
   "diagnosis_bn": [
-   "দর্শকরা ভিডিও শুরু হতেই চলে যাচ্ছে; প্রায় সব ভিডিওতেই ৩% থেকে ৪% সময়েই মারাত্মক ড্রপ (yt_drop_at_pct: 3-4%) দেখা যাচ্ছে।",
-   "গড় দেখার সময় অত্যন্ত কম, অধিকাংশ ভিডিওতে গড়ে মাত্র ৩% থেকে ১২% সময় দেখা হচ্ছে (যেমন পর্ব ১১-এ মাত্র ৩.৯% বা ৩২ সেকেন্ড)।",
-   "দৈনিক ৩টি করে ভিডিও আপলোড করা হচ্ছে, কিন্তু ভিউ সংখ্যা খুবই নগণ্য (সর্বনিম্ন ০ থেকে সর্বোচ্চ ৪৪৯ ভিউ)। অতিরিক্ত ভিডিও ছাড়ার কারণে কোয়ালিটি মার খাচ্ছে।",
-   "হরর বা রহস্যধর্মী টপিক কিছুটা ভালো ভিউ টানছে, যেমন 'রহস্যময় বাথরুমের জল' পেয়েছে ৪৪৯ ভিউ এবং 'অলৌকিক খাঁচা' পেয়েছে ১৬৬ ভিউ।",
-   "একটানা 'সাধক বামাক্ষ্যাপা' সিরিজ পোস্ট করার পরও অডিয়েন্স রিটেনশন ও ভিউ বাড়েনি (পর্ব ১৪-এ ভিউ নেমে এসেছে মাত্র ৮-এ)।"
+   "দর্শকরা ভিডিওর প্রথম ৩-৪ শতাংশের মধ্যেই (yt_drop_at_pct: ৩-৪%) চলে যাচ্ছে, যার ফলে গড় ওয়াচটাইম বেশিরভাগ ভিডিওতে ৫-১২% এর নিচে নামছে।",
+   "শিরোনামে বারবার একই শব্দ যেমন 'কুয়াশা রাতে' এবং 'অলৌকিক' ব্যবহার করায় কনটেন্ট একঘেয়ে লাগছে, ফলে ভিউ ৮ থেকে সর্বোচ্চ ৪৪৮-এর মধ্যে আটকে আছে।",
+   "বামাক্ষ্যাপা সিরিজের ভিউ পর্ব ১০-এ ৬০ থেকে কমতে কমতে পর্ব ১৪-তে মাত্র ৮-এ নেমে গেছে; দর্শকরা দীর্ঘ ধর্মীয় সিরিজ দেখতে উৎসাহ হারাচ্ছে।",
+   "রহস্য বা অদ্ভুত থিম ('রহস্যময় বাথরুমের জল', ভিউ ৪৪৮ এবং 'অলৌকিক খাঁচা', ভিউ ১৬৬) তুলনামূলক বেশি ক্লিক পেলেও ধরে রাখতে পারছে না।"
   ],
   "policy_bn": [
-   "একই ফরম্যাট ও বারবার 'EP ১৪৬, ১৪৭' দিয়ে দিনে একাধিক ভিডিও আপলোড করায় YouTube 'repetitive / mass-produced content' হিসেবে চ্যানেল ফ্ল্যাগ করতে পারে।",
-   "বাচ্চাদের চ্যানেল হিসেবে ট্যাগ থাকলে হরর বা 'ভুতুড়ে চুল/পেত্নী' টাইটেল 'Made for Kids' পলিসির মিসলিডিং বা অনুপযুক্ত কনটেন্ট নীতিতে পড়তে পারে।"
+   "বারবার একই ধরনের শিরোনাম ও টেমপ্লেট ব্যবহার করায় ইউটিউবের 'Repetitive / Reused Content' পলিসির আওতায় মনিটাইজেশন ঝুঁকিতে পড়তে পারে।",
+   "বাচ্চাদের কার্টুনে অতিরিক্ত ভুতুড়ে বা ভীতিজনক উপাদান থাকলে 'Made for Kids' ও বিজ্ঞাপন নীতি লঙ্ঘন হতে পারে।"
   ],
   "data_enough": true
  }

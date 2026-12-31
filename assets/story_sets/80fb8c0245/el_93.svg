@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="sunlit-flagstones">
+    <!-- Base courtyard ground fill behind/under stones -->
+    <path d="M 0,260 L 400,260 L 400,400 L 0,400 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Mossy patches peeking from crevices -->
+    <path d="M 40,320 Q 55,315 70,325 Q 60,340 40,320 Z" fill="#2B9348" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180,360 Q 200,350 215,365 Q 195,380 180,360 Z" fill="#2B9348" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 310,290 Q 330,285 345,300 Q 325,315 310,290 Z" fill="#2B9348" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 1 (Top Left) -->
+    <path d="M 15,280 L 115,270 L 125,340 L 20,350 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Stone 1 Cel-shade (Morning sun highlights/shadows) -->
+    <path d="M 15,280 L 115,270 L 118,300 L 25,310 Z" fill="#FFF3B0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 2 (Top Right) -->
+    <path d="M 135,268 L 265,260 L 280,335 L 140,345 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 135,268 L 265,260 L 270,290 L 142,298 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 3 (Far Right Top) -->
+    <path d="M 285,260 L 385,265 L 390,340 L 280,335 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 285,260 L 385,265 L 388,295 L 288,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 4 (Middle Left) -->
+    <path d="M 5,355 L 118,348 L 125,400 L 0,400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 5,355 L 118,348 L 120,370 L 8,375 Z" fill="#FFF3B0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 5 (Center Large) -->
+    <path d="M 133,350 L 275,340 L 285,400 L 125,400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 133,350 L 275,340 L 278,370 L 138,378 Z" fill="#FFF3B0" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone 6 (Bottom Right) -->
+    <path d="M 290,340 L 395,345 L 400,400 L 280,400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 290,340 L 395,345 L 397,372 L 293,368 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Surface texture cracks and details on stones -->
+    <path d="M 50,290 L 70,310 L 60,330" fill="none" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180,280 L 210,310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 320,285 L 350,300" fill="none" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 160,370 L 190,390" fill="none" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Extra Bengali cartoon foliage tufts growing over edges -->
+    <path d="M 110,335 Q 125,330 130,345 Q 120,355 110,335 Z" fill="#2B9348" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 265,330 Q 280,325 285,340 Q 275,350 265,330 Z" fill="#2B9348" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 265,330 Q 272,320 280,332 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="bg-stone-floor-marigolds">
+    <!-- Stone floor base and tiles -->
+    <!-- Tile 1: Top-Left -->
+    <polygon points="0,200 180,180 200,300 0,320" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <polygon points="15,210 170,193 185,290 20,308" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Tile 2: Top-Right -->
+    <polygon points="180,180 400,200 400,330 200,300" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <polygon points="195,193 385,210 385,315 215,290" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Tile 3: Bottom-Left -->
+    <polygon points="0,320 200,300 220,400 0,400" fill="#2D6A4F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <polygon points="20,330 185,315 200,390 15,390" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Tile 4: Bottom-Right -->
+    <polygon points="200,300 400,330 400,400 220,400" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <polygon points="215,315 385,335 385,390 235,390" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Stone cracks and texture lines -->
+    <path d="M 180,180 L 200,300 L 220,400" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 0,320 L 200,300 L 400,330" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 90,250 L 140,240" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 280,260 L 330,280" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 100,350 L 150,370" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 300,360 L 350,350" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Scattered Marigold Petals and Full Flowers -->
+    
+    <!-- Flower 1 (Upper Left) -->
+    <g id="marigold-1">
+      <circle cx="80" cy="230" r="18" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+      <circle cx="80" cy="230" r="10" fill="#284c3a" stroke="#1b1410" stroke-width="3" />
+      <path d="M 70,220 Q 80,210 90,220 Q 100,230 90,240 Q 80,250 70,240 Q 60,230 70,220" fill="#FFD166" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Flower 2 (Center Left) -->
+    <g id="marigold-2">
+      <circle cx="130" cy="340" r="22" fill="#FFD166" stroke="#1b1410" stroke-width="5" />
+      <path d="M 115,325 C 125,320 135,320 145,325 C 150,335 145,350 135,355 C 120,350 110,335 115,325 Z" fill="#284c3a" stroke="#1b1410" stroke-width="3" />
+      <circle cx="130" cy="340" r="6" fill="#FFD166" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Flower 3 (Upper Right) -->
+    <g id="marigold-3">
+      <circle cx="280" cy="225" r="16" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+      <circle cx="280" cy="225" r="8" fill="#284c3a" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Flower 4 (Lower Right) -->
+    <g id="marigold-4">
+      <circle cx="310" cy="360" r="20" fill="#FFD166" stroke="#1b1410" stroke-width="5" />
+      <circle cx="310" cy="360" r="11" fill="#284c3a" stroke="#1b1410" stroke-width="3" />
+      <path d="M 295,350 Q 310,340 325,350 Q 330,365 310,375 Q 295,365 295,350" fill="#FFD166" stroke="#1b1410" stroke-width="3" />
+    </g>
+
+    <!-- Scattered Petal Group 1 (Near center) -->
+    <path d="M 190,260 Q 200,250 210,265 Q 205,280 195,275 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 215,268 Q 225,260 235,270 Q 230,285 220,280 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 185,275 Q 195,270 205,280 Q 200,295 190,290 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Scattered Petal Group 2 (Bottom Left) -->
+    <path d="M 60,370 Q 75,365 85,375 Q 80,390 65,385 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 40,350 Q 50,345 60,355 Q 55,370 45,365 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Scattered Petal Group 3 (Center Bottom) -->
+    <path d="M 210,350 Q 225,340 235,355 Q 225,370 215,365 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 170,330 Q 185,325 195,335 Q 190,350 175,345 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 240,330 Q 250,325 260,340 Q 255,350 245,345 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Scattered Petal Group 4 (Right side) -->
+    <path d="M 340,280 Q 355,275 365,290 Q 355,305 345,295 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 360,310 Q 375,305 385,320 Q 375,330 365,325 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Isolated loose petals for rich detail -->
+    <path d="M 110,270 Q 120,265 125,275 Q 115,285 110,270 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 250,210 Q 260,205 265,215 Q 255,225 250,210 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 150,210 Q 160,205 165,215 Q 155,225 150,210 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 320,235 Q 330,230 335,240 Q 325,250 320,235 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 70,300 Q 80,295 85,305 Q 75,315 70,300 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+    <path d="M 260,380 Q 275,375 285,385 Q 275,395 265,390 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

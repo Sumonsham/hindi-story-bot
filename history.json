@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-10-20T07:50+00:00",
-  "lang": "hi",
-  "category": "moral",
-  "title": "बहादुर नन्हा बबलू और लकड़ी का पुल 🐑🌉",
-  "facebook": "26767377422959924",
-  "youtube": "-o6vXycOqDk",
-  "stats": {
-   "likes": 1,
-   "comments": 0,
-   "views": 0,
-   "length_s": 253,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-09T22:03+00:00"
-  }
- },
- {
   "date": "2026-10-20T13:43+00:00",
   "lang": "bn",
   "category": "funny",
@@ -6336,7 +6318,7 @@
    "yt_avg_s": 65,
    "yt_avg_pct": 5.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6376,13 +6358,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 443,
+   "views": 450,
    "length_s": 1174,
-   "yt_views": 443,
-   "yt_avg_s": 78,
-   "yt_avg_pct": 6.7,
+   "yt_views": 444,
+   "yt_avg_s": 79,
+   "yt_avg_pct": 6.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6765,7 +6747,7 @@
    "yt_avg_s": 143,
    "yt_avg_pct": 15.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6805,13 +6787,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 107,
+   "views": 108,
    "length_s": 1030,
-   "yt_views": 107,
-   "yt_avg_s": 129,
-   "yt_avg_pct": 12.6,
+   "yt_views": 108,
+   "yt_avg_s": 128,
+   "yt_avg_pct": 12.5,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6903,7 +6885,7 @@
    "yt_views": 3,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6953,13 +6935,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 169,
+   "views": 171,
    "length_s": 885,
    "yt_views": 169,
    "yt_avg_s": 99,
    "yt_avg_pct": 11.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7447,13 +7429,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 78,
+   "views": 83,
    "length_s": 641,
-   "yt_views": 76,
-   "yt_avg_s": 84,
-   "yt_avg_pct": 13.2,
+   "yt_views": 82,
+   "yt_avg_s": 82,
+   "yt_avg_pct": 12.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7830,15 +7812,15 @@
   "fb_story": "2278179183129315",
   "yt_short": "GJyrpBxJcRs",
   "stats": {
-   "likes": 1,
+   "likes": 0,
    "comments": 1,
-   "views": 29,
+   "views": 31,
    "length_s": 974,
-   "yt_views": 17,
-   "yt_avg_s": 77,
-   "yt_avg_pct": 7.8,
+   "yt_views": 30,
+   "yt_avg_s": 103,
+   "yt_avg_pct": 10.6,
    "yt_drop_at": 3,
-   "checked": "2026-12-28T07:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8294,11 +8276,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 51,
+   "views": 62,
    "length_s": 855,
-   "yt_views": 51,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-30T07:34+00:00"
+   "yt_views": 34,
+   "yt_avg_s": 34,
+   "yt_avg_pct": 4.0,
+   "yt_drop_at": 3,
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8340,11 +8324,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 79,
+   "views": 135,
    "length_s": 932,
-   "yt_views": 79,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-30T07:34+00:00"
+   "yt_views": 41,
+   "yt_avg_s": 50,
+   "yt_avg_pct": 5.4,
+   "yt_drop_at": 4,
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8390,11 +8376,13 @@
   "stats": {
    "likes": 3,
    "comments": 1,
-   "views": 448,
+   "views": 454,
    "length_s": 663,
-   "yt_views": 448,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-30T19:35+00:00"
+   "yt_views": 105,
+   "yt_avg_s": 52,
+   "yt_avg_pct": 7.8,
+   "yt_drop_at": 3,
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8477,11 +8465,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 8,
+   "views": 83,
    "length_s": 842,
-   "yt_views": 8,
+   "yt_views": 83,
    "yt_analytics_wait": true,
-   "checked": "2026-12-30T07:34+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8527,7 +8515,7 @@
    "length_s": 414,
    "yt_views": 51,
    "yt_analytics_wait": true,
-   "checked": "2026-12-30T19:35+00:00"
+   "checked": "2026-12-31T19:38+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8615,6 +8603,10 @@
    "yt_views": 36,
    "yt_analytics_wait": true,
    "checked": "2026-12-31T07:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 68
   }
  },
  {
@@ -8652,6 +8644,15 @@
   "riddle": {
    "q": "তিনটি অক্ষরে নাম তার, জল ছাড়া বাঁচে না সে একতিল, শেষ বর্ণ কেটে দিলে উড়ে আকাশে চিল! বলতো সে কে?",
    "a": "মাছ (মা-ছ)"
+  },
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 48,
+   "length_s": 437,
+   "yt_views": 48,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-31T19:38+00:00"
   }
  },
  {
@@ -8714,5 +8715,60 @@
   "fb_reel": "1897120661708168",
   "fb_story": "2208824539731814",
   "yt_short": "yhvITGTo-NY"
+ },
+ {
+  "date": "2026-12-31T23:12+00:00",
+  "lang": "bn",
+  "slot": "2027-01-01@7",
+  "pending_comments": [
+   {
+    "id": "1231149982918249",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1188056713615463"
+   },
+   {
+    "id": "1700914618186716",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1188056713615463"
+   },
+   {
+    "id": "1188056713615463",
+    "text": "ভূপতির জায়গায় অন্য কেউ ভয় দেখালে তোমরা কী করতে? কমেন্টে জানাও! ❄️\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1231149982918249",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1188056713615463"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a festival special for New Year: a little girl's New Year promise to be kind every day - a NEW story told the way TODAY'S MODEL (the trending cartoon described below) tells its story",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশা ভূতের রহস্য ও নতুন বছরের প্রতিজ্ঞা! ❄️👻",
+  "festival": "New Year",
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "কাঠমিস্ত্রি ভূপতি"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অন্ধবিশ্বাস ও ভয়কে দূরে সরিয়ে সাহস ও বুদ্ধির আলোয় সত্যকে খুঁজে বের করাই সবচেয়ে বড় ধর্ম।",
+  "title_b": "নতুন বছরের রাতে কুয়াশা ভূতের আতঙ্ক! 😱❄️",
+  "question_post": null,
+  "facebook": "1188056713615463",
+  "youtube": "a0YI6sIV5tc",
+  "fb_reel": "1231149982918249",
+  "fb_story": "1701818171395434",
+  "fb_reel2": "1700914618186716",
+  "coloring": "122144736368735948",
+  "yt_short": "lb4JS21R4Yc",
+  "riddle_post": "122144736812735948",
+  "riddle": {
+   "q": "শীতকালে গাছে ঝোলে মাটির হাঁড়ি, মিষ্টি রস দেয় কিন্তু নেই কোনো গাড়ি! বলো তো কী?",
+   "a": "খেজুরের রস (নলেন গুড়)"
+  }
  }
 ]

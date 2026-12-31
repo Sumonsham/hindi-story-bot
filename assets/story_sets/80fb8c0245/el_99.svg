@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="clay-tea-stall-counter">
+    
+    <!-- FLOOR / GROUND BASE -->
+    <path d="M 0 380 Q 200 365 400 380 L 400 400 L 0 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 0 385 Q 200 372 400 385 L 400 400 L 0 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- COUNTER MAIN MUD BODY -->
+    <path d="M 40 260 L 360 260 L 380 400 L 20 400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- COUNTER MUD CEL-SHADING / TEXTURE (LEFT SHADOW & PATCHES) -->
+    <path d="M 40 260 L 90 260 L 70 400 L 20 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 280 260 L 360 260 L 380 400 L 320 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- COUNTER BAMBOO/WOODEN TRIM (TOP EDGE) -->
+    <path d="M 30 245 L 370 245 L 360 260 L 40 260 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 30 245 L 370 245 L 370 252 L 30 252 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- WOODEN LEGS / SUPPORT PLANKS UNDER COUNTER -->
+    <rect x="60" y="340" width="20" height="60" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <rect x="320" y="340" width="20" height="60" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+
+    <!-- DISPLAY SHELF ON COUNTER -->
+    <path d="M 80 200 L 320 200 L 330 215 L 70 215 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <rect x="100" y="215" width="15" height="45" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <rect x="285" y="215" width="15" height="45" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- GLASS JARS / CONTAINERS (BISCUITS / BUNS) -->
+    <path d="M 110 150 L 160 150 C 170 170 170 190 160 200 L 110 200 C 100 190 100 170 110 150 Z" fill="#FFFFFF" stroke="#1b1410" stroke-width="5" />
+    <path d="M 115 155 L 155 155 C 160 170 160 185 155 195 L 115 195 C 110 185 110 170 115 155 Z" fill="#38B000" fill-opacity="0.2" stroke="#1b1410" stroke-width="4" />
+    <!-- Lid -->
+    <ellipse cx="135" cy="150" rx="25" ry="6" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <circle cx="135" cy="142" r="5" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    
+    <path d="M 230 150 L 280 150 C 290 170 290 190 280 200 L 230 200 C 220 190 220 170 230 150 Z" fill="#FFFFFF" stroke="#1b1410" stroke-width="5" />
+    <path d="M 235 155 L 275 155 C 280 170 280 185 275 195 L 235 195 C 230 185 230 170 235 155 Z" fill="#38B000" fill-opacity="0.2" stroke="#1b1410" stroke-width="4" />
+    <!-- Lid -->
+    <ellipse cx="255" cy="150" rx="25" ry="6" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <circle cx="255" cy="142" r="5" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+
+    <!-- BIG TEA KETTLE (ALUMINIUM/CLAY HYBRID) -->
+    <!-- Base -->
+    <path d="M 160 210 Q 145 180 170 150 L 220 150 Q 245 180 230 210 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Kettle Shading Side -->
+    <path d="M 195 150 L 230 210 Q 245 180 230 150 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Kettle Lid -->
+    <ellipse cx="195" cy="150" rx="20" ry="6" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <circle cx="195" cy="141" r="6" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Kettle Spout -->
+    <path d="M 165 170 C 130 160 120 140 110 125 C 120 135 135 145 160 160 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Kettle Handle -->
+    <path d="M 225 165 C 255 170 255 195 225 200" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+
+    <!-- STOVE / CHULA (MUD CLAY BURNER) -->
+    <path d="M 60 220 L 110 220 L 120 250 L 50 250 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <ellipse cx="85" cy="220" rx="25" ry="8" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <!-- Fire Glow inside Chula -->
+    <ellipse cx="85" cy="222" rx="15" ry="4" fill="#38B000" stroke="#1b1410" stroke-width="4" />
+    <!-- Chula Opening -->
+    <path d="M 70 232 C 70 248 100 248 100 232 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" />
+
+    <!-- TEA GLASSES (BHAAR / CLAY CUPS & GLASS TUMBLERS) -->
+    <!-- Glass 1 (Clay Bhar) -->
+    <path d="M 290 220 L 310 220 L 318 245 L 282 245 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <ellipse cx="300" cy="220" rx="10" ry="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Glass 2 (Glass Tumbler with Tea) -->
+    <path d="M 325 218 L 345 218 L 341 245 L 329 245 Z" fill="#FFFFFF" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 327 227 L 343 227 L 341 243 L 329 243 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="3" />
+    <ellipse cx="335" cy="218" rx="10" ry="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Glass 3 (Clay Bhar overlapping) -->
+    <path d="M 265 225 L 283 225 L 289 245 L 259 245 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <ellipse cx="274" cy="225" rx="9" ry="3" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    <!-- EXTRA PROPS: BANANA LEAF PIECE (USED FOR SERVING) -->
+    <path d="M 300 250 C 330 250 360 260 370 275 C 340 280 310 270 300 250 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 300 255 C 320 260 340 268 368 273" fill="none" stroke="#4f7a4a" stroke-width="4" stroke-linecap="round" />
+
+    <!-- BISCUITS / SNACKS PILE ON COUNTER -->
+    <ellipse cx="190" cy="235" rx="12" ry="6" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="205" cy="238" rx="12" ry="6" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="198" cy="230" rx="12" ry="6" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+
+    <!-- EXTRA VEG TOUCH: LEAVES / FOLIAGE CLUMP AT THE BASE LEFT -->
+    <path d="M 0 395 C 10 375 25 375 35 395 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 20 400 C 30 380 45 380 55 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 40 400 C 50 385 65 385 70 400 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+  </g>
+</svg>

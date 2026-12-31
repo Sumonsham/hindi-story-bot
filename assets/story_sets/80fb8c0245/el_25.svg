@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- LOTUS POND BACKGROUND ELEMENT -->
+  <!-- Muddy bank / soil edge at bottom left and right -->
+  <path d="M0,330 C50,320 80,350 120,340 C160,330 190,370 230,350 C280,330 320,360 400,340 L400,400 L0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  
+  <!-- Soil cel-shading -->
+  <path d="M0,360 C50,350 80,380 120,370 C160,360 190,390 230,370 C280,350 320,380 400,360 L400,400 L0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Mud bank texture details (clods/roots) -->
+  <path d="M30,350 C40,345 50,355 45,365 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+  <path d="M90,360 C105,355 110,370 95,375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+  <path d="M260,365 C275,360 285,375 270,380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+  <path d="M340,355 C355,350 365,365 350,375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Calm water surface occupying the main lower-mid area -->
+  <path d="M0,220 C100,210 200,230 400,215 L400,340 C320,360 280,330 230,350 C190,370 160,330 120,340 C80,350 50,320 0,330 Z" fill="#E9D8A6" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Water ripple lines (distinct cartoon ripples) -->
+  <path d="M70,260 Q90,250 110,260" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <path d="M150,290 Q175,280 200,295" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <path d="M280,255 Q305,245 330,260" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <path d="M220,320 Q240,310 260,325" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60,310 Q80,300 100,312" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Large round lily pad 1 (Bottom Left) -->
+  <path d="M40,310 C15,310 10,260 50,240 C85,225 125,260 115,295 C110,315 70,320 40,310 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Leaf 1 Cut/V-notch -->
+  <polygon points="40,310 65,285 55,270" fill="#E9D8A6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Leaf 1 Cel-shade & veins -->
+  <path d="M50,250 C70,245 95,260 100,285 C80,285 60,270 50,250 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="65" y1="285" x2="95" y2="250" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="75" y1="290" x2="105" y2="275" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Large round lily pad 2 (Center-Right, overlapping) -->
+  <path d="M220,280 C180,280 170,220 220,200 C270,180 320,220 310,260 C300,290 260,295 220,280 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Leaf 2 Cut/V-notch -->
+  <polygon points="220,280 240,250 225,240" fill="#E9D8A6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Leaf 2 Cel-shade & veins -->
+  <path d="M210,210 C240,200 280,220 290,250 C265,255 230,240 210,210 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="240" y1="250" x2="275" y2="215" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+  <line x1="255" y1="260" x2="295" y2="235" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Large round lily pad 3 (Top Left / Mid ground) -->
+  <path d="M120,225 C90,225 85,185 115,170 C145,155 180,185 175,210 C170,225 145,230 120,225 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Leaf 3 Cut/V-notch -->
+  <polygon points="120,225 135,205 125,195" fill="#E9D8A6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Leaf 3 Cel-shade -->
+  <path d="M115,180 C135,175 160,190 165,205 C150,210 130,200 115,180 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="135" y1="205" x2="155" y2="185" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Small floating lily pad 4 (Far Right) -->
+  <path d="M335,310 C315,310 310,285 330,275 C350,265 375,280 370,300 C365,310 350,315 335,310 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Leaf 4 Cut -->
+  <polygon points="335,310 345,295 338,290" fill="#E9D8A6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Leaf 4 Cel-shade -->
+  <path d="M325,282 C340,278 360,288 362,298 C350,300 335,292 325,282 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Small floating lily pad 5 (Center) -->
+  <path d="M170,260 C155,260 150,240 170,230 C190,220 210,235 205,250 C200,260 185,265 170,260 Z" fill="#38B000" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Leaf 5 Cut -->
+  <polygon points="170,260 180,248 175,242" fill="#E9D8A6" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Reeds / Water vegetation sprouting from bank (Left side) -->
+  <path d="M20,335 C15,300 10,265 5,230" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M20,335 C12,305 8,275 2,245" fill="none" stroke="#38B000" stroke-width="4" stroke-linecap="round"/>
+  
+  <path d="M35,340 C35,305 38,270 42,235" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M35,340 C35,308 38,275 42,242" fill="none" stroke="#38B000" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Reed seed heads (Cigars) -->
+  <ellipse cx="6" cy="235" rx="4" ry="12" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  <ellipse cx="43" cy="240" rx="4" ry="10" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Reeds / Water vegetation sprouting from bank (Right side) -->
+  <path d="M375,350 C380,310 385,270 395,230" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M375,350 C378,315 383,280 391,245" fill="none" stroke="#38B000" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="394" cy="235" rx="4" ry="11" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+  <path d="M355,355 C355,320 350,285 345,250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <path d="M355,355 C355,322 351,288 347,255" fill="none" stroke="#38B000" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="345" cy="255" rx="3" ry="9" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Wide weathered stone stair flight, night setting, Bengali 2D cartoon style -->
+  <g id="stair-flight" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- Deep Night Background Elements (Night sky / ambient wash behind staircase edges if visible) -->
+    <!-- Base Foundation / Ground Underneath -->
+    <path d="M 0 400 L 0 380 L 400 380 L 400 400 Z" fill="#1B4332" />
+
+    <!-- Step 1 (Bottom, widest) -->
+    <path d="M 0 400 L 400 400 L 390 355 L 10 355 Z" fill="#7a6650" />
+    <!-- Step 1 Riser / Front Face -->
+    <path d="M 10 400 L 390 400 L 390 355 L 10 355 Z" fill="#5a4232" />
+    <!-- Step 1 Moss & Weathering patches -->
+    <path d="M 30 400 L 70 400 L 60 380 L 25 385 Z" fill="#284c3a" />
+    <path d="M 330 400 L 375 395 L 360 370 L 320 380 Z" fill="#284c3a" />
+    <path d="M 180 400 L 220 400 L 210 375 L 175 375 Z" fill="#284c3a" />
+    <!-- Step 1 Crack / Detail -->
+    <path d="M 120 355 L 110 385 L 130 395" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Step 2 -->
+    <path d="M 25 355 L 375 355 L 365 315 L 35 315 Z" fill="#7a6650" />
+    <!-- Step 2 Riser -->
+    <path d="M 35 355 L 365 355 L 365 315 L 35 315 Z" fill="#5a4232" />
+    <!-- Step 2 Texture & Moss -->
+    <path d="M 45 355 L 85 355 L 75 330 L 40 335 Z" fill="#284c3a" />
+    <path d="M 300 355 L 340 355 L 330 330 L 290 335 Z" fill="#284c3a" />
+    <circle cx="200" cy="335" r="8" fill="#64483a" />
+
+    <!-- Step 3 -->
+    <path d="M 50 315 L 350 315 L 340 275 L 60 275 Z" fill="#7a6650" />
+    <!-- Step 3 Riser -->
+    <path d="M 60 315 L 340 315 L 340 275 L 60 275 Z" fill="#5a4232" />
+    <!-- Step 3 Moss -->
+    <path d="M 70 315 L 110 315 L 100 290 L 65 295 Z" fill="#284c3a" />
+    <path d="M 280 315 L 320 315 L 310 290 L 270 295 Z" fill="#284c3a" />
+    <!-- Chipped stone corner -->
+    <path d="M 340 315 L 350 315 L 345 305 Z" fill="#64483a" />
+
+    <!-- Step 4 -->
+    <path d="M 75 275 L 325 275 L 315 235 L 85 235 Z" fill="#7a6650" />
+    <!-- Step 4 Riser -->
+    <path d="M 85 275 L 315 275 L 315 235 L 85 235 Z" fill="#5a4232" />
+    <!-- Step 4 Moss -->
+    <path d="M 95 275 L 130 275 L 120 250 L 90 255 Z" fill="#284c3a" />
+    <path d="M 260 275 L 295 275 L 285 250 L 255 255 Z" fill="#284c3a" />
+    <!-- Crack -->
+    <path d="M 200 235 L 195 255 L 205 265" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Step 5 -->
+    <path d="M 100 235 L 300 235 L 290 195 L 110 195 Z" fill="#7a6650" />
+    <!-- Step 5 Riser -->
+    <path d="M 110 235 L 290 235 L 290 195 L 110 195 Z" fill="#5a4232" />
+    <!-- Step 5 Moss -->
+    <path d="M 120 235 L 155 235 L 145 210 L 115 215 Z" fill="#284c3a" />
+    <path d="M 240 235 L 275 235 L 265 210 L 235 215 Z" fill="#284c3a" />
+
+    <!-- Step 6 -->
+    <path d="M 125 195 L 275 195 L 265 155 L 135 155 Z" fill="#7a6650" />
+    <!-- Step 6 Riser -->
+    <path d="M 135 195 L 265 195 L 265 155 L 135 155 Z" fill="#5a4232" />
+    <!-- Step 6 Details -->
+    <path d="M 150 195 L 180 195 L 170 175 L 145 175 Z" fill="#284c3a" />
+    <circle cx="210" cy="175" r="5" fill="#64483a" />
+
+    <!-- Step 7 (Top landing visible) -->
+    <path d="M 150 155 L 250 155 L 240 120 L 160 120 Z" fill="#7a6650" />
+    <path d="M 160 155 L 240 155 L 240 120 L 160 120 Z" fill="#5a4232" />
+
+    <!-- Overgrown Vines and Foliage (Classic Bengali village/ruins vibe) -->
+    <!-- Vine cluster left side -->
+    <path d="M 10 355 C 0 320 20 290 5 260" fill="none" stroke="#1b1410" stroke-width="5" />
+    <!-- Leaves left -->
+    <path d="M 5 260 C -5 250 10 240 15 255 Z" fill="#1B4332" />
+    <path d="M 20 290 C 10 280 25 270 30 285 Z" fill="#284c3a" />
+    <path d="M 10 320 C -2 310 12 300 18 315 Z" fill="#1B4332" />
+
+    <!-- Vine cluster right side -->
+    <path d="M 390 355 C 400 320 380 280 395 240" fill="none" stroke="#1b1410" stroke-width="5" />
+    <!-- Leaves right -->
+    <path d="M 395 240 C 405 230 390 220 385 235 Z" fill="#1B4332" />
+    <path d="M 380 280 C 390 270 375 260 370 275 Z" fill="#284c3a" />
+
+    <!-- Glowing Night Highlights (Moonlight on top edges) -->
+    <polyline points="10,355 390,355" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+    <polyline points="25,315 375,315" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+    <polyline points="50,275 350,275" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+    <polyline points="75,235 325,235" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+    <polyline points="100,195 300,195" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+    <polyline points="125,155 275,155" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+    <polyline points="150,120 250,120" fill="none" stroke="#F1FAEE" stroke-width="3" stroke-linecap="butt" />
+
+  </g>
+</svg>

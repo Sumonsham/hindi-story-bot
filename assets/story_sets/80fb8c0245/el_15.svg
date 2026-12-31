@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="scattered-hay-foreground">
+    <!-- Base mound / dirt under the hay -->
+    <path d="M 0 380 Q 80 365 200 375 T 400 380 L 400 400 L 0 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Individual straw bits & dry hay bundles, layered for richness -->
+    
+    <!-- Deep background straw bits -->
+    <path d="M 40 370 L 85 362" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 95 375 L 130 360" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 180 372 L 210 355" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 270 370 L 310 362" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 320 375 L 365 360" fill="#b0906c" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Fallen green grass blades mixed in -->
+    <path d="M 60 385 Q 75 360 85 350" fill="#588157" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 310 382 Q 320 355 330 345" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 190 385 Q 200 360 215 350" fill="#588157" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Mid-ground crossed straw stems -->
+    <path d="M 20 365 Q 50 385 90 375" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 75 385 Q 110 355 140 375" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 115 360 Q 145 390 180 370" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 160 380 Q 200 340 240 375" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 220 365 Q 250 390 290 370" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 280 380 Q 315 350 350 375" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 330 365 Q 360 390 390 370" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Hay pile bundle 1 (left) -->
+    <path d="M 45 390 Q 30 340 65 315 Q 95 340 90 390 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel shade for bundle 1 -->
+    <path d="M 65 315 Q 95 340 90 390 L 67 390 Q 75 350 65 315 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Straw strands coming out of bundle 1 -->
+    <path d="M 50 330 Q 35 310 25 300" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 55 320 Q 50 295 45 285" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 65 315 Q 75 290 85 280" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 75 325 Q 95 305 110 295" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Hay pile bundle 2 (center, largest) -->
+    <path d="M 160 395 Q 140 310 190 280 Q 240 310 230 395 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cel shade for bundle 2 -->
+    <path d="M 190 280 Q 240 310 230 395 L 195 395 Q 210 330 190 280 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Straw strands coming out of bundle 2 -->
+    <path d="M 175 295 Q 165 265 155 250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 185 285 Q 180 255 185 235" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 195 280 Q 210 250 220 235" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 210 290 Q 230 265 245 250" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 225 310 Q 255 290 270 285" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 170 310 Q 140 290 125 285" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Hay pile bundle 3 (right) -->
+    <path d="M 290 400 Q 275 335 315 310 Q 355 335 350 400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel shade for bundle 3 -->
+    <path d="M 315 310 Q 355 335 350 400 L 325 400 Q 335 355 315 310 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Straw strands coming out of bundle 3 -->
+    <path d="M 305 325 Q 295 300 285 285" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 315 310 Q 320 280 325 270" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 330 320 Q 350 300 365 290" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Foreground scattered loose straw pieces (crisp, overlapping everything) -->
+    <path d="M 10 395 Q 60 380 110 398" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 90 385 L 140 400" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 120 390 Q 165 375 210 395" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 200 390 Q 240 370 280 398" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 260 385 L 320 400" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 310 390 Q 355 375 395 395" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Individual flying/loose dry hay blades adding 2D cartoon dynamic -->
+    <path d="M 130 350 L 150 335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 240 345 L 260 325" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 255 355 L 275 340" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 105 330 L 120 315" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Small highlights / dots representing chaff or dust specks -->
+    <circle cx="85" cy="350" r="3" fill="#CAF0F8" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="250" cy="330" r="3.5" fill="#CAF0F8" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="150" cy="310" r="3" fill="#CAF0F8" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="295" cy="335" r="3" fill="#CAF0F8" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Background Forest Treeline for Bengali 2D Cartoon -->
+  <g id="dense-forest-treeline">
+    
+    <!-- BASE LAYER: Deep background distant trees / dark foliage shadows (#283618) -->
+    <path d="M 0 400 L 0 250 
+             Q 20 220, 45 235 
+             Q 70 200, 100 220 
+             Q 130 180, 160 210 
+             Q 190 170, 220 200 
+             Q 250 185, 280 215 
+             Q 310 190, 340 225 
+             Q 370 200, 400 230 
+             L 400 400 Z" 
+          fill="#283618" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- TRUNKS AND BRANCHES: Background layer -->
+    <path d="M 95 400 L 95 240 M 155 400 L 155 230 M 215 400 L 215 220 M 335 400 L 335 245" 
+          fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 95 280 Q 80 260, 70 250 M 155 260 Q 170 240, 185 230 M 215 250 Q 230 235, 245 225" 
+          fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- MID LAYER: Main dense foliage wall (#3e5a42) -->
+    <path d="M 0 400 L 0 200 
+             Q 25 160, 55 185 
+             Q 85 140, 120 175 
+             Q 155 130, 190 165 
+             Q 225 125, 260 160 
+             Q 295 135, 330 175 
+             Q 365 145, 400 180 
+             L 400 400 Z" 
+          fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- CEL-SHADING & TEXTURE ON MID LAYER (Darker patches) -->
+    <path d="M 40 210 Q 55 190, 75 205 Q 60 225, 40 210 Z" fill="#283618" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 110 190 Q 130 170, 145 195 Q 125 210, 110 190 Z" fill="#283618" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 180 180 Q 200 160, 220 185 Q 195 205, 180 180 Z" fill="#283618" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 270 185 Q 290 165, 310 190 Q 285 210, 270 185 Z" fill="#283618" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 350 200 Q 370 180, 390 205 Q 370 220, 350 200 Z" fill="#283618" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- TREE TRUNKS: Foreground/Mid trunks and bamboo-like stalks (#5e4636, #7c5640, #b0906c) -->
+    <!-- Trunk 1 -->
+    <path d="M 50 400 L 52 180 Q 55 175, 58 180 L 62 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Trunk 2 (Palm/Betel style tall slender) -->
+    <path d="M 135 400 L 137 140 L 143 140 L 145 400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 136 180 L 144 180 M 136 220 L 144 220 M 136 260 L 144 260 M 136 300 L 144 300 M 136 340 L 144 340" fill="none" stroke="#1b1410" stroke-width="4" />
+    <!-- Trunk 3 -->
+    <path d="M 235 400 L 230 165 Q 235 155, 240 165 L 245 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Trunk 4 -->
+    <path d="M 310 400 L 313 170 Q 318 160, 323 170 L 326 400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- FOREGROUND DENSE CANOPY CLUSTERS & INDIVIDUAL LEAF SHAPES (Rich overlapping forms) -->
+    <!-- Left Bush Cluster -->
+    <path d="M -10 400 L -10 270 
+             Q 20 230, 50 260 
+             Q 80 220, 110 255 
+             Q 130 230, 150 270 
+             L 150 400 Z" 
+          fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Highlight/Cel-shade on Left Cluster -->
+    <path d="M 20 290 Q 50 250, 80 285 Q 50 320, 20 290 Z" fill="#283618" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Center-Right Heavy Foliage -->
+    <path d="M 120 400 L 120 240 
+             Q 150 200, 185 230 
+             Q 220 190, 255 225 
+             Q 290 180, 325 220 
+             Q 365 190, 400 230 
+             L 400 400 Z" 
+          fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Distinct overlapping leaf/bush tufts for hand-drawn cartoon feel -->
+    <path d="M 150 260 Q 170 210, 200 240 Q 230 210, 250 250 Q 210 280, 150 260 Z" fill="#283618" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 260 250 Q 290 210, 320 240 Q 350 210, 375 255 Q 320 290, 260 250 Z" fill="#283618" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- TOP SKY-TOUCHING CANOPY SILHOUETTES (Bumpy cartoon tree tops against daylight #FDF0D5 / transparent) -->
+    <path d="M 15 235 Q 30 205, 45 235 Q 60 200, 75 235 Q 90 205, 105 240" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 115 210 Q 135 175, 155 210 Q 175 170, 195 215" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 205 200 Q 225 160, 245 200 Q 265 165, 285 205" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 295 215 Q 315 175, 335 215 Q 355 180, 375 220" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+
+    <!-- ROOT / BASE GROUND CLUTTER (Soil base meeting y=400) -->
+    <path d="M 0 380 Q 80 370, 160 385 Q 240 370, 320 380 Q 360 375, 400 385 L 400 400 L 0 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Ground texture patches -->
+    <ellipse cx="70" cy="390" rx="25" ry="8" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="210" cy="392" rx="35" ry="7" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <ellipse cx="330" cy="388" rx="20" ry="6" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

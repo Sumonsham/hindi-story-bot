@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Low Carved Stone Railing for Bengali 2D TV Cartoon (Night Theme) -->
+  <g id="stone-railing">
+    
+    <!-- Base Ground / Platform shadow/edge -->
+    <path d="M 0 380 L 400 380 L 400 400 L 0 400 Z" fill="#1B4332" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Low Foundation Step -->
+    <path d="M 15 350 L 385 350 L 390 380 L 10 380 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 15 350 L 385 350 L 385 358 L 15 358 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Main Wall Body -->
+    <path d="M 30 260 L 370 260 L 385 350 L 15 350 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Cel-shade on wall body (bottom inner shadow) -->
+    <path d="M 22 315 L 378 315 L 385 350 L 15 350 Z" fill="#5a4232" stroke="none"/>
+    <path d="M 22 315 L 378 315 L 385 350 L 15 350 Z" fill="none" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Carved Panel 1 (Left) -->
+    <path d="M 50 280 L 130 280 L 135 330 L 45 330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 55 288 L 125 288 L 128 322 L 52 322 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Inner Motif - Traditional curved leaf/flower motif -->
+    <path d="M 90 295 C 105 295, 110 310, 90 315 C 70 310, 75 295, 90 295 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="90" cy="305" r="5" fill="#F1FAEE" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Carved Panel 2 (Center) -->
+    <path d="M 160 280 L 240 280 L 243 330 L 157 330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 165 288 L 235 288 L 238 322 L 162 322 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Inner Motif - Traditional curved leaf/flower motif -->
+    <path d="M 200 295 C 215 295, 220 310, 200 315 C 180 310, 185 295, 200 295 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="200" cy="305" r="5" fill="#F1FAEE" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Carved Panel 3 (Right) -->
+    <path d="M 270 280 L 350 280 L 355 330 L 265 330 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 275 288 L 345 288 L 348 322 L 272 322 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Inner Motif - Traditional curved leaf/flower motif -->
+    <path d="M 310 295 C 325 295, 330 310, 310 315 C 290 310, 295 295, 310 295 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="310" cy="305" r="5" fill="#F1FAEE" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Railing Top Coping / Capstone -->
+    <path d="M 20 245 L 380 245 L 390 260 L 10 260 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Coping Highlight/Cel-shade -->
+    <path d="M 20 245 L 380 245 L 380 252 L 20 252 Z" fill="#F1FAEE" stroke="#1b1410" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Decorative Pillars / Balusters on the Wall -->
+    <!-- Left Pillar -->
+    <path d="M 35 220 L 55 220 L 60 245 L 30 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 40 200 L 50 200 L 55 220 L 35 220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="45" cy="192" r="7" fill="#F1FAEE" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Mid-Left Pillar -->
+    <path d="M 135 220 L 155 220 L 158 245 L 132 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 140 200 L 150 200 L 153 220 L 137 220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="145" cy="192" r="7" fill="#F1FAEE" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Center Pillar -->
+    <path d="M 240 220 L 260 220 L 263 245 L 237 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 245 200 L 255 200 L 258 220 L 242 220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="250" cy="192" r="7" fill="#F1FAEE" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Right Pillar -->
+    <path d="M 345 220 L 365 220 L 370 245 L 340 245 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 350 200 L 360 200 L 363 220 L 347 220 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="355" cy="192" r="7" fill="#F1FAEE" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Background Foliage / Bushes growing behind the wall (Night Mode) -->
+    <!-- Bush 1 (Left) -->
+    <path d="M 20 250 C 15 220, 35 200, 60 210 C 75 190, 105 195, 115 220 C 130 215, 145 235, 140 255 Z" fill="#1B4332" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 30 240 C 35 225, 50 215, 65 220 C 75 205, 95 210, 105 225 C 120 220, 130 235, 125 250 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Bush 2 (Right) -->
+    <path d="M 240 250 C 245 215, 275 205, 295 225 C 315 200, 350 210, 365 235 C 385 230, 395 250, 385 265 Z" fill="#1B4332" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 255 240 C 265 225, 285 220, 295 235 C 315 215, 340 225, 350 240 C 365 235, 375 245, 375 255 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  </g>
+</svg>

@@ -1,151 +1,6 @@
 [
  {
   "platform": "youtube",
-  "score": 69,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search"
-  ],
-  "added_hashtags": [
-   "#বড়দিনের",
-   "#জন্মদিননিয়েকিছুকথা",
-   "#শুভবড়দিন"
-  ],
-  "tags": 15,
-  "keywords": [
-   "বড়দিনের",
-   "জন্মদিন নিয়ে কিছু কথা",
-   "শুভ বড়দিন",
-   "সায়ন এর নাটক",
-   "সায়নের ভিডিও"
-  ],
-  "title": "সায়ন-এর বড়দিন-র শুভেচ্ছা 🎉 #Shorts | Bangla Cartoon | Bengali Cartoon Story",
-  "thumb_click": 7.2,
-  "checklist_score": 64,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    false
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-24T21:24"
- },
- {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬",
-  "checklist_score": 73,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ]
-  ],
-  "at": "2026-12-25T00:55"
- },
- {
-  "platform": "youtube",
-  "score": 74,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "more than 10 hashtags - cut to 10"
-  ],
-  "added_hashtags": [],
-  "tags": 27,
-  "keywords": [
-   "বড়দিনের",
-   "বড়দিনের কাটুন",
-   "বাইবেলের বাক্য",
-   "লৌকিক অলৌকিক",
-   "অলৌকিক কাহিনী"
-  ],
-  "title": "বড়দিনের অলৌকিক উপহার ❄️🎁 | Christmas Gift for Shoeshine Boy | EP ১৪৬ | bangla ca",
-  "thumb_click": 7.5,
-  "checklist_score": 57,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-25T00:57"
- },
- {
-  "platform": "youtube",
   "score": 74,
   "notes": [
    "title over 70 letters: the end is hidden in search",
@@ -2775,5 +2630,140 @@
    ]
   ],
   "at": "2026-12-31T10:14"
+ },
+ {
+  "platform": "facebook",
+  "score": 95,
+  "notes": [],
+  "title": "কুয়াশা ভূতের রহস্য ও নতুন বছরের প্রতিজ্ঞা! ❄️👻",
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2026-12-31T23:06"
+ },
+ {
+  "platform": "youtube",
+  "score": 100,
+  "notes": [
+   "more than 10 hashtags - cut to 10"
+  ],
+  "added_hashtags": [],
+  "tags": 27,
+  "keywords": [
+   "ভূতের গল্প কুয়াশা",
+   "কুয়াশা ভুতের",
+   "ভয়ানক কুয়াশা",
+   "ভয়ঙ্কর কুয়াশা",
+   "কুয়াশা ভুতের গল্প"
+  ],
+  "title": "কুয়াশা ভূতের রহস্য ও নতুন বছরের প্রতিজ্ঞা! ❄️👻 | bangla cartoon golpo",
+  "thumb_click": 7.6,
+  "checklist_score": 100,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-31T23:08"
+ },
+ {
+  "platform": "youtube",
+  "score": 92,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 18,
+  "keywords": [
+   "ভূতের গল্প কুয়াশা",
+   "কুয়াশা ভুতের",
+   "ভয়ানক কুয়াশা",
+   "ভয়ঙ্কর কুয়াশা",
+   "কুয়াশা ভুতের গল্প"
+  ],
+  "title": "কুয়াশা ভূতের রহস্য ও নতুন বছরের প্রতিজ্ঞা! ❄️👻 #Shorts | Bangla Cartoon | Bengal",
+  "thumb_click": null,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2026-12-31T23:11"
  }
 ]

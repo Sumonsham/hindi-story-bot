@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Torch Holder Element for Bengali 2D Cartoon (Night time) -->
+  <!-- Base touches y=400, centered around x=200 -->
+
+  <!-- Wall Background (Night Tone #284c3a with darker cel-shade #1a3225) -->
+  <path d="M 50,400 L 50,80 L 350,80 L 350,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="6"/>
+  
+  <!-- Wall Texture / Brick Blocks (Colours #5a4232 and #3a86ff night rim light) -->
+  <!-- Row 1 -->
+  <path d="M 70,110 L 190,110 L 190,150 L 70,150 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 195,110 L 330,110 L 330,150 L 195,150 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+  
+  <!-- Row 2 -->
+  <path d="M 60,155 L 140,155 L 140,200 L 60,200 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 145,155 L 255,155 L 255,200 L 145,200 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 260,155 L 340,155 L 340,200 L 260,200 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Row 3 -->
+  <path d="M 70,205 L 180,205 L 180,250 L 70,250 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 185,205 L 330,205 L 330,250 L 185,250 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Row 4 -->
+  <path d="M 60,255 L 150,255 L 150,300 L 60,300 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 155,255 L 260,255 L 260,300 L 155,300 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 265,255 L 340,255 L 340,300 L 265,300 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Row 5 -->
+  <path d="M 80,305 L 200,305 L 200,350 L 80,350 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 205,305 L 320,305 L 320,350 L 205,350 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Row 6 (Bottom to y=400) -->
+  <path d="M 50,355 L 170,355 L 170,400 L 50,400 Z" fill="#64483a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 175,355 L 350,355 L 350,400 L 175,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5"/>
+
+
+  <!-- CENTRAL TORCH HOLDER (Main Feature) -->
+  
+  <!-- Wall Mount Bracket -->
+  <path d="M 185,220 L 215,220 L 220,270 L 180,270 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 190,230 L 210,230 L 208,260 L 192,260 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+  
+  <!-- Rivets on Mount -->
+  <circle cx="192" cy="225" r="3" fill="#3a86ff" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="208" cy="225" r="3" fill="#3a86ff" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="188" cy="265" r="3" fill="#3a86ff" stroke="#1b1410" stroke-width="3"/>
+  <circle cx="212" cy="265" r="3" fill="#3a86ff" stroke="#1b1410" stroke-width="3"/>
+
+  <!-- Torch Handle / Shaft (Angled up and left) -->
+  <path d="M 195,240 L 135,160 L 145,150 L 210,230 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <!-- Handle cel-shade -->
+  <path d="M 190,235 L 140,165 L 144,158 L 200,225 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Metal Torch Cup (Flaring Metal Head) -->
+  <path d="M 115,130 L 165,150 L 150,185 L 100,165 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <!-- Cup inner cavity (depth) -->
+  <path d="M 120,138 L 155,152 L 145,175 L 112,160 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+  <!-- Metal rim highlight (#3a86ff) -->
+  <path d="M 112,130 L 168,153 L 163,158 L 110,135 Z" fill="#3a86ff" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Flaring Fire / Flame (Vivid Pink/Magenta #F72585 and Electric Blue #3a86ff) -->
+  <!-- Outer Flame Glow / Shape -->
+  <path d="M 130,130 C 120,90 100,60 115,30 C 130,60 150,70 135,100 C 150,80 175,70 165,110 C 155,120 145,125 130,130 Z" fill="#F72585" stroke="#1b1410" stroke-width="5"/>
+  <!-- Inner Flame Core -->
+  <path d="M 132,120 C 125,95 115,75 125,55 C 132,75 142,85 135,100 C 142,90 152,85 148,110 C 142,115 138,118 132,120 Z" fill="#3a86ff" stroke="#1b1410" stroke-width="4"/>
+
+
+  <!-- LEFT TORCH HOLDER (Secondary Element) -->
+  
+  <!-- Wall Mount Bracket -->
+  <path d="M 75,280 L 105,280 L 105,320 L 75,320 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 80,288 L 100,288 L 100,312 L 80,312 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="85" cy="285" r="2.5" fill="#3a86ff" stroke="#1b1410" stroke-width="2.5"/>
+  <circle cx="95" cy="315" r="2.5" fill="#3a86ff" stroke="#1b1410" stroke-width="2.5"/>
+
+  <!-- Torch Handle / Shaft -->
+  <path d="M 85,290 L 40,230 L 48,222 L 95,282 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 83,285 L 45,235 L 49,230 L 90,280 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Metal Torch Cup -->
+  <path d="M 25,205 L 65,220 L 55,245 L 15,230 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 28,210 L 60,223 L 53,238 L 22,225 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 23,205 L 67,222 L 64,226 L 20,210 Z" fill="#3a86ff" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Flaring Fire / Flame -->
+  <path d="M 40,210 C 32,175 18,150 28,125 C 40,150 55,160 45,185 C 55,170 75,160 65,195 C 58,202 48,208 40,210 Z" fill="#F72585" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 41,202 C 36,180 28,165 35,148 C 41,165 48,172 43,185 C 48,178 56,174 53,193 C 48,197 45,200 41,202 Z" fill="#3a86ff" stroke="#1b1410" stroke-width="4"/>
+
+
+  <!-- RIGHT TORCH HOLDER (Secondary Element) -->
+  
+  <!-- Wall Mount Bracket -->
+  <path d="M 295,160 L 325,160 L 325,200 L 295,200 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 300,168 L 320,168 L 320,192 L 300,192 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+  <circle cx="305" cy="165" r="2.5" fill="#3a86ff" stroke="#1b1410" stroke-width="2.5"/>
+  <circle cx="315" cy="195" r="2.5" fill="#3a86ff" stroke="#1b1410" stroke-width="2.5"/>
+
+  <!-- Torch Handle / Shaft -->
+  <path d="M 305,170 L 260,110 L 268,102 L 315,162 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 303,165 L 265,115 L 269,110 L 310,160 Z" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Metal Torch Cup -->
+  <path d="M 245,85 L 285,100 L 275,125 L 235,110 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 248,90 L 280,103 L 273,118 L 242,105 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 243,85 L 287,102 L 284,106 L 240,89 Z" fill="#3a86ff" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Flaring Fire / Flame -->
+  <path d="M 260,90 C 252,55 238,30 248,5 C 260,30 275,40 265,65 C 275,50 295,40 285,75 C 278,82 268,88 260,90 Z" fill="#F72585" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 261,82 C 256,60 248,45 255,28 C 261,45 268,52 263,65 C 268,58 276,54 273,73 C 268,77 265,80 261,82 Z" fill="#3a86ff" stroke="#1b1410" stroke-width="4"/>
+
+</svg>

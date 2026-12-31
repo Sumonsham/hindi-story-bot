@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style Stone Altar at Night -->
+  <g id="stone-altar">
+    
+    <!-- Deep Night Backdrop behind altar elements -->
+    <!-- Base Platform (Raised Stone Vedika) -->
+    <!-- Bottom Tier Shadow/Base -->
+    <path d="M 60 400 L 340 400 L 330 360 L 70 360 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 70 400 L 330 400 L 320 370 L 80 370 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Bottom Tier Front Face -->
+    <path d="M 70 360 L 330 360 L 340 310 L 60 310 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Bottom Tier Cel Shade -->
+    <path d="M 60 310 L 340 310 L 335 325 L 65 325 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Stone brick lines bottom tier -->
+    <line x1="130" y1="310" x2="120" y2="360" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="200" y1="310" x2="200" y2="360" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="270" y1="310" x2="280" y2="360" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Middle Tier (Main Platform Body) -->
+    <path d="M 80 310 L 320 310 L 310 240 L 90 240 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Middle Tier Cel Shade -->
+    <path d="M 90 240 L 310 240 L 305 255 L 95 255 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Stone brick lines middle tier -->
+    <line x1="150" y1="240" x2="140" y2="310" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="250" y1="240" x2="260" y2="310" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Top Slab (Altar Surface) -->
+    <path d="M 70 240 L 330 240 L 320 220 L 80 220 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Top Slab Highlight / Edge -->
+    <path d="M 80 220 L 320 220 L 315 228 L 85 228 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Moss / Plant Growth on Altar Base (Bengali rural look using #2D6A4F & #284c3a) -->
+    <path d="M 60 310 Q 75 300 90 315 Q 105 300 120 310 Z" fill="#2D6A4F" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 90 315 Q 80 290 100 295 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 280 310 Q 300 295 320 310 Z" fill="#2D6A4F" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Banana Leaves / Foliage Base (Laying flat on top slab) -->
+    <!-- Left Leaf -->
+    <path d="M 80 220 Q 50 180 30 150 Q 60 190 90 215 Z" fill="#2D6A4F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 55 185 Q 70 200 85 212 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+    <!-- Right Leaf -->
+    <path d="M 320 220 Q 350 180 370 150 Q 340 190 310 215 Z" fill="#2D6A4F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 345 185 Q 330 200 315 212 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Center Banana Leaf arrangement -->
+    <path d="M 120 220 Q 200 190 280 220 Q 200 230 120 220 Z" fill="#2D6A4F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 150 218 Q 200 205 250 218 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Brass / Terracotta Offering Bowl (Kula / Basan) -->
+    <ellipse cx="200" cy="205" rx="55" ry="18" fill="#FFD166" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="200" cy="201" rx="45" ry="12" fill="#e0b548" stroke="#1b1410" stroke-width="4"/>
+    <!-- Bowl rim shadow -->
+    <path d="M 145 205 Q 200 223 255 205 Q 200 215 145 205 Z" fill="#cc9f38" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Flower Offerings (Marigolds / Genda phul - bright yellow/orange & hibiscus red) -->
+    <!-- Flower Cluster 1 -->
+    <circle cx="180" cy="200" r="10" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="180" cy="200" r="4" fill="#e0b548" stroke="#1b1410" stroke-width="3"/>
+    
+    <!-- Flower Cluster 2 -->
+    <circle cx="215" cy="203" r="11" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="215" cy="203" r="5" fill="#e0b548" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Flower Cluster 3 (Center) -->
+    <circle cx="195" cy="195" r="12" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="195" cy="195" r="5" fill="#e0b548" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Red Flower / Hibiscus accent -->
+    <circle cx="165" cy="206" r="9" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="230" cy="198" r="9" fill="#7a6650" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Loose Petals / Rice scattered -->
+    <circle cx="185" cy="212" r="3" fill="#FFD166" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="205" cy="214" r="3" fill="#FFD166" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="170" cy="192" r="3" fill="#FFD166" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="225" cy="210" r="3" fill="#FFD166" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Brass Oil Lamp (Pradip / Prodeep) placed near altar -->
+    <!-- Lamp Base -->
+    <ellipse cx="120" cy="230" rx="16" ry="7" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <!-- Lamp Body -->
+    <path d="M 106 230 C 104 215 136 215 134 230 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <!-- Lamp Wick / Flame -->
+    <path d="M 118 215 Q 115 195 120 185 Q 125 195 122 215 Z" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <!-- Inner Flame Glow -->
+    <path d="M 119 212 Q 117 200 120 192 Q 123 200 121 212 Z" fill="#ffffff" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Incense Holder (Dhupdani) / Stick on the other side -->
+    <rect x="270" y="215" width="12" height="15" rx="3" fill="#FFD166" stroke="#1b1410" stroke-width="4"/>
+    <line x1="276" y1="215" x2="273" y2="170" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <!-- Smoke wisp -->
+    <path d="M 273 170 Q 285 155 265 140 Q 280 125 270 110" fill="none" stroke="#7a6650" stroke-width="4" stroke-linecap="round"/>
+
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Sky background behind the archway -->
+  <path d="M 100,50 L 300,50 L 300,400 L 100,400 Z" fill="#3A86FF" stroke="#1b1410" stroke-width="5" />
+  
+  <!-- Night decorative temple arch structure -->
+  <!-- Outer pillars/walls -->
+  <path d="M 70,400 L 70,120 L 100,80 L 300,80 L 330,120 L 330,400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="6" />
+  <!-- Pillar cel-shading -->
+  <path d="M 70,400 L 70,120 L 100,80 L 100,400 Z" fill="#1b3327" stroke="#1b1410" stroke-width="5" />
+  <path d="M 300,80 L 330,120 L 330,400 L 300,400 Z" fill="#1b3327" stroke="#1b1410" stroke-width="5" />
+
+  <!-- Terracotta/Brick decorative frieze blocks above door -->
+  <rect x="110" y="90" width="30" height="25" fill="#F72585" stroke="#1b1410" stroke-width="4" />
+  <rect x="145" y="90" width="30" height="25" fill="#F72585" stroke="#1b1410" stroke-width="4" />
+  <rect x="180" y="90" width="40" height="25" fill="#F72585" stroke="#1b1410" stroke-width="4" />
+  <rect x="225" y="90" width="30" height="25" fill="#F72585" stroke="#1b1410" stroke-width="4" />
+  <rect x="260" y="90" width="30" height="25" fill="#F72585" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Main Curved Archway Opening -->
+  <path d="M 120,400 L 120,160 C 120,120 140,110 200,110 C 260,110 280,120 280,160 L 280,400 Z" fill="#1b3327" stroke="#1b1410" stroke-width="6" />
+
+  <!-- Wooden Carved Double Doors (Ajar) -->
+  <!-- Left Wooden Door Panel -->
+  <path d="M 125,400 L 125,175 L 165,175 L 165,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+  <!-- Left door carvings & planks -->
+  <line x1="125" y1="220" x2="165" y2="220" stroke="#1b1410" stroke-width="4" />
+  <line x1="125" y1="280" x2="165" y2="280" stroke="#1b1410" stroke-width="4" />
+  <line x1="125" y1="340" x2="165" y2="340" stroke="#1b1410" stroke-width="4" />
+  <circle cx="145" cy="250" r="10" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <circle cx="145" cy="310" r="10" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Right Wooden Door Panel -->
+  <path d="M 275,400 L 275,175 L 235,175 L 235,400 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+  <!-- Right door carvings & planks -->
+  <line x1="275" y1="220" x2="235" y2="220" stroke="#1b1410" stroke-width="4" />
+  <line x1="275" y1="280" x2="235" y2="280" stroke="#1b1410" stroke-width="4" />
+  <line x1="275" y1="340" x2="235" y2="340" stroke="#1b1410" stroke-width="4" />
+  <circle cx="255" cy="250" r="10" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+  <circle cx="255" cy="310" r="10" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Archway Inner Frame Trim -->
+  <path d="M 110,400 L 110,160 C 110,110 135,95 200,95 C 265,95 290,110 290,160 L 290,400" fill="none" stroke="#1b1410" stroke-width="5" />
+  <path d="M 130,400 L 130,170 C 130,135 145,125 200,125 C 255,125 270,135 270,170 L 270,400" fill="none" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Terracotta Temple Top / Crest -->
+  <path d="M 90,80 L 200,30 L 310,80 Z" fill="#F72585" stroke="#1b1410" stroke-width="6" />
+  <path d="M 200,30 L 310,80 L 300,80 L 200,45 Z" fill="#b51b5e" stroke="#1b1410" stroke-width="4" />
+
+  <!-- Base platform steps -->
+  <rect x="50" y="380" width="300" height="20" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+  <rect x="40" y="390" width="320" height="10" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+</svg>

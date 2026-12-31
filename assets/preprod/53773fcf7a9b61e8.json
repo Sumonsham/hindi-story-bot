@@ -1,0 +1,581 @@
+{
+ "era": "rural Bengal 19th century",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot panning from the trapped kite down to the nervous children talking on the misty road",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বিশু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "smiling golden kite stuck in jamrul tree branches",
+    "dark mysterious shadow moving behind tree",
+    "villagers gathered in winter mist",
+    "children pointing at the tree"
+   ],
+   "variant": 1,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "two shot of Mimi and Bishu arguing in the sunny mud courtyard",
+   "staging": {
+    "people": {
+     "মিমি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বিশু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "glass bottle tied with silk ribbon hanging in courtyard",
+    "handwritten paper note",
+    "morning sunlight on mud floor"
+   ],
+   "variant": 87,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "wide shot of the crowded mela ground showing the headman on the decorated wooden stage",
+   "staging": {
+    "people": {
+     "মোড়ল মশাই": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "হরিষবাবু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "decorated mela stalls with colorful flags",
+    "headman ringing bell on wooden stage",
+    "red silk pouch filled with silver coins on display"
+   ],
+   "variant": 62,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "fog",
+   "setpiece": "shop",
+   "shot_style": "tense",
+   "camera": "medium shot pushing in on the panicked headman pointing at the empty stage",
+   "staging": {
+    "people": {
+     "মিমি": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "হরিষ": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "sudden heavy fog rolling over mela stage",
+    "empty wooden pedestal where red pouch was",
+    "stray puppies being fed with puffed rice"
+   ],
+   "variant": 88,
+   "angle": 1
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.5,
+   "weather": "fog",
+   "setpiece": "shop",
+   "shot_style": "calm",
+   "camera": "low angle close-up on Sayan's hand picking up the red thread from the wooden fence",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সুমনবাবু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "red silk thread caught on wooden fence",
+    "dog paw prints on muddy ground leading to bamboo grove",
+    "Sayan picking up the thread"
+   ],
+   "variant": 46,
+   "angle": 2
+  },
+  {
+   "i": 5,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "fog",
+   "setpiece": "sweets",
+   "shot_style": "tense",
+   "camera": "medium close-up of Mimi looking sad while headman issues his final warning",
+   "staging": {
+    "people": {
+     "মিমি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বিশু": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "headman tapping cane sternly",
+    "Mimi wiping tears from her eyes",
+    "sweets stall in the background"
+   ],
+   "variant": 60,
+   "angle": 3
+  },
+  {
+   "i": 6,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "tracking shot following Bishu and Mimi walking through the dense misty bamboo grove",
+   "staging": {
+    "people": {
+     "বিশু": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     },
+     "মিমি": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "bag"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "dense bamboo culms swaying in wind",
+    "thick swirling winter fog",
+    "Bishu walking ahead cautiously"
+   ],
+   "variant": 87,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.5,
+   "weather": "fog",
+   "setpiece": "bench",
+   "shot_style": "intimate",
+   "camera": "medium shot of Bishu and Mimi sitting on the wooden bench sharing sweet rice cakes",
+   "staging": {
+    "people": {
+     "বিশু": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "মিমি": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "bag"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "old wooden bench under bamboo trees",
+    "cloth bundle with nolen gur pithe",
+    "Mimi offering food to Bishu"
+   ],
+   "variant": 72,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "bansh_bon",
+   "establish": true,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide interior shot of the dusty abandoned pottery shed lit by lantern light",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "সুমনবাবু": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "torch"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "three broken clay pots in corner",
+    "three brass lanterns tied together",
+    "three bundles of firewood",
+    "corner of red cloth peeking out"
+   ],
+   "variant": 40,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "bansh_bon",
+   "establish": false,
+   "throne": false,
+   "hour": 15.1,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium comedic shot of Bishu tumbling forward onto dry leaves in the doorway",
+   "staging": {
+    "people": {
+     "বিশু": {
+      "where": "on_floor",
+      "posture": "lie",
+      "holds": "none"
+     },
+     "মিমি": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "Bishu tripping over door rope",
+    "dry leaves flying up around him",
+    "lantern wobbling in hand"
+   ],
+   "variant": 32,
+   "angle": 1
+  },
+  {
+   "i": 10,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "bansh_bon",
+   "establish": false,
+   "throne": false,
+   "hour": 15.3,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "close-up pan from the mother dog and puppies down to the muddy boot prints on the floor",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "lantern"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "mother dog resting on red silk pouch",
+    "small puppies snuggling for warmth",
+    "heavy muddy boot prints on shed floor"
+   ],
+   "variant": 38,
+   "angle": 2
+  },
+  {
+   "i": 11,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "bansh_bon",
+   "establish": false,
+   "throne": false,
+   "hour": 15.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "over-the-shoulder shot showing Harish caught red-handed counting the stolen gold coins",
+   "staging": {
+    "people": {
+     "হরিষবাবু": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "dark shadow falling across doorway",
+    "Harish counting gold coins from deep coat pocket",
+    "gleaming gold coins in palm"
+   ],
+   "variant": 84,
+   "angle": 3
+  },
+  {
+   "i": 12,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "tense",
+   "camera": "wide angle shot of the crowded mela stage with villagers forming a tight circle",
+   "staging": {
+    "people": {
+     "হরিষকাকা": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমনবাবু": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "villagers surrounding the central mela stage",
+    "Harish holding his bulging coat pocket",
+    "angry headman watching closely"
+   ],
+   "variant": 62,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.2,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "close-up macro shot of gold coins bouncing and scattering across the wooden stage floor",
+   "staging": {
+    "people": {
+     "হরিষ": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মোড়ল মশাই": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "handkerchief pulled rapidly from pocket",
+    "dozens of gold coins spilling and clinking on stage floor",
+    "headman looking down in shock"
+   ],
+   "variant": 88,
+   "angle": 1
+  },
+  {
+   "i": 14,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 16.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot of Mimi and Bishu smiling together while the guilty Harish is reprimanded",
+   "staging": {
+    "people": {
+     "মিমি": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "বিশু": {
+      "where": "under_roof",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "Harish hiding his face in shame",
+    "villagers pointing fingers in anger",
+    "Mimi and Bishu standing together proudly"
+   ],
+   "variant": 46,
+   "angle": 2
+  },
+  {
+   "i": 15,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.0,
+   "weather": "clear",
+   "setpiece": "foodcart",
+   "shot_style": "comic",
+   "camera": "wide warm-toned shot of the evening gathering around the bonfire eating pithe cakes",
+   "staging": {
+    "people": {
+     "মিমি": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "বিশু": {
+      "where": "roadside",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "warm glowing bonfire in mela ground",
+    "hot steaming pithe cakes served on leaf plates",
+    "silver medallions being placed around children's necks"
+   ],
+   "variant": 60,
+   "angle": 3
+  }
+ ],
+ "by": "gemini",
+ "key": "53773fcf7a9b61e8"
+}

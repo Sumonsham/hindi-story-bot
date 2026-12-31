@@ -1,0 +1,528 @@
+{
+ "era": "traditional rural Bengal winter",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.0,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "tense",
+   "camera": "medium rooftop: looking in fear",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কলি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "ghostly shadow on thatched barn roof",
+    "thick winter fog",
+    "glowing eerie light",
+    "skeletal figures waving"
+   ],
+   "variant": 64,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "tubewell",
+   "shot_style": "comic",
+   "camera": "medium shot: shivering family around the stove",
+   "staging": {
+    "people": {
+     "ঠাকুরমা": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "clay mud stove with burning wood",
+    "shivering family members",
+    "terracotta courtyard floor"
+   ],
+   "variant": 65,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "pan from tree branches to ground",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কলি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "ancient Jamrul tree branches",
+    "hanging golden paper kites",
+    "melting ice roses on the ground"
+   ],
+   "variant": 27,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close up on grandmother's face and fireplace",
+   "staging": {
+    "people": {
+     "ঠাকুরমা": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "clay fireplace with burning wood",
+    "glowing embers"
+   ],
+   "variant": 45,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot: Koli standing firm on porch steps",
+   "staging": {
+    "people": {
+     "কলি": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": true
+   },
+   "show": [
+    "red shawl wrapped around Koli",
+    "porch steps of mud house"
+   ],
+   "variant": 16,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "tense",
+   "camera": "wide shot: lanterns turning blue and extinguishing",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কলি": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "none",
+    "shelter": false
+   },
+   "show": [
+    "three lanterns on bamboo poles turning blue and extinguishing",
+    "frosted mist"
+   ],
+   "variant": 90,
+   "angle": 5
+  },
+  {
+   "i": 6,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.2,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "low angle shot: towering shadow figure near stove",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "tall ghostly shadow figure emerging from dense fog",
+    "mud fireplace"
+   ],
+   "variant": 4,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.4,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close up: trembling hands of the ghost figure",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "ghostly costume sleeves trembling in cold",
+    "dry headdress on figure"
+   ],
+   "variant": 54,
+   "angle": 1
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.6,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium close-up: Koli offering shawl and sweets",
+   "staging": {
+    "people": {
+     "কলি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "red woolen shawl held out",
+    "plate of fresh Nolen Gur pithe (pancakes)"
+   ],
+   "variant": 5,
+   "angle": 2
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close up: hand touching the plate and headdress crumbling",
+   "staging": {
+    "people": {
+     "কলি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "ghostly hand touching the plate",
+    "headdress dissolving into ash flakes"
+   ],
+   "variant": 51,
+   "angle": 3
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium close-up: old traveler's face revealed",
+   "staging": {
+    "people": {
+     "কলি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "tear-filled face of an old destitute traveler",
+    "dissolved ghostly mask"
+   ],
+   "variant": 24,
+   "angle": 4
+  },
+  {
+   "i": 11,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.3,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot: guest eating pithe by the stove",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "old guest sitting by smoke-filled stove",
+    "eating warm pithe"
+   ],
+   "variant": 34,
+   "angle": 5
+  },
+  {
+   "i": 12,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.6,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "two shot: Sumon holding elderly guest's hands",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "Sumon holding the trembling wrinkled hands of the old guest"
+   ],
+   "variant": 92,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 5.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "epic",
+   "camera": "wide shot panning up to the sky as golden swan flies",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "golden light rays surrounding the old guest",
+    "radiant golden swan flying into the night sky",
+    "receding night mist"
+   ],
+   "variant": 78,
+   "angle": 1
+  },
+  {
+   "i": 14,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide shot: sunny courtyard with steaming pithe plates",
+   "staging": {
+    "people": {
+     "কলি": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "basket"
+     },
+     "সায়ন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "morning golden sunlight spreading across the courtyard",
+    "three plates of steaming hot pithe with sweet aroma"
+   ],
+   "variant": 79,
+   "angle": 2
+  },
+  {
+   "i": 15,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close up: writing in red diary on courtyard steps",
+   "staging": {
+    "people": {
+     "কলি": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "book"
+     },
+     "সায়ন": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "red diary pages",
+    "Koli writing down the new year pledge",
+    "morning sunlight on steps"
+   ],
+   "variant": 57,
+   "angle": 3
+  }
+ ],
+ "by": "gemini",
+ "key": "613f49328b72df8f"
+}

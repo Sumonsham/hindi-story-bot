@@ -23,18 +23,19 @@
    "03c307e6efba976d: cremation ground"
   ]
  },
+ "glowing embers": {
+  "n": 3,
+  "examples": [
+   "2a882bda67511e25: glowing embers",
+   "556baa17fa850d22: glowing embers",
+   "613f49328b72df8f: glowing embers"
+  ]
+ },
  "thick red razai quilts": {
   "n": 2,
   "examples": [
    "8288177879c4809d: thick red razai quilts",
    "8288177879c4809d: thick red razai quilts"
-  ]
- },
- "glowing embers": {
-  "n": 2,
-  "examples": [
-   "2a882bda67511e25: glowing embers",
-   "556baa17fa850d22: glowing embers"
   ]
  },
  "temple courtyard": {

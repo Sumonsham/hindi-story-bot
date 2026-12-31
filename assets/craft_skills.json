@@ -25,7 +25,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 17,
-   "score": 6.4,
+   "score": 6.0,
    "last_used": "2026-12-30@19"
   },
   {
@@ -39,7 +39,7 @@
    "url": "https://en.wikipedia.org/wiki/Running_gag",
    "day": "2026-12-12",
    "used": 10,
-   "score": 4.6,
+   "score": 4.2,
    "last_used": "2026-12-30@19"
   },
   {
@@ -52,9 +52,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 7,
+   "used": 8,
    "score": 1.8,
-   "last_used": "2026-12-29@13"
+   "last_used": "2027-01-01@7"
   },
   {
    "id": "4d50c305b2",
@@ -80,9 +80,9 @@
    "source_title": "Oral literature",
    "url": "https://en.wikipedia.org/wiki/Oral_literature",
    "day": "2026-12-14",
-   "used": 40,
-   "score": 16.0,
-   "last_used": "2026-12-31@19"
+   "used": 43,
+   "score": 14.8,
+   "last_used": "2027-01-01@19"
   },
   {
    "id": "cfe29132bc",
@@ -108,9 +108,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 7,
-   "score": 3.6,
-   "last_used": "2026-12-30@13"
+   "used": 8,
+   "score": 3.2,
+   "last_used": "2027-01-01@19"
   },
   {
    "id": "4f5d32ebb6",
@@ -122,9 +122,9 @@
    "source_title": "Gopal Bhar (Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/Gopal_Bhar",
    "day": "2026-12-16",
-   "used": 20,
-   "score": 11.0,
-   "last_used": "2026-12-30@13"
+   "used": 21,
+   "score": 10.6,
+   "last_used": "2027-01-01@19"
   },
   {
    "id": "e49d7eb49e",
@@ -136,9 +136,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 6,
-   "score": 2.6,
-   "last_used": "2026-12-30@13"
+   "used": 7,
+   "score": 2.2,
+   "last_used": "2027-01-01@19"
   },
   {
    "id": "e4f6d1756e",
@@ -151,7 +151,7 @@
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
    "used": 6,
-   "score": 2.2,
+   "score": 1.8,
    "last_used": "2026-12-30@19"
   },
   {
@@ -164,9 +164,9 @@
    "source_title": "Picture book",
    "url": "https://en.wikipedia.org/wiki/Picture_book",
    "day": "2026-12-18",
-   "used": 7,
+   "used": 8,
    "score": 3.6,
-   "last_used": "2026-12-31@7"
+   "last_used": "2027-01-01@13"
   },
   {
    "id": "9a7bb2cd19",
@@ -179,7 +179,7 @@
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
    "used": 6,
-   "score": 2.6,
+   "score": 2.2,
    "last_used": "2026-12-30@7"
   },
   {
@@ -193,7 +193,7 @@
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
    "used": 6,
-   "score": -0.2,
+   "score": -0.6,
    "last_used": "2026-12-31@19"
   },
   {
@@ -206,9 +206,9 @@
    "source_title": "Rule of three (writing)",
    "url": "https://en.wikipedia.org/wiki/Rule_of_three_(writing)",
    "day": "2026-12-20",
-   "used": 26,
-   "score": 5.8,
-   "last_used": "2026-12-31@19"
+   "used": 29,
+   "score": 4.6,
+   "last_used": "2027-01-01@19"
   },
   {
    "id": "79848a6727",
@@ -249,8 +249,50 @@
    "url": "https://en.wikipedia.org/wiki/Cumulative_tale",
    "day": "2026-12-28",
    "used": 8,
-   "score": 0.2,
+   "score": -0.2,
    "last_used": "2026-12-31@19"
+  },
+  {
+   "id": "b81d4c7fb4",
+   "kind": "plot",
+   "name": "Instinctive Ecological Stakes Mapping",
+   "how": "Ground the narrative's central tension in fundamental creature dynamics, such as the natural friction between predator and prey, rather than complex cultural exposition. Establish immediate danger and motivation by allowing the characters' inherent biological traits to define what they want and fear. This allows young audiences to instantly recognize the survival stakes without needing elaborate historical backstory.",
+   "check": "Verify that the primary narrative conflict and urgency stem directly from the characters' innate biological food-chain or habitat dynamics.",
+   "source": "wikipedia",
+   "source_title": "Animal tale",
+   "url": "https://en.wikipedia.org/wiki/Animal_tale",
+   "day": "2027-01-01",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2027-01-01@7"
+  },
+  {
+   "id": "574d9f27c7",
+   "kind": "twist",
+   "name": "Asymmetric Wit Power Reversal",
+   "how": "Confront a physically minute and defenseless protagonist with an imposing, brute-force antagonist who holds every material advantage. Resolve the perilous confrontation not through magical upgrades or sudden physical power, but by having the vulnerable character turn the tyrant's arrogance, gullibility, or appetite against itself. The climax snaps shut as the oppressor falls into a trap constructed entirely out of their own overconfidence.",
+   "check": "Confirm that the physically weaker character overcomes the dominant threat exclusively by exploiting a psychological flaw through a clever ruse.",
+   "source": "wikipedia",
+   "source_title": "Animal tale",
+   "url": "https://en.wikipedia.org/wiki/Animal_tale",
+   "day": "2027-01-01",
+   "used": 2,
+   "score": 0.0,
+   "last_used": "2027-01-01@13"
+  },
+  {
+   "id": "c5fdc419e4",
+   "kind": "structure",
+   "name": "Allegorical Archetype Social Mirroring",
+   "how": "Translate adult societal anxieties—such as workplace pressures, prejudice, or political obedience—into a lively, self-contained community of stylized beasts. Assign clear human vocational or social roles to distinct species types so that young viewers can safely observe nuanced ethical dilemmas from an objective distance. Ensure the unfolding community struggle offers a clear moral compass while functioning on the surface as entertaining caricature.",
+   "check": "Verify that the community of non-human characters acts as an intelligible, consistent parallel to a real-world social or moral dilemma.",
+   "source": "wikipedia",
+   "source_title": "Animal tale",
+   "url": "https://en.wikipedia.org/wiki/Animal_tale",
+   "day": "2027-01-01",
+   "used": 1,
+   "score": 0.0,
+   "last_used": "2027-01-01@13"
   }
  ],
  "days": {
@@ -377,6 +419,12 @@
   "2026-12-31": {
    "sources": [],
    "new": 0
+  },
+  "2027-01-01": {
+   "sources": [
+    "wikipedia"
+   ],
+   "new": 3
   }
  },
  "uses": {
@@ -670,6 +718,27 @@
    "c825eae158",
    "06e06a158c",
    "dcf34ac690"
+  ],
+  "2027-01-01@7": [
+   "b81d4c7fb4",
+   "b421253e40",
+   "c825eae158",
+   "574d9f27c7",
+   "91fefaadeb"
+  ],
+  "2027-01-01@13": [
+   "c5fdc419e4",
+   "b421253e40",
+   "c825eae158",
+   "574d9f27c7",
+   "a57c31926b"
+  ],
+  "2027-01-01@19": [
+   "e49d7eb49e",
+   "b421253e40",
+   "c825eae158",
+   "4f5d32ebb6",
+   "e90806ae47"
   ]
  },
  "credited": [
@@ -710,7 +779,10 @@
   "2026-12-28@13",
   "2026-12-28@7",
   "2026-12-29@13",
-  "2026-12-29@7"
+  "2026-12-29@7",
+  "2026-12-30@13",
+  "2026-12-30@19",
+  "2026-12-30@7"
  ],
  "studied": [
   "wiki:Children's literature",
@@ -736,6 +808,8 @@
   "wiki:Cumulative tale",
   "writer:Rudyard Kipling (Just So Stories, The Jungle Book)",
   "writer:Rabindranath Tagore (children's stories)",
-  "wiki:Comic timing"
+  "wiki:Comic timing",
+  "wiki:Animal tale",
+  "writer:the Panchatantra"
  ]
 }

@@ -13,7 +13,7 @@
  },
  "sumon": {
   "motif": "dark sitar drone",
-  "stories": 70
+  "stories": 74
  },
  "gopal": {
   "motif": "gentle santoor melody",
@@ -61,7 +61,7 @@
  },
  "sayan": {
   "motif": "soft ghostly choir",
-  "stories": 55
+  "stories": 59
  },
  "mithu": {
   "motif": "low cello drone",
@@ -169,7 +169,7 @@
  },
  "ratan": {
   "motif": "distant temple bell",
-  "stories": 4
+  "stories": 5
  },
  "bhola": {
   "motif": "distant temple bell",
@@ -485,7 +485,7 @@
  },
  "mini": {
   "motif": "distant temple bell",
-  "stories": 1
+  "stories": 3
  },
  "trunk": {
   "motif": "slow harmonium chord",
@@ -541,7 +541,7 @@
  },
  "haradhan": {
   "motif": "soft ghostly choir",
-  "stories": 8
+  "stories": 9
  },
  "shopper1": {
   "motif": "dark sitar drone",
@@ -649,7 +649,7 @@
  },
  "headman": {
   "motif": "bansuri flute soft",
-  "stories": 2
+  "stories": 3
  },
  "passenger 1": {
   "motif": "slow harmonium chord",
@@ -977,7 +977,7 @@
  },
  "harish": {
   "motif": "low tanpura drone",
-  "stories": 1
+  "stories": 2
  },
  "harihar": {
   "motif": "eerie flute melody",
@@ -1057,7 +1057,7 @@
  },
  "bishu": {
   "motif": "gentle santoor melody",
-  "stories": 1
+  "stories": 2
  },
  "jagat": {
   "motif": "distant temple bell",
@@ -1205,6 +1205,34 @@
  },
  "bhavani": {
   "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "bhupati": {
+  "motif": "low tanpura drone",
+  "stories": 2
+ },
+ "haradhan kaku": {
+  "motif": "single piano note reverb",
+  "stories": 1
+ },
+ "koyel": {
+  "motif": "eerie flute melody",
+  "stories": 1
+ },
+ "policeman": {
+  "motif": "distant temple bell",
+  "stories": 1
+ },
+ "koli": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "pretatma": {
+  "motif": "gentle santoor melody",
+  "stories": 1
+ },
+ "thakuma": {
+  "motif": "low tanpura drone",
   "stories": 1
  }
 }

@@ -8860,6 +8860,784 @@
     "plot_two_lines": "A man trapped in a village of non-blinking creatures discovers that his 'protector' is actually measuring him for a sinister purpose. He eventually realizes the entire village is a trap and must escape before he becomes the next victim.",
     "not_our_kind": false
    }
+  },
+  "2027-01-01@7": {
+   "id": "JIfLrrzWtas",
+   "title": "👻 आधी रात को आया भूतों की बारात 😱 | सेंटा भूतों की बारात का खौफ़नाक राज़ | 5 बहनों की डरावनी कहानी",
+   "views": 5482979,
+   "day": "2026-12-31",
+   "blueprint": {
+    "premise_kind": "a group of villagers are terrorized by a fake ghost who extorts money, until a group of clever girls exposes the scam",
+    "structure": [
+     "An elder warns the village about a ghost that appears on Christmas night",
+     "Villagers are instructed to leave food on their roofs to appease the ghost",
+     "The ghost and his minions are shown to be human scammers",
+     "The girls become suspicious of the ghost's demands",
+     "The girls follow the ghost to his secret lair in the forest",
+     "The girls discover the ghost's hideout and his human accomplices",
+     "The girls record the ghost revealing his true identity",
+     "The girls devise a plan to expose the ghost at the temple",
+     "The girls ring the temple bell to gather the villagers",
+     "The ghost is confronted and his mask is removed",
+     "The ghost is revealed to be a local man who was struggling financially",
+     "The police arrive to arrest the scammers"
+    ],
+    "hook": "The elder's dramatic warning about a ghost appearing on Christmas night immediately creates suspense and curiosity.",
+    "setting": "A rural Indian village, mostly at night.",
+    "era": "Modern day, as evidenced by the use of smartphones and social media.",
+    "mood": "Suspenseful, mysterious, and eventually triumphant.",
+    "pacing": "Steady, building tension through the investigation phase.",
+    "characters": [
+     {
+      "role": "Elder",
+      "gender": "male",
+      "age": 70,
+      "build": "thin",
+      "height": "average",
+      "skin": "brown",
+      "hair": "white, turban",
+      "face": "white beard",
+      "clothes": "white kurta and dhoti",
+      "colours": [
+       "#FFFFFF",
+       "#D3D3D3"
+      ],
+      "accessories": "wooden cane",
+      "manner": "authoritative and fearful"
+     },
+     {
+      "role": "Ghost (Scammer)",
+      "gender": "male",
+      "age": 50,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "grey",
+      "face": "grey beard",
+      "clothes": "black cloak",
+      "colours": [
+       "#000000",
+       "#FFFFFF"
+      ],
+      "accessories": "white mask, Santa hat",
+      "manner": "menacing",
+      "ghost_form": "white face paint, dark eyes, white cloak, Santa hat"
+     },
+     {
+      "role": "Clever Girl",
+      "gender": "female",
+      "age": 20,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black",
+      "face": "round",
+      "clothes": "salwar kameez",
+      "colours": [
+       "#FFFFFF",
+       "#FFD700"
+      ],
+      "accessories": "smartphone",
+      "manner": "confident and observant"
+     }
+    ],
+    "places": [
+     {
+      "name": "Village Square",
+      "look": "A central area with a large banyan tree, mud houses, and hanging lanterns."
+     },
+     {
+      "name": "Secret Lair",
+      "look": "A dark, stone-walled underground room with wooden tables, lanterns, and ghost costumes."
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "Hurricane Lantern",
+      "look": "Classic metal frame with a glass chimney, emitting a warm yellow light."
+     },
+     {
+      "name": "Smartphone",
+      "look": "Modern black rectangle used for recording video."
+     }
+    ],
+    "look": "High-quality 3D animation with realistic textures, soft lighting, and detailed backgrounds.",
+    "backgrounds": [
+     {
+      "place": "Village at night",
+      "layers": "Dark blue sky, silhouettes of trees, mud houses with glowing windows, and a dirt path.",
+      "colours": [
+       "#00008B",
+       "#8B4513",
+       "#FFFF00"
+      ],
+      "light": "Moonlight and warm lantern glow.",
+      "moving": "Flickering lanterns and swaying tree branches."
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder and villagers",
+      "action": "Elder warns villagers about the ghost",
+      "camera": "still"
+     },
+     {
+      "t": "0:06",
+      "shot": "close-up",
+      "place": "Village Square",
+      "who": "Elder",
+      "action": "Elder's eyes widen in fear",
+      "camera": "still"
+     },
+     {
+      "t": "0:10",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Villagers",
+      "action": "Villagers react with shock",
+      "camera": "still"
+     },
+     {
+      "t": "0:20",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder and villagers",
+      "action": "Elder instructs them to place food on roofs",
+      "camera": "still"
+     },
+     {
+      "t": "0:30",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder",
+      "action": "Elder threatens villagers",
+      "camera": "still"
+     },
+     {
+      "t": "0:36",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Drummer",
+      "action": "Drummer announces the ghost's arrival",
+      "camera": "still"
+     },
+     {
+      "t": "0:46",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Villagers",
+      "action": "Villagers lock their doors in fear",
+      "camera": "still"
+     },
+     {
+      "t": "0:56",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder",
+      "action": "Elder describes the ghost",
+      "camera": "still"
+     },
+     {
+      "t": "1:06",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Villagers",
+      "action": "Villagers listen intently",
+      "camera": "still"
+     },
+     {
+      "t": "1:16",
+      "shot": "medium",
+      "place": "Roof",
+      "who": "Villagers",
+      "action": "Villagers place food on the roof",
+      "camera": "still"
+     },
+     {
+      "t": "1:25",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Girls",
+      "action": "Girls discuss the ghost",
+      "camera": "still"
+     },
+     {
+      "t": "1:34",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Elder and girls",
+      "action": "Elder warns the girls",
+      "camera": "still"
+     },
+     {
+      "t": "1:43",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder and girls",
+      "action": "Elder tells them to be quiet",
+      "camera": "still"
+     },
+     {
+      "t": "1:52",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder and girls",
+      "action": "Elder repeats the warning",
+      "camera": "still"
+     },
+     {
+      "t": "2:00",
+      "shot": "medium",
+      "place": "Village Square",
+      "who": "Elder and girls",
+      "action": "Elder emphasizes the need for food",
+      "camera": "still"
+     },
+     {
+      "t": "2:10",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Girls",
+      "action": "Girls laugh at the elder's story",
+      "camera": "still"
+     },
+     {
+      "t": "2:20",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Girls",
+      "action": "Girls dismiss the ghost story",
+      "camera": "still"
+     },
+     {
+      "t": "2:29",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Girls",
+      "action": "Girls joke about taking a selfie with the ghost",
+      "camera": "still"
+     },
+     {
+      "t": "2:37",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Elder and villagers",
+      "action": "Elder warns of a crisis",
+      "camera": "still"
+     },
+     {
+      "t": "2:43",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Girls",
+      "action": "Girls are confused by the village's fear",
+      "camera": "still"
+     },
+     {
+      "t": "2:52",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Ghost",
+      "action": "Ghost in wheelchair is pushed by an accomplice",
+      "camera": "still"
+     },
+     {
+      "t": "3:02",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Ghost",
+      "action": "Ghost warns the villagers",
+      "camera": "still"
+     },
+     {
+      "t": "3:12",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Ghost and villager",
+      "action": "Ghost demands money",
+      "camera": "still"
+     },
+     {
+      "t": "3:22",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Ghost",
+      "action": "Ghost threatens the villagers",
+      "camera": "still"
+     },
+     {
+      "t": "3:32",
+      "shot": "medium",
+      "place": "Village Street",
+      "who": "Ghost",
+      "action": "Ghost points to the sky",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "The blend of suspense, local folklore, and the cleverness of the girls makes it engaging.",
+    "plot_two_lines": "A village is terrorized by a fake ghost who demands food and money. The girls discover the truth and expose the scam.",
+    "not_our_kind": false
+   }
+  },
+  "2027-01-01@13": {
+   "id": "NDKf6JCd87M",
+   "title": "The Ghostly Tractor Wedding Procession | A Bride Disappears Every Night | Hindi Story",
+   "views": 3646438,
+   "day": "2026-12-31",
+   "blueprint": {
+    "premise_kind": "a group of young women are terrorized by a supernatural event and must uncover the truth about a long-buried family secret",
+    "structure": [
+     "a group of young women witness a supernatural procession at night",
+     "the women are terrified and seek answers",
+     "a mysterious object is found, linking the event to their family",
+     "the women investigate the source of the supernatural activity",
+     "the women confront the truth about their family's past",
+     "the women are forced to make a difficult decision",
+     "the women face the consequences of their actions",
+     "the truth is revealed, and the women find closure",
+     "the cycle of fear is broken",
+     "the women move forward, changed by their experience"
+    ],
+    "hook": "the immediate visual of a ghostly wedding procession at night creates instant intrigue and fear",
+    "setting": "a rural village, primarily at night",
+    "era": "modern, but with a traditional, timeless feel",
+    "mood": "eerie, suspenseful, and dramatic",
+    "pacing": "deliberate and suspenseful, with moments of high tension",
+    "characters": [
+     {
+      "role": "young woman (protagonist)",
+      "gender": "female",
+      "age": 20,
+      "build": "slender",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long, dark, braided",
+      "face": "expressive, fearful",
+      "clothes": "traditional salwar kameez",
+      "colours": [
+       "#008080",
+       "#FF4500"
+      ],
+      "accessories": "bangles, bindi",
+      "manner": "cautious, determined"
+     },
+     {
+      "role": "ghostly groom",
+      "gender": "male",
+      "age": 30,
+      "build": "average",
+      "height": "average",
+      "skin": "pale, greyish",
+      "hair": "hidden by turban",
+      "face": "obscured by flowers",
+      "clothes": "traditional wedding sherwani",
+      "colours": [
+       "#F5F5DC",
+       "#800000"
+      ],
+      "accessories": "floral sehra",
+      "manner": "slow, deliberate",
+      "ghost_form": "pale, greyish skin, eyes obscured, slow, deliberate movements"
+     }
+    ],
+    "places": [
+     {
+      "name": "village rooftop",
+      "look": "brick wall, open sky, moonlit, simple, rustic"
+     },
+     {
+      "name": "barn",
+      "look": "dilapidated, wooden doors, dusty, filled with old farm equipment"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "tractor",
+      "look": "old, red, rusted, decorated with marigold garlands"
+     }
+    ],
+    "props": [
+     {
+      "name": "hurricane lantern",
+      "look": "metal, glass, emits a warm, flickering light"
+     },
+     {
+      "name": "dried rose",
+      "look": "withered, red, symbolic of a past event"
+     }
+    ],
+    "look": "vibrant colors, clean outlines, dramatic lighting, detailed backgrounds",
+    "backgrounds": [
+     {
+      "place": "village road at night",
+      "layers": "sky with full moon, distant huts, foreground road",
+      "colours": [
+       "#000080",
+       "#2F4F4F"
+      ],
+      "light": "moonlight, lantern light",
+      "moving": "mist, flickering lantern light"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "rooftop",
+      "who": "young women",
+      "action": "looking in fear",
+      "camera": "still"
+     },
+     {
+      "t": "0:01",
+      "shot": "wide",
+      "place": "village road",
+      "who": "ghostly wedding procession",
+      "action": "approaching",
+      "camera": "pan"
+     },
+     {
+      "t": "0:08",
+      "shot": "medium",
+      "place": "rooftop",
+      "who": "young women",
+      "action": "reacting in fear",
+      "camera": "still"
+     },
+     {
+      "t": "0:12",
+      "shot": "close",
+      "place": "village road",
+      "who": "ghostly groom",
+      "action": "driving tractor",
+      "camera": "push-in"
+     }
+    ],
+    "why_watched": "it combines supernatural horror with a compelling family mystery",
+    "plot_two_lines": "five sisters are haunted by a ghostly wedding procession that appears every night. they discover their family's past involvement in a tragic event and must find a way to break the curse.",
+    "not_our_kind": false
+   }
+  },
+  "2027-01-01@19": {
+   "id": "fAhnE6EIlHU",
+   "title": "The Headless Bride's Wedding Procession Came to the Village on a New Moon Night 😱 | Story of the ...",
+   "views": 3195972,
+   "day": "2026-12-31",
+   "blueprint": {
+    "premise_kind": "a mysterious bridal procession on new moon nights terrorizes a village, robbing gold until five brave sisters uncover the real thieves operating from an abandoned haveli",
+    "structure": [
+     "introductory myth of the amavasya ghost bride and terrified village dogs",
+     "five sisters huddled in a mud house watching the eerie white-clad procession pass",
+     "the headless-looking bride on a white horse stops at their door, leaving a red bag of gold",
+     "next morning, villagers accuse the orphan sisters of theft based on the planted gold",
+     "the village headman threatens expulsion if the real thief isn't found by the next amavasya",
+     "sisters vow to catch the real culprits and observe the amavasya night vigil",
+     "on the next amavasya, the sisters climb the roof and track the bridal procession towards the old haveli",
+     "they spy through a broken window and discover the so-called 'ghosts' are local thieves wearing masks",
+     "they find the thief leader is none other than Kamini, the zamindar's wife",
+     "the sisters burst in, expose the looted gold and false pretenses to the village, saving their home"
+    ],
+    "hook": "a sweeping cinematic shot of a misty village street at night under moonlight where stray dogs suddenly freeze in silence as a ghostly bridal procession approaches",
+    "setting": "Chandanpur rural village and abandoned haveli, night and day",
+    "era": "traditional rural India, zamindari period",
+    "mood": "eerie, suspenseful, mysterious, triumphant",
+    "pacing": "slow-burn atmospheric tension building to a dramatic confrontation",
+    "characters": [
+     {
+      "role": "Radhika (Lead Sister)",
+      "gender": "female",
+      "age": 20,
+      "build": "slender",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "long black braid with red ribbon",
+      "face": "expressive eyes, delicate features",
+      "clothes": "red blouse, purple lehenga with yellow dupatta",
+      "colours": [
+       "#b22222",
+       "#800080",
+       "#ffd700"
+      ],
+      "accessories": "gold necklace, jhumka earrings, glass bangles",
+      "manner": "brave, articulate, protective of her younger sisters",
+      "ghost_form": null
+     },
+     {
+      "role": "Kamini (Zamindar's Wife / Mastermind Thief)",
+      "gender": "female",
+      "age": 25,
+      "build": "curvaceous",
+      "height": "tall",
+      "skin": "wheatish",
+      "hair": "neat bun adorned with mogra flowers",
+      "face": "sharp features, sly confident smile",
+      "clothes": "maroon sleeveless blouse, maroon lehenga, black net dupatta",
+      "colours": [
+       "#800020",
+       "#000000",
+       "#d4af37"
+      ],
+      "accessories": "heavy gold choker, nathni nose ring, red bindi, sindoor",
+      "manner": "seductive, arrogant, cunning",
+      "ghost_form": null
+     },
+     {
+      "role": "Village Mukhiya (Headman)",
+      "gender": "male",
+      "age": 50,
+      "build": "stout",
+      "height": "tall",
+      "skin": "brown",
+      "hair": "short grey, turban",
+      "face": "thick moustache, stern expression",
+      "clothes": "white kurta-pajama with orange angavastram",
+      "colours": [
+       "#ffffff",
+       "#ff8c00"
+      ],
+      "accessories": "tilak on forehead",
+      "manner": "authoritative, quick to judge",
+      "ghost_form": null
+     },
+     {
+      "role": "Youngest Sister (Gudiya)",
+      "gender": "female",
+      "age": 8,
+      "build": "petite",
+      "height": "short",
+      "skin": "wheatish",
+      "hair": "two plaits with red clips",
+      "face": "innocent, fearful big eyes",
+      "clothes": "orange-red kurta, green skirt, yellow dupatta",
+      "colours": [
+       "#ff4500",
+       "#2e8b57",
+       "#ffd700"
+      ],
+      "accessories": "glass bangles",
+      "manner": "easily scared, seeks shelter with older sisters",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "Chandanpur Village Street",
+      "look": "Mud-plastered brick houses with thatched and tiled roofs, wooden doors, bullock carts parked outside, narrow dirt road with puddles and stray dogs, mist hanging in the night air, illuminated by moonlight and glowing lanterns."
+     },
+     {
+      "name": "Abandoned Haveli",
+      "look": "Dilapidated arched entrance, heavy carved wooden doors with rusted chains, crumbling brick walls overgrown with vines, large inner courtyard piled with grain sacks, torches mounted on pillars."
+     },
+     {
+      "name": "Sisters' Mud House Interior",
+      "look": "Earthy clay walls, wooden cot (charpoy) with patterned quilts, wooden window with latticed bars, clay oil lamps flickering on wall brackets, brass utensils neatly arranged on shelves."
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "White Horse",
+      "look": "Majestic white stallion adorned with red and gold velvet saddle cloth, brass harnesses, carrying the headless-masked bride."
+     }
+    ],
+    "props": [
+     {
+      "name": "Brass Hurricane Lantern",
+      "look": "Classic vintage kerosene lantern with wire guard and glass chimney, emitting a warm yellow glow."
+     },
+     {
+      "name": "Red Potli (Gold Pouch)",
+      "look": "Deep red silk pouch tied with golden drawstring, overflowing with heavy gold necklaces, jhumkas, and silver payal anklets."
+     },
+     {
+      "name": "Clay Diya",
+      "look": "Handmade earthen oil lamp with burning cotton wick in mustard oil."
+     }
+    ],
+    "look": "Cinematic AI-generated hyper-realistic style with warm golden highlights against cool blue night tones, detailed fabric textures, rich Indian ethnic attire, dramatic lighting and shadows.",
+    "backgrounds": [
+     {
+      "place": "Village street at night",
+      "layers": "sky with bright moon / dark trees / clay houses and bullock carts / dirt road with low mist and sleeping dogs",
+      "colours": [
+       "#0a0f1d",
+       "#1c2833",
+       "#d35400",
+       "#7f8c8d"
+      ],
+      "light": "moonlight and atmospheric fog with pale blue tint",
+      "moving": "drifting mist, flickering street lanterns, barking dogs"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "Chandanpur village street",
+      "who": "stray dogs",
+      "action": "two dogs lie on a muddy dirt road between traditional mud houses under moonlight while mist swirls around",
+      "camera": "still with subtle fog particle animation"
+     },
+     {
+      "t": "0:10",
+      "shot": "medium",
+      "place": "Sisters' house interior",
+      "who": "Radhika and Gudiya",
+      "action": "Radhika comforts trembling Gudiya who points out the window toward the sound of approaching drums",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:20",
+      "shot": "wide",
+      "place": "Sisters' house interior",
+      "who": "all five sisters",
+      "action": "five sisters stand huddled behind a wooden latticed window, watching outside in fear",
+      "camera": "pan across sisters"
+     },
+     {
+      "t": "0:30",
+      "shot": "close-up",
+      "place": "window view",
+      "who": "Radhika and sister",
+      "action": "both sisters gaze out through window bars with expressions of utter shock at the white fog outside",
+      "camera": "still"
+     },
+     {
+      "t": "0:39",
+      "shot": "wide",
+      "place": "village street",
+      "who": "ghostly bridal procession",
+      "action": "women in white sarees carrying lit dihas walk in formation along the foggy street flanking a white horse carrying a headless bride",
+      "camera": "tracking shot"
+     },
+     {
+      "t": "0:47",
+      "shot": "medium",
+      "place": "village street",
+      "who": "headless bride on horse",
+      "action": "white horse walks forward, carrying a bride in a red lehenga whose head area is draped only by a floating red veil with nothing underneath",
+      "camera": "slow push-in"
+     },
+     {
+      "t": "1:03",
+      "shot": "medium",
+      "place": "house interior",
+      "who": "Radhika",
+      "action": "Radhika folds her hands in prayer before a small domestic temple niche with a brass Krishna idol",
+      "camera": "side profile pan"
+     },
+     {
+      "t": "1:13",
+      "shot": "medium",
+      "place": "house interior",
+      "who": "two sisters",
+      "action": "sisters secure the heavy iron latch on the wooden house door",
+      "camera": "still"
+     },
+     {
+      "t": "1:23",
+      "shot": "wide",
+      "place": "outside house door",
+      "who": "headless bride on horse and white-clad women",
+      "action": "the white horse stops directly in front of the sisters' wooden doorway while white-robed women stand guard with lamps",
+      "camera": "low angle push-in"
+     },
+     {
+      "t": "1:31",
+      "shot": "medium",
+      "place": "house doorway",
+      "who": "Radhika and sisters",
+      "action": "Radhika cautiously opens the door a crack to check outside while sisters watch anxiously",
+      "camera": "over-the-shoulder"
+     },
+     {
+      "t": "1:41",
+      "shot": "wide",
+      "place": "village street",
+      "who": "bridal procession",
+      "action": "the procession slowly moves away down the misty street as drums fade",
+      "camera": "tracking shot"
+     },
+     {
+      "t": "1:51",
+      "shot": "medium",
+      "place": "house doorstep",
+      "who": "Radhika and Gudiya",
+      "action": "Radhika and Gudiya look down at a burning clay oil lamp left right outside their threshold",
+      "camera": "high angle down"
+     },
+     {
+      "t": "2:10",
+      "shot": "wide",
+      "place": "village street",
+      "who": "villagers",
+      "action": "panic-stricken villagers run through the morning street clutching their heads in despair",
+      "camera": "pan"
+     },
+     {
+      "t": "2:19",
+      "shot": "close-up",
+      "place": "village courtyard",
+      "who": "woman crying",
+      "action": "a woman weeps bitterly holding a broken heavy iron lock from her looted trunk",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:29",
+      "shot": "medium",
+      "place": "village square",
+      "who": "Mukhiya (Headman)",
+      "action": "Mukhiya addresses angry villagers, accusing the mysterious bridal procession of robbing every house safe",
+      "camera": "medium shot"
+     },
+     {
+      "t": "2:38",
+      "shot": "medium",
+      "place": "courtyard",
+      "who": "Radhika",
+      "action": "Radhika carries a brass pot to water the holy Tulsi plant in the morning light",
+      "camera": "tracking shot"
+     },
+     {
+      "t": "2:48",
+      "shot": "medium",
+      "place": "Tulsi courtyard",
+      "who": "Radhika",
+      "action": "Radhika drops her water pot in shock upon seeing a red silk potli bag resting at the base of the Tulsi plant",
+      "camera": "rapid zoom-in"
+     },
+     {
+      "t": "2:58",
+      "shot": "close-up",
+      "place": "Tulsi base",
+      "who": "spilled treasure",
+      "action": "close-up of gold necklaces, kundan bangles, jhumkas, and silver anklets spilling out of the red velvet pouch next to flowing water",
+      "camera": "macro pan"
+     },
+     {
+      "t": "3:18",
+      "shot": "wide",
+      "place": "courtyard",
+      "who": "all five sisters",
+      "action": "sisters gather in horror around the pile of stolen jewelry found in their courtyard",
+      "camera": "high angle arc"
+     },
+     {
+      "t": "3:28",
+      "shot": "medium",
+      "place": "village street",
+      "who": "Mukhiya and mob",
+      "action": "Mukhiya leads an enraged mob of villagers carrying sticks directly toward the sisters' house",
+      "camera": "tracking shot"
+     }
+    ],
+    "why_watched": "compelling blend of supernatural mystery and village detective work with high-stakes emotional drama",
+    "plot_two_lines": "An apparent ghostly bridal procession terrorizes a village by robbing houses every new moon night, framing five orphan sisters. The sisters discover the 'ghost bride' is actually the zamindar's cunning wife leading a gang of thieves.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -8875,14 +9653,18 @@
   "DwkzSDLLZok",
   "ENmCruqFoJQ",
   "GdcGdnY6nUM",
+  "H98UbzEL2w8",
   "HYiwRHFsFdY",
+  "JIfLrrzWtas",
   "LNUuyKG0-e8",
   "LOLWQNlXR-k",
+  "NDKf6JCd87M",
   "R9uDjs64woI",
   "UhL53PmbbgY",
   "VBwNlD16Crw",
   "bWPjXORoZWs",
   "cHGUXF9-Mds",
+  "fAhnE6EIlHU",
   "g61oACdjwro",
   "jprK0S2axhM",
   "kqWEW4oznxY",

@@ -1,0 +1,495 @@
+{
+ "era": "modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "tense",
+   "camera": "Wide shot of the misty village square with villagers huddled around a dim lantern under the banyan tree.",
+   "staging": {
+    "people": {
+     "দাদু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "কোয়েল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lantern",
+    "shelter": false
+   },
+   "show": [
+    "dim lantern glowing in the dense fog",
+    "villagers gathered under the old banyan tree",
+    "anxious faces lit by faint light",
+    "cold winter mist swirling around"
+   ],
+   "variant": 5,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 6.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Medium shot of Koyel standing firmly in her courtyard during early dawn mist.",
+   "staging": {
+    "people": {
+     "কোয়েল": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দাদু": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "early dawn mist rising over mud houses",
+    "cowshed visible in the background",
+    "sweet rice cakes and milk bowls prepared"
+   ],
+   "variant": 4,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Low angle shot of the overturned clay pots and the kite hanging from the tree under morning mist.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দাদু": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "three empty earthen pots overturned on the ground",
+    "golden paper kite stuck on jamrul tree branches",
+    "morning fog clinging to the grass"
+   ],
+   "variant": 1,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "pukur_ghat",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Medium shot of country dogs sniffing the ground near the misty lotus pond.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "in_water_edge",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "in_water_edge",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "stray dogs sniffing the muddy tracks near the water",
+    "dense winter fog skimming the pond surface",
+    "faint kerosene and grease marks on soil"
+   ],
+   "variant": 18,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "Close-up of Koyel's smartphone light revealing tire tracks and burnt matchsticks on wet soil.",
+   "staging": {
+    "people": {
+     "কোয়েল": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "phone"
+     },
+     "সুমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "smartphone flashlight illuminating muddy tracks",
+    "burlap sack threads and bicycle tire tracks",
+    "burnt matchsticks and sulfur husks"
+   ],
+   "variant": 1,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of Sayan stepping out from behind a tree during twilight with a playful smile.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "golden orange sunset glow mixing with rising evening fog",
+    "cold winter breeze rustling trees"
+   ],
+   "variant": 5,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "bansh_bon",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 24.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Wide shot of a spooky white-robed figure walking through the swirling bamboo forest fog under blue moonlight.",
+   "staging": {
+    "people": {
+     "কোয়েল": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "phone"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "swirling fog and chilling blue moonlight",
+    "tall white-robed ghostly figure holding a long bamboo stick",
+    "white mask moving in the dark"
+   ],
+   "variant": 1,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 0.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Medium shot through a broken brick kiln wall showing stolen sacks and a glowing lantern.",
+   "staging": {
+    "people": {},
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "abandoned brick kiln with three cracked chimneys",
+    "piles of stolen bags and sacks inside",
+    "amber lantern glowing on the masonry"
+   ],
+   "variant": 32,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "market",
+   "establish": true,
+   "throne": false,
+   "hour": 1.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Close-up of the woodworker Bhupati removing his white ghost mask under lantern light.",
+   "staging": {
+    "people": {},
+    "light": "lantern",
+    "shelter": true
+   },
+   "show": [
+    "cracked masonry inside the brick kiln",
+    "wooden platform with white cloth thrown off",
+    "warm lantern light revealing the mask removal"
+   ],
+   "variant": 91,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 1.5,
+   "weather": "fog",
+   "setpiece": "shrine",
+   "shot_style": "tense",
+   "camera": "Medium shot of Koyel and সুমন placing a bluetooth speaker inside the brass box in front of the Shiva temple.",
+   "staging": {
+    "people": {
+     "কোয়েল": {
+      "where": "open_ground",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "cold stone temple stairs with fog rolling across",
+    "large brass donation box placed openly",
+    "temple bell hanging from ceiling beams"
+   ],
+   "variant": 7,
+   "angle": 0
+  },
+  {
+   "i": 10,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.0,
+   "weather": "fog",
+   "setpiece": "shrine",
+   "shot_style": "tense",
+   "camera": "Action shot of Sayan pulling the bell rope while temple torches flare up against the fog.",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": ""
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "midnight fog breaking under temple torchlight",
+    "massive temple bell swinging as Sayan pulls the rope",
+    "Bhupati reaching for the donation box"
+   ],
+   "variant": 47,
+   "angle": 1
+  },
+  {
+   "i": 11,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.5,
+   "weather": "fog",
+   "setpiece": "shrine",
+   "shot_style": "tense",
+   "camera": "Medium shot of villagers surrounding Bhupati with burning torches, looking at the mobile screen.",
+   "staging": {
+    "people": {
+     "কোয়েল": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "phone"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "villagers holding burning torches surrounding the shrine",
+    "mobile screen flashing confession video footage",
+    "burlap sacks and white sheet scattered"
+   ],
+   "variant": 85,
+   "angle": 2
+  },
+  {
+   "i": 12,
+   "world": "temple",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 5.0,
+   "weather": "clear",
+   "setpiece": "shrine",
+   "shot_style": "calm",
+   "camera": "Wide shot of police jeep headlights illuminating the temple courtyard as Bhupati surrenders.",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "কোয়েল": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "police jeep headlights sweeping across temple compound",
+    "white bedsheet and rubber mask torn on the stone floor",
+    "Bhupati kneeling down in surrender"
+   ],
+   "variant": 67,
+   "angle": 3
+  },
+  {
+   "i": 13,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "calm",
+   "camera": "Wide celebratory shot of the village square bathed in golden sunlight with people enjoying warm pithas.",
+   "staging": {
+    "people": {
+     "কোয়েল": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "brilliant golden morning rays melting away winter fog",
+    "steaming hot nolen gur pitha plates shared among villagers",
+    "joyful villagers celebrating together"
+   ],
+   "variant": 5,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "c703dc994fc49ba4"
+}

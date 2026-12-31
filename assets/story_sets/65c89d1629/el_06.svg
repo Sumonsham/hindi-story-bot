@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Mud ground base -->
+  <path d="M 0 330 Q 100 315 200 330 T 400 325 L 400 400 L 0 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  
+  <!-- Ground cel-shade / texture patch -->
+  <path d="M 20 350 Q 120 340 220 355 T 380 345 L 390 380 Q 200 395 10 375 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Back leaf / bush cluster left -->
+  <path d="M 15 340 C 5 310, 30 280, 55 310 C 70 290, 95 310, 90 335 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 40 335 C 30 315, 45 300, 60 315 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Back leaf / bush cluster right -->
+  <path d="M 330 335 C 315 305, 350 285, 370 310 C 390 295, 405 320, 390 345 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 355 330 C 345 315, 360 300, 375 315 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- ==================== LANTERN 1 (Left) ==================== -->
+  <!-- Glow (Behind) -->
+  <circle cx="85" cy="335" r="35" fill="#FFA500" opacity="0.4" stroke="none"/>
+  
+  <!-- Lantern Base / Mudi Floor Shadow -->
+  <ellipse cx="85" cy="378" rx="22" ry="7" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+  
+  <!-- Clay Body -->
+  <path d="M 65 375 C 60 345, 110 345, 105 375 C 105 383, 65 383, 65 375 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Clay Body Cel Shade -->
+  <path d="M 85 347 C 98 350, 104 362, 103 374 C 95 379, 75 379, 67 372 C 72 356, 80 349, 85 347 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+  
+  <!-- Lantern Rim -->
+  <ellipse cx="85" cy="347" rx="18" ry="6" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="85" cy="347" rx="12" ry="3" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Oil pool / wick base -->
+  <ellipse cx="85" cy="347" rx="8" ry="2" fill="#FFA500" stroke="none"/>
+
+  <!-- Flame & Glow Shape -->
+  <path d="M 85 345 Q 72 315, 85 285 Q 98 315, 85 345 Z" fill="#FFA500" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Inner Flame Brightness -->
+  <path d="M 85 340 Q 78 322, 85 300 Q 92 322, 85 340 Z" fill="#fff4d0" stroke="#1b1410" stroke-width="3"/>
+
+
+  <!-- ==================== LANTERN 2 (Center-Right, Main) ==================== -->
+  <!-- Glow (Behind) -->
+  <circle cx="230" cy="315" r="55" fill="#FFA500" opacity="0.4" stroke="none"/>
+
+  <!-- Base Shadow -->
+  <ellipse cx="230" cy="385" rx="32" ry="10" fill="#284c3a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Clay Body -->
+  <path d="M 200 380 C 190 335, 270 335, 260 380 C 260 392, 200 392, 200 380 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Clay Body Cel Shade -->
+  <path d="M 230 338 C 250 342, 261 356, 258 378 C 240 386, 218 386, 203 375 C 210 350, 222 341, 230 338 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Rim -->
+  <ellipse cx="230" cy="338" rx="26" ry="8" fill="#7a6650" stroke="#1b1410" stroke-width="6"/>
+  <ellipse cx="230" cy="338" rx="18" ry="4" fill="#5a4232" stroke="#1b1410" stroke-width="4"/>
+  
+  <!-- Oil pool -->
+  <ellipse cx="230" cy="338" rx="12" ry="2" fill="#FFA500" stroke="none"/>
+
+  <!-- Flame & Glow Shape -->
+  <path d="M 230 335 Q 210 290, 230 245 Q 250 290, 230 335 Z" fill="#FFA500" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Inner Flame Brightness -->
+  <path d="M 230 325 Q 218 295, 230 265 Q 242 295, 230 325 Z" fill="#fff4d0" stroke="#1b1410" stroke-width="4"/>
+
+
+  <!-- ==================== LANTERN 3 (Foreground Right) ==================== -->
+  <!-- Glow (Behind) -->
+  <circle cx="320" cy="360" r="30" fill="#FFA500" opacity="0.3" stroke="none"/>
+
+  <!-- Base Shadow -->
+  <ellipse cx="320" cy="392" rx="18" ry="6" fill="#284c3a" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Clay Body -->
+  <path d="M 304 390 C 298 365, 342 365, 336 390 C 336 397, 304 397, 304 390 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Clay Body Cel Shade -->
+  <path d="M 320 367 C 330 370, 335 378, 334 388 C 325 393, 314 393, 307 386 C 311 374, 316 369, 320 367 Z" fill="#64483a" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Rim -->
+  <ellipse cx="320" cy="367" rx="15" ry="5" fill="#7a6650" stroke="#1b1410" stroke-width="5"/>
+  <ellipse cx="320" cy="367" rx="9" ry="2" fill="#5a4232" stroke="#1b1410" stroke-width="3"/>
+
+  <!-- Flame & Glow Shape -->
+  <path d="M 320 365 Q 310 338, 320 310 Q 330 338, 320 365 Z" fill="#FFA500" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Inner Flame Brightness -->
+  <path d="M 320 358 C 315 345, 318 330, 320 320 C 322 330, 325 345, 320 358 Z" fill="#fff4d0" stroke="#1b1410" stroke-width="3"/>
+
+
+  <!-- Foreground Foliage / Tuft of grass left-center -->
+  <path d="M 130 395 C 120 370, 140 350, 155 385 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 145 390 C 150 370, 165 355, 175 390 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Foreground Foliage right -->
+  <path d="M 270 395 C 275 375, 290 360, 285 395 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+</svg>

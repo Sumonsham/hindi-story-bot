@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="shed-back-wall">
+    <!-- Main mud wall base -->
+    <rect x="50" y="120" width="300" height="280" fill="#cdb592" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Mud wall cel-shading (right side shadow) -->
+    <path d="M290,120 L350,120 L350,400 L290,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Exposed mud texture / bricks (flat cartoon style patches) -->
+    <path d="M70,150 Q110,140 150,160 Q130,190 80,180 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <path d="M200,240 Q250,220 270,260 Q220,290 190,260 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <path d="M80,300 Q130,280 160,320 Q110,350 70,330 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Wooden support beams running vertically -->
+    <rect x="110" y="120" width="20" height="280" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <rect x="270" y="120" width="20" height="280" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Beam shading -->
+    <path d="M125,120 L130,120 L130,400 L125,400 Z" fill="#4f7a4a" stroke="none" opacity="0.3"/>
+    <path d="M285,120 L290,120 L290,400 L285,400 Z" fill="#4f7a4a" stroke="none" opacity="0.3"/>
+
+    <!-- Horizontal wooden tie beam -->
+    <rect x="50" y="240" width="300" height="20" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M50,255 L350,255 L350,260 L50,260 Z" fill="#8e5e44" stroke="none" />
+
+    <!-- Circular grain storage clay pot embedded in wall (typical in Bengali huts) -->
+    <circle cx="200" cy="180" width="0" height="0" r="35" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="200" cy="180" rx="35" ry="35" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="200" cy="180" rx="20" ry="20" fill="#6e5440" stroke="#1b1410" stroke-width="4" />
+    <path d="M185,155 Q200,145 215,155" fill="none" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Wall cracks -->
+    <path d="M140,120 L130,150 L145,170" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M310,320 L330,340 L320,370" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Overhanging lush tropical foliage / bush creeping from top/sides -->
+    <path d="M30,120 Q50,90 80,110 Q110,80 140,110 Q170,80 200,110 Q230,80 260,110 Q290,80 320,110 Q350,90 370,120 Z" fill="#3d7a4a" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Individual leaf overlays for rich cartoon texture -->
+    <circle cx="60" cy="115" r="18" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="95" cy="100" r="22" fill="#3d7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="130" cy="110" r="20" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="170" cy="95" r="25" fill="#3d7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="210" cy="105" r="22" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="250" cy="95" r="24" fill="#3d7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="290" cy="110" r="20" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <circle cx="330" cy="100" r="22" fill="#3d7a4a" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Highlights on leaves (white accents for vivid Bengali animation style) -->
+    <path d="M90,92 Q95,90 100,95" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    <path d="M165,85 Q170,83 175,88" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    <path d="M245,85 Q250,83 255,88" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    <path d="M325,92 Q330,90 335,95" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Ground base patch -->
+    <path d="M40,380 Q200,370 360,380 L370,400 L30,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M60,385 Q200,380 340,385" fill="none" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Tulsi Plant Pedestal (Tulsi Mancha) for Bengali 2D TV Cartoon -->
+  <!-- Base touches bottom y=400, sits nicely centered horizontally -->
+  <g id="tulsi-pedestal">
+    
+    <!-- === BG GLOW FROM LAMPS === -->
+    <ellipse cx="200" cy="275" rx="130" ry="60" fill="#FFA500" opacity="0.3" stroke="none" />
+
+    <!-- === GROUND / BASE FOUNDATION === -->
+    <!-- Step 3 (Lowest step) -->
+    <path d="M 80,400 L 320,400 L 310,360 L 90,360 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 90,360 L 310,360 L 305,370 L 95,370 Z" fill="#5a4232" stroke="none" /> <!-- cel shade -->
+
+    <!-- Step 2 (Middle step) -->
+    <path d="M 110,360 L 290,360 L 280,315 L 120,315 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 120,315 L 280,315 L 275,325 L 125,325 Z" fill="#64483a" stroke="none" /> <!-- cel shade -->
+
+    <!-- Brick texture lines on step 2 & 3 -->
+    <line x1="140" y1="360" x2="135" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="200" y1="360" x2="200" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="260" y1="360" x2="265" y2="400" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    
+    <line x1="150" y1="315" x2="145" y2="360" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="200" y1="315" x2="200" y2="360" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <line x1="250" y1="315" x2="255" y2="360" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- === MAIN COLUMN (MANCHA BODY) === -->
+    <path d="M 130,315 L 270,315 L 260,195 L 140,195 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Column shadow / cel-shading right side -->
+    <path d="M 210,195 L 270,315 L 260,315 L 205,195 Z" fill="#5a4232" stroke="none" />
+    <!-- Outline inner column detail -->
+    <path d="M 140,195 L 130,315" stroke="#1b1410" stroke-width="5" fill="none" />
+    <path d="M 260,195 L 270,315" stroke="#1b1410" stroke-width="5" fill="none" />
+
+    <!-- Brick patterns on column -->
+    <line x1="140" y1="240" x2="260" y2="240" stroke="#1b1410" stroke-width="4" />
+    <line x1="135" y1="275" x2="265" y2="275" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="195" x2="200" y2="240" stroke="#1b1410" stroke-width="4" />
+    <line x1="170" y1="240" x2="170" y2="275" stroke="#1b1410" stroke-width="4" />
+    <line x1="230" y1="240" x2="230" y2="275" stroke="#1b1410" stroke-width="4" />
+    <line x1="185" y1="275" x2="185" y2="315" stroke="#1b1410" stroke-width="4" />
+    <line x1="225" y1="275" x2="225" y2="315" stroke="#1b1410" stroke-width="4" />
+
+    <!-- === TOP CORNICE / RIM OF THE PEDESTAL === -->
+    <path d="M 120,195 L 280,195 L 290,175 L 110,175 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110,175 L 290,175 L 285,182 L 115,182 Z" fill="#7a6650" stroke="none" /> <!-- highlight -->
+
+    <!-- === TULSI POT (BASIN / TULSI TOB) ON TOP === -->
+    <path d="M 140,175 L 260,175 L 245,110 L 155,110 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Pot Rim -->
+    <ellipse cx="200" cy="110" rx="45" ry="12" fill="#7a6650" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="200" cy="110" rx="38" ry="8" fill="#1b1410" stroke="none" />
+    <!-- Pot Cel-shade -->
+    <path d="M 200,110 L 245,110 L 260,175 L 200,175 Z" fill="#3d2a1d" opacity="0.4" stroke="none" />
+    <!-- Sacred Swastika / Hindu symbol painted on pot (Simplified geometric) -->
+    <path d="M 195,135 L 205,135 M 200,130 L 200,145 M 195,140 L 200,140 M 200,130 L 205,130" stroke="#FFA500" stroke-width="3" stroke-linecap="round" fill="none" />
+
+
+    <!-- === THREE EARTHEN LAMPS (PRADIP / DIAS) PLACED ON STEPS === -->
+    <!-- Lamp 1 (Left) -->
+    <g id="lamp-left">
+      <ellipse cx="145" cy="350" rx="16" ry="10" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+      <path d="M 130,350 C 130,358 160,358 160,350 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame & Glow -->
+      <ellipse cx="145" cy="335" rx="8" ry="14" fill="#FFA500" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="145" cy="337" rx="4" ry="8" fill="#FFFF00" stroke="none" />
+    </g>
+
+    <!-- Lamp 2 (Right) -->
+    <g id="lamp-right">
+      <ellipse cx="255" cy="350" rx="16" ry="10" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+      <path d="M 240,350 C 240,358 270,358 270,350 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame & Glow -->
+      <ellipse cx="255" cy="335" rx="8" ry="14" fill="#FFA500" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="255" cy="337" rx="4" ry="8" fill="#FFFF00" stroke="none" />
+    </g>
+
+    <!-- Lamp 3 (Center Base) -->
+    <g id="lamp-center">
+      <ellipse cx="200" cy="390" rx="18" ry="10" fill="#5a4232" stroke="#1b1410" stroke-width="4" />
+      <path d="M 183,390 C 183,399 217,399 217,390 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <!-- Flame & Glow -->
+      <ellipse cx="200" cy="373" rx="9" ry="15" fill="#FFA500" stroke="#1b1410" stroke-width="4" />
+      <ellipse cx="200" cy="375" rx="5" ry="9" fill="#FFFF00" stroke="none" />
+    </g>
+
+
+    <!-- === TULSI PLANT (HOLY BASIL) === -->
+    <!-- Woody Stems -->
+    <path d="M 200,110 L 200,75" stroke="#5a4232" stroke-width="6" stroke-linecap="round" fill="none" />
+    <path d="M 200,85 C 190,70 175,60 165,50" stroke="#5a4232" stroke-width="5" stroke-linecap="round" fill="none" />
+    <path d="M 200,80 C 210,65 225,55 235,45" stroke="#5a4232" stroke-width="5" stroke-linecap="round" fill="none" />
+    <path d="M 200,95 C 185,85 170,80 155,75" stroke="#5a4232" stroke-width="4" stroke-linecap="round" fill="none" />
+    <path d="M 200,90 C 215,80 230,75 245,70" stroke="#5a4232" stroke-width="4" stroke-linecap="round" fill="none" />
+
+    <!-- Individual Leaf Clusters (Rich 2D cartoon foliage) -->
+    <!-- Bottom / Outer Leaves -->
+    <path d="M 155,75 C 140,75 130,60 145,50 C 160,40 175,65 155,75 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+    <path d="M 245,70 C 260,70 270,55 255,45 C 240,35 225,60 245,70 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Mid Leaves -->
+    <path d="M 165,50 C 150,40 155,20 175,30 C 195,40 180,60 165,50 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 235,45 C 250,35 245,15 225,25 C 205,35 220,55 235,45 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 180,85 C 165,80 160,60 180,55 C 200,50 195,90 180,85 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+    <path d="M 220,85 C 235,80 240,60 220,55 C 200,50 205,90 220,85 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Top / Center Crown Leaves -->
+    <path d="M 200,75 C 180,65 185,35 200,20 C 215,35 220,65 200,75 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 200,55 C 190,45 195,25 200,15 C 205,25 210,45 200,55 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Extra overlapping cartoon leaves for volume -->
+    <path d="M 140,55 C 130,45 140,30 155,40 C 165,48 150,60 140,55 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 260,50 C 270,40 260,25 245,35 C 235,43 250,55 260,50 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 170,30 C 160,15 180,10 190,25 C 195,35 180,40 170,30 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+    <path d="M 230,25 C 240,10 220,10 210,25 C 205,35 220,40 230,25 Z" fill="#1E4D2B" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Highlights on central leaves (cel-shading style) -->
+    <path d="M 200,30 C 195,40 190,55 200,65 C 202,55 205,40 200,30 Z" fill="#284c3a" stroke="none" />
+    <path d="M 165,40 C 160,45 158,55 168,50 C 172,45 170,38 165,40 Z" fill="#1E4D2B" stroke="none" />
+    <path d="M 235,40 C 240,45 242,55 232,50 C 228,45 230,38 235,40 Z" fill="#1E4D2B" stroke="none" />
+
+  </g>
+</svg>

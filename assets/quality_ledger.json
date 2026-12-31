@@ -308,5 +308,18 @@
   "faults": {},
   "vs_last": 2.0,
   "best10": 10.0
+ },
+ {
+  "at": "2026-12-31T10:08",
+  "kind": "children's cartoon",
+  "score": 6.0,
+  "severe": 0.44,
+  "faults": {
+   "story": 4,
+   "frame": 3,
+   "weather": 2
+  },
+  "vs_last": -3.0,
+  "best10": 10.0
  }
 ]

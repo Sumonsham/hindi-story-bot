@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Clean earth ground for a Bengali 2D TV cartoon (Daytime, well-swept sunny soil) -->
+  <g id="sunny-swept-earth-ground">
+    
+    <!-- Base soil layer (deep warm brown) -->
+    <path d="M0,280 Q100,260 200,285 Q300,310 400,275 L400,400 L0,400 Z" 
+          fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Main sunlit packed earth layer (lighter golden brown, well-swept look) -->
+    <path d="M0,305 Q120,290 220,315 Q310,340 400,300 L400,400 L0,400 Z" 
+          fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Cel-shadow / texture patches on the swept earth (warm medium brown) -->
+    <path d="M-10,350 Q50,340 110,360 Q70,390 0,380 Z" 
+          fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M220,340 Q290,325 360,350 Q390,380 320,395 Q250,390 220,340 Z" 
+          fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M120,320 Q160,315 190,335 Q150,350 120,320 Z" 
+          fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Traditional Bengali courtyard sweeping line accents (subtle curved broom marks) -->
+    <path d="M20,370 Q150,340 280,365" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M80,385 Q190,365 350,380" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0,330 Q80,315 170,330" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Fresh lush village grass tufts along the ground edges (vibrant greens #4ca15d & #4f7a4a) -->
+    <!-- Left side grass cluster -->
+    <path d="M0,310 L5,270 L15,305 L25,265 L35,315 L10,318 Z" 
+          fill="#4ca15d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M12,308 L18,280 L22,312 Z" 
+          fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Center-left grass tuft -->
+    <path d="M120,325 L128,285 L138,320 L148,278 L155,330 L122,330 Z" 
+          fill="#4ca15d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M135,322 L141,295 L145,325 Z" 
+          fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Center-right grass tuft -->
+    <path d="M260,335 L268,290 L278,330 L289,285 L298,340 L262,342 Z" 
+          fill="#4ca15d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M275,332 L282,300 L286,335 Z" 
+          fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Right edge grass tuft -->
+    <path d="M370,305 L378,265 L386,300 L395,260 L405,310 L370,312 Z" 
+          fill="#4ca15d" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M382,302 L388,275 L392,305 Z" 
+          fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Tiny decorative sunny elements / pebbles on the clean yard -->
+    <circle cx="95" cy="350" r="4" fill="#ffffff" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="210" cy="370" r="5" fill="#ffffff" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="330" cy="330" r="4" fill="#ffffff" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="170" cy="355" r="3" fill="#cdb592" stroke="#1b1410" stroke-width="4"/>
+
+  </g>
+</svg>

@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-10-20T02:46+00:00",
-  "lang": "bn",
-  "category": "animal",
-  "title": "বানর চিঙ্কু আর কুমির ঘন্টুর নদী অভিযান! 🐊🐒",
-  "facebook": "1643499053880514",
-  "youtube": "Z4zxZewF1kg",
-  "stats": {
-   "likes": 2,
-   "comments": 0,
-   "views": 1,
-   "length_s": 202,
-   "yt_views": 1,
-   "yt_avg_s": 10,
-   "yt_avg_pct": 5.0,
-   "checked": "2026-11-09T22:03+00:00"
-  }
- },
- {
   "date": "2026-10-20T07:50+00:00",
   "lang": "hi",
   "category": "moral",
@@ -6206,7 +6188,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -6256,7 +6238,7 @@
    "yt_views": 2,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6297,11 +6279,11 @@
    "comments": 1,
    "views": 196,
    "length_s": 817,
-   "yt_views": 195,
+   "yt_views": 196,
    "yt_avg_s": 44,
    "yt_avg_pct": 5.5,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6724,13 +6706,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 206,
+   "views": 207,
    "length_s": 981,
-   "yt_views": 206,
+   "yt_views": 207,
    "yt_avg_s": 72,
    "yt_avg_pct": 7.4,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6868,13 +6850,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 410,
+   "views": 413,
    "length_s": 841,
-   "yt_views": 409,
-   "yt_avg_s": 76,
-   "yt_avg_pct": 9.1,
+   "yt_views": 411,
+   "yt_avg_s": 77,
+   "yt_avg_pct": 9.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7375,13 +7357,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 159,
+   "views": 161,
    "length_s": 521,
-   "yt_views": 153,
+   "yt_views": 159,
    "yt_avg_s": 59,
    "yt_avg_pct": 11.4,
    "yt_drop_at": 4,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7420,13 +7402,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 86,
+   "views": 89,
    "length_s": 332,
-   "yt_views": 86,
-   "yt_avg_s": 45,
-   "yt_avg_pct": 13.7,
+   "yt_views": 89,
+   "yt_avg_s": 51,
+   "yt_avg_pct": 15.5,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7516,13 +7498,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 51,
+   "views": 53,
    "length_s": 800,
-   "yt_views": 49,
-   "yt_avg_s": 41,
-   "yt_avg_pct": 5.2,
+   "yt_views": 53,
+   "yt_avg_s": 42,
+   "yt_avg_pct": 5.3,
    "yt_drop_at": 3,
-   "checked": "2026-12-27T22:09+00:00"
+   "checked": "2026-12-31T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8546,6 +8528,10 @@
    "yt_views": 51,
    "yt_analytics_wait": true,
    "checked": "2026-12-30T19:35+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 51
   }
  },
  {
@@ -8586,6 +8572,12 @@
    "yt_views": 25,
    "yt_analytics_wait": true,
    "checked": "2026-12-30T20:59+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 25,
+   "at": "2026-12-31T07:34+00:00",
+   "thumb": true
   }
  },
  {
@@ -8614,7 +8606,16 @@
   "youtube": "qXVp6EB74qM",
   "fb_reel": "1486534323066159",
   "fb_story": "1178245648336091",
-  "yt_short": "yUjNl-21-aI"
+  "yt_short": "yUjNl-21-aI",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 36,
+   "length_s": 694,
+   "yt_views": 36,
+   "yt_analytics_wait": true,
+   "checked": "2026-12-31T07:33+00:00"
+  }
  },
  {
   "date": "2026-12-30T20:55+00:00",
@@ -8682,5 +8683,49 @@
   "youtube": "jqh-q4YFL5E",
   "fb_reel": "1832900742171808",
   "fb_story": "2421778235264560"
+ },
+ {
+  "date": "2026-12-31T10:14+00:00",
+  "lang": "bn",
+  "slot": "2026-12-31@19",
+  "pending_comments": [
+   {
+    "id": "1897120661708168",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1572895529237172"
+   },
+   {
+    "id": "1572895529237172",
+    "text": "আম্মার জায়গায় তুমি থাকলে কী বুদ্ধি করতে? কমেন্টে জানাও! 🤔\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1897120661708168",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1572895529237172"
+   }
+  ],
+  "pub_off": 60,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "কুয়াশা রাতের মায়াবী আম্মা ও অসম্ভব তারার পিঠে! ❄️😱",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "তারার পিঠে"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "অন্ধবিশ্বাস ও কুসংস্কার ছেড়ে সঠিক বুদ্ধি ও যুক্তি দিয়ে বিচার করলেই সব সমস্যার সমাধান মেলে।",
+  "title_b": "কুহূপুরের ভুতুড়ে নিয়ম ও সুমনের বুদ্ধি! ❄️✨",
+  "question_post": null,
+  "facebook": "1572895529237172",
+  "youtube": "eiIzy5L9mgQ",
+  "fb_reel": "1897120661708168",
+  "fb_story": "2208824539731814",
+  "yt_short": "yhvITGTo-NY"
  }
 ]

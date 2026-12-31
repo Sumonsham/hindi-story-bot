@@ -1,0 +1,77 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "bamboo grove courtyard",
+   "hour": 23.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "mist-laden village courtyard",
+   "hour": 23.5,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "mist-laden village courtyard",
+   "hour": 6.0,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "mist-laden village courtyard",
+   "hour": 7.0,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "storage shed corner",
+   "hour": 8.0,
+   "weather": "clear",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "mist-laden village courtyard",
+   "hour": 8.5,
+   "weather": "fog",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "mist-laden village courtyard",
+   "hour": 9.0,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "village road",
+   "hour": 10.0,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 10,
+  "procedural": 20
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/65c89d1629",
+ "vehicles": [
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "silver bangle",
+  "bamboo sieve",
+  "clay pots",
+  "magic tiffin box"
+ ],
+ "reference": true
+}

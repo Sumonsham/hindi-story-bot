@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-26T22:34",
-  "kind": "children's cartoon",
-  "score": 10.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-27T00:58",
   "kind": "children's cartoon",
   "score": 9.0,
@@ -98,5 +91,24 @@
   "score": 9.0,
   "faults": {},
   "notes": []
+ },
+ {
+  "at": "2026-12-31T10:08",
+  "kind": "children's cartoon",
+  "score": 6.0,
+  "faults": {
+   "story": 4,
+   "frame": 3,
+   "weather": 2
+  },
+  "notes": [
+   "Dialogue mentions children sitting around lanterns with Mokshada Amma, but shows Suman standing in the woods",
+   "Shows an empty house exterior rather than Suman and Sayan arriving with their broken-down car",
+   "Shows an outdoor hut view instead of Mokshada locking the heavy door from outside",
+   "Suman's head and upper neck are cut off by the top edge of the frame",
+   "Empty background with no characters visible while Mokshada Amma is supposed to be shouting at the unlocked door",
+   "Heavy rainfall and black umbrellas suddenly appear in a story set in a chilly foggy winter night",
+   "Characters are severely cut off showing only headless legs"
+  ]
  }
 ]

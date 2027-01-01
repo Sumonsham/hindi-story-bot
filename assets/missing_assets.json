@@ -143,6 +143,13 @@
    "11738b1ef0c7ec10: morning sun rays"
   ]
  },
+ "wooden bat": {
+  "n": 2,
+  "examples": [
+   "3e12547530d66648: wooden bat",
+   "3e12547530d66648: wooden bat"
+  ]
+ },
  "ancient carved wooden chest": {
   "n": 1,
   "examples": [
@@ -1815,12 +1822,6 @@
   "n": 1,
   "examples": [
    "928030b2ad793e32: earthen stoves"
-  ]
- },
- "banana leaf plates": {
-  "n": 1,
-  "examples": [
-   "928030b2ad793e32: banana leaf plates"
   ]
  }
 }

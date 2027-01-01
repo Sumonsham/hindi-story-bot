@@ -9638,6 +9638,923 @@
     "plot_two_lines": "An apparent ghostly bridal procession terrorizes a village by robbing houses every new moon night, framing five orphan sisters. The sisters discover the 'ghost bride' is actually the zamindar's cunning wife leading a gang of thieves.",
     "not_our_kind": false
    }
+  },
+  "2027-01-02@7": {
+   "id": "jDxs89dXkEc",
+   "title": "Thief in the House, Lock on the Gate: Where’s the Key? | Hindi Suspense Story",
+   "views": 3041247,
+   "day": "2027-01-01",
+   "blueprint": {
+    "premise_kind": "a family locks their house for the night but accidentally traps a thief inside, leading to a game of hide and seek and mistaken identities",
+    "structure": [
+     "family locks up the house for the night and goes to sleep",
+     "neighbors call warning them about a light upstairs",
+     "family discovers someone is inside despite all doors being locked",
+     "they realize a thief is trapped with them inside the house",
+     "they try to find the thief while hiding from him",
+     "thief contacts his accomplice outside for help",
+     "family searches rooms and accuses each other of hiding the keys",
+     "police arrive outside and demand the gate be opened",
+     "they realize the keys are missing and suspect the thief",
+     "thief tries to escape but gets trapped by another lock",
+     "police break in and find multiple people hiding",
+     "the truth comes out that the thief was locked in with them all along"
+    ],
+    "hook": "a woman locks the heavy iron gate with a padlock while ominous music sets a suspenseful tone at night",
+    "setting": "two-story suburban house interior and exterior, late night",
+    "era": "modern",
+    "mood": "suspenseful, comedic, mysterious",
+    "pacing": "moderate with tense comedic pauses and sudden reveals",
+    "characters": [
+     {
+      "role": "father / head of the family",
+      "gender": "male",
+      "age": 45,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "short black with mustache",
+      "face": "round face with round glasses and mustache",
+      "clothes": "dark green t-shirt and white pajama",
+      "colours": [
+       "#1f4e3b",
+       "#ffffff"
+      ],
+      "accessories": "round glasses, wooden bat",
+      "manner": "authoritative yet easily confused and anxious",
+      "ghost_form": null
+     },
+     {
+      "role": "mother / homemaker",
+      "gender": "female",
+      "age": 42,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "black tied in a bun",
+      "face": "round face with bindi",
+      "clothes": "pink patterned blouse with cream sari",
+      "colours": [
+       "#d97b88",
+       "#f2dfd0"
+      ],
+      "accessories": "red bangles, bindi",
+      "manner": "paranoid about security, forgets where she keeps things",
+      "ghost_form": null
+     },
+     {
+      "role": "son / student",
+      "gender": "male",
+      "age": 18,
+      "build": "thin",
+      "height": "tall",
+      "skin": "brown",
+      "hair": "short black",
+      "face": "young face with big innocent eyes",
+      "clothes": "blue sweatshirt and dark pants",
+      "colours": [
+       "#1b4f72",
+       "#2e4053"
+      ],
+      "accessories": "smartphone",
+      "manner": "nervous, tries to suggest practical solutions",
+      "ghost_form": null
+     },
+     {
+      "role": "daughter / student",
+      "gender": "female",
+      "age": 16,
+      "build": "thin",
+      "height": "average",
+      "skin": "brown",
+      "hair": "black tied in a bun",
+      "face": "young face with big expressive eyes",
+      "clothes": "yellow sweatshirt and dark pants",
+      "colours": [
+       "#d4ac0d",
+       "#2e4053"
+      ],
+      "accessories": "smartphone",
+      "manner": "observant, voices logical fears",
+      "ghost_form": null
+     },
+     {
+      "role": "thief inside the diwan",
+      "gender": "male",
+      "age": 25,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "black",
+      "face": "covered in blue balaclava mask",
+      "clothes": "blue hoodie and dark trousers",
+      "colours": [
+       "#212f3d",
+       "#1b4f72"
+      ],
+      "accessories": "balaclava, smartphone",
+      "manner": "frightened, trapped, whispering on phone",
+      "ghost_form": null
+     }
+    ],
+    "places": [
+     {
+      "name": "living room",
+      "look": "tiled floor, diwan bed with floral cover and cylindrical bolsters, calendar on wall, stairs leading upstairs, dark blue walls with warm lighting"
+     },
+     {
+      "name": "kitchen",
+      "look": "black granite countertop, stainless steel containers, red refrigerator with 'kaagazlab' sticker, tiled walls"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "padlock",
+      "look": "gold brass padlock with key"
+     },
+     {
+      "name": "wooden cricket bat",
+      "look": "standard wooden bat used as weapon"
+     },
+     {
+      "name": "smartphone",
+      "look": "black rectangular phone with incoming call screen"
+     }
+    ],
+    "look": "3D animated cartoon style with bold dark outlines, flat shading, and warm interior lighting contrasted with dark night exterior",
+    "backgrounds": [
+     {
+      "place": "living room at night",
+      "layers": "dark background walls / tiled floor / diwan bed / stairs in background",
+      "colours": [
+       "#1b2631",
+       "#5d6d7e",
+       "#f39c12"
+      ],
+      "light": "warm yellow indoor lights from lamps and street spill",
+      "moving": "none"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "close-up",
+      "place": "front entrance",
+      "who": "mother",
+      "action": "mother locks the heavy iron gate with a padlock holding a bunch of keys",
+      "camera": "still"
+     },
+     {
+      "t": "0:02",
+      "shot": "high angle wide",
+      "place": "staircase",
+      "who": "father",
+      "action": "father walks down the stairs telling mother to stop checking locks three times",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:06",
+      "shot": "medium",
+      "place": "living room",
+      "who": "mother",
+      "action": "mother replies that checking is necessary so no one can enter",
+      "camera": "pan"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium",
+      "place": "living room",
+      "who": "mother",
+      "action": "mother hides the key ring inside the diwan storage box",
+      "camera": "still"
+     },
+     {
+      "t": "0:14",
+      "shot": "close-up",
+      "place": "wall",
+      "who": "none",
+      "action": "calendar showing december hanging on the wall",
+      "camera": "still"
+     },
+     {
+      "t": "0:16",
+      "shot": "medium",
+      "place": "living room",
+      "who": "mother and father's voice",
+      "action": "father asks about extra keys, mother says they are on the nail for safety",
+      "camera": "still"
+     },
+     {
+      "t": "0:21",
+      "shot": "close-up",
+      "place": "floor",
+      "who": "none",
+      "action": "phone lying on the floor rings with 'Gupta Ji incoming call'",
+      "camera": "still"
+     },
+     {
+      "t": "0:23",
+      "shot": "high angle wide",
+      "place": "bedroom",
+      "who": "family",
+      "action": "family sleeping in bed under floral blankets when phone rings",
+      "camera": "still"
+     },
+     {
+      "t": "0:25",
+      "shot": "close-up",
+      "place": "bed",
+      "who": "father",
+      "action": "father answers phone from neighbor Gupta ji asking about torch light upstairs",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:34",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "son",
+      "action": "son wakes up confused saying he is right there in bed",
+      "camera": "still"
+     },
+     {
+      "t": "0:37",
+      "shot": "low angle",
+      "place": "ceiling",
+      "who": "none",
+      "action": "ceiling fan casting shadows on the ceiling",
+      "camera": "still"
+     },
+     {
+      "t": "0:38",
+      "shot": "high angle wide",
+      "place": "bedroom",
+      "who": "family",
+      "action": "entire family wakes up startled looking up",
+      "camera": "still"
+     },
+     {
+      "t": "0:41",
+      "shot": "close-up",
+      "place": "bedroom",
+      "who": "mother",
+      "action": "mother insists it must be a cat because she locked all three doors",
+      "camera": "still"
+     },
+     {
+      "t": "0:45",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "daughter and son",
+      "action": "daughter points out cats don't use torches",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "father",
+      "action": "Gupta ji on phone tells them to come outside as he calls emergency services",
+      "camera": "still"
+     },
+     {
+      "t": "0:52",
+      "shot": "medium",
+      "place": "bedroom",
+      "who": "daughter",
+      "action": "daughter asks what if someone entered before the doors were locked",
+      "camera": "still"
+     },
+     {
+      "t": "0:57",
+      "shot": "wide",
+      "place": "bedroom",
+      "who": "family",
+      "action": "family sits in bed realizing the intruder is locked inside with them",
+      "camera": "still"
+     },
+     {
+      "t": "1:05",
+      "shot": "medium",
+      "place": "living room",
+      "who": "family",
+      "action": "family gets out of bed and moves to the living room, father asks for gate keys",
+      "camera": "pan"
+     },
+     {
+      "t": "1:14",
+      "shot": "medium",
+      "place": "living room",
+      "who": "mother",
+      "action": "mother stops, remembering she hid the keys in a new place",
+      "camera": "still"
+     },
+     {
+      "t": "1:26",
+      "shot": "medium",
+      "place": "living room",
+      "who": "son",
+      "action": "son suggests escaping through the window, father reminds him of the iron grill",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "engaging mystery-comedy blend with relatable family dynamics and escalating absurd tension",
+    "plot_two_lines": "A family locks their house for the night believing they are secure, only to discover a thief is locked inside with them, leading to a hilarious game of hide-and-seek and forgotten hiding spots.",
+    "not_our_kind": false
+   }
+  },
+  "2027-01-02@13": {
+   "id": "smBj5EL0imw",
+   "title": "In-laws Depending on Neighbor's Heater in the Cold||Hindi Cartoon Stories",
+   "views": 1686620,
+   "day": "2027-01-01",
+   "blueprint": {
+    "premise_kind": "a poor family uses an ingenious makeshift pipe to steal heat from their neighbor's electric heater during winter",
+    "structure": [
+     "a poor family shivers together in a cold winter night under tattered blankets",
+     "they discover their wall is mysteriously warm and find out heat is coming from the neighbor's house",
+     "they set up a funnel and pipe system through the wall to siphon the neighbor's heater warmth",
+     "the family enjoys cozy warmth for days while the neighbor wonders why their heater isn't warming their own room",
+     "the neighbor finally discovers the pipe and confronts them",
+     "after a comic clash, they all agree on a shared solution"
+    ],
+    "hook": "a family so cold they huddle under tattered blankets while a comical heat pipe draws warmth right through the wall",
+    "setting": "a cramped rural village house in peak winter, night and morning",
+    "era": "modern village",
+    "mood": "comedic, cozy, resourceful",
+    "pacing": "lively and fast with exaggerated comic reactions",
+    "characters": [
+     {
+      "role": "grandfather (Ramesh)",
+      "gender": "male",
+      "age": 60,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "grey, short",
+      "face": "round with glasses and moustache",
+      "clothes": "blue sweater over white dhoti",
+      "colours": [
+       "#1c2833",
+       "#fcfcfc"
+      ],
+      "accessories": "round spectacles",
+      "manner": "expressive and grumbling"
+     },
+     {
+      "role": "grandmother (Shromani)",
+      "gender": "female",
+      "age": 55,
+      "build": "average",
+      "height": "average",
+      "skin": "brown",
+      "hair": "grey bun",
+      "face": "round face with bindi",
+      "clothes": "brown cardigan over maroon saree",
+      "colours": [
+       "#6e2c00",
+       "#b9770e"
+      ],
+      "accessories": "mangalsutra, gold earrings",
+      "manner": "talkative and bossy"
+     },
+     {
+      "role": "young husband (Harish)",
+      "gender": "male",
+      "age": 30,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black, side parted",
+      "face": "thin moustache",
+      "clothes": "purple sweater",
+      "colours": [
+       "#512e5f",
+       "#2e4053"
+      ],
+      "accessories": "none",
+      "manner": "innocent yet clever"
+     },
+     {
+      "role": "young wife (Pinky)",
+      "gender": "female",
+      "age": 25,
+      "build": "slim",
+      "height": "average",
+      "skin": "fair",
+      "hair": "long single braid",
+      "face": "oval face with bindi",
+      "clothes": "pink cardigan over blue suit",
+      "colours": [
+       "#ec7063",
+       "#2e86c1"
+      ],
+      "accessories": "gold jewelry",
+      "manner": "quick-witted and playful"
+     },
+     {
+      "role": "neighbor woman (Sunita)",
+      "gender": "female",
+      "age": 35,
+      "build": "stout",
+      "height": "tall",
+      "skin": "fair",
+      "hair": "neat bun",
+      "face": "sharp features",
+      "clothes": "green jacket over saree",
+      "colours": [
+       "#196f3d",
+       "#f1c40f"
+      ],
+      "accessories": "gold necklace",
+      "manner": "arrogant and rich"
+     }
+    ],
+    "places": [
+     {
+      "name": "poor family bedroom",
+      "look": "mud walls pasted with old newspapers, wooden shelf with brass pots, framed picture of Lord Jagannath, a large double bed with floral red and blue check blankets"
+     },
+     {
+      "name": "neighbor sunita living room",
+      "look": "modern furniture, leather sofa, wall paintings, electric bar heater on a cabinet"
+     }
+    ],
+    "vehicles": [
+     {
+      "name": "bicycle",
+      "look": "classic blue Hercules bicycle with carrier and newspaper bundles"
+     }
+    ],
+    "props": [
+     {
+      "name": "electric bar heater",
+      "look": "grey metallic portable room heater with glowing orange quartz tubes"
+     },
+     {
+      "name": "funnel and pipe",
+      "look": "large metal funnel attached to a grey drainage pipe"
+     }
+    ],
+    "look": "bright digital 2D animation, thick black outlines, flat shading with solid highlights, fully detailed indoor and outdoor backgrounds",
+    "backgrounds": [
+     {
+      "place": "village street in winter",
+      "layers": "sky with pale sun / distant brick houses / roadside trees / foreground paved road",
+      "colours": [
+       "#a9cce3",
+       "#566573",
+       "#27ae60"
+      ],
+      "light": "daylight with white winter mist effect",
+      "moving": "wind-blown paper scraps and white mist clouds"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "wide",
+      "place": "split view of two houses",
+      "who": "narrator title card",
+      "action": "shows a house shivering in cold while neighbor's house is warm with heater and pipe siphoning heat",
+      "camera": "still"
+     },
+     {
+      "t": "0:03",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "grandfather, grandmother, harish, pinky, goru",
+      "action": "family shivering under blankets in extreme cold",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "close-up",
+      "place": "poor family bedroom",
+      "who": "grandmother",
+      "action": "shivering and calling out for goru who is missing",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:23",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "pinky and harish",
+      "action": "waking up and discussing where goru went",
+      "camera": "still"
+     },
+     {
+      "t": "0:35",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "grandmother",
+      "action": "scolding everyone to get up and find goru",
+      "camera": "still"
+     },
+     {
+      "t": "0:44",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "pinky",
+      "action": "getting up and turning on the light",
+      "camera": "pan"
+     },
+     {
+      "t": "0:51",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "goru",
+      "action": "sitting against the side wall enjoying warmth",
+      "camera": "still"
+     },
+     {
+      "t": "0:55",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "pinky and goru",
+      "action": "pinky scolds goru for sitting against the freezing wall",
+      "camera": "still"
+     },
+     {
+      "t": "1:11",
+      "shot": "close-up",
+      "place": "poor family bedroom",
+      "who": "pinky",
+      "action": "insisting goru touch the wall",
+      "camera": "push-in"
+     },
+     {
+      "t": "1:25",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "grandmother and grandfather",
+      "action": "grandmother reacts angrily to goru's antics",
+      "camera": "still"
+     },
+     {
+      "t": "1:33",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "grandmother",
+      "action": "approaching wall to check",
+      "camera": "pan"
+     },
+     {
+      "t": "1:41",
+      "shot": "close-up",
+      "place": "poor family bedroom",
+      "who": "grandmother",
+      "action": "surprised that the wall is actually warm",
+      "camera": "push-in"
+     },
+     {
+      "t": "1:46",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "grandfather",
+      "action": "mocking grandmother then getting up to check",
+      "camera": "still"
+     },
+     {
+      "t": "1:56",
+      "shot": "wide",
+      "place": "poor family bedroom",
+      "who": "all family members",
+      "action": "everyone gathers at the wall in disbelief",
+      "camera": "still"
+     },
+     {
+      "t": "2:05",
+      "shot": "close-up",
+      "place": "poor family bedroom",
+      "who": "grandfather",
+      "action": "feeling the warm wall and calling it a miracle",
+      "camera": "push-in"
+     },
+     {
+      "t": "2:14",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "pinky and other family",
+      "action": "pinpointing how old the house is and testing the wall",
+      "camera": "still"
+     },
+     {
+      "t": "2:21",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "pinky and harish",
+      "action": "pinky touches the wall and feels pleasant warmth",
+      "camera": "still"
+     },
+     {
+      "t": "2:35",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "harish and pinky",
+      "action": "comparing the corner to shimla-manali",
+      "camera": "still"
+     },
+     {
+      "t": "2:46",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "grandmother",
+      "action": "explaining the wall is connected to neighbor Sunita's bedroom",
+      "camera": "still"
+     },
+     {
+      "t": "3:06",
+      "shot": "medium",
+      "place": "poor family bedroom",
+      "who": "pinky and harish",
+      "action": "discussing whether they will spend the whole winter on neighbor's heater",
+      "camera": "still"
+     },
+     {
+      "t": "3:11",
+      "shot": "wide",
+      "place": "forest stream",
+      "who": "narrator",
+      "action": "narrator introduces flashback of previous winter days",
+      "camera": "still"
+     },
+     {
+      "t": "3:25",
+      "shot": "medium",
+      "place": "village street",
+      "who": "goru",
+      "action": "riding bicycle delivering newspapers in freezing morning",
+      "camera": "pan"
+     },
+     {
+      "t": "3:57",
+      "shot": "medium",
+      "place": "street near sunita's house",
+      "who": "sunita and babli",
+      "action": "neighbor women gossip about goru delivering papers in the cold",
+      "camera": "still"
+     }
+    ],
+    "why_watched": "relatable middle-class jugaad humor combined with winter survival drama",
+    "plot_two_lines": "a poor family discovers their wall is warm because of the rich neighbor's heater and rigs a pipe system to steal the heat, leading to comedic confrontations",
+    "not_our_kind": false
+   }
+  },
+  "2027-01-02@19": {
+   "id": "PlHf2mybn8E",
+   "title": "Aadha Ped Iska, Aadha Uska! Birbal Ne Aisa Kyun Kaha? | Akbar Birbal Ki Kahani #akhbarbirbalstories",
+   "views": 1597831,
+   "day": "2027-01-01",
+   "blueprint": {
+    "premise_kind": "a wise royal advisor exposes a false claimant in a property dispute through a clever midnight test",
+    "structure": [
+     "two men quarrel in the royal court over ownership of a fruit tree",
+     "both claim full ownership with no witnesses or documents",
+     "the king is perplexed and leaves the matter to his chief advisor",
+     "the advisor sends guards on a midnight inspection of both claimants' homes",
+     "the advisor tests the claimants by ordering the tree to be cut in half",
+     "one claimant accepts half the tree while the other begs to spare it",
+     "the advisor reveals the true owner based on selfless attachment to the tree",
+     "the liar is punished with a labour-intensive sentence"
+    ],
+    "hook": "two comical villagers arguing fiercely in a grand royal court, setting up a high-stakes mystery right away",
+    "setting": "royal court and a rural village with a large fruit tree, day and night",
+    "era": "medieval Indian kingdom era",
+    "mood": "humorous, suspenseful, and clever",
+    "pacing": "fast-paced and engaging with rhythmic comedic timing",
+    "characters": [
+     {
+      "role": "king",
+      "gender": "male",
+      "age": 40,
+      "build": "average",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black under turban",
+      "face": "full black beard, expressive eyes",
+      "clothes": "green royal sherwani, matching turban with jewel",
+      "colours": [
+       "#006400",
+       "#FFD700"
+      ],
+      "accessories": "royal crown jewel, ornate throne",
+      "manner": "expressive, easily confused, dramatic gestures"
+     },
+     {
+      "role": "wise advisor",
+      "gender": "male",
+      "age": 45,
+      "build": "slim",
+      "height": "average",
+      "skin": "fair",
+      "hair": "hidden under white turban",
+      "face": "thin moustache, confident smile",
+      "clothes": "white kurta, orange sash",
+      "colours": [
+       "#FFFFFF",
+       "#FFA500"
+      ],
+      "accessories": "ruby-studded white turban, lantern",
+      "manner": "calm, clever, analytical posture"
+     },
+     {
+      "role": "first claimant",
+      "gender": "male",
+      "age": 35,
+      "build": "thin",
+      "height": "short",
+      "skin": "brown",
+      "hair": "messy black",
+      "face": "thick moustache, worried expression",
+      "clothes": "yellow tunic, white dhoti, orange headwrap",
+      "colours": [
+       "#FFD700",
+       "#FF4500"
+      ],
+      "accessories": "red shoulder cloth, wooden staff",
+      "manner": "emotional, protective, desperate"
+     },
+     {
+      "role": "second claimant",
+      "gender": "male",
+      "age": 40,
+      "build": "stout",
+      "height": "average",
+      "skin": "wheatish",
+      "hair": "short black",
+      "face": "curled moustache, greedy grin",
+      "clothes": "light green tunic, maroon turban, purple sash",
+      "colours": [
+       "#90EE90",
+       "#800000"
+      ],
+      "accessories": "axe, clay pot",
+      "manner": "stubborn, demanding, calculating"
+     }
+    ],
+    "places": [
+     {
+      "name": "royal court",
+      "look": "ornate arches, red patterned carpet, golden throne, hanging lamps, stone pillars"
+     },
+     {
+      "name": "village mango grove",
+      "look": "large dense mango tree laden with ripe yellow mangoes, mud huts, clay water pots around"
+     }
+    ],
+    "vehicles": [],
+    "props": [
+     {
+      "name": "hurricane lantern",
+      "look": "brass metal body with glass chamber and lit candle inside"
+     },
+     {
+      "name": "axe",
+      "look": "wooden handle with a sharp iron blade"
+     }
+    ],
+    "look": "3D animated cartoon style, vibrant saturated colours, clean black outlines, soft cel shading",
+    "backgrounds": [
+     {
+      "place": "royal court interior",
+      "layers": "stone arch backdrop / red patterned carpet floor / pillars",
+      "colours": [
+       "#D2B48C",
+       "#8B0000"
+      ],
+      "light": "warm indoor torch and chandelier light",
+      "moving": "none"
+     },
+     {
+      "place": "village at night",
+      "layers": "dark blue night sky with big white moon / distant huts / mango tree in foreground",
+      "colours": [
+       "#000033",
+       "#228B22"
+      ],
+      "light": "bright moonlight and lantern glow",
+      "moving": "gentle sway of tree leaves"
+     }
+    ],
+    "board": [
+     {
+      "t": "0:00",
+      "shot": "medium",
+      "place": "royal court",
+      "who": "two villagers and king",
+      "action": "two men arguing fiercely in front of the royal throne",
+      "camera": "slight pan"
+     },
+     {
+      "t": "0:03",
+      "shot": "close-up",
+      "place": "royal court",
+      "who": "advisor",
+      "action": "advisor points finger directly challenging the viewer or king",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:07",
+      "shot": "wide",
+      "place": "village",
+      "who": "mango tree",
+      "action": "establishing shot of a large mango tree filled with ripe fruits",
+      "camera": "still"
+     },
+     {
+      "t": "0:09",
+      "shot": "medium",
+      "place": "royal court",
+      "who": "first claimant",
+      "action": "claims the tree belongs to him angrily",
+      "camera": "still"
+     },
+     {
+      "t": "0:11",
+      "shot": "medium",
+      "place": "royal court",
+      "who": "second claimant",
+      "action": "counters aggressively claiming he nurtured it",
+      "camera": "still"
+     },
+     {
+      "t": "0:15",
+      "shot": "wide",
+      "place": "royal court",
+      "who": "king and both claimants",
+      "action": "king holds his head in confusion under an umbrella",
+      "camera": "pan"
+     },
+     {
+      "t": "0:20",
+      "shot": "medium",
+      "place": "village night",
+      "who": "advisor and guards",
+      "action": "advisor sneaks through the village at night with guards carrying lanterns",
+      "camera": "tracking"
+     },
+     {
+      "t": "0:23",
+      "shot": "wide",
+      "place": "village night",
+      "who": "thieves/shadows",
+      "action": "shadow figures stealing mangoes from the tree",
+      "camera": "still"
+     },
+     {
+      "t": "0:33",
+      "shot": "medium",
+      "place": "village day",
+      "who": "advisor and villager",
+      "action": "advisor orders the tree to be cut in half",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:41",
+      "shot": "medium",
+      "place": "village day",
+      "who": "second claimant",
+      "action": "readily agrees to cut the tree in half",
+      "camera": "still"
+     },
+     {
+      "t": "0:43",
+      "shot": "medium",
+      "place": "village day",
+      "who": "first claimant",
+      "action": "panics and begs to spare the tree",
+      "camera": "still"
+     },
+     {
+      "t": "0:47",
+      "shot": "close-up",
+      "place": "village day",
+      "who": "advisor",
+      "action": "smiles knowingly pointing at the true owner",
+      "camera": "push-in"
+     },
+     {
+      "t": "0:54",
+      "shot": "medium",
+      "place": "village day",
+      "who": "first claimant",
+      "action": "watering a small sapling tenderly",
+      "camera": "still"
+     },
+     {
+      "t": "1:00",
+      "shot": "wide",
+      "place": "village field",
+      "who": "second claimant",
+      "action": "punished to plant and nurture a hundred saplings",
+      "camera": "drone"
+     }
+    ],
+    "why_watched": "combines mystery, relatable folk wisdom, comedic timing, and a satisfying clever resolution",
+    "plot_two_lines": "two men fight over a mango tree in Akbar's court without proof. Birbal solves the dispute through a midnight test and identifies the true owner.",
+    "not_our_kind": false
+   }
   }
  },
  "used": [
@@ -9659,6 +10576,7 @@
   "LNUuyKG0-e8",
   "LOLWQNlXR-k",
   "NDKf6JCd87M",
+  "PlHf2mybn8E",
   "R9uDjs64woI",
   "UhL53PmbbgY",
   "VBwNlD16Crw",
@@ -9666,12 +10584,14 @@
   "cHGUXF9-Mds",
   "fAhnE6EIlHU",
   "g61oACdjwro",
+  "jDxs89dXkEc",
   "jprK0S2axhM",
   "kqWEW4oznxY",
   "l15o4-5JriI",
   "lI7ec_itUEQ",
   "pmDu1gAMCus",
   "rM7ixpfaiN0",
+  "smBj5EL0imw",
   "tLnD-h0o0nQ",
   "ulEuqnsUNCY",
   "v_8KJX-xWNI",

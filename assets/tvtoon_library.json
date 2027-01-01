@@ -21017,6 +21017,601 @@
     ],
     "unlike_others": 3
    }
+  },
+  "lib_k_minati_3e64b": {
+   "spec": {
+    "name_bn": "Minati",
+    "name_en": "lib_k_minati_3e64b",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.945,
+    "heads": 5.0,
+    "head": {
+     "shape": "round",
+     "w": 0.793,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.084,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "pointed",
+     "nose_size": 0.94,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.05,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#a87452",
+     "hair": "#2a2a2a",
+     "saree": "#efe6cf",
+     "border": "#2f3e5c",
+     "blouse": "#f48fb1",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Minati"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "average build, 42 years old, brown skin, black hair tied in a neat low bun, round face with red round bindi, pink patterned blouse, cream cotton sari, red coral bangles.",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "লকড ইন! রাতের সোফায় চোর না বন্ধু? 😱",
+   "key": "",
+   "made": "2027-01-01T16:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     78848,
+     36739
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_kanu_d01ed": {
+   "spec": {
+    "name_bn": "Kanu",
+    "name_en": "lib_k_kanu_d01ed",
+    "category": "adult_male",
+    "age": 28,
+    "cast": "story_lib",
+    "personality": "a confident young man from Kolkata who laughs at ghost stories - until the night on the shortcut",
+    "voice": "young male, confident",
+    "height": 1.05,
+    "heads": 5.3,
+    "head": {
+     "shape": "long",
+     "w": 0.776,
+     "ear": 0.95
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.072,
+     "eye_spacing": 0.42,
+     "iris": "#2a1a10",
+     "nose": "pointed",
+     "nose_size": 0.87,
+     "mouth_w": 1.0,
+     "brow_thick": 1.1,
+     "mouth_y": 0.15
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.702,
+     "chest": 0.7,
+     "waist": 0.58,
+     "hip": 0.56,
+     "arm_r": 0.095,
+     "leg_r": 0.12,
+     "leg": 0.47,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.0
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "full"
+    },
+    "colours": {
+     "skin": "#8e5e40",
+     "hair": "#2a2a2a",
+     "shirt": "#3a3a3a",
+     "trousers": "#1e5aa8",
+     "shoe": "#2a2a2a",
+     "lip": "#9a5a48"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "Kanu"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "slim build, 25 years old, brown skin, black hair hidden under blue balaclava mask, blue oversized hoodie, dark cargo trousers, holding a glowing smartphone.",
+    "doing": [],
+    "gender": "male",
+    "age": "young",
+    "kind": "human"
+   },
+   "story": "লকড ইন! রাতের সোফায় চোর না বন্ধু? 😱",
+   "key": "",
+   "made": "2027-01-01T16:19+00:00",
+   "check": {
+    "front_side_pixels": [
+     73376,
+     33715
+    ],
+    "unlike_others": 4
+   }
+  },
+  "lib_k_bhojobala_63fd9": {
+   "spec": {
+    "name_bn": "Bhojobala",
+    "name_en": "lib_k_bhojobala_63fd9",
+    "category": "elderly_female",
+    "age": 78,
+    "cast": "story_lib",
+    "personality": "a widow grandmother who has seen everything; murmurs prayers, knows which tree not to sit under",
+    "voice": "very old female, trembling",
+    "height": 0.813,
+    "heads": 4.3,
+    "head": {
+     "shape": "oval",
+     "w": 0.874,
+     "ear": 1.0
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.07,
+     "eye_spacing": 0.4,
+     "iris": "#3a2a1a",
+     "nose": "round",
+     "nose_size": 1.14,
+     "mouth_w": 0.85,
+     "brow_thick": 0.7,
+     "brow_col": "#e8e6e0",
+     "wrinkles": true
+    },
+    "hair": {
+     "style": "bun_white"
+    },
+    "body": {
+     "shoulder": 0.62,
+     "chest": 0.6,
+     "waist": 0.58,
+     "hip": 0.62,
+     "arm_r": 0.08,
+     "leg_r": 0.1,
+     "leg": 0.42,
+     "arm": 0.42,
+     "stoop": 0.16,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "none"
+    },
+    "colours": {
+     "skin": "#b98060",
+     "hair": "#c8c8c0",
+     "saree": "#7a1a2a",
+     "border": "#8a5a32",
+     "blouse": "#c0603a",
+     "shoe": "#5a3a22",
+     "lip": "#8a5a50"
+    },
+    "accessories": [
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Bhojobala"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Old Bengali grandmother, age 55, average height, grey hair tied in a neat bun, round face with red bindi, brown knitted cardigan over maroon saree, gold earrings | grandmother (Shromani); female; age 55; build: average; height: average; skin: brown; hair: grey bun; face: round face with bindi; clothes: brown cardigan over maroon saree; accessories: mangalsutra, gold earrings; manner: talkative and bossy",
+    "doing": [],
+    "gender": "female",
+    "age": "old",
+    "kind": "human"
+   },
+   "story": "শীতের জাদুকরী উনুন ও সোনার ঘুড়ির কারসাজি! ❄️🔥",
+   "key": "",
+   "made": "2027-01-01T17:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     55994,
+     28796
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_himani_2f0a2": {
+   "spec": {
+    "name_bn": "Himani",
+    "name_en": "lib_k_himani_2f0a2",
+    "category": "adult_female",
+    "age": 34,
+    "cast": "story_lib",
+    "personality": "a village wife, practical and brave; lights the evening lamp, hears the knock at midnight",
+    "voice": "adult female, warm",
+    "height": 0.997,
+    "heads": 5.0,
+    "head": {
+     "shape": "long",
+     "w": 0.796,
+     "ear": 0.9
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.08,
+     "eye_spacing": 0.43,
+     "iris": "#2a160c",
+     "nose": "long",
+     "nose_size": 0.95,
+     "mouth_w": 0.95,
+     "lashes": true,
+     "brow_thick": 0.85,
+     "blush": true
+    },
+    "hair": {
+     "style": "bun_black"
+    },
+    "body": {
+     "shoulder": 0.66,
+     "chest": 0.68,
+     "waist": 0.6,
+     "hip": 0.72,
+     "belly": 0.25,
+     "arm_r": 0.09,
+     "leg_r": 0.11,
+     "leg": 0.45,
+     "arm": 0.41,
+     "shoe": "sandal",
+     "foot": 0.85
+    },
+    "costume": {
+     "type": "saree",
+     "sleeve": "short"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#8a5a32",
+     "saree": "#2e7d32",
+     "border": "#8a5a32",
+     "blouse": "#6a6a2a",
+     "shoe": "#6a3a2a",
+     "lip": "#a0404a"
+    },
+    "accessories": [
+     "sindoor",
+     "bindi",
+     "bangles",
+     "earrings"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Himani"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "Wealthy arrogant village woman, age 35, tall stout build, fair skin, sharp facial features, neat hair bun, wearing green padded winter jacket over silk saree, gold necklace | grandmother (Shromani); female; age 55; build: average; height: average; skin: brown; hair: grey bun; face: round face with bindi; clothes: brown cardigan over maroon saree; accessories: mangalsutra, gold earrings; manner: talkative and bossy",
+    "doing": [],
+    "gender": "female",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "শীতের জাদুকরী উনুন ও সোনার ঘুড়ির কারসাজি! ❄️🔥",
+   "key": "",
+   "made": "2027-01-01T17:11+00:00",
+   "check": {
+    "front_side_pixels": [
+     87404,
+     40892
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_wise_advisor_300c5": {
+   "spec": {
+    "name_bn": "Wise Advisor",
+    "name_en": "lib_k_wise_advisor_300c5",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.969,
+    "heads": 4.4,
+    "head": {
+     "shape": "oval",
+     "w": 0.985,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "narrow",
+     "eye_size": 0.072,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "round",
+     "nose_size": 1.12,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "side_part"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#e0aa82",
+     "hair": "#1e1410",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f2f0e8",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#f2f0e8"
+    },
+    "accessories": [
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Wise Advisor"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "wise advisor, male, age 45, build: slim, height: average, skin: fair, hair: hidden under white turban, face: thin moustache, confident smile, clothes: white kurta, orange sash, accessories: ruby-studded white turban, lantern | wise advisor; male; age 45; build: slim; height: average; skin: fair; hair: hidden under white turban; face: thin moustache, confident smile; clothes: white kurta, orange sash; accessories: ruby-studded white turban, lantern; manner: calm, clever, analytical posture",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সোনার ঘুড়ির রহস্য! 😱🪀 শীতের সকালে রাজসভার অদ্ভুত বিচার | Episode ১",
+   "key": "",
+   "made": "2027-01-01T17:24+00:00",
+   "check": {
+    "front_side_pixels": [
+     76322,
+     41953
+    ],
+    "unlike_others": 2
+   }
+  },
+  "lib_k_first_claimant_4c95c": {
+   "spec": {
+    "name_bn": "First Claimant",
+    "name_en": "lib_k_first_claimant_4c95c",
+    "category": "adult_male",
+    "age": 55,
+    "cast": "story_lib",
+    "personality": "the village priest; round, nervous, recites mantras very fast when frightened",
+    "voice": "middle-aged male, nasal",
+    "height": 0.988,
+    "heads": 4.4,
+    "head": {
+     "shape": "egg",
+     "w": 0.925,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.067,
+     "eye_spacing": 0.42,
+     "iris": "#3a2410",
+     "nose": "long",
+     "nose_size": 0.88,
+     "mouth_w": 1.05,
+     "brow_thick": 1.0,
+     "blush": true
+    },
+    "hair": {
+     "style": "curly"
+    },
+    "body": {
+     "shoulder": 0.756,
+     "chest": 0.86,
+     "waist": 0.88,
+     "hip": 0.78,
+     "belly": 0.0,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.42,
+     "arm": 0.4,
+     "shoe": "sandal"
+    },
+    "costume": {
+     "type": "kurta_dhoti",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#8a5a32",
+     "kurta": "#f2f0e8",
+     "dhoti": "#f9c02a",
+     "shoe": "#6a4020",
+     "lip": "#a05a48",
+     "moustache": "#2a2a2a"
+    },
+    "accessories": [],
+    "sample": false
+   },
+   "names": [
+    "First Claimant"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "first claimant, male, age 35, build: thin, height: short, skin: brown, hair: messy black, face: thick moustache, worried expression, clothes: yellow tunic, white dhoti, orange headwrap, accessories: red shoulder cloth, wooden staff | first claimant; male; age 35; build: thin; height: short; skin: brown; hair: messy black; face: thick moustache, worried expression; clothes: yellow tunic, white dhoti, orange headwrap; accessories: red shoulder cloth, wooden staff; manner: emotional, protective, desperate",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সোনার ঘুড়ির রহস্য! 😱🪀 শীতের সকালে রাজসভার অদ্ভুত বিচার | Episode ১",
+   "key": "",
+   "made": "2027-01-01T17:24+00:00",
+   "check": {
+    "front_side_pixels": [
+     77288,
+     41148
+    ],
+    "unlike_others": 3
+   }
+  },
+  "lib_k_second_claimant_61569": {
+   "spec": {
+    "name_bn": "Second Claimant",
+    "name_en": "lib_k_second_claimant_61569",
+    "category": "adult_male",
+    "age": 45,
+    "cast": "story_lib",
+    "personality": "the night watchman with a lantern and a whistle; brave voice, shaking knees",
+    "voice": "adult male, loud",
+    "height": 0.962,
+    "heads": 5.0,
+    "head": {
+     "shape": "long",
+     "w": 0.777,
+     "ear": 1.1
+    },
+    "face": {
+     "eye_style": "almond",
+     "eye_size": 0.076,
+     "eye_spacing": 0.43,
+     "iris": "#2a1a0a",
+     "nose": "round",
+     "nose_size": 0.92,
+     "mouth_w": 1.05,
+     "moustache": "thick",
+     "brow_thick": 1.3
+    },
+    "hair": {
+     "style": "crop"
+    },
+    "body": {
+     "shoulder": 0.84,
+     "chest": 0.78,
+     "waist": 0.7,
+     "hip": 0.64,
+     "arm_r": 0.11,
+     "leg_r": 0.13,
+     "leg": 0.45,
+     "arm": 0.43,
+     "shoe": "shoe",
+     "belly": 0.25
+    },
+    "costume": {
+     "type": "shirt_trousers",
+     "sleeve": "half"
+    },
+    "colours": {
+     "skin": "#c48a62",
+     "hair": "#2a1a10",
+     "shirt": "#7a2a22",
+     "trousers": "#c0603a",
+     "shoe": "#2a2018",
+     "lip": "#6a3a2a",
+     "moustache": "#2a2a2a"
+    },
+    "accessories": [
+     "turban"
+    ],
+    "sample": false
+   },
+   "names": [
+    "Second Claimant"
+   ],
+   "kind": "human",
+   "bot": "kids",
+   "species": null,
+   "brief": {
+    "look": "second claimant, male, age 40, build: stout, height: average, skin: wheatish, hair: short black, face: curled moustache, greedy grin, clothes: light green tunic, maroon turban, purple sash, accessories: clay pot | second claimant; male; age 40; build: stout; height: average; skin: wheatish; hair: short black; face: curled moustache, greedy grin; clothes: light green tunic, maroon turban, purple sash; accessories: axe, clay pot; manner: stubborn, demanding, calculating",
+    "doing": [],
+    "gender": "male",
+    "age": "adult",
+    "kind": "human"
+   },
+   "story": "সোনার ঘুড়ির রহস্য! 😱🪀 শীতের সকালে রাজসভার অদ্ভুত বিচার | Episode ১",
+   "key": "",
+   "made": "2027-01-01T17:24+00:00",
+   "check": {
+    "front_side_pixels": [
+     66073,
+     32394
+    ],
+    "unlike_others": 3
+   }
   }
  }
 }

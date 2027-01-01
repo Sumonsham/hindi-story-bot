@@ -1,0 +1,594 @@
+{
+ "era": "ancient",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": true,
+   "hour": 9.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "medium shot panning across the royal court as two men fight over the golden kite",
+   "staging": {
+    "people": {
+     "রাজা": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "প্রথম লোক": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দ্বিতীয় লোক": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "shining golden kite",
+    "carved marble pillars",
+    "colourful silk drapes"
+   ],
+   "variant": 23,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": true,
+   "hour": 9.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "close-up of the king looking frustrated on his throne",
+   "staging": {
+    "people": {
+     "রাজা": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "king pulling his beard",
+    "prime minister listening calmly"
+   ],
+   "variant": 20,
+   "angle": 1
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.7,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "medium shot focusing on Suman and Sayan standing near a corner pillar",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "two boys watching closely",
+    "grand marble pillars"
+   ],
+   "variant": 74,
+   "angle": 2
+  },
+  {
+   "i": 3,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.8,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "intimate",
+   "camera": "close-up pan on the golden kite's details",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "small smiling face drawn on the kite",
+    "glowing golden paper"
+   ],
+   "variant": 96,
+   "angle": 3
+  },
+  {
+   "i": 4,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of the minister questioning the two claimants",
+   "staging": {
+    "people": {
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "প্রথম দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দ্বিতীয় দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "wax-coated string",
+    "handmade paper joints"
+   ],
+   "variant": 29,
+   "angle": 4
+  },
+  {
+   "i": 5,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.2,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot of Suman stepping forward to propose the night test",
+   "staging": {
+    "people": {
+     "সুমন": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "suman bowing respectfully",
+    "golden kite on central carpet"
+   ],
+   "variant": 11,
+   "angle": 5
+  },
+  {
+   "i": 6,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": true,
+   "throne": false,
+   "hour": 10.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "wide establishing shot of the royal court gateway with guards",
+   "staging": {
+    "people": {
+     "সেনাপতি": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "royal guards receiving secret orders",
+    "grand arched entrance"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 23.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "tracking shot of guards walking through heavy winter fog towards a humble hut",
+   "staging": {
+    "people": {
+     "রাজরক্ষক": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "lantern"
+     },
+     "প্রথম দাবিদার": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "thick winter fog",
+    "thatched village hut",
+    "wooden door"
+   ],
+   "variant": 89,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "shed",
+   "exterior": "village_courtyard",
+   "establish": false,
+   "throne": false,
+   "hour": 23.8,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "medium shot inside the mud hut showing the claimant fixing the kite",
+   "staging": {
+    "people": {
+     "প্রথম দাবিদার": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "রাজরক্ষক": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "lantern"
+     }
+    },
+    "light": "fire",
+    "shelter": true
+   },
+   "show": [
+    "broken kite string",
+    "man carefully mending the kite by hand"
+   ],
+   "variant": 93,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": null,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot outside the second claimant's brick house",
+   "staging": {
+    "people": {
+     "রাজরক্ষক": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "lantern"
+     },
+     "দ্বিতীয় দাবিদার": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "moon",
+    "shelter": false
+   },
+   "show": [
+    "large brick house facade",
+    "dustbin near the porch door"
+   ],
+   "variant": 89,
+   "angle": 0
+  },
+  {
+   "i": 10,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": true,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide shot of the royal court flooded with morning light",
+   "staging": {
+    "people": {
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "রাজা": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "bright winter morning sunlight through archways",
+    "anxious crowd"
+   ],
+   "variant": 23,
+   "angle": 0
+  },
+  {
+   "i": 11,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.3,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "push-in close-up of the minister raising his hand to cut the kite",
+   "staging": {
+    "people": {
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "প্রথম দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দ্বিতীয় দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "golden kite held above a sharp blade",
+    "grim minister face"
+   ],
+   "variant": 20,
+   "angle": 1
+  },
+  {
+   "i": 12,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of the second claimant greedily accepting half the kite",
+   "staging": {
+    "people": {
+     "দ্বিতীয় দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "greedy claimant smiling and nodding eagerly"
+   ],
+   "variant": 74,
+   "angle": 2
+  },
+  {
+   "i": 13,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.7,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "close-up of the first claimant begging to spare the kite",
+   "staging": {
+    "people": {
+     "প্রথম দাবিদার": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "first claimant crying with folded hands",
+    "tears on cheeks"
+   ],
+   "variant": 96,
+   "angle": 3
+  },
+  {
+   "i": 14,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": true,
+   "hour": 9.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "medium shot of the minister exposing the truth and handing over the kite",
+   "staging": {
+    "people": {
+     "মন্ত্রী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "প্রথম দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "দ্বিতীয় দাবিদার": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "heavy stone for punishment",
+    "shining golden kite returned"
+   ],
+   "variant": 29,
+   "angle": 4
+  },
+  {
+   "i": 15,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 9.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "wide shot outside the court gate as Sayan smiles and waves goodbye",
+   "staging": {
+    "people": {
+     "সায়ন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "সুমন": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "প্রথম দাবিদার": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "sayan handing the kite to the owner",
+    "warm winter sunlight"
+   ],
+   "variant": 11,
+   "angle": 5
+  }
+ ],
+ "by": "gemini",
+ "key": "ab4fa31599e535cc"
+}

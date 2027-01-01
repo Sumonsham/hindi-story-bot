@@ -1,0 +1,532 @@
+{
+ "era": "traditional rural Bengal winter",
+ "modern": false,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 7.0,
+   "weather": "fog",
+   "setpiece": "lamppost",
+   "shot_style": "comic",
+   "camera": "medium shot tracking Gouranga peering near the boundary wall",
+   "staging": {
+    "people": {
+     "Gouranga": {
+      "where": "doorway",
+      "posture": "squat",
+      "holds": "stick"
+     },
+     "Himani": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "thick morning fog",
+    "mud-walled house facade",
+    "brass chimney stove emitting heat waves",
+    "frost on courtyard grass",
+    "wooden window shutters"
+   ],
+   "variant": 73,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "comic",
+   "camera": "two-shot showing Sayan laughing while looking at Gouranga",
+   "staging": {
+    "people": {
+     "Gouranga": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "3 brass tea cups on wooden table",
+    "3 glowing terracotta lamps",
+    "red tip of Gouranga's nose",
+    "woven straw mat"
+   ],
+   "variant": 46,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "zamindar_bari",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 9.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "low angle shot looking up at Himani standing at the grand gate",
+   "staging": {
+    "people": {
+     "Himani": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "3 carved stone jars by the gateway",
+    "grand wooden carved main gate",
+    "iron wall brackets",
+    "heavy brass knocker"
+   ],
+   "variant": 22,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 10.0,
+   "weather": "fog",
+   "setpiece": "haystack",
+   "shot_style": "epic",
+   "camera": "wide establishing shot panning up from crates to the jamrul tree top",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Gouranga": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "tall jamrul tree with morning mist",
+    "golden paper kite stuck in upper branches",
+    "faded smiling face drawn on the kite",
+    "3 wooden crates stacked below"
+   ],
+   "variant": 73,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot focusing on Nimai holding his knee and curling his mustache",
+   "staging": {
+    "people": {
+     "Nimai": {
+      "where": "at_counter",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Gouranga": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "3 long wooden planks on saw-horses",
+    "3 bamboo poles stacked upright",
+    "carpenter's wooden mallet",
+    "shaving curls on the ground"
+   ],
+   "variant": 19,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 11.5,
+   "weather": "clear",
+   "setpiece": "bench",
+   "shot_style": "comic",
+   "camera": "close-up shot on Shambu pulling his ear in annoyance",
+   "staging": {
+    "people": {
+     "Shambu": {
+      "where": "on_bench",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "banyan tree hanging aerial roots",
+    "3 brass shaving bowls on wooden bench",
+    "torn wool cap in Shambu's hand",
+    "small clay mustard oil pot"
+   ],
+   "variant": 61,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.0,
+   "weather": "clear",
+   "setpiece": "basket",
+   "shot_style": "intimate",
+   "camera": "close-up panning shot following the red yarn as Sayan threads the needle",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "on_floor",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "Gouranga": {
+      "where": "veranda",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "3 woven yarn baskets on mud floor",
+    "shiny brass needle in grandmother's hand",
+    "bright red woolen thread spool",
+    "sunlit veranda porch"
+   ],
+   "variant": 73,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "market",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 12.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "wide shot showing Nimai handing over the twenty-foot bamboo pole",
+   "staging": {
+    "people": {
+     "Nimai": {
+      "where": "at_counter",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": true
+   },
+   "show": [
+    "3 tall stacked bamboos ready against a post",
+    "brass oil bowl on stool",
+    "Nimai's mended knee wrap",
+    "dusty workshop floor"
+   ],
+   "variant": 19,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 13.0,
+   "weather": "clear",
+   "setpiece": "haystack",
+   "shot_style": "intimate",
+   "camera": "medium close-up shot capturing Sayan lifting the golden kite with care",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Gouranga": {
+      "where": "open_ground",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bright golden sunbeams streaming through jamrul leaves",
+    "golden paper kite caught safely in Sayan's hands",
+    "faded smiling face clearly visible",
+    "20-foot bamboo pole leaning on tree trunk"
+   ],
+   "variant": 73,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "zamindar_bari",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 13.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "tense",
+   "camera": "medium shot focusing on Himani grabbing the kite while shutting her door",
+   "staging": {
+    "people": {
+     "Himani": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "gleaming golden kite in Sayan's hands",
+    "Himani's decorated courtyard gate",
+    "carved stone pillars",
+    "closed heavy wooden door"
+   ],
+   "variant": 22,
+   "angle": 0
+  },
+  {
+   "i": 10,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.0,
+   "weather": "clear",
+   "setpiece": "basket",
+   "shot_style": "intimate",
+   "camera": "low angle shot of Gouranga and Sayan planning near the wall",
+   "staging": {
+    "people": {
+     "Gouranga": {
+      "where": "roadside",
+      "posture": "squat",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bright afternoon sun casting long shadows",
+    "3 brass mirrors lying near boundary wall",
+    "aged brick texture of the wall",
+    "shimmering dust particles in air"
+   ],
+   "variant": 61,
+   "angle": 0
+  },
+  {
+   "i": 11,
+   "world": "village_road",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 14.5,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "epic",
+   "camera": "wide tracking shot showing light beams bouncing off brass plates onto the window",
+   "staging": {
+    "people": {
+     "Sayan": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Gouranga": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "3 shining brass plates reflecting intense light",
+    "golden light beams hitting upper window",
+    "hanging golden kite visible behind window glass",
+    "wavy heat mirage lines in the air"
+   ],
+   "variant": 73,
+   "angle": 1
+  },
+  {
+   "i": 12,
+   "world": "zamindar_bari",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 15.0,
+   "weather": "clear",
+   "setpiece": "shop",
+   "shot_style": "comic",
+   "camera": "medium shot pointing up at Himani shouting from the heated room window",
+   "staging": {
+    "people": {
+     "Himani": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     },
+     "Gouranga": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "intense gold sunlight glare on the building facade",
+    "rising heat waves blurring upper window frame",
+    "Himani's hands waving frantically from window",
+    "smoke puffing out from roof vent"
+   ],
+   "variant": 22,
+   "angle": 0
+  },
+  {
+   "i": 13,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 17.5,
+   "weather": "clear",
+   "setpiece": "foodcart",
+   "shot_style": "calm",
+   "camera": "wide warm-toned master shot panning across the joyful family eating pithe",
+   "staging": {
+    "people": {
+     "Gouranga": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Sayan": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "Himani": {
+      "where": "veranda",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "warm evening sunset glow across courtyard",
+    "3 clay bowls filled with hot nolen gur pithe",
+    "steam rising from sweet rice cakes",
+    "happy gathering of villagers sitting together"
+   ],
+   "variant": 73,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "d8052a8113689bdd"
+}

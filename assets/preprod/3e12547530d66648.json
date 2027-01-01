@@ -1,0 +1,365 @@
+{
+ "era": "modern",
+ "modern": true,
+ "scenes": [
+  {
+   "i": 0,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 20.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Wide shot of the warmly lit living room showing the locked iron gate and the trembling wooden diwan.",
+   "staging": {
+    "people": {
+     "হরধনবাবু": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "stick"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "three heavy padlocks on the iron gate",
+    "wooden cricket bat",
+    "carved wooden diwan"
+   ],
+   "variant": 93,
+   "angle": 0
+  },
+  {
+   "i": 1,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 18.5,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Medium establishing shot of the misty courtyard with glowing clay lamps.",
+   "staging": {
+    "people": {
+     "হরধনবাবু": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     },
+     "মিনতিদেবী": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "none"
+     }
+    },
+    "light": "fire",
+    "shelter": false
+   },
+   "show": [
+    "three burning clay diyas",
+    "golden kite stuck in jamrul tree",
+    "misty winter night"
+   ],
+   "variant": 43,
+   "angle": 0
+  },
+  {
+   "i": 2,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "zamindar_bari",
+   "establish": false,
+   "throne": false,
+   "hour": 22.0,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Close up on the porch door as heavy padlocks are fastened.",
+   "staging": {
+    "people": {
+     "মিনতিদেবী": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "three heavy brass padlocks",
+    "wooden tipoy table",
+    "keys on the table"
+   ],
+   "variant": 93,
+   "angle": 0
+  },
+  {
+   "i": 3,
+   "world": "ghar",
+   "room": "bedroom",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.0,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "tense",
+   "camera": "Close-up of the glowing mobile phone ringing beside the bed in the dark.",
+   "staging": {
+    "people": {
+     "হরধনবাবু": {
+      "where": "on_cot",
+      "posture": "sit",
+      "holds": "phone"
+     }
+    },
+    "light": "window",
+    "shelter": true
+   },
+   "show": [
+    "vibrating mobile phone on bedside table",
+    "green bedsheet",
+    "warm moonlight"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 4,
+   "world": "ghar",
+   "room": "corridor",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.1,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium tracking shot down the dark hallway as the wooden bat hits the brass buckets.",
+   "staging": {
+    "people": {
+     "হরধনবাবু": {
+      "where": "roadside",
+      "posture": "walk",
+      "holds": "stick"
+     }
+    },
+    "light": "none",
+    "shelter": true
+   },
+   "show": [
+    "three old raincoats hanging on the wall",
+    "brass buckets on the floor",
+    "wooden bat"
+   ],
+   "variant": 81,
+   "angle": 0
+  },
+  {
+   "i": 5,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.2,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Low angle interior shot from inside the hollow diwan box showing a trapped man calling.",
+   "staging": {
+    "people": {
+     "কানু": {
+      "where": "on_floor",
+      "posture": "squat",
+      "holds": "phone"
+     }
+    },
+    "light": "none",
+    "shelter": true
+   },
+   "show": [
+    "carved wooden diwan cavity",
+    "mobile phone inside dark box"
+   ],
+   "variant": 93,
+   "angle": 0
+  },
+  {
+   "i": 6,
+   "world": "ghar",
+   "room": "kitchen",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.3,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot of the kitchen turning into the living room as chili powder is brought out.",
+   "staging": {
+    "people": {
+     "মিনতিদেবী": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "basket"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "three spoons of red chili powder",
+    "wooden diwan with cushion"
+   ],
+   "variant": 22,
+   "angle": 0
+  },
+  {
+   "i": 7,
+   "world": "zamindar_bari",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.4,
+   "weather": "fog",
+   "setpiece": "",
+   "shot_style": "calm",
+   "camera": "Medium wide shot outside the locked iron gate in the foggy winter night.",
+   "staging": {
+    "people": {
+     "সমন": {
+      "where": "roadside",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": false
+   },
+   "show": [
+    "locked iron gate with winter fog",
+    "front porch"
+   ],
+   "variant": 46,
+   "angle": 0
+  },
+  {
+   "i": 8,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.5,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Close-up of the diwan lid opening to reveal Kanu holding a sweet plate.",
+   "staging": {
+    "people": {
+     "হরধনবাবু": {
+      "where": "on_floor",
+      "posture": "stand",
+      "holds": "stick"
+     },
+     "কানু": {
+      "where": "on_floor",
+      "posture": "sit",
+      "holds": "basket"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "wooden diwan lid lifted open",
+    "clay plate with sandesh sweets",
+    "wooden bat"
+   ],
+   "variant": 93,
+   "angle": 0
+  },
+  {
+   "i": 9,
+   "world": "ghar",
+   "room": "hall",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 2.6,
+   "weather": "clear",
+   "setpiece": "",
+   "shot_style": "comic",
+   "camera": "Medium shot near the front door as Kanu hands over the brass keys.",
+   "staging": {
+    "people": {
+     "কানু": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "bag"
+     },
+     "হরধনবাবু": {
+      "where": "doorway",
+      "posture": "stand",
+      "holds": "none"
+     }
+    },
+    "light": "lamp_post",
+    "shelter": true
+   },
+   "show": [
+    "heavy brass keyring with three keys",
+    "front door grill"
+   ],
+   "variant": 96,
+   "angle": 1
+  },
+  {
+   "i": 10,
+   "world": "village_courtyard",
+   "room": "",
+   "exterior": "",
+   "establish": false,
+   "throne": false,
+   "hour": 8.0,
+   "weather": "clear",
+   "setpiece": "sweets",
+   "shot_style": "comic",
+   "camera": "Wide sunny morning shot of Haradhan and Kanu sitting together sharing sweets in the courtyard.",
+   "staging": {
+    "people": {
+     "হরধনবাবু": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": "basket"
+     },
+     "কানু": {
+      "where": "open_ground",
+      "posture": "sit",
+      "holds": ""
+     }
+    },
+    "light": "daylight",
+    "shelter": false
+   },
+   "show": [
+    "bowl of nolen gur payesh",
+    "golden morning sun over winter garden",
+    "unlocked iron gate"
+   ],
+   "variant": 43,
+   "angle": 0
+  }
+ ],
+ "by": "gemini",
+ "key": "3e12547530d66648"
+}

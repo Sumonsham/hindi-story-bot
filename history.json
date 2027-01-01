@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-10-21T02:51+00:00",
-  "lang": "bn",
-  "category": "life",
-  "title": "টুলির বকুলফুল আর একলা দাদু 🌼",
-  "facebook": "2309540206489908",
-  "youtube": "qn7bbqgyg2o",
-  "stats": {
-   "likes": 0,
-   "comments": 0,
-   "views": 1,
-   "length_s": 562,
-   "yt_views": 1,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-12T22:04+00:00"
-  }
- },
- {
   "date": "2026-10-21T08:03+00:00",
   "lang": "hi",
   "category": "fairy",
@@ -6418,11 +6400,11 @@
    "comments": 1,
    "views": 70,
    "length_s": 1033,
-   "yt_views": 69,
+   "yt_views": 70,
    "yt_avg_s": 57,
    "yt_avg_pct": 5.5,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -6463,13 +6445,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 274,
+   "views": 275,
    "length_s": 828,
-   "yt_views": 273,
+   "yt_views": 274,
    "yt_avg_s": 123,
    "yt_avg_pct": 14.9,
    "yt_drop_at": 4,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7035,13 +7017,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 118,
+   "views": 119,
    "length_s": 711,
-   "yt_views": 115,
-   "yt_avg_s": 62,
-   "yt_avg_pct": 8.7,
+   "yt_views": 119,
+   "yt_avg_s": 63,
+   "yt_avg_pct": 8.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7082,13 +7064,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 63,
+   "views": 64,
    "length_s": 458,
    "yt_views": 63,
    "yt_avg_s": 59,
    "yt_avg_pct": 13.0,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -7110,11 +7092,11 @@
    "comments": 0,
    "views": 123,
    "length_s": 6184,
-   "yt_views": 122,
-   "yt_avg_s": 44,
-   "yt_avg_pct": 0.7,
+   "yt_views": 123,
+   "yt_avg_s": 46,
+   "yt_avg_pct": 0.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   }
  },
  {
@@ -7492,13 +7474,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 202,
+   "views": 208,
    "length_s": 847,
-   "yt_views": 191,
-   "yt_avg_s": 56,
-   "yt_avg_pct": 6.7,
-   "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "yt_views": 208,
+   "yt_analytics_wait": true,
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7540,11 +7520,11 @@
    "comments": 1,
    "views": 129,
    "length_s": 792,
-   "yt_views": 126,
+   "yt_views": 129,
    "yt_avg_s": 80,
-   "yt_avg_pct": 10.1,
+   "yt_avg_pct": 10.2,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7928,13 +7908,13 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 89,
+   "views": 105,
    "length_s": 833,
-   "yt_views": 73,
+   "yt_views": 90,
    "yt_avg_s": 49,
    "yt_avg_pct": 5.9,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T19:35+00:00"
+   "checked": "2027-01-01T19:35+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8397,6 +8377,13 @@
    "views_before": 0,
    "at": "2026-12-30T07:34+00:00",
    "thumb": true
+  },
+  "second_chance": {
+   "day": "2027-01-02",
+   "old": "কুয়াশা হাসপাতালে অলৌকিক নার্স | EP ১৪৮ | শীতের গোপন রহস্য ❄️👻",
+   "new": "কুয়াশার রাতে হাসপাতালের অলৌকিক নার্স | EP ১৪৮ | শীতের রহস্য",
+   "views_then": 0,
+   "ok": true
   }
  },
  {
@@ -8438,7 +8425,8 @@
   "title_test": {
    "result": "kept",
    "views": 66
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-29T21:21+00:00",
@@ -8484,7 +8472,8 @@
   "title_test": {
    "result": "kept",
    "views": 51
-  }
+  },
+  "hook_done": true
  },
  {
   "date": "2026-12-30T00:53+00:00",
@@ -8706,6 +8695,10 @@
    "yt_views": 19,
    "yt_analytics_wait": true,
    "checked": "2027-01-01T07:33+00:00"
+  },
+  "title_test": {
+   "result": "kept",
+   "views": 95
   }
  },
  {
@@ -8744,6 +8737,15 @@
   "riddle": {
    "q": "শীতকালে গাছে ঝোলে মাটির হাঁড়ি, মিষ্টি রস দেয় কিন্তু নেই কোনো গাড়ি! বলো তো কী?",
    "a": "খেজুরের রস (নলেন গুড়)"
+  },
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 33,
+   "length_s": 850,
+   "yt_views": 33,
+   "yt_analytics_wait": true,
+   "checked": "2027-01-01T19:35+00:00"
   }
  },
  {
@@ -8807,5 +8809,54 @@
   "fb_reel": "1467916435518674",
   "fb_story": "1588198346473750",
   "yt_short": "WJCmQBkrp_E"
+ },
+ {
+  "date": "2027-01-01T21:04+00:00",
+  "lang": "bn",
+  "slot": "2027-01-02@7",
+  "pending_comments": [
+   {
+    "id": "2428235437979891",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1719550406469178"
+   },
+   {
+    "id": "1702525144901385",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1719550406469178"
+   },
+   {
+    "id": "1719550406469178",
+    "text": "আপনাদের ঘরেও কি কখনো এমন চাবি হারিয়ে যাওয়ার মজার ঘটনা ঘটেছে? কমেন্টে জানান! 🔐\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2428235437979891",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1719550406469178"
+   }
+  ],
+  "pub_off": 0,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "লকড ইন! রাতের সোফায় চোর না বন্ধু?",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "নলেন গুড়ের খাতা খুঁজতে"
+  },
+  "hook_style": "sound",
+  "shape": "rivals",
+  "moral": "অহংকার ও লড়াই দিয়ে নয়, ক্ষমার মিষ্টতা দিয়েই বিরোধীকে সবচেয়ে ভালো বন্ধু বানানো যায়।",
+  "title_b": "বন্ধ ঘরে কে? শীতের রাতের অলৌকিক চোর! ❄️🏏",
+  "question_post": null,
+  "facebook": "1719550406469178",
+  "youtube": "ECbkrhd0rxU",
+  "fb_reel": "2428235437979891",
+  "fb_story": "1806188740482268",
+  "fb_reel2": "1702525144901385",
+  "coloring": "122144844896735948"
  }
 ]

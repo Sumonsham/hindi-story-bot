@@ -1,12 +1,5 @@
 [
  {
-  "at": "2026-12-27T22:00",
-  "kind": "children's cartoon",
-  "score": 9.0,
-  "faults": {},
-  "notes": []
- },
- {
   "at": "2026-12-28T01:16",
   "kind": "children's cartoon",
   "score": 10.0,
@@ -114,5 +107,12 @@
    "Background shows building window instead of misty bamboo grove",
    "Interior shed background shown instead of fairground stage"
   ]
+ },
+ {
+  "at": "2027-01-01T20:58",
+  "kind": "children's cartoon",
+  "score": 9.0,
+  "faults": {},
+  "notes": []
  }
 ]

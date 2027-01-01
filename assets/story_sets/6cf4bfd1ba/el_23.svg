@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style: Stone Threshold at Night -->
+  <g id="stone-threshold">
+    <!-- Ground / Mud base extending to bottom edges -->
+    <path d="M 0 330 Q 120 320 200 325 Q 280 320 400 330 L 400 400 L 0 400 Z" fill="#0B382F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Muddy ground cel-shading -->
+    <path d="M 0 365 Q 150 355 200 360 Q 300 355 400 365 L 400 400 L 0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Small side moss patches / vegetation flanking the doorstep -->
+    <path d="M 15 365 C 10 345, 30 335, 45 350 C 55 340, 75 350, 70 370 Z" fill="#0B382F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 330 370 C 325 350, 345 340, 360 355 C 370 345, 390 355, 385 375 Z" fill="#0B382F" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main Stone Slab (Shil / Badhano) - Base / Front Face -->
+    <path d="M 50 350 L 350 350 L 370 400 L 30 400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    
+    <!-- Front Face Cel-Shading -->
+    <path d="M 35 390 L 365 390 L 370 400 L 30 400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Main Stone Slab - Top Surface (Perspective Flat Slab) -->
+    <path d="M 60 260 L 340 260 L 350 350 L 50 350 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Top Surface Highlight / Texture block 1 (Weathered stone look) -->
+    <path d="M 80 275 L 180 275 L 175 335 L 75 335 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Top Surface Texture block 2 -->
+    <path d="M 205 275 L 320 275 L 325 335 L 200 335 Z" fill="#64483a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Center crack / detail line on stone -->
+    <path d="M 190 260 L 185 300 L 195 350" fill="none" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Moonlight reflection on the wet/smooth stone surface -->
+    <path d="M 90 285 L 160 285 L 155 295 L 85 295 Z" fill="#00BFFF" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 220 285 L 290 285 L 285 295 L 215 295 Z" fill="#00BFFF" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Traditional Bengali Alpana / Chalk floor motif accent on the threshold (Simplified auspicious curved lines) -->
+    <path d="M 175 305 Q 190 295 205 305 Q 190 315 175 305 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="190" cy="305" r="4" fill="#00BFFF" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

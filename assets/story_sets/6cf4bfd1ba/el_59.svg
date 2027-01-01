@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="freshly-swept-courtyard">
+    {/* Base Earth / Mud Floor */}
+    <path d="M 0,220 Q 200,200 400,220 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="6" />
+    <path d="M 0,250 Q 200,230 400,250 L 400,400 L 0,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    {/* Freshly sprinkled wet patches (darker smooth mud shapes) */}
+    <path d="M 80,280 C 130,270 220,290 280,270 C 340,250 360,320 320,360 C 280,400 120,400 90,360 C 60,320 30,290 80,280 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <path d="M 120,310 C 160,300 220,310 240,330 C 260,350 220,380 180,370 C 140,360 100,320 120,310 Z" fill="#27AE60" stroke="#1b1410" stroke-width="4" />
+
+    {/* Traditional Alpona / Rangoli curved decorative dust line (auspicious swirls) */}
+    <path d="M 150,330 Q 200,310 250,330 Q 280,340 300,320" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round" />
+    <path d="M 170,350 Q 200,335 230,350" fill="none" stroke="#cdb592" stroke-width="5" stroke-linecap="round" />
+    <circle cx="200" cy="325" r="8" fill="#cdb592" stroke="#1b1410" stroke-width="4" />
+
+    {/* Swept broom lines texture on the ground */}
+    <path d="M 50,390 Q 150,340 200,390" fill="none" stroke="#523e30" stroke-width="4" stroke-linecap="round" />
+    <path d="M 90,395 Q 180,355 270,395" fill="none" stroke="#523e30" stroke-width="4" stroke-linecap="round" />
+    <path d="M 130,398 Q 230,365 330,398" fill="none" stroke="#523e30" stroke-width="4" stroke-linecap="round" />
+
+    {/* Droplets of water sparkling on the floor */}
+    <circle cx="110" cy="300" r="5" fill="#F1C40F" stroke="#1b1410" stroke-width="4" />
+    <circle cx="290" cy="310" r="6" fill="#F1C40F" stroke="#1b1410" stroke-width="4" />
+    <circle cx="210" cy="360" r="4" fill="#F1C40F" stroke="#1b1410" stroke-width="4" />
+
+    {/* Terracotta edge / plinth of the rural house (Uthun/Basement wall) */}
+    <path d="M 0,160 L 400,160 L 400,220 L 0,220 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" />
+    <path d="M 0,175 L 400,175" fill="none" stroke="#1b1410" stroke-width="5" />
+    <path d="M 0,205 L 400,205" fill="none" stroke="#1b1410" stroke-width="5" />
+
+    {/* Bricks / Mud wall segments */}
+    <line x1="80" y1="160" x2="80" y2="175" stroke="#1b1410" stroke-width="5" />
+    <line x1="160" y1="160" x2="160" y2="175" stroke="#1b1410" stroke-width="5" />
+    <line x1="240" y1="160" x2="240" y2="175" stroke="#1b1410" stroke-width="5" />
+    <line x1="320" y1="160" x2="320" y2="175" stroke="#1b1410" stroke-width="5" />
+
+    <line x1="40" y1="175" x2="40" y2="205" stroke="#1b1410" stroke-width="5" />
+    <line x1="120" y1="175" x2="120" y2="205" stroke="#1b1410" stroke-width="5" />
+    <line x1="200" y1="175" x2="200" y2="205" stroke="#1b1410" stroke-width="5" />
+    <line x1="280" y1="175" x2="280" y2="205" stroke="#1b1410" stroke-width="5" />
+    <line x1="360" y1="175" x2="360" y2="205" stroke="#1b1410" stroke-width="5" />
+
+    <line x1="80" y1="205" x2="80" y2="220" stroke="#1b1410" stroke-width="5" />
+    <line x1="160" y1="205" x2="160" y2="220" stroke="#1b1410" stroke-width="5" />
+    <line x1="240" y1="205" x2="240" y2="220" stroke="#1b1410" stroke-width="5" />
+    <line x1="320" y1="205" x2="320" y2="220" stroke="#1b1410" stroke-width="5" />
+
+    {/* Tulsi Mancha / Plant base corner structure in lower left */}
+    <path d="M 0,220 L 70,220 L 70,270 L 0,270 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" />
+    <path d="M -10,210 L 80,210 L 80,225 L -10,225 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" />
+
+    {/* Fallen green leaves on the freshly swept courtyard (individual shapes) */}
+    <path d="M 310,250 C 330,240 340,260 320,270 Z" fill="#27AE60" stroke="#1b1410" stroke-width="4" />
+    <path d="M 60,340 C 80,330 90,350 70,360 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" />
+    <path d="M 230,380 C 250,375 260,395 240,400 Z" fill="#27AE60" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

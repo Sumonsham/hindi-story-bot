@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bg-cottage">
+    <!-- Base Ground -->
+    <path d="M 0 370 Q 200 350 400 370 L 400 400 L 0 400 Z" fill="#27AE60" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Ground foreground shade -->
+    <path d="M 0 385 Q 200 370 400 385 L 400 400 L 0 400 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Bush left -->
+    <circle cx="60" cy="360" r="35" fill="#27AE60" stroke="#1b1410" stroke-width="5" />
+    <circle cx="40" cy="370" r="25" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+    <!-- Bush right -->
+    <circle cx="340" cy="355" r="40" fill="#27AE60" stroke="#1b1410" stroke-width="5" />
+    <circle cx="370" cy="370" r="28" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Main Mud Wall Structure -->
+    <path d="M 80 230 L 320 230 L 320 375 L 80 375 Z" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Wall right side shadow / texture -->
+    <path d="M 280 230 L 320 230 L 320 375 L 280 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wooden Door -->
+    <path d="M 140 280 L 185 280 L 185 375 L 140 375 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Door Planks & Details -->
+    <line x1="162" y1="280" x2="162" y2="375" stroke="#1b1410" stroke-width="4" />
+    <circle cx="175" cy="330" r="4" fill="#1b1410" />
+
+    <!-- Window (Gharai / Roshanadan) -->
+    <path d="M 230 270 L 270 270 L 270 320 L 230 320 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <line x1="250" y1="270" x2="250" y2="320" stroke="#1b1410" stroke-width="4" />
+    <line x1="230" y1="295" x2="270" y2="295" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Thatched Roof Overhang (Eaves) Support Beams -->
+    <line x1="70" y1="225" x2="90" y2="235" stroke="#1b1410" stroke-width="5" />
+    <line x1="330" y1="225" x2="310" y2="235" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Thatched Roof - Main Straw Body (Fresh Yellow Straw) -->
+    <path d="M 50 215 L 200 110 L 350 215 Z" fill="#F1C40F" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Roof Lower Shadow Layer (Cel-shade) -->
+    <path d="M 60 215 L 200 135 L 340 215 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 50 215 L 350 215 L 360 235 L 40 235 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Thatch Texture Lines & Tufts (Rich Straw Detail) -->
+    <path d="M 70 215 L 80 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 95 210 L 105 233" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 120 205 L 132 232" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 145 200 L 155 230" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 170 195 L 180 228" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 200 190 L 200 225" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 230 195 L 220 228" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 255 200 L 245 230" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 280 205 L 268 232" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 305 210 L 295 233" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 330 215 L 320 235" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Roof Ridge Top Binding / Finish -->
+    <path d="M 180 115 L 220 115 L 210 125 L 190 125 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Additional Thatch Texture Higher Up -->
+    <path d="M 120 165 L 130 185" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 150 145 L 158 165" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 250 145 L 242 165" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 280 165 L 270 185" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+  </g>
+</svg>

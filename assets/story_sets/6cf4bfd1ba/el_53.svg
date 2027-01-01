@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="bengali-rooftop-edge">
+    <!-- Base structural wall/eaves support -->
+    <path d="M40,320 L360,320 L360,400 L40,400 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Wall cel-shade/shadow side -->
+    <path d="M310,320 L360,320 L360,400 L310,400 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wooden rafter beams underneath roof edge -->
+    <path d="M70,320 L85,290 L105,290 L90,320 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M140,320 L155,290 L175,290 L160,320 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M210,320 L225,290 L245,290 L230,320 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M280,320 L295,290 L315,290 L300,320 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Main sloping roof structure base -->
+    <path d="M20,290 L380,290 L360,140 L40,140 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Roof shadow/cel-shade panel -->
+    <path d="M200,290 L380,290 L360,140 L270,140 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Terracotta / Clay Tiles (Rows of overlapping curved shapes) -->
+    <!-- Row 1 (Bottom) -->
+    <path d="M25,290 Q32,275 45,290 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M45,290 Q52,275 65,290 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M65,290 Q72,275 85,290 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M85,290 Q92,275 105,290 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M105,290 Q112,275 125,290 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M125,290 Q132,275 145,290 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M145,290 Q152,275 165,290 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M165,290 Q172,275 185,290 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M185,290 Q192,275 205,290 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M205,290 Q212,275 225,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M225,290 Q232,275 245,290 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <path d="M245,290 Q252,275 265,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M265,290 Q272,275 285,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M285,290 Q292,275 305,290 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <path d="M305,290 Q312,275 325,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M325,290 Q332,275 345,290 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M345,290 Q352,275 365,290 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Row 2 (Middle-Lower) -->
+    <path d="M35,240 Q43,225 55,240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M55,240 Q63,225 75,240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M75,240 Q83,225 95,240 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M95,240 Q103,225 115,240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M115,240 Q123,225 135,240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M135,240 Q143,225 155,240 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M155,240 Q163,225 175,240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M175,240 Q183,225 195,240 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M195,240 Q203,225 215,240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M215,240 Q223,225 235,240 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <path d="M235,240 Q243,225 255,240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M255,240 Q263,225 275,240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M275,240 Q283,225 295,240 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <path d="M295,240 Q303,225 315,240 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M315,240 Q323,225 335,240 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Row 3 (Middle-Upper) -->
+    <path d="M45,190 Q53,175 65,190 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M65,190 Q73,175 85,190 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M85,190 Q93,175 105,190 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M105,190 Q113,175 125,190 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M125,190 Q133,175 145,190 Z" fill="#FEF9E7" stroke="#1b1410" stroke-width="4" />
+    <path d="M145,190 Q153,175 165,190 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M165,190 Q173,175 185,190 Z" fill="#b0906c" stroke="#1b1410" stroke-width="4" />
+    <path d="M185,190 Q193,175 205,190 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M205,190 Q213,175 225,190 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <path d="M225,190 Q233,175 245,190 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M245,190 Q253,175 265,190 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M265,190 Q273,175 285,190 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+    <path d="M285,190 Q293,175 305,190 Z" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <path d="M305,190 Q313,175 325,190 Z" fill="#5e4636" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Moss / Tropical Foliage overlapping the roof edge (Classic Bengali village aesthetic) -->
+    <path d="M15,310 Q30,280 50,315 Q70,270 95,310 Q110,285 130,315 Z" fill="#2ECC71" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M30,310 Q45,290 60,315 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+    <path d="M80,315 Q95,285 115,315 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Hanging tropical vine/leaves on the right side -->
+    <path d="M330,310 Q350,290 345,330 Q365,310 380,350 Q360,370 340,340 Z" fill="#2ECC71" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M350,325 Q365,315 360,345 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Additional vibrant tropical leaf cluster climbing up the roof -->
+    <path d="M280,295 Q300,260 270,240 Q290,220 265,200 Q290,185 270,165 Z" fill="#2ECC71" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M280,265 Q295,245 275,230 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

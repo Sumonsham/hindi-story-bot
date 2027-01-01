@@ -1,0 +1,131 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "village barn rooftop and yard",
+   "hour": 23.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 2,
+   "place": "family courtyard around clay mud stove",
+   "hour": 23.5,
+   "weather": "fog",
+   "file": "set_02.jpg"
+  },
+  {
+   "scene": 3,
+   "place": "corner of courtyard near ancient jamrul tree",
+   "hour": 23.8,
+   "weather": "fog",
+   "file": "set_03.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "courtyard fireplace",
+   "hour": 0.0,
+   "weather": "fog",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "courtyard porch steps",
+   "hour": 0.5,
+   "weather": "fog",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "front porch of the house",
+   "hour": 1.0,
+   "weather": "fog",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "front courtyard by mud fireplace",
+   "hour": 1.2,
+   "weather": "fog",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "front courtyard near stove",
+   "hour": 1.4,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "courtyard steps near mud stove",
+   "hour": 1.6,
+   "weather": "fog",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "front courtyard center",
+   "hour": 1.8,
+   "weather": "fog",
+   "file": "set_10.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "courtyard center",
+   "hour": 2.0,
+   "weather": "fog",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "courtyard center by fire",
+   "hour": 2.3,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 13,
+   "place": "courtyard center",
+   "hour": 2.6,
+   "weather": "clear",
+   "file": "set_13.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "courtyard looking towards sky",
+   "hour": 5.0,
+   "weather": "fog",
+   "file": "set_14.jpg"
+  },
+  {
+   "scene": 15,
+   "place": "village morning courtyard",
+   "hour": 7.0,
+   "weather": "clear",
+   "file": "set_15.jpg"
+  },
+  {
+   "scene": 16,
+   "place": "village courtyard steps in morning sunlight",
+   "hour": 7.5,
+   "weather": "clear",
+   "file": "set_16.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 19,
+  "procedural": 45
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/6cf4bfd1ba",
+ "vehicles": [
+  "tractor",
+  "bullock cart"
+ ],
+ "props": [
+  "hurricane lantern",
+  "dried rose"
+ ],
+ "reference": true
+}

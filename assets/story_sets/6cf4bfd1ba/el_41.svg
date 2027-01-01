@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali 2D TV Cartoon Style Wooden Bullock Cart Wheel at Night -->
+  <g id="bullock-cart-wheel-scene">
+    
+    <!-- WALL BACKGROUND -->
+    <!-- Base wall -->
+    <rect x="40" y="40" width="320" height="360" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+    <!-- Wall highlight tone (cel-shading) -->
+    <polygon points="40,40 200,40 200,400 40,400" fill="#229954" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Brick texture lines on wall -->
+    <line x1="40" y1="90" x2="200" y2="90" stroke="#1b1410" stroke-width="4" />
+    <line x1="40" y1="140" x2="200" y2="140" stroke="#1b1410" stroke-width="4" />
+    <line x1="40" y1="190" x2="200" y2="190" stroke="#1b1410" stroke-width="4" />
+    <line x1="40" y1="240" x2="200" y2="240" stroke="#1b1410" stroke-width="4" />
+    <line x1="40" y1="290" x2="200" y2="290" stroke="#1b1410" stroke-width="4" />
+    <line x1="40" y1="340" x2="200" y2="340" stroke="#1b1410" stroke-width="4" />
+    
+    <line x1="200" y1="115" x2="360" y2="115" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="165" x2="360" y2="165" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="215" x2="360" y2="215" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="265" x2="360" y2="265" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="315" x2="360" y2="315" stroke="#1b1410" stroke-width="4" />
+    <line x1="200" y1="365" x2="360" y2="365" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Night glow / Moonlight patch on wall -->
+    <circle cx="280" cy="120" r="50" fill="#F39C12" opacity="0.25" />
+
+    <!-- GROUND -->
+    <polygon points="0,370 400,370 400,400 0,400" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+    <!-- Ground highlight -->
+    <polygon points="0,370 400,370 400,385 0,385" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+
+    <!-- LEANING BULLOCK CART WHEEL (Perspective transformed / Elliptical projection leaning against wall) -->
+    <!-- Center of wheel in this projection: approx (210, 220) -->
+    <g transform="translate(210, 220) rotate(-15)">
+
+      <!-- Drop shadow of the wheel on wall/floor -->
+      <ellipse cx="10" cy="15" rx="132" ry="132" fill="#1b1410" opacity="0.4" />
+
+      <!-- OUTER IRON RIM -->
+      <ellipse cx="0" cy="0" rx="130" ry="130" fill="none" stroke="#1b1410" stroke-width="12" />
+      <ellipse cx="0" cy="0" rx="130" ry="130" fill="none" stroke="#64483a" stroke-width="6" />
+
+      <!-- INNER WOODEN FELLOES (BODY OF THE WHEEL) -->
+      <circle cx="0" cy="0" r="122" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+      <!-- Inner hollow area -->
+      <circle cx="0" cy="0" r="90" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+
+      <!-- WOODEN SPOKES (Pairs forming traditional cart wheel structure) -->
+      <!-- Spoke 1 -->
+      <polygon points="-8,-8 8,-8 100,-15 80,-25" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 2 -->
+      <polygon points="-8,-8 8,-8 100,15 80,25" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 3 -->
+      <polygon points="-8,-8 -8,8 15,100 25,80" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 4 -->
+      <polygon points="-8,-8 -8,8 -15,100 -25,80" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 5 -->
+      <polygon points="-8,-8 8,-8 -100,15 -80,25" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 6 -->
+      <polygon points="-8,-8 8,-8 -100,-15 -80,-25" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 7 -->
+      <polygon points="-8,-8 -8,8 15,-100 25,-80" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+      <!-- Spoke 8 -->
+      <polygon points="-8,-8 -8,8 -15,-100 -25,-80" fill="#64483a" stroke="#1b1410" stroke-width="4" />
+
+      <!-- Additional cel-shade accents on spokes -->
+      <polygon points="0,0 6,-6 90,-12 75,-20" fill="#5a4232" opacity="0.5" />
+      <polygon points="0,0 6,6 15,90 20,75" fill="#5a4232" opacity="0.5" />
+
+      <!-- CENTRAL HUB (NABI) -->
+      <circle cx="0" cy="0" r="28" fill="#5a4232" stroke="#1b1410" stroke-width="5" />
+      <circle cx="0" cy="0" r="20" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+      <!-- Axle hole -->
+      <circle cx="0" cy="0" r="8" fill="#1b1410" stroke="#1b1410" stroke-width="2" />
+      
+      <!-- Iron bands / bolts on hub -->
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1b1410" stroke-width="3" stroke-dasharray="6,4" />
+
+    </g>
+
+    <!-- FOREGROUND PROPS / DETAILS -->
+    <!-- Small straw bundle / hay pile on the floor near the wheel base -->
+    <path d="M 60,400 Q 80,360 110,365 Q 130,370 150,400 Z" fill="#F39C12" stroke="#1b1410" stroke-width="5" />
+    <path d="M 80,400 Q 95,370 120,375 Q 135,380 145,400 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" />
+    <!-- Hay texture strokes -->
+    <line x1="90" y1="400" x2="85" y2="375" stroke="#1b1410" stroke-width="3" />
+    <line x1="105" y1="400" x2="110" y2="370" stroke="#1b1410" stroke-width="3" />
+    <line x1="120" y1="400" x2="130" y2="378" stroke="#1b1410" stroke-width="3" />
+
+    <!-- A small leafy climber plant creeping up the base of the wall -->
+    <path d="M 20,400 Q 25,370 15,340 Q 30,320 20,290" fill="none" stroke="#1b1410" stroke-width="5" />
+    
+    <!-- Leaves (drawn as separate distinct shapes) -->
+    <path d="M 15,340 Q 5,335 10,325 Q 20,330 15,340 Z" fill="#229954" stroke="#1b1410" stroke-width="4" />
+    <path d="M 15,340 Q 25,335 22,325 Q 12,330 15,340 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M 20,290 Q 10,285 15,275 Q 25,280 20,290 Z" fill="#229954" stroke="#1b1410" stroke-width="4" />
+    <path d="M 20,290 Q 32,285 28,272 Q 18,278 20,290 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M 22,370 Q 10,365 14,355 Q 26,360 22,370 Z" fill="#229954" stroke="#1b1410" stroke-width="4" />
+
+  </g>
+</svg>

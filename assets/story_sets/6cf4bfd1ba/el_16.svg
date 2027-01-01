@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Rural Mud Hut Wall with Hanging Jute Bags (Bengali 2D Cartoon Style - Night) -->
+  <g id="hut-wall-scene">
+    
+    <!-- Base Mud Wall -->
+    <path d="M 40,400 L 40,120 Q 200,90 360,120 L 360,400 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Cel-shade shadow on wall -->
+    <path d="M 40,400 L 40,120 Q 200,90 360,120 L 360,400 Z" fill="#3e2b1f" opacity="0.4" stroke="none"/>
+    <!-- Wall texture patches (sunken plaster/mud repairs) -->
+    <path d="M 70,250 Q 90,240 110,260 Q 95,290 70,250 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 270,300 Q 300,280 320,310 Q 290,340 270,300 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 160,180 Q 200,170 230,190 Q 210,220 160,180 Z" fill="#7a6650" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Bamboo Beam Structure (Horizontal & Vertical supports) -->
+    <!-- Vertical bamboo post left -->
+    <rect x="55" y="110" width="24" height="290" fill="#64483a" stroke="#1b1410" stroke-width="5" rx="4"/>
+    <line x1="61" y1="110" x2="61" y2="400" stroke="#1b1410" stroke-width="3"/>
+    <!-- Vertical bamboo post right -->
+    <rect x="320" y="110" width="24" height="290" fill="#64483a" stroke="#1b1410" stroke-width="5" rx="4"/>
+    <line x1="326" y1="110" x2="326" y2="400" stroke="#1b1410" stroke-width="3"/>
+    <!-- Horizontal main lintel beam -->
+    <rect x="35" y="115" width="330" height="22" fill="#64483a" stroke="#1b1410" stroke-width="5" rx="3"/>
+    <line x1="35" y1="123" x2="365" y2="123" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Thatch Roof Eaves (Overhang at top) -->
+    <path d="M 25,120 Q 200,75 375,120 L 360,95 Q 200,50 40,95 Z" fill="#284c3a" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Thatch individual strokes/strands -->
+    <path d="M 40,115 L 35,95" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 70,113 L 68,92" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 100,111 L 102,90" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 130,110 L 132,88" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 160,109 L 165,88" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 190,109 L 192,87" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 220,109 L 218,87" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 250,110 L 253,88" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 280,111 L 278,90" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 310,113 L 312,92" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 340,115 L 345,95" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Hanging Jute Bags (Gosta/Bosta - Grain sacks) -->
+    <!-- Wooden peg / hook left -->
+    <path d="M 115,145 L 95,155 L 115,165 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Jute Bag 1 (hanging left) -->
+    <path d="M 95,155 Q 80,170 85,230 Q 90,260 115,255 Q 140,260 145,230 Q 150,170 135,155 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade on Bag 1 -->
+    <path d="M 95,155 Q 80,170 85,230 Q 90,260 115,255 L 115,155 Z" fill="#5a4232" opacity="0.5" stroke="none"/>
+    <!-- Tie string around Bag 1 -->
+    <path d="M 96,163 Q 115,172 134,163" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 96,169 Q 115,178 134,169" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <!-- Texture X stitches on Bag 1 -->
+    <line x1="105" y1="190" x2="125" y2="210" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="125" y1="190" x2="105" y2="210" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Wooden peg / hook right -->
+    <path d="M 285,145 L 305,155 L 285,165 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Jute Bag 2 (hanging right - slightly overlapping) -->
+    <path d="M 265,165 Q 250,180 255,240 Q 260,275 285,270 Q 310,275 315,240 Q 320,180 305,165 Z" fill="#7a6650" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cel-shade on Bag 2 -->
+    <path d="M 265,165 Q 250,180 255,240 Q 260,275 285,270 L 285,165 Z" fill="#5a4232" opacity="0.5" stroke="none"/>
+    <!-- Tie string around Bag 2 -->
+    <path d="M 266,173 Q 285,182 304,173" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 266,179 Q 285,188 304,179" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <!-- Texture lines on Bag 2 -->
+    <line x1="275" y1="205" x2="295" y2="225" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <line x1="295" y1="205" x2="275" y2="225" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Night Lantern / Kerosene Lamp hanging in center casting warm glow -->
+    <!-- Hanging wire -->
+    <line x1="200" y1="137" x2="200" y2="175" stroke="#1b1410" stroke-width="4"/>
+    <!-- Lamp top handle -->
+    <path d="M 188,175 Q 200,163 212,175" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <!-- Lamp body (Glass chimney & base) -->
+    <path d="M 188,175 L 212,175 L 218,205 Q 200,215 182,205 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="190" y="205" width="20" height="12" fill="#64483a" stroke="#1b1410" stroke-width="4" rx="2"/>
+    <!-- Lantern Warm Orange Flame/Glow -->
+    <circle cx="200" cy="192" r="8" fill="#FFA500" stroke="#1b1410" stroke-width="3"/>
+    
+    <!-- Ambient Night Glow Overlay on Wall from Lantern -->
+    <path d="M 150,170 Q 200,160 250,170 Q 270,220 250,260 Q 200,280 150,260 Q 130,220 150,170 Z" fill="#FFA500" opacity="0.2" stroke="none"/>
+
+    <!-- Overhanging Tropical Foliage (Banana/Arum leaves framing top corners) -->
+    <!-- Left Leaf -->
+    <path d="M 40,120 Q 20,80 0,90 Q 20,120 40,135 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 40,120 Q 20,100 0,90" fill="none" stroke="#1b1410" stroke-width="3"/>
+    <!-- Right Leaf -->
+    <path d="M 360,120 Q 380,80 400,90 Q 380,120 360,135 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 360,120 Q 380,100 400,90" fill="none" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Ground base tufts of grass (Touch bottom y=400) -->
+    <path d="M 40,400 L 45,375 L 55,400 L 65,370 L 75,400" fill="#228B22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 120,400 L 128,372 L 138,400 L 148,368 L 158,400" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 230,400 L 238,370 L 248,400 L 258,372 L 268,400" fill="#228B22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 320,400 L 328,375 L 338,400 L 348,370 L 360,400" fill="#284c3a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+  </g>
+</svg>

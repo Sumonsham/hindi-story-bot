@@ -1,0 +1,83 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 1,
+   "place": "Gouranga's small frosty courtyard in peak winter morning fog",
+   "hour": 7.0,
+   "weather": "fog",
+   "file": "set_01.jpg"
+  },
+  {
+   "scene": 4,
+   "place": "Under the tall neighborhood jamrul tree with 3 wooden crates below",
+   "hour": 10.0,
+   "weather": "clear",
+   "file": "set_04.jpg"
+  },
+  {
+   "scene": 5,
+   "place": "Nimai carpenter's outdoor workshop with 3 long wooden planks and 3 bamboo poles stacked",
+   "hour": 11.0,
+   "weather": "clear",
+   "file": "set_05.jpg"
+  },
+  {
+   "scene": 6,
+   "place": "Shambu's open barber stall under a banyan tree with 3 brass shaving bowls on a bench",
+   "hour": 11.5,
+   "weather": "clear",
+   "file": "set_06.jpg"
+  },
+  {
+   "scene": 7,
+   "place": "Gouranga's sunny courtyard porch with 3 woven yarn baskets on floor",
+   "hour": 12.0,
+   "weather": "clear",
+   "file": "set_07.jpg"
+  },
+  {
+   "scene": 8,
+   "place": "Nimai's workshop path with 3 tall stacked bamboos ready",
+   "hour": 12.5,
+   "weather": "clear",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 9,
+   "place": "Under the tall jamrul tree with bright golden sunbeams streaming through leaves",
+   "hour": 13.0,
+   "weather": "clear",
+   "file": "set_09.jpg"
+  },
+  {
+   "scene": 11,
+   "place": "Outside the boundary wall under bright afternoon sun with 3 brass mirrors lying near courtyard wall",
+   "hour": 14.0,
+   "weather": "clear",
+   "file": "set_11.jpg"
+  },
+  {
+   "scene": 12,
+   "place": "Boundary wall with 3 shining brass plates bouncing bright gold light beams into upper window",
+   "hour": 14.5,
+   "weather": "clear",
+   "file": "set_12.jpg"
+  },
+  {
+   "scene": 14,
+   "place": "Gouranga's cozy courtyard porch lit by warm evening sunset glow with 3 bowls of hot nolen gur pithe",
+   "hour": 17.5,
+   "weather": "clear",
+   "file": "set_14.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 3,
+  "procedural": 5
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/3ae056a494",
+ "vehicles": [],
+ "props": [],
+ "reference": true
+}

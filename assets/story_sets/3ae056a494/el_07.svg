@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="thatched-hut">
+    <!-- Base ground/mud floor -->
+    <polygon points="60,400 340,400 350,330 50,330" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Mud floor shadow/dark tone -->
+    <polygon points="60,400 340,400 330,370 70,370" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Hut Walls -->
+    <polygon points="90,330 310,330 310,210 90,210" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Wall dark cel-shade side -->
+    <polygon points="260,330 310,330 310,210 280,210" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Wooden Door -->
+    <polygon points="125,330 175,330 175,235 125,235" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="150" y1="235" x2="150" y2="330" stroke="#1b1410" stroke-width="5"/>
+    <circle cx="163" cy="285" r="4" fill="#1b1410" stroke="#1b1410" stroke-width="2"/>
+
+    <!-- Window -->
+    <polygon points="215,300 255,300 255,250 215,250" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="235" y1="250" x2="235" y2="300" stroke="#1b1410" stroke-width="4"/>
+    <line x1="215" y1="275" x2="255" y2="275" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Main Thatched Roof (Overhangs walls significantly) -->
+    <polygon points="50,225 350,225 200,90" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    
+    <!-- Roof Texture / Thatch Layers (Individual polygon rows for rich cartoon look) -->
+    <polygon points="65,215 335,215 320,185 80,185" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="80,185 320,185 305,155 95,155" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="95,155 305,155 290,125 110,125" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="110,125 290,125 200,95" fill="#fff1c8" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Roof Edge Thatch Fringes (Bunched grass look at bottom) -->
+    <path d="M 50,225 Q 55,240 60,225 Q 65,240 70,225 Q 75,240 80,225 Q 85,240 90,225 Q 95,240 100,225 Q 105,240 110,225 Q 115,240 120,225 Q 125,240 130,225 Q 135,240 140,225 Q 145,240 150,225 Q 155,240 160,225 Q 165,240 170,225 Q 175,240 180,225 Q 185,240 190,225 Q 195,240 200,225 Q 205,240 210,225 Q 215,240 220,225 Q 225,240 230,225 Q 235,240 240,225 Q 245,240 250,225 Q 255,240 260,225 Q 265,240 270,225 Q 275,240 280,225 Q 285,240 290,225 Q 295,240 300,225 Q 305,240 310,225 Q 315,240 320,225 Q 325,240 330,225 Q 335,240 340,225 Q 345,240 350,225" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Banana / Palm Leaves behind hut (adding Bengali village vibe) -->
+    <path d="M 50,150 Q 20,100 10,130 Q 30,170 60,190 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 350,140 Q 380,90 390,120 Q 370,160 340,180 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 330,100 Q 370,50 360,30 Q 330,70 310,120 Z" fill="#6f9a58" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Clay water pitcher (Kalshi) near the wall -->
+    <circle cx="70" cy="325" r="18" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 60,310 Q 70,295 80,310 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+    <ellipse cx="70" cy="320" rx="10" ry="4" fill="#cdb592" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

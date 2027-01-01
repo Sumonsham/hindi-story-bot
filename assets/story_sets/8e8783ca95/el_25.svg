@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g id="scattered-straw">
+    <!-- Base ground patch / earth hint -->
+    <path d="M 20,400 Q 120,380 200,395 Q 300,385 380,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" />
+    <path d="M 50,400 Q 150,388 250,398 Q 330,390 380,400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Loose straw blades - Layer 1 (Back/Darker) -->
+    <path d="M 45,395 Q 70,360 85,355" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 45,395 Q 70,360 85,355" fill="none" stroke="#6e5440" stroke-width="2" stroke-linecap="round" />
+
+    <path d="M 120,398 Q 110,340 100,335" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 120,398 Q 110,340 100,335" fill="none" stroke="#8e5e44" stroke-width="2" stroke-linecap="round" />
+
+    <path d="M 280,390 Q 295,350 310,345" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 280,390 Q 295,350 310,345" fill="none" stroke="#6e5440" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Clump of straw 1 (Left) -->
+    <path d="M 60,395 C 60,395 70,370 65,350 C 62,338 50,320 40,315 C 38,314 42,312 45,315 C 58,325 70,345 75,370 C 80,390 85,398 85,398 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 65,350 C 62,338 50,320 40,315" fill="none" stroke="#8e5e44" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 80,398 C 80,398 95,375 110,360 C 120,350 140,340 150,335 C 153,333 150,338 145,340 C 130,348 110,360 98,380 C 90,392 88,398 88,398 Z" fill="#fafad2" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 110,360 C 120,350 140,340 150,335" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Clump of straw 2 (Center-Right) -->
+    <path d="M 220,400 C 220,400 230,360 225,330 C 221,305 210,285 200,270 C 198,267 202,265 206,270 C 218,285 228,310 232,345 C 236,375 238,400 238,400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 225,330 C 221,305 210,285 200,270" fill="none" stroke="#8e5e44" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M 235,400 C 235,400 250,370 270,350 C 285,335 310,325 325,320 C 328,319 324,323 320,326 C 300,338 275,355 258,380 C 248,395 245,400 245,400 Z" fill="#fafad2" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 270,350 C 285,335 310,325 325,320" fill="none" stroke="#cdb592" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Random individual loose stray straws crossing over -->
+    <!-- Straw 1 -->
+    <path d="M 20,370 Q 150,385 320,350" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 20,370 Q 150,385 320,350" fill="none" stroke="#cdb592" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Straw 2 -->
+    <path d="M 350,380 Q 200,360 80,385" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 350,380 Q 200,360 80,385" fill="none" stroke="#fafad2" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Straw 3 (Bent/broken piece) -->
+    <path d="M 150,390 Q 170,345 160,325 Q 155,315 150,310" fill="none" stroke="#1b1410" stroke-width="6" stroke-linecap="round" />
+    <path d="M 150,390 Q 170,345 160,325 Q 155,315 150,310" fill="none" stroke="#cdb592" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Straw 4 (Small sharp bit) -->
+    <path d="M 300,395 Q 320,370 335,365" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 300,395 Q 320,370 335,365" fill="none" stroke="#8e5e44" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Straw 5 (Flat lying piece) -->
+    <path d="M 110,392 Q 170,385 220,395" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 110,392 Q 170,385 220,395" fill="none" stroke="#fafad2" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Extra tiny bits for texture at the bottom -->
+    <path d="M 180,397 L 195,385" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 260,392 L 275,382" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M 90,390 L 105,378" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Small weed/leaf mixed in (green accent #006400 / #4f7a4a) -->
+    <path d="M 130,400 Q 135,375 125,360 Q 135,375 145,395 Z" fill="#006400" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 125,360 Q 130,378 130,400" fill="none" stroke="#4f7a4a" stroke-width="2" />
+
+    <path d="M 290,400 Q 285,380 270,370 Q 285,382 300,398 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

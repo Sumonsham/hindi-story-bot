@@ -1,23 +1,5 @@
 [
  {
-  "date": "2026-10-20T17:29+00:00",
-  "lang": "hi",
-  "category": "panchatantra",
-  "title": "नेवला और नन्हा बाबू: क्या हुई बड़ी भूल? 🐾",
-  "facebook": "1521933219769839",
-  "youtube": "B1_ft88ts5E",
-  "stats": {
-   "likes": 0,
-   "comments": 0,
-   "views": 0,
-   "length_s": 172,
-   "yt_views": 0,
-   "yt_avg_s": 0,
-   "yt_avg_pct": 0,
-   "checked": "2026-11-12T22:04+00:00"
-  }
- },
- {
   "date": "2026-10-21T02:51+00:00",
   "lang": "bn",
   "category": "life",
@@ -6964,11 +6946,11 @@
    "comments": 1,
    "views": 84,
    "length_s": 639,
-   "yt_views": 79,
-   "yt_avg_s": 56,
-   "yt_avg_pct": 8.8,
+   "yt_views": 84,
+   "yt_avg_s": 55,
+   "yt_avg_pct": 8.7,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T07:33+00:00"
+   "checked": "2027-01-01T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7013,7 +6995,7 @@
    "yt_avg_s": 24,
    "yt_avg_pct": 3.3,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T07:33+00:00"
+   "checked": "2027-01-01T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7174,13 +7156,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 160,
+   "views": 161,
    "length_s": 880,
-   "yt_views": 160,
-   "yt_avg_s": 109,
-   "yt_avg_pct": 12.3,
+   "yt_views": 161,
+   "yt_avg_s": 108,
+   "yt_avg_pct": 12.2,
    "yt_drop_at": 4,
-   "checked": "2026-12-29T07:33+00:00"
+   "checked": "2027-01-01T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -7609,13 +7591,13 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 110,
+   "views": 113,
    "length_s": 784,
-   "yt_views": 108,
-   "yt_avg_s": 54,
-   "yt_avg_pct": 6.9,
+   "yt_views": 110,
+   "yt_avg_s": 53,
+   "yt_avg_pct": 6.8,
    "yt_drop_at": 3,
-   "checked": "2026-12-29T07:33+00:00"
+   "checked": "2027-01-01T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8580,11 +8562,11 @@
   "stats": {
    "likes": 1,
    "comments": 1,
-   "views": 36,
+   "views": 89,
    "length_s": 694,
-   "yt_views": 36,
+   "yt_views": 89,
    "yt_analytics_wait": true,
-   "checked": "2026-12-31T07:33+00:00"
+   "checked": "2027-01-01T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8678,6 +8660,12 @@
    "yt_views": 5,
    "yt_analytics_wait": true,
    "checked": "2026-12-31T23:17+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 24,
+   "at": "2027-01-01T07:33+00:00",
+   "thumb": true
   }
  },
  {
@@ -8709,7 +8697,16 @@
   "youtube": "eiIzy5L9mgQ",
   "fb_reel": "1897120661708168",
   "fb_story": "2208824539731814",
-  "yt_short": "yhvITGTo-NY"
+  "yt_short": "yhvITGTo-NY",
+  "stats": {
+   "likes": 2,
+   "comments": 1,
+   "views": 19,
+   "length_s": 647,
+   "yt_views": 19,
+   "yt_analytics_wait": true,
+   "checked": "2027-01-01T07:33+00:00"
+  }
  },
  {
   "date": "2026-12-31T23:12+00:00",
@@ -8779,5 +8776,49 @@
   "fb_reel": "4475180266038551",
   "fb_story": "1742758953941282",
   "yt_short": "nQ4JBltOuo4"
+ },
+ {
+  "date": "2027-01-01T10:50+00:00",
+  "lang": "bn",
+  "slot": "2027-01-01@19",
+  "pending_comments": [
+   {
+    "id": "1467916435518674",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1762756645562399"
+   },
+   {
+    "id": "1762756645562399",
+    "text": "তুমি কি নতুন বছরে প্রতিদিন অন্তত একটি ভালো কাজ করার প্রতিজ্ঞা নেবে? 🌸\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "1467916435518674",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1762756645562399"
+   }
+  ],
+  "pub_off": 60,
+  "category": "kahani",
+  "idea": "a festival special for New Year: a little girl's New Year promise to be kind every day - a NEW story told the way TODAY'S MODEL (the trending cartoon described below) tells its story",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "রহস্যময় লাল থলি ও নতুন বছরের আলো 🎁 | EP ১৪৯",
+  "festival": "New Year",
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "ক",
+   "text": "মা-কুকুর"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "প্রতিদিন দয়া ও সততার পথে চললে যেকোনো কঠিন বিপদকেও জয় করা যায়।",
+  "title_b": "নতুন বছরের প্রতিজ্ঞা ও চোরের রহস্য 😱 | EP 149",
+  "question_post": null,
+  "facebook": "1762756645562399",
+  "youtube": "2S2AyQ0EPs8",
+  "fb_reel": "1467916435518674",
+  "fb_story": "1588198346473750",
+  "yt_short": "WJCmQBkrp_E"
  }
 ]

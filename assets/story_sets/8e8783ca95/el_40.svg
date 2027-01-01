@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="kuthuvilakku_lamp">
+    <!-- Base Plate / Bottom Tier -->
+    <path d="M 160 380 L 240 380 L 250 395 L 150 395 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 160 380 L 240 380 L 235 390 L 165 390 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Stepped Base -->
+    <path d="M 165 350 L 235 350 L 240 380 L 160 380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 165 350 L 200 350 L 200 380 L 160 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <path d="M 175 330 L 225 330 L 235 350 L 165 350 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 175 330 L 200 330 L 200 350 L 165 350 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Lower Shaft (Bulbous part) -->
+    <path d="M 175 330 C 160 290, 170 260, 185 240 L 215 240 C 230 260, 240 290, 225 330 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 240 L 200 330 C 215 310, 220 270, 215 240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Lower Ring/Knob -->
+    <ellipse cx="200" cy="240" rx="18" ry="8" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 182 240 C 182 246, 218 246, 218 240 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Middle Pillar (Slimmed) -->
+    <path d="M 188 170 L 212 170 L 215 240 L 185 240 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 170 L 200 240 L 215 240 L 212 170 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Central Ring/Knob -->
+    <ellipse cx="200" cy="170" rx="20" ry="8" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 180 170 C 180 177, 220 177, 220 170 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Upper Pillar -->
+    <path d="M 190 120 L 210 120 L 212 170 L 188 170 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 120 L 200 170 L 212 170 L 210 120 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- First (Lower) Oil Basin Plate -->
+    <path d="M 140 120 L 260 120 L 250 135 L 150 135 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 140 120 L 200 120 L 200 135 L 150 135 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Wick Spouts (Lower Basin) -->
+    <path d="M 130 125 L 140 120 L 140 135 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 270 125 L 260 120 L 260 135 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Short Neck to Top Basin -->
+    <path d="M 192 95 L 208 95 L 210 120 L 190 120 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 95 L 200 120 L 210 120 L 208 95 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Second (Top) Oil Basin Plate -->
+    <path d="M 150 95 L 250 95 L 240 110 L 160 110 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 150 95 L 200 95 L 200 110 L 160 110 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Wick Spouts (Top Basin) -->
+    <path d="M 142 100 L 150 95 L 150 110 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 258 100 L 250 95 L 250 110 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Finial / Top Cap -->
+    <path d="M 194 75 L 206 75 L 208 95 L 192 95 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 200 75 L 200 95 L 208 95 L 206 75 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="200" cy="65" r="10" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 200 55 C 195 55, 195 75, 200 75 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Flames (Daytime glowing stylized cartoon flames) -->
+    <!-- Lower Left Flame -->
+    <path d="M 135 120 C 130 110, 125 100, 135 90 C 145 100, 140 110, 135 120 Z" fill="#ffa500" stroke="#1b1410" stroke-width="4"/>
+    <!-- Lower Right Flame -->
+    <path d="M 265 120 C 260 110, 255 100, 265 90 C 275 100, 270 110, 265 120 Z" fill="#ffa500" stroke="#1b1410" stroke-width="4"/>
+    <!-- Top Left Flame -->
+    <path d="M 146 95 C 141 85, 136 75, 146 65 C 156 75, 151 85, 146 95 Z" fill="#ffa500" stroke="#1b1410" stroke-width="4"/>
+    <!-- Top Right Flame -->
+    <path d="M 254 95 C 249 85, 244 75, 254 65 C 264 75, 259 85, 254 95 Z" fill="#ffa500" stroke="#1b1410" stroke-width="4"/>
+    <!-- Center Top Flame -->
+    <path d="M 200 60 C 190 45, 195 25, 200 15 C 205 25, 210 45, 200 60 Z" fill="#ffa500" stroke="#1b1410" stroke-width="5"/>
+  </g>
+
+  <!-- Foliage details in background blending palette (#32cd32, #4f7a4a) to fit environment without overpowering -->
+  <g id="bg_leaves">
+    <path d="M 50 380 Q 70 340, 40 300 Q 80 330, 90 380 Z" fill="#32cd32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 50 380 Q 60 350, 40 300 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    
+    <path d="M 350 390 Q 330 330, 370 280 Q 320 320, 310 390 Z" fill="#32cd32" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 350 390 Q 335 340, 370 280 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="sweet-shop-stall">
+    <!-- Canopy Supports & Roof Structure -->
+    <path d="M50 180 L350 180 L370 120 L30 120 Z" fill="#006400" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M30 120 L370 120 L350 100 L50 100 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Canopy Stripes/Highlights -->
+    <path d="M80 180 L110 120 L130 120 L100 180 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M160 180 L190 120 L210 120 L180 180 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <path d="M240 180 L270 120 L290 120 L260 180 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Wooden Supporting Posts -->
+    <rect x="60" y="160" width="24" height="240" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <rect x="316" y="160" width="24" height="240" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+    <!-- Post Cel-shading -->
+    <rect x="76" y="160" width="8" height="240" fill="#4e3b2e" stroke="#1b1410" stroke-width="4"/>
+    <rect x="332" y="160" width="8" height="240" fill="#4e3b2e" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Main Counter Base -->
+    <path d="M40 250 L360 250 L380 400 L20 400 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Counter Wood Planks (Horizontal lines) -->
+    <line x1="28" y1="290" x2="372" y2="290" stroke="#1b1410" stroke-width="5"/>
+    <line x1="24" y1="330" x2="376" y2="330" stroke="#1b1410" stroke-width="5"/>
+    <line x1="22" y1="370" x2="378" y2="370" stroke="#1b1410" stroke-width="5"/>
+    <!-- Counter Shadow / Depth -->
+    <path d="M40 250 L360 250 L360 270 L40 270 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+    <!-- Counter Top Surface -->
+    <polygon points="20,250 380,250 360,230 40,230" fill="#cdb592" stroke="#1b1410" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="40,230 360,230 360,240 40,240" fill="#b59f7d" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Brass Sweets Containers (Handi / Jalebi Plates / Tins) -->
+    
+    <!-- Container 1: Large Brass Pot (Left) -->
+    <ellipse cx="90" cy="220" rx="30" ry="12" fill="#fafad2" stroke="#1b1410" stroke-width="5"/>
+    <path d="M60 220 C60 250 120 250 120 220 Z" fill="#e5c877" stroke="#1b1410" stroke-width="5"/>
+    <path d="M68 227 C68 243 112 243 112 227 Z" fill="#c4a553" stroke="#1b1410" stroke-width="4"/>
+    <!-- Sweets inside Pot 1 (Rosogolla / Sandesh piles) -->
+    <circle cx="75" cy="220" r="8" fill="#fffaf0" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="90" cy="216" r="9" fill="#fffaf0" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="105" cy="221" r="8" fill="#fffaf0" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="88" cy="226" r="8" fill="#d2b48c" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Container 2: Flat Brass Tray with Jalebis (Center-Left) -->
+    <ellipse cx="170" cy="225" rx="35" ry="10" fill="#e5c877" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="170" cy="223" rx="30" ry="7" fill="#c4a553" stroke="#1b1410" stroke-width="4"/>
+    <!-- Jalebi Swirls -->
+    <path d="M150 222 C150 218 160 218 160 222 C160 226 150 226 150 222" fill="none" stroke="#d2691e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M175 220 C170 215 185 215 180 223" fill="none" stroke="#d2691e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M165 225 C170 228 160 230 170 224" fill="none" stroke="#d2691e" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Container 3: Medium Brass Pot (Center-Right) -->
+    <ellipse cx="250" cy="222" rx="25" ry="10" fill="#fafad2" stroke="#1b1410" stroke-width="5"/>
+    <path d="M225 222 C225 248 275 248 275 222 Z" fill="#e5c877" stroke="#1b1410" stroke-width="5"/>
+    <path d="M232 228 C232 242 268 242 268 228 Z" fill="#c4a553" stroke="#1b1410" stroke-width="4"/>
+    <!-- Sweets inside Pot 3 (Mishti Doi / Dark sweets) -->
+    <ellipse cx="250" cy="224" rx="18" ry="6" fill="#8b4513" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="245" cy="221" r="5" fill="#a0522d" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="255" cy="222" r="5" fill="#a0522d" stroke="#1b1410" stroke-width="3"/>
+
+    <!-- Container 4: Small Bowl (Far Right) -->
+    <ellipse cx="320" cy="226" rx="20" ry="8" fill="#fafad2" stroke="#1b1410" stroke-width="5"/>
+    <path d="M300 226 C300 244 340 244 340 226 Z" fill="#e5c877" stroke="#1b1410" stroke-width="5"/>
+    <!-- Sweets inside Bowl 4 -->
+    <circle cx="315" cy="224" r="6" fill="#ffdead" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="325" cy="225" r="6" fill="#ffdead" stroke="#1b1410" stroke-width="4"/>
+
+    <!-- Hanging Garland / Decor (Traditional Bengali touch for shops) -->
+    <path d="M60 180 Q 200 210 340 180" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <!-- Mango leaves / Marigold flowers along garland -->
+    <polygon points="90,185 95,200 100,185" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="115" cy="190" r="5" fill="#fafad2" stroke="#1b1410" stroke-width="3"/>
+    <polygon points="130,188 135,203 140,188" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="155" cy="193" r="5" fill="#fafad2" stroke="#1b1410" stroke-width="3"/>
+    <polygon points="170,190 175,205 180,190" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="195" cy="194" r="5" fill="#fafad2" stroke="#1b1410" stroke-width="3"/>
+    <polygon points="210,190 215,205 220,190" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="235" cy="194" r="5" fill="#fafad2" stroke="#1b1410" stroke-width="3"/>
+    <polygon points="250,188 255,203 260,188" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+    <circle cx="275" cy="193" r="5" fill="#fafad2" stroke="#1b1410" stroke-width="3"/>
+    <polygon points="290,185 295,200 300,185" fill="#006400" stroke="#1b1410" stroke-width="3"/>
+  </g>
+</svg>

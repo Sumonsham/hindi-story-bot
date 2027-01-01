@@ -1,200 +1,5 @@
 [
  {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "no thumbnail"
-  ],
-  "added_hashtags": [],
-  "tags": 26,
-  "keywords": [
-   "সাধক বামাক্ষ্যাপা",
-   "সাধক বামাক্ষ্যাপা সিরিয়াল",
-   "সাধক বামাক্ষ্যাপা ফুল মুভি",
-   "সাধক বামাক্ষ্যাপা মুভি",
-   "সাধক বামাক্ষ্যাপা সিনেমা"
-  ],
-  "title": "সাধক বামাক্ষ্যাপা পর্ব ১০: মায়ের ভোগ, পুরোহিতদের রাগ আর নাটোরের মহারানির স্বপ্ন ",
-  "thumb_click": null,
-  "checklist_score": 64,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    false
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    false
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-25T10:30"
- },
- {
-  "platform": "facebook",
-  "score": 100,
-  "notes": [
-   "more than 5 hashtags - cut to 5"
-  ],
-  "title": "শীতের হাটে লাল দৈত্য ও সততার পরীক্ষা! ❄️🍯 | Mystery Cartoon Golpo",
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ]
-  ],
-  "at": "2026-12-25T23:28"
- },
- {
-  "platform": "youtube",
-  "score": 92,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "more than 10 hashtags - cut to 10"
-  ],
-  "added_hashtags": [],
-  "tags": 27,
-  "keywords": [
-   "দৈত্য",
-   "ঠাকুরপাড়া",
-   "দৈত্য দৈত্য"
-  ],
-  "title": "শীতের হাটে লাল দৈত্য ও সততার পরীক্ষা! ❄️🍯 | Mystery Cartoon Golpo | bangla moral",
-  "thumb_click": 7.6,
-  "checklist_score": 100,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    true
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    true
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    true
-   ]
-  ],
-  "at": "2026-12-25T23:31"
- },
- {
-  "platform": "youtube",
-  "score": 63,
-  "notes": [
-   "title over 70 letters: the end is hidden in search",
-   "the searched words are not near the start of the title",
-   "the first 150 letters of the description do not name what people search",
-   "few tags"
-  ],
-  "added_hashtags": [
-   "#হেলদিলাইফএন্ডস্টাইল",
-   "#সপ্তাহে",
-   "#সপ্তাহেরনাম"
-  ],
-  "tags": 4,
-  "keywords": [
-   "হেলদি লাইফ এন্ড স্টাইল",
-   "সপ্তাহে",
-   "সপ্তাহের নাম",
-   "এক সপ্তাহ",
-   "সপ্তাহ"
-  ],
-  "title": "এই সপ্তাহের গল্প 🗓️ | এক মিনিটে সব গল্প #Shorts | Bangla Cartoon | Bengali Carto",
-  "thumb_click": 8.5,
-  "checklist_score": 36,
-  "checklist": [
-   [
-    "Description optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "Timestamp chapters",
-    "MED",
-    false
-   ],
-   [
-    "Custom HD thumbnail",
-    "HIGH",
-    true
-   ],
-   [
-    "Title optimized",
-    "HIGH",
-    false
-   ],
-   [
-    "HD video quality",
-    "MED",
-    true
-   ],
-   [
-    "Tags added",
-    "LOW",
-    false
-   ]
-  ],
-  "at": "2026-12-25T23:32"
- },
- {
   "platform": "facebook",
   "score": 100,
   "notes": [
@@ -2765,5 +2570,201 @@
    ]
   ],
   "at": "2027-01-01T02:07"
+ },
+ {
+  "platform": "facebook",
+  "score": 100,
+  "notes": [
+   "more than 5 hashtags - cut to 5"
+  ],
+  "title": "রহস্যময় লাল থলি ও নতুন বছরের আলো 🎁 | EP ১৪৯",
+  "checklist_score": 73,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ]
+  ],
+  "at": "2027-01-01T10:40"
+ },
+ {
+  "platform": "youtube",
+  "score": 82,
+  "notes": [
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search"
+  ],
+  "added_hashtags": [],
+  "tags": 12,
+  "keywords": [
+   "রহস্যময় বাড়ি",
+   "#রহস্যময়ী",
+   "রহস্যময় বাংলা",
+   "আপনি একটি রহস্যময় লাল খাম পেয়েছেন"
+  ],
+  "title": "রহস্যময় লাল থলি ও নতুন বছরের আলো 🎁 | EP ১৪৯ | bangla cartoon golpo",
+  "thumb_click": 7.2,
+  "checklist_score": 57,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    true
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2027-01-01T10:42"
+ },
+ {
+  "platform": "youtube",
+  "score": 69,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search"
+  ],
+  "added_hashtags": [
+   "#টিফিনেরফাঁকেঅনুষ্ঠান",
+   "#মিনিবক্স",
+   "#মিনিটিভি"
+  ],
+  "tags": 22,
+  "keywords": [
+   "টিফিনের ফাঁকে অনুষ্ঠান",
+   "মিনি বক্স",
+   "মিনি টিভি",
+   "মিনি এরোপ্লেন",
+   "মিনি আইপিএস এর দাম"
+  ],
+  "title": "মিনি-এর নতুন বছর-র শুভেচ্ছা 🎉 #Shorts | Bangla Cartoon | Bengali Cartoon Story",
+  "thumb_click": 6.9,
+  "checklist_score": 64,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    true
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    true
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2027-01-01T10:49"
+ },
+ {
+  "platform": "youtube",
+  "score": 74,
+  "notes": [
+   "title over 70 letters: the end is hidden in search",
+   "the searched words are not near the start of the title",
+   "the first 150 letters of the description do not name what people search",
+   "no thumbnail"
+  ],
+  "added_hashtags": [],
+  "tags": 18,
+  "keywords": [
+   "রহস্যময় বাড়ি",
+   "#রহস্যময়ী",
+   "রহস্যময় বাংলা",
+   "আপনি একটি রহস্যময় লাল খাম পেয়েছেন"
+  ],
+  "title": "রহস্যময় লাল থলি ও নতুন বছরের আলো 🎁 | EP ১৪৯ #Shorts | Bangla Cartoon | Bengali C",
+  "thumb_click": null,
+  "checklist_score": 21,
+  "checklist": [
+   [
+    "Description optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "Timestamp chapters",
+    "MED",
+    false
+   ],
+   [
+    "Custom HD thumbnail",
+    "HIGH",
+    false
+   ],
+   [
+    "Title optimized",
+    "HIGH",
+    false
+   ],
+   [
+    "HD video quality",
+    "MED",
+    true
+   ],
+   [
+    "Tags added",
+    "LOW",
+    true
+   ]
+  ],
+  "at": "2027-01-01T10:50"
  }
 ]

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Bengali Clay Pitha Stall (Rural Winter Morning) -->
+  <g id="pitha-stall">
+    
+    <!-- Base Ground Platform -->
+    <path d="M 30 400 L 30 360 L 370 360 L 370 400 Z" fill="#5e4636" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 40 370 L 360 370 L 350 390 L 50 390 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Main Stall Structure (Mud/Clay Counter) -->
+    <path d="M 70 360 L 90 220 L 310 220 L 330 360 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <!-- Stall Counter Cel-Shade -->
+    <path d="M 210 220 L 310 220 L 330 360 L 210 360 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Wooden Support Posts -->
+    <rect x="85" y="110" width="22" height="250" fill="#7c5640" stroke="#1b1410" stroke-width="5" rx="3" />
+    <rect x="293" y="110" width="22" height="250" fill="#7c5640" stroke="#1b1410" stroke-width="5" rx="3" />
+    <!-- Inner post shades -->
+    <line x1="96" y1="110" x2="96" y2="360" stroke="#1b1410" stroke-width="4" />
+    <line x1="304" y1="110" x2="304" y2="360" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Thatched Roof (Chon er Chaonni) - Multiple layered shapes for rich texture -->
+    <path d="M 50 130 L 200 60 L 350 130 L 370 110 L 200 30 L 30 110 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Roof Thatch Layers (Distinct stacked polygon thatch) -->
+    <path d="M 40 110 L 360 110 L 340 150 L 60 150 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 55 145 L 345 145 L 330 185 L 70 185 Z" fill="#b0906c" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 65 180 L 335 180 L 320 215 L 80 215 Z" fill="#7c5640" stroke="#1b1410" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Hanging Fresh Banana Leaves (Kolar pata) at roof edge -->
+    <path d="M 70 210 L 60 255 L 85 240 L 95 210 Z" fill="#006400" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 100 215 L 95 270 L 120 255 L 125 215 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 280 215 L 285 270 L 310 255 L 305 215 Z" fill="#006400" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 315 210 L 330 255 L 345 240 L 335 210 Z" fill="#3e5a42" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Display Basket 1 (Pithas inside) -->
+    <ellipse cx="140" cy="290" rx="35" ry="18" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="140" cy="285" rx="32" ry="14" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <!-- White Pithas (Chitoi / Bhapa pitha) -->
+    <circle cx="130" cy="283" r="8" fill="#ffffff" stroke="#1b1410" stroke-width="4" />
+    <circle cx="150" cy="286" r="9" fill="#ffffff" stroke="#1b1410" stroke-width="4" />
+    <circle cx="140" cy="278" r="7" fill="#ffffff" stroke="#1b1410" stroke-width="4" />
+
+    <!-- Display Basket 2 (Jaggery / Patishapta Pitha) -->
+    <ellipse cx="260" cy="290" rx="35" ry="18" fill="#b0906c" stroke="#1b1410" stroke-width="5" />
+    <ellipse cx="260" cy="285" rx="32" ry="14" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    <!-- Brownish/Orange Pithas -->
+    <ellipse cx="250" cy="283" rx="10" ry="6" fill="#ff4500" stroke="#1b1410" stroke-width="4" transform="rotate(-15 250 283)" />
+    <ellipse cx="270" cy="285" rx="10" ry="6" fill="#ff4500" stroke="#1b1410" stroke-width="4" transform="rotate(20 270 285)" />
+
+    <!-- Clay Oven (Chula) in the corner -->
+    <path d="M 160 360 L 165 315 L 235 315 L 240 360 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Oven opening -->
+    <path d="M 180 360 L 185 330 L 215 330 L 220 360 Z" fill="#1b1410" stroke="#1b1410" stroke-width="4" />
+    <!-- Fire Glow inside oven -->
+    <polygon points="190,360 200,335 210,360" fill="#ff4500" stroke="#1b1410" stroke-width="3" />
+
+    <!-- Big Clay Pot (Huri/Patili) for boiling water/steaming on oven -->
+    <path d="M 175 315 C 170 290, 225 290, 225 315 Z" fill="#b0906c" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <ellipse cx="200" cy="315" rx="18" ry="5" fill="#7c5640" stroke="#1b1410" stroke-width="4" />
+    
+    <!-- Steam / Smoke rising from pot (Curly cartoon lines) -->
+    <path d="M 195 290 Q 185 270 205 255 Q 225 240 200 220" fill="none" stroke="#1b1410" stroke-width="5" stroke-linecap="round" />
+    <path d="M 205 275 Q 215 260 195 245" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Hanging Lantern / Hurrican (Traditional rural light) -->
+    <rect x="190" y="150" width="20" height="25" fill="#b0906c" stroke="#1b1410" stroke-width="5" rx="3" />
+    <line x1="200" y1="130" x2="200" y2="150" stroke="#1b1410" stroke-width="5" />
+    <path d="M 185 150 L 215 150 L 210 140 L 190 140 Z" fill="#7c5640" stroke="#1b1410" stroke-width="5" stroke-linejoin="round" />
+    <!-- Lantern Glass Glow -->
+    <rect x="193" y="158" width="14" height="12" fill="#ff4500" stroke="#1b1410" stroke-width="4" rx="2" />
+
+    <!-- Small decorative wooden sign board blank hanging -->
+    <rect x="160" y="110" width="80" height="30" fill="#b0906c" stroke="#1b1410" stroke-width="5" rx="4" />
+    <line x1="180" y1="95" x2="180" y2="110" stroke="#1b1410" stroke-width="4" />
+    <line x1="220" y1="95" x2="220" y2="110" stroke="#1b1410" stroke-width="4" />
+    
+  </g>
+</svg>

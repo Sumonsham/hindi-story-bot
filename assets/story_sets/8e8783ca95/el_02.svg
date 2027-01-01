@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <g id="rustic-wooden-fence">
+    <!-- Base ground / road strip at the bottom -->
+    <path d="M0 360 C 120 355, 280 355, 400 360 L 400 400 L 0 400 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Grass tufts along the fence base -->
+    <path d="M 20 370 L 15 340 L 30 365 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 28 368 L 35 345 L 42 367 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <path d="M 110 368 L 105 342 L 118 366 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 116 367 L 125 348 L 132 368 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <path d="M 210 369 L 205 340 L 218 367 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 224 368 L 232 344 L 240 369 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <path d="M 320 370 L 315 343 L 328 368 Z" fill="#228b22" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 334 369 L 342 345 L 350 370 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Horizontal Rails -->
+    <!-- Top Rail -->
+    <path d="M -10 180 L 410 175 L 410 205 L -10 210 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -10 195 L 410 190 L 410 205 L -10 210 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Bottom Rail -->
+    <path d="M -10 290 L 410 285 L 410 315 L -10 320 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -10 305 L 410 300 L 410 315 L -10 320 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Vertical Planks -->
+    <!-- Plank 1 -->
+    <path d="M 20 120 L 55 110 L 55 375 L 20 380 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 40 115 L 55 110 L 55 375 L 40 380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+    
+    <!-- Plank 2 -->
+    <path d="M 85 135 L 115 125 L 115 370 L 85 375 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 102 130 L 115 125 L 115 370 L 102 375 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Plank 3 -->
+    <path d="M 145 115 L 175 122 L 175 378 L 145 370 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 145 115 L 158 118 L 158 373 L 145 370 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Plank 4 -->
+    <path d="M 205 130 L 235 120 L 235 372 L 205 380 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 220 125 L 235 120 L 235 372 L 220 377 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Plank 5 -->
+    <path d="M 265 110 L 295 118 L 295 375 L 265 368 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 265 110 L 278 113 L 278 371 L 265 368 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Plank 6 -->
+    <path d="M 325 125 L 355 115 L 355 375 L 325 382 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 342 120 L 355 115 L 355 375 L 342 378 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Additional Foreground Foliage / Bushes creeping on fence -->
+    <path d="M -10 380 Q 20 320, 60 350 T 110 375 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 10 380 Q 30 335, 45 350 T 70 378 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <path d="M 130 375 Q 170 310, 210 350 T 260 370 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 150 375 Q 185 330, 200 345 T 235 372 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <path d="M 290 375 Q 330 320, 360 345 T 410 365 Z" fill="#228b22" stroke="#1b1410" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 310 375 Q 340 335, 360 350 T 390 370 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Hanging vine / leaves from top rail -->
+    <path d="M 70 210 C 65 240, 85 250, 75 270" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="75" cy="275" r="8" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="68" cy="255" r="7" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="82" cy="235" r="6" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+
+    <path d="M 245 210 C 255 235, 235 250, 250 265" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="250" cy="270" r="9" fill="#228b22" stroke="#1b1410" stroke-width="4"/>
+    <circle cx="242" cy="245" r="7" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+  </g>
+</svg>

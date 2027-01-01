@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-12-27T10:00",
-  "kind": "children's cartoon",
-  "score": 8.0,
-  "faults": {
-   "weather": 1
-  },
-  "notes": [
-   "Rain effect shown indoors or awkwardly overlaid"
-  ]
- },
- {
   "at": "2026-12-27T22:00",
   "kind": "children's cartoon",
   "score": 9.0,
@@ -110,5 +99,20 @@
   "score": 9.0,
   "faults": {},
   "notes": []
+ },
+ {
+  "at": "2027-01-01T10:39",
+  "kind": "children's cartoon",
+  "score": 6.0,
+  "faults": {
+   "cast": 1,
+   "background": 1,
+   "story": 1
+  },
+  "notes": [
+   "Subtitle attributes line to Harish but frame shows Mimi",
+   "Background shows building window instead of misty bamboo grove",
+   "Interior shed background shown instead of fairground stage"
+  ]
  }
 ]

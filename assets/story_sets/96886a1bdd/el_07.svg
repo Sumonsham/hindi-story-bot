@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Corner wall background -->
+  <path d="M 0,380 L 0,80 L 300,80 L 300,380 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 300,380 L 300,80 L 400,120 L 400,380 Z" fill="#bfa37e" stroke="#1b1410" stroke-width="5"/>
+  
+  <!-- Wall base plinth / moss line -->
+  <path d="M 0,350 L 300,350 L 300,380 L 0,380 Z" fill="#b59c77" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 300,350 L 400,360 L 400,380 L 300,380 Z" fill="#a88d67" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Moss / Green patches on the wall -->
+  <path d="M 0,260 Q 20,240 40,270 Q 60,300 20,330 L 0,330 Z" fill="#228B22" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 0,260 Q 15,250 30,265 Z" fill="#4f7a4a" stroke="none"/>
+  
+  <path d="M 270,100 Q 300,110 320,90 Q 340,120 300,140 Z" fill="#228B22" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 285,115 Q 310,120 300,130 Z" fill="#4f7a4a" stroke="none"/>
+
+  <!-- Ground plane -->
+  <path d="M 0,380 L 400,380 L 400,400 L 0,400 Z" fill="#6e5440" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Old Woven Bamboo Basket 1 (Overturned) -->
+  <g>
+    <!-- Basket base/rim -->
+    <ellipse cx="120" cy="350" rx="45" ry="25" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <ellipse cx="120" cy="350" rx="35" ry="18" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+    <!-- Weave lines -->
+    <path d="M 85,345 Q 120,375 155,345" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 95,355 Q 120,385 145,355" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <line x1="120" y1="325" x2="120" y2="375" stroke="#1b1410" stroke-width="4"/>
+    <line x1="100" y1="330" x2="90" y2="370" stroke="#1b1410" stroke-width="4"/>
+    <line x1="140" y1="330" x2="150" y2="370" stroke="#1b1410" stroke-width="4"/>
+  </g>
+
+  <!-- Old Broken Cane Basket 2 (Upright/Tilted) -->
+  <g>
+    <path d="M 220,320 Q 200,370 240,390 Q 280,370 260,320 Z" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+    <!-- Inner dark opening -->
+    <ellipse cx="240" cy="325" rx="18" ry="8" fill="#4f7a4a" stroke="#1b1410" stroke-width="4"/>
+    <!-- Woven texture lines -->
+    <path d="M 223,340 Q 240,355 257,340" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <path d="M 227,360 Q 240,375 253,360" fill="none" stroke="#1b1410" stroke-width="4"/>
+    <line x1="240" y1="333" x2="240" y2="382" stroke="#1b1410" stroke-width="4"/>
+  </g>
+
+  <!-- Discarded Waste Pile (Mixed debris) -->
+  <!-- Pile Base Shadow/Mass -->
+  <path d="M 80,390 Q 150,330 220,390 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+
+  <!-- Old Broken Earthen Pot (Kolshi/Hari) -->
+  <g>
+    <path d="M 140,370 Q 110,340 130,320 L 145,330 Q 140,350 160,360 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="5"/>
+    <path d="M 130,320 Q 138,310 148,325 Z" fill="#6e5440" stroke="#1b1410" stroke-width="4"/>
+  </g>
+
+  <!-- Discarded Ripe Yellow Fruit / Object -->
+  <circle cx="180" cy="370" r="15" fill="#FFD700" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 180,355 Q 185,350 190,355" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Crumpled paper / packaging -->
+  <polygon points="90,380 110,365 135,375 120,395 95,390" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 105,375 L 120,385" fill="none" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 115,370 L 110,388" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Discarded Cloth Rag / Fabric -->
+  <path d="M 160,385 Q 180,360 210,370 Q 230,385 200,395 Q 170,400 160,385 Z" fill="#228B22" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 175,378 Q 190,375 205,385" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- More discarded trash bits (peels, sticks) -->
+  <path d="M 60,380 Q 80,370 70,390 Z" fill="#FFD700" stroke="#1b1410" stroke-width="4"/>
+  <path d="M 230,370 Q 250,355 260,380 Z" fill="#8e5e44" stroke="#1b1410" stroke-width="4"/>
+  
+  <!-- Discarded broken cardboard box edge -->
+  <polygon points="250,390 280,350 310,370 290,395" fill="#cdb592" stroke="#1b1410" stroke-width="5"/>
+  <polygon points="280,350 310,370 310,395 290,395" fill="#bfa37e" stroke="#1b1410" stroke-width="5"/>
+  <line x1="280" y1="350" x2="290" y2="395" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Overgrown Weeds & Leaves around the waste pile -->
+  <!-- Leaf clump 1 -->
+  <path d="M 50,390 Q 40,340 70,320 Q 75,360 50,390 Z" fill="#228B22" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 55,370 Q 60,350 65,335" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Leaf clump 2 -->
+  <path d="M 65,395 Q 60,355 90,335 Q 95,370 65,395 Z" fill="#4f7a4a" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 75,375 Q 82,360 85,345" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Leaf clump 3 (Right side of pile) -->
+  <path d="M 290,395 Q 320,350 350,375 Q 330,400 290,395 Z" fill="#228B22" stroke="#1b1410" stroke-width="5"/>
+  <path d="M 310,380 Q 330,370 340,380" fill="none" stroke="#1b1410" stroke-width="4"/>
+
+  <!-- Additional small standalone debris and twigs -->
+  <line x1="130" y1="395" x2="160" y2="380" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+  <line x1="200" y1="390" x2="225" y2="398" stroke="#1b1410" stroke-width="5" stroke-linecap="round"/>
+</svg>

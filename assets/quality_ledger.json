@@ -361,5 +361,14 @@
   "faults": {},
   "vs_last": 0.0,
   "best10": 9.0
+ },
+ {
+  "at": "2027-01-02T11:04",
+  "kind": "children's cartoon",
+  "score": 9.0,
+  "severe": 0.0,
+  "faults": {},
+  "vs_last": 0.0,
+  "best10": 9.0
  }
 ]

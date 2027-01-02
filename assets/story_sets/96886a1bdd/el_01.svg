@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <g id="bg-hut">
+    <!-- Base / Ground -->
+    <path d="M0 360 C120 350, 280 370, 400 355 L400 400 L0 400 Z" fill="#284c3a" stroke="#1b1410" stroke-width="5" />
+    <path d="M0 375 C100 365, 300 380, 400 370 L400 400 L0 400 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Mud Walls -->
+    <path d="M80 230 L320 230 L330 380 L70 380 Z" fill="#5a4232" stroke="#1b1410" stroke-width="6" />
+    <!-- Cel-shade shadow on mud wall (right side) -->
+    <path d="M260 230 L320 230 L330 380 L280 380 Z" fill="#422f22" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Wall Texture / Plaster lines -->
+    <path d="M90 260 L140 255" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M100 320 L160 310" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M290 290 L320 285" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M270 340 L310 335" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Warm Lit Window -->
+    <rect x="230" y="270" width="50" height="70" rx="6" fill="#FFD700" stroke="#1b1410" stroke-width="5" />
+    <!-- Window wooden bars -->
+    <line x1="255" y1="270" x2="255" y2="340" stroke="#1b1410" stroke-width="5" />
+    <line x1="230" y1="305" x2="280" y2="305" stroke="#1b1410" stroke-width="5" />
+    <!-- Window Warm Glow reflection/shape outside -->
+    <path d="M220 265 L290 265 L310 350 L210 350 Z" fill="#FFD700" opacity="0.15" />
+
+    <!-- Wooden Door -->
+    <path d="M110 270 L160 270 L160 380 L110 380 Z" fill="#64483a" stroke="#1b1410" stroke-width="5" />
+    <line x1="135" y1="270" x2="135" y2="380" stroke="#1b1410" stroke-width="4" />
+    <circle cx="120" cy="330" r="4" fill="#1b1410" />
+
+    <!-- Straw/Thatch Roof Base -->
+    <path d="M50 230 C50 160, 200 90, 350 230 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+
+    <!-- Thatch Overhang / Layers (Rich separate shapes) -->
+    <!-- Bottom overhang layer -->
+    <path d="M40 215 C100 235, 300 235, 360 215 L350 240 C300 260, 100 260, 50 240 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+    <path d="M60 230 C120 250, 280 250, 340 230 L345 245 C280 265, 120 265, 55 245 Z" fill="#645340" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Middle thatch layer -->
+    <path d="M65 190 C120 210, 280 210, 335 190 L340 215 C280 235, 120 235, 60 215 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+    <path d="M75 205 C130 222, 270 222, 325 205 L330 218 C270 235, 130 235, 70 218 Z" fill="#645340" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Top thatch layer -->
+    <path d="M90 155 C140 175, 260 175, 310 155 L315 180 C260 198, 140 198, 85 180 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+    <path d="M105 170 C150 185, 250 185, 295 170 L300 185 C250 200, 150 200, 100 185 Z" fill="#645340" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Roof Peak / Cap -->
+    <path d="M130 130 C170 140, 230 140, 270 130 L280 155 C230 168, 170 168, 120 155 Z" fill="#7a6650" stroke="#1b1410" stroke-width="6" />
+    <path d="M160 110 C180 115, 220 115, 240 110 L250 132 C220 140, 180 140, 150 132 Z" fill="#645340" stroke="#1b1410" stroke-width="5" />
+
+    <!-- Thatch Texture Lines / Individual Straw Tufts -->
+    <path d="M45 228 L55 242" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M75 235 L85 250" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M110 240 L120 258" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M150 242 L158 260" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M190 243 L198 261" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M230 242 L238 260" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M270 240 L278 258" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M310 235 L318 252" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+    <path d="M345 225 L352 240" fill="none" stroke="#1b1410" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Hanging Foliage / Bushes around base -->
+    <path d="M50 350 C40 330, 70 320, 85 340 C95 320, 120 325, 120 350 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" />
+    <path d="M60 360 C50 340, 75 335, 80 360 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+
+    <path d="M300 345 C310 325, 340 330, 345 350 C360 335, 380 350, 370 370 C350 380, 310 380, 300 345 Z" fill="#228B22" stroke="#1b1410" stroke-width="5" />
+    <path d="M330 360 C340 345, 360 350, 355 375 Z" fill="#284c3a" stroke="#1b1410" stroke-width="4" />
+  </g>
+</svg>

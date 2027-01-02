@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "sets": [
+  {
+   "scene": 8,
+   "place": "Outside First Claimant's humble thatched village hut in fog",
+   "hour": 23.5,
+   "weather": "fog",
+   "file": "set_08.jpg"
+  },
+  {
+   "scene": 10,
+   "place": "Outside and porch of Second Claimant's large brick home",
+   "hour": 13.0,
+   "weather": "fog",
+   "file": "set_10.jpg"
+  }
+ ],
+ "elements": {
+  "gemini": 5,
+  "procedural": 4
+ },
+ "dir": "/home/runner/work/hindi-story-bot/hindi-story-bot/assets/story_sets/96886a1bdd",
+ "vehicles": [],
+ "props": [
+  "hurricane lantern",
+  "axe"
+ ],
+ "reference": true
+}

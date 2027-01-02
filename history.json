@@ -1,32 +1,5 @@
 [
  {
-  "date": "2026-10-21T13:43+00:00",
-  "lang": "bn",
-  "slot": "2026-10-21@19",
-  "category": "divine",
-  "title": "মা দুর্গার আগমন ও ছোট্ট মিনুর শিউলি ফুল 🌸",
-  "festival": "Durga Puja",
-  "quiz": {
-   "label": "ক",
-   "text": "শিউলি ফুল"
-  },
-  "facebook": "1883091939342643",
-  "youtube": "1hMy8S6ZWhw",
-  "fb_reel": "2164138674449501",
-  "coloring": "122135384006735948",
-  "yt_short": "WESHPz6BUrg",
-  "stats": {
-   "likes": 3,
-   "comments": 3,
-   "views": 1,
-   "length_s": 618,
-   "yt_views": 1,
-   "yt_avg_s": 11,
-   "yt_avg_pct": 1.9,
-   "checked": "2026-11-11T09:03+00:00"
-  }
- },
- {
   "date": "2026-10-22T02:32+00:00",
   "lang": "hi",
   "slot": "2026-10-22@8",
@@ -8350,7 +8323,7 @@
    "yt_views": 0,
    "yt_avg_s": 0,
    "yt_avg_pct": 0,
-   "checked": "2026-12-29T21:26+00:00"
+   "checked": "2027-01-02T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8492,11 +8465,13 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 62,
+   "views": 91,
    "length_s": 1133,
-   "yt_views": 62,
-   "yt_analytics_wait": true,
-   "checked": "2026-12-31T23:17+00:00"
+   "yt_views": 36,
+   "yt_avg_s": 88,
+   "yt_avg_pct": 7.8,
+   "yt_drop_at": 3,
+   "checked": "2027-01-02T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8537,9 +8512,11 @@
    "comments": 1,
    "views": 89,
    "length_s": 694,
-   "yt_views": 89,
-   "yt_analytics_wait": true,
-   "checked": "2027-01-01T07:33+00:00"
+   "yt_views": 62,
+   "yt_avg_s": 50,
+   "yt_avg_pct": 7.2,
+   "yt_drop_at": 3,
+   "checked": "2027-01-02T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8630,11 +8607,11 @@
   "stats": {
    "likes": 0,
    "comments": 1,
-   "views": 5,
+   "views": 73,
    "length_s": 676,
-   "yt_views": 5,
+   "yt_views": 73,
    "yt_analytics_wait": true,
-   "checked": "2026-12-31T23:17+00:00"
+   "checked": "2027-01-02T07:33+00:00"
   },
   "title_test": {
    "result": "swapped",
@@ -8676,11 +8653,11 @@
   "stats": {
    "likes": 2,
    "comments": 1,
-   "views": 19,
+   "views": 114,
    "length_s": 647,
-   "yt_views": 19,
+   "yt_views": 114,
    "yt_analytics_wait": true,
-   "checked": "2027-01-01T07:33+00:00"
+   "checked": "2027-01-02T07:33+00:00"
   },
   "title_test": {
    "result": "kept",
@@ -8732,6 +8709,12 @@
    "yt_views": 33,
    "yt_analytics_wait": true,
    "checked": "2027-01-01T19:35+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 36,
+   "at": "2027-01-02T07:33+00:00",
+   "thumb": true
   }
  },
  {
@@ -8763,7 +8746,22 @@
   "youtube": "7XLVdm7XlNw",
   "fb_reel": "4475180266038551",
   "fb_story": "1742758953941282",
-  "yt_short": "nQ4JBltOuo4"
+  "yt_short": "nQ4JBltOuo4",
+  "stats": {
+   "likes": 1,
+   "comments": 1,
+   "views": 6,
+   "length_s": 836,
+   "yt_views": 6,
+   "yt_analytics_wait": true,
+   "checked": "2027-01-02T07:33+00:00"
+  },
+  "title_test": {
+   "result": "swapped",
+   "views_before": 5,
+   "at": "2027-01-02T07:33+00:00",
+   "thumb": true
+  }
  },
  {
   "date": "2027-01-01T10:50+00:00",
@@ -8794,7 +8792,16 @@
   "youtube": "2S2AyQ0EPs8",
   "fb_reel": "1467916435518674",
   "fb_story": "1588198346473750",
-  "yt_short": "WJCmQBkrp_E"
+  "yt_short": "WJCmQBkrp_E",
+  "stats": {
+   "likes": 0,
+   "comments": 1,
+   "views": 4,
+   "length_s": 778,
+   "yt_views": 4,
+   "yt_analytics_wait": true,
+   "checked": "2027-01-02T07:33+00:00"
+  }
  },
  {
   "date": "2027-01-01T21:04+00:00",
@@ -8857,5 +8864,49 @@
   "youtube": "otoEGcTWQDs",
   "fb_reel": "1125121303908726",
   "fb_story": "1662140861870417"
+ },
+ {
+  "date": "2027-01-02T11:12+00:00",
+  "lang": "bn",
+  "slot": "2027-01-02@19",
+  "pending_comments": [
+   {
+    "id": "2146347425998979",
+    "text": "👉 পুরো গল্প শুনতে ক্লিক করুন এই লিংকে: https://www.facebook.com/watch/?v=1191087316751637"
+   },
+   {
+    "id": "1191087316751637",
+    "text": "আপনি হলে কোন পরীক্ষা করে আসল মালিক বেছে নিতেন? কমেন্টে লিখুন! 💬\n\n👇 আপনার কথা শুনতে চাই:\n✅ কুইজের উত্তর কী ভেবেছিলেন? (ক / খ / গ)\n💬 গল্পের কোন চরিত্রটা সবচেয়ে ভালো লাগল, কেন?\n🔔 নতুন গল্প এলেই যেন জানতে পারেন, পেজটা ফলো করে রাখুন"
+   },
+   {
+    "id": "2146347425998979",
+    "text": "🎬 পুরো গল্পটা এখানে দেখুন 👉 https://www.facebook.com/1191087316751637"
+   }
+  ],
+  "pub_off": 60,
+  "category": "kahani",
+  "idea": "a NEW story modelled on TODAY'S MODEL (the trending cartoon described below)",
+  "episode": null,
+  "part": 0,
+  "continues": false,
+  "series_id": null,
+  "title": "সোনার ঘুড়ির রহস্য! শীতের সকালে রাজসভার অদ্ভুত বিচার | Episode ১",
+  "festival": null,
+  "vote": null,
+  "viewer_names": [],
+  "quiz": {
+   "label": "খ",
+   "text": "প্রথম লোকটি"
+  },
+  "hook_style": "sound",
+  "shape": null,
+  "moral": "লোভ মানুষকে অন্ধ করে, কিন্তু সত্যি ভালোবাসা সবসময় নিঃস্বার্থ ত্যাগ শেখে।",
+  "title_b": "রাজসভার কাণ্ড! সোনার ঘুড়ি কেটে দুভাগ? 😱",
+  "question_post": null,
+  "facebook": "1191087316751637",
+  "youtube": "Sbufan4ugBU",
+  "fb_reel": "2146347425998979",
+  "fb_story": "1538122561523640",
+  "yt_short": "WANev094Xs0"
  }
 ]
